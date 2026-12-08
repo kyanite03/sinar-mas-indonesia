@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RTO Offshore Footprint</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: audit report — finding first, calm, factual.
@@ -12,7 +12,7 @@
    PICTURE: the map itself — offshore delivery sites tied back to Australian home campuses.
    COLOUR and TYPE: white, ink #101418, warm yellow slab behind the key figure, sea slate; Manrope.
    LAYOUT: figure first — map at top, finding beneath, table follows. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa6b1);--sea:light-dark(#e7eef3,#17212a);--land:light-dark(#d5dbe0,#2b3640);--edge:light-dark(#ffffff,#101418);--line:light-dark(#c9d1d8,#34404b);--hi:#ffd84a;--bsd:#d7263d;--jp:light-dark(#b85c00,#f0a040);--t1:#0b6e4f;--t2:#2f6fb5;--t3:#8a5cc2;--t4:#7a838c;--idn:light-dark(#efdcb4,#4d4130);--road:light-dark(#8a6d3b,#c9a66b);--rail:light-dark(#1f7a3a,#5cc47a);--bsdnow:rgba(215,38,61,.28);--bsdplan:rgba(215,38,61,.08)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa6b1);--sea:light-dark(#e7eef3,#17212a);--land:light-dark(#d5dbe0,#2b3640);--edge:light-dark(#ffffff,#101418);--line:light-dark(#c9d1d8,#34404b);--hi:#ffd84a;--bsd:#d7263d;--jp:light-dark(#b85c00,#f0a040);--t1:#0b6e4f;--t2:#2f6fb5;--t3:#8a5cc2;--t4:#7a838c;--t5:light-dark(#c2cad2,#57626e);--idn:light-dark(#efdcb4,#4d4130);--road:light-dark(#8a6d3b,#c9a66b);--rail:light-dark(#1f7a3a,#5cc47a);--bsdnow:rgba(215,38,61,.28);--bsdplan:rgba(215,38,61,.08)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -53,7 +53,7 @@ pre,.scroll{overflow-x:auto}
 </style>
 <section class="band">
   <h1>Australian RTOs have trained within 25 km of BSD City</h1>
-  <p class="mute" style="max-width:70ch;margin:0">Where 10 of the 12 ranked providers have delivered offshore, and where each is based in Australia (North Metro TAFE has no published site; Kangan is ruled out). This tests the claim that an RTO partner can deliver in BSD City. Feasibility assessment, 3 Dec 2026.</p>
+  <p class="mute" style="max-width:70ch;margin:0">Where the 15 ranked providers have delivered offshore — six in Indonesia, three of them in Greater Jakarta — and where each is based in Australia. This tests the claim that an RTO partner can deliver in BSD City. Feasibility assessment, updated 8 Dec 2026.</p>
   <div class="chips" id="chips" role="group" aria-label="Filter by provider"></div>
   <div class="top">
     <div>
@@ -64,6 +64,8 @@ pre,.scroll{overflow-x:auto}
         <span><i class="dot" style="background:var(--t1)"></i>Tier 1: ongoing in Indonesia</span>
         <span><i class="dot" style="background:var(--t2)"></i>Tier 2: Indonesian projects</span>
         <span><i class="dot" style="background:var(--t3)"></i>Tier 3: Pacific / SE Asia only</span>
+        <span><i class="dot" style="background:var(--t4)"></i>Tier 4: offshore elsewhere</span>
+        <span><i class="dot" style="background:var(--t5)"></i>Tier 5: no offshore delivery found</span>
         <span><i class="sq" style="background:var(--ink)"></i>Australian home campus</span>
         <span><i class="dot" style="background:var(--bsd);outline:2px solid var(--bsd);outline-offset:2px"></i>BSD City (proposed site)</span>
       </div>
@@ -75,12 +77,13 @@ pre,.scroll{overflow-x:auto}
       <div class="legend" id="insetLegend"><div class="lrow" style="min-height:32px"><span><i class="sq" style="background:var(--bsdnow);outline:1.5px solid var(--bsd)"></i>BSD City, developed</span><span><i class="sq" style="background:var(--bsdplan);outline:1.5px dashed var(--bsd)"></i>BSD City, not yet developed</span></div><div class="lrow"><span><i class="sq" style="background:var(--road);height:3px"></i>Toll roads</span><span><i class="sq" style="background:var(--rail);height:4px"></i>KRL Rangkasbitung Line</span></div><div class="lrow"><span><i class="sq" style="background:var(--jp);transform:rotate(45deg);width:9px;height:9px"></i>Fuji Academy: Japanese caregiver school</span></div></div>
           
   </div>
-      <p class="small mute" id="tzNote" hidden>Time zones: simplified boundaries, following country and state borders where the clock changes. Labels show hours ahead of Jakarta (UTC+7) in Australia's winter. In summer (Oct–Apr) NSW, Victoria and Tasmania move to +4 h, South Australia to +3.5 h and New Zealand to +6 h; Western Australia, the Northern Territory and Queensland do not change. The International Date Line is simplified.</p>
+      <p class="small mute" id="tzNote" hidden="">Time zones: simplified boundaries, following country and state borders where the clock changes. Labels show hours ahead of Jakarta (UTC+7) in Australia's winter. In summer (Oct–Apr) NSW, Victoria and Tasmania move to +4 h, South Australia to +3.5 h and New Zealand to +6 h; Western Australia, the Northern Territory and Queensland do not change. The International Date Line is simplified.</p>
     </aside>
   </div>
   <details class="mapnotes small mute"><summary>Map notes</summary>
-    <p><b>Main map.</b> Site positions are at campus level where published, otherwise city level (e.g. The Gordon's Jakarta site). Melbourne Polytechnic's Bali campus is placed at Denpasar; its town is not published.</p>
-    <p><b>Greater Jakarta close-up.</b> BSD City outline: OpenStreetMap (about 5,300 ha mapped), split into developed and not-yet-developed areas following the BSD City developer's published map (2025). The developer reports 5,950 ha permitted, with Phase III (2,450 ha) now being developed. Outlines are indicative. Toll roads and the KRL Rangkasbitung Line (Tanah Abang–Rangkasbitung, the KRL Commuter Line route serving BSD City; BSD City stations are drawn larger): OpenStreetMap, simplified. Jakarta's MRT does not reach BSD. Fuji Academy is shown as a benchmark: a Japanese caregiver training centre (LPK) in BSD City's Digital Hub, run from Bali by a Japanese group based in Fukuyama, Hiroshima. Across its campuses it has placed about 1,900 Indonesians in jobs in Japan, 1,071 of them caregivers (operator's site, Dec 2026). It shows that an offshore training-to-work pipeline already operates on the BSD City site.</p>
+    <p><b>Main map.</b> Site positions are at campus level where published, otherwise city level (e.g. The Gordon's Jakarta site; TSDC's position is approximate). Melbourne Polytechnic's Bali campus is at IHMS, Jl. Buluh Indah No.56, Denpasar (published). TAFE Queensland's Indonesian site is Ciputra University, Surabaya; its BINUS micro-credentials are online and not pinned. Sites outside the Asia–Pacific frame (Mauritius for both Perth TAFEs; China and India for Kangan) are shown as dashed stubs pointing west from the home campuses, with hover details, and are listed in the table.</p>
+    <p><b>Greater Jakarta close-up.</b> BSD City outline: OpenStreetMap (about 5,300 ha mapped), split into developed and not-yet-developed areas following the BSD City developer's published map (2025). The developer reports 5,950 ha permitted, with Phase III (2,450 ha) now being developed. Outlines are indicative. Toll roads and the KRL Rangkasbitung Line (Tanah Abang–Rangkasbitung, the KRL Commuter Line route serving BSD City; BSD City stations are drawn larger): OpenStreetMap, simplified. Jakarta's MRT does not reach BSD. TSDC (PT ODG × Holmesglen) sits in East Jakarta, about 39 km from BSD — inside the frame but outside the 25 km ring. Fuji Academy is shown as a benchmark: a Japanese caregiver training centre (LPK) in BSD City's Digital Hub, run from Bali by a Japanese group based in Fukuyama, Hiroshima. Across its campuses it has placed about 1,900 Indonesians in jobs in Japan, 1,071 of them caregivers (operator's site, Dec 2026). It shows that an offshore training-to-work pipeline already operates on the BSD City site.</p>
+    <p><b>Glossary.</b> RTO: Registered Training Organisation. APTC: Australia-Pacific Training Coalition. DAMA: Designated Area Migration Agreement. TAC: WA's Training Accreditation Council. TNE: transnational education. LPK: Indonesian private training institute. Cert III: Certificate III; CHC33021 is the Cert III in Individual Support. KRL: Jakarta commuter rail. MRT: Jakarta metro (does not reach BSD).</p>
   </details>
 </section>
 
@@ -95,39 +98,40 @@ details.more summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 
 </style>
 <section class="band">
   <h2>Provider by provider</h2>
-  <table class="stack" id="tbl"><thead><tr><th>Rank</th><th>Provider</th><th>Australian home</th><th>Offshore sites mapped</th><th>Status</th><th>Our occupations delivered offshore</th><th class="n">Est. yearly offshore intake</th><th class="n">Nearest site to BSD</th></tr></thead><tbody></tbody><tfoot id="tblJp"></tfoot></table>
+  <table class="stack" id="tbl"><thead><tr><th>Rank</th><th>Provider</th><th>Australian home</th><th>Offshore sites</th><th>Status</th><th>Our occupations delivered offshore</th><th class="n">Est. yearly offshore intake</th><th class="n">Nearest site to BSD</th></tr></thead><tbody></tbody><tfoot id="tblJp"></tfoot></table>
   <details class="more" style="margin-top:28px"><summary>Full breakdown: what each provider can train, against all nine occupations</summary>
   <p class="mute small" style="max-width:80ch">◆ delivered offshore · ◇ offshore short courses only · · not assessed · ✔ on the provider's Australian scope · ○ related scope only · – no evidence. Care covers Personal Care Workers and Aged and Disabled Carers (CHC33021). Western Australia's other public TAFEs are listed for completeness: no offshore delivery was found for South Regional, Central Regional or North Regional TAFE (they teach international students only in Australia, through TAFE International WA); South Regional's marks come from its international course list (Individual Support, Cookery).</p>
   <div class="scroll"><table class="stack occ" id="occ"><thead><tr><th>Rank</th><th>Provider</th><th>Personal Care Workers</th><th>Cooks</th><th>Aged and Disabled Carers</th><th>Motor Mechanics</th><th>Metal Fitters</th><th>Welders</th><th>Carpenters</th><th>Painters</th><th>Chef</th></tr></thead><tbody></tbody></table></div>
   </details>
 
-  <p class="small mute">Yearly intake, estimated from published figures: CQU 54 in 2025; UNE two cohorts of 20–25 a year; *Holmesglen's figure is its English-language centre (10,000+ graduates since 2014), not trade training; *TAFE Queensland's is the APTC contract minimum across all Pacific campuses and courses. †Fuji Academy (Japan benchmark, not an RTO, not ranked) is a group-wide average: 1,071 caregivers placed in Japan since its first school opened in Bali in June 2019, counting those offered a job who have not yet left, spread over about seven years. That period includes 2020–21, when Japan was closed to new arrivals, so the current rate is likely higher. BSD opened in Nov 2025 and has no figure of its own. Care here means Japan's caregiver pathway (Ginou Jisshusei / Tokutei Ginou), not the Australian Cert III (CHC33021). "Not published" means no figure was found. Rank and tiers come from the RTO feasibility doc (§4): presence in Indonesia first, then Pacific or Southeast Asian experience, then coverage of our priority occupations. Kangan Institute is ruled out (no offshore delivery found) and not mapped.</p>
+  <p class="small mute">Yearly intake, estimated from published figures: CQU 54 in 2025; UNE two cohorts of 20–25 a year; *Holmesglen's figure is its English-language centre (10,000+ graduates, 2014–2020), not trade training; *TAFE Queensland's is the APTC contract minimum across all Pacific campuses and courses. †Fuji Academy (Japan benchmark, not an RTO, not ranked) is a group-wide average: 1,071 caregivers placed in Japan since its first school opened in Bali in June 2019, counting those offered a job who have not yet left, spread over about seven years. That period includes 2020–21, when Japan was closed to new arrivals, so the current rate is likely higher. BSD opened in Nov 2025 and has no figure of its own. Care here means Japan's caregiver pathway (Ginou Jisshusei / Tokutei Ginou), not the Australian Cert III (CHC33021). "Not published" means no figure was found. Rank and tiers come from the RTO feasibility doc (§4): presence in Indonesia first, then Pacific or Southeast Asian experience, then coverage of our priority occupations. Kangan Institute (rank 12) has offshore delivery in China and India — outside the region and the nine occupations, so it ranks at the bottom and its two country-level partner sites are shown as off-map stubs. North Metro TAFE (rank 11) has offshore delivery only outside the Asia–Pacific frame (Mauritius, shared with South Metro TAFE). The three WA regional TAFEs (ranks 13–15) have no offshore delivery found and are ranked last for completeness.</p>
 </section>
 
 <section class="band">
   <h2>What the map shows</h2>
   <ul style="max-width:75ch;margin:0;padding-left:20px">
-    <li><b>Delivery in Indonesia has been done, and close to BSD.</b> Holmesglen ran an English training centre at Universitas Muhammadiyah Tangerang. UNE delivers the Cert III in Individual Support with Binawan University, and The Gordon delivered meat and cookery courses with the Butchery Training Centre, both in Jakarta.</li>
+    <li><b>Delivery in Indonesia has been done, and close to BSD.</b> Holmesglen ran an English training centre at Universitas Muhammadiyah Tangerang (2014–2020), and its electrical trades facility with PT ODG (TSDC) now operates in East Jakarta. UNE delivers the Cert III in Individual Support with Binawan University, and The Gordon delivers meat and cookery courses with the Butchery Training Centre (from July 2026), both in Jakarta.</li>
     <li><b>The longest-running model is outside Java.</b> CQU has trained Thiess apprentices at the Balikpapan Training Centre since 1992 (54 students in 2025).</li>
     <li><b>The Pacific shows delivery at scale.</b> TAFE Queensland is the RTO for the APTC's five campuses (Fiji, PNG, Samoa, Solomon Islands, Vanuatu), which issue Australian Cert IIIs, including light-vehicle mechanics.</li>
     <li><b>Darwin is the closest Australian base.</b> CDU TAFE (Darwin) already delivers the Cert III in Individual Support in Dili.</li>
-    <li><b>Not mapped, because no site is published:</b> CDU's Katalis courses in Indonesia, Holmesglen's electrical trades facility with PT ODG, TAFE Queensland's Indonesian projects (digital literacy with Katalis and Traveloka; a marketing skill set for Papuan students), South Metro TAFE's Malaysia and Singapore work, and North Metro TAFE's consultancy.</li>
+    <li><b>Not mapped, because delivery was virtual, historical or unverifiable:</b> TAFE Queensland's marketing skill set for Papuan students (virtual from Cairns; students at the SAGU Foundation, Jayapura); South Metro TAFE's Malaysia and Singapore work (Expro Marine; Singapore Furniture Industries Council — historical, pre-2016); North Metro TAFE's consultancy (WA TVET consortium — its offshore delivery partner, Charles Telfair Campus in Mauritius, is outside the map frame); and CDU's Katalis courses in Indonesia (no public listing found — citation needed).</li>
   </ul>
   <h3 style="font-size:16px;margin:22px 0 6px">Sources</h3>
   <ul class="small mute" style="margin:0;padding-left:20px">
     <li><a href="https://www.cqu.edu.au/news/1179403/cqus-training-continues-to-boost-thiess-indonesian-workforce-32-years-on">CQUniversity: Thiess Indonesian workforce, 32 years on</a></li>
-    <li><a href="https://www.holmesglen.edu.au/about-us/our-institute/partners-and-projects/international-projects/indonesia">Holmesglen: International projects, Indonesia</a></li>
+    <li><a href="https://www.holmesglen.edu.au/about-us/our-institute/partners-and-projects/international-projects/indonesia">Holmesglen: International projects, Indonesia</a>; <a href="https://iacepa-katalis.org/en/press-release/bringing-customised-australian-electrical-training-to-indonesia">Katalis: Holmesglen × PT ODG facility, Jakarta</a>; <a href="https://tsdc.co.id/course/">TSDC course and address (Cipayung, East Jakarta)</a></li>
     <li><a href="https://indonesia.embassy.gov.au/jakt/MR25_070.html">Australian Embassy Indonesia: UNE, Binawan and Talent Connect</a></li>
-    <li><a href="https://studymelbourne.vic.gov.au/news/growing-education-partnerships-with-indonesia">Study Melbourne: Melbourne Polytechnic culinary campus in Bali</a></li>
+    <li><a href="https://studymelbourne.vic.gov.au/news/growing-education-partnerships-with-indonesia">Study Melbourne: Melbourne Polytechnic culinary campus in Bali</a>; <a href="https://ihmscampus.com/about">IHMS campus, Denpasar (address and RTO registration)</a></li>
     <li><a href="https://studymelbourne.vic.gov.au/news/delivery-of-the-gordons-first-ever-transnational-education-tne-project-in-indonesia">Study Melbourne: The Gordon's TNE project in Jakarta</a></li>
-    <li><a href="https://aptc.edu.au/locations">APTC: campus locations</a>; <a href="https://aptc.edu.au/news/welcome-to-the-aptc">APTC implemented by TAFE Queensland</a>; <a href="https://tafeqld.edu.au/international/transnational-education">TAFE Queensland TNE</a></li>
+    <li><a href="https://aptc.edu.au/locations">APTC: campus locations</a>; <a href="https://aptc.edu.au/news/welcome-to-the-aptc">APTC implemented by TAFE Queensland</a>; <a href="https://tafeqld.edu.au/international/transnational-education">TAFE Queensland TNE</a>; <a href="https://iacepa-katalis.org/en/press-release/katalis-partners-with-traveloka-to-provide-digital-literacy-training-for-the-tourism-industry">Katalis × Traveloka digital literacy (Ciputra University, Surabaya)</a>; <a href="https://tafeqld.edu.au/news-and-events/news/2022/indonesian-students-study-marketing">TAFE Queensland: Papuan marketing skill set (virtual)</a></li>
     <li><a href="https://www.cdu.edu.au/news/charles-darwin-university-tafe-launches-transnational-training-timor-leste">CDU TAFE: transnational training in Timor-Leste</a></li>
-    <li><a href="https://www.southmetrotafe.wa.edu.au/international-partnerships-and-projects">South Metropolitan TAFE: international partnerships</a></li>
+    <li><a href="https://www.southmetrotafe.wa.edu.au/international-partnerships-and-projects">South Metropolitan TAFE: international partnerships</a> (incl. <a href="https://www.southmetrotafe.wa.edu.au/charles-telfair-campus">Charles Telfair Campus, Mauritius</a>; Clough Wood wording implies Perth delivery — location to be confirmed); Malaysia (Expro Marine) and Singapore (SFIC) work: 2016 IA-CEPA submission, historical</li>
+    <li><a href="https://www.northmetrotafe.wa.edu.au/employers-and-industry/industry">North Metropolitan TAFE: industry partnerships (Charles Telfair Campus, Mauritius)</a>; <a href="https://www.kangan.edu.au/news-and-resources/news/kangan-institute-named-one-of-the-best-50-vocational-colleges-in-asia-pacific">Kangan Institute: offshore delivery in China and India</a></li>
     <li><a href="https://angliss.edu.au/about/international-capabilities">William Angliss: international capabilities</a>; <a href="https://vietnam.embassy.gov.au/hnoi/MR160416.html">Da Nang program with Dong A University</a></li>
     <li><a href="https://www.boxhill.edu.au/study-with-us/global-partners/">Box Hill Institute: global partners</a></li>
     <li><a href="https://www.dfat.gov.au/sites/default/files/aptc-strategic-review-dfat-management-response.pdf">DFAT: APTC strategic review management response</a> (APTC contract: 1,200+ graduates a year); <a href="https://aptc.edu.au/hubfs/Files/FactSheet_PNG%20Bilateral%20Combined_Approved%20240924.pdf">APTC PNG factsheet</a> (Cert III Light Vehicle Mechanical Technology)</li>
     <li>BSD City outline and toll roads: © OpenStreetMap contributors (ODbL). Developed / not-yet-developed split: BSD City developer, Talent Hub deck (2025).</li>
-    <li>Fuji Academy: Pasardana, "Fuji Academy BSD resmi dibuka" (21 Nov 2025); Merdeka.com (22 Nov 2025). Location (Biomedical Campus, Digital Hub) is indicative. Ownership (100% Japanese via the BSD KEK): our site-visit notes, Dec 2026 — not verified against the corporate registry. Operator, campuses and placement totals: <a href="http://japancsi.com/">Fuji Academy / PT Japan Care Support Indonesia</a> (read Dec 2026). Founding dates: LPK Fuji Academy Bali company profile. Parent company (Careoth Holdings, Fukuyama): Bantenkita (21 Nov 2025), not independently checked.</li>
+    <li>Fuji Academy: Pasardana, "Fuji Academy BSD resmi dibuka" (21 Nov 2025); Merdeka.com (22 Nov 2025). Location (Biomedical Campus, Digital Hub) is indicative. Ownership (reported as 100% Japanese): operator and industry-partner input, Dec 2026 — not verified against the corporate registry. Operator, campuses and placement totals: <a href="http://japancsi.com/">Fuji Academy / PT Japan Care Support Indonesia</a> (read Dec 2026). Founding dates: LPK Fuji Academy Bali company profile. Parent company (Careoth Holdings, Fukuyama): Bantenkita (21 Nov 2025), not independently checked.</li>
     <li>Country outlines: Natural Earth via world-atlas (public domain).</li>
   </ul>
 </section>
@@ -142,10 +146,10 @@ details.more summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 
 </style>
 <section class="band">
   <h2>Why a WA or Darwin partner</h2>
-  <p class="mute" style="max-width:78ch;margin:0">The ranking favours providers with Indonesian delivery experience, and no WA or NT provider has that. What a Perth or Darwin partner offers instead is proximity to the employers who hold labour agreements — the mechanism that turns training into a near-certain visa. WA and the NT together hold about 53% of all DAMA employer agreements, roughly four times their share of Australia's workforce.</p>
+  <p class="mute" style="max-width:78ch;margin:0">The ranking favours providers with Indonesian delivery experience, and no WA or NT provider has that. What a Perth or Darwin partner offers instead is proximity to the employers who hold labour agreements — the mechanism that turns training into a near-certain visa. WA and the NT together hold about 54% of all DAMA employer agreements, roughly four times their share of Australia's workforce.</p>
   <div class="wa-keys">
-    <div class="key"><b>53%</b>of employer DAMA labour agreements are held in WA (32%) or the NT (22%)</div>
-    <div class="key"><b>5,000</b>places a year under WA's own statewide DAMA, signed June 2024 — 310+ occupations, half reserved for Perth</div>
+    <div class="key"><b>54%</b>of employer DAMA labour agreements are held in WA (32%) or the NT (22%)</div>
+    <div class="key"><b>5,000</b>places a year under WA's statewide DAMA — half of the 10,000-place June 2024 deal (the rest via the State Nominated Migration Program); 310+ occupations, half reserved for Perth</div>
     <div class="key"><b>325</b>occupations on the NT DAMA, including all nine of ours, with English concessions to IELTS 4.5</div>
   </div>
   <div class="wa-grid">
@@ -159,7 +163,7 @@ details.more summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 
   <p class="small mute" style="max-width:85ch">Two regional WA DAMAs (South West, Goldfields) expire in December 2026, with employers expected to move to the statewide WA DAMA, and DAMAs are shifting to state and territory control, so terms can change. A pragmatic split: an Indonesian-experienced provider for care and cookery, a WA partner for the metal trades.</p>
   <h3 style="font-size:16px;margin:22px 0 6px">Sources</h3>
   <ul class="small mute" style="margin:0;padding-left:20px">
-    <li><a href="https://migration.wa.gov.au/our-services-support/designated-area-migration-agreement">Migration WA: WA DAMA</a> (statewide, July 2024; 50/50 Perth–regional split; concessions); <a href="https://www.wa.gov.au/system/files/2026-09/dtwd_annual_report_2025_26.pdf">WA DTWD Annual Report 2025–26</a> (10,000 places; 483 employers endorsed for 6,293 positions in 2025–26)</li>
+    <li><a href="https://migration.wa.gov.au/our-services-support/designated-area-migration-agreement">Migration WA: WA DAMA</a> (statewide; deal signed 29 June 2024, effective 1 July 2024 — 10,000 places total: 5,000 via the WA DAMA, 50/50 Perth–regional, plus 5,000 via the State Nominated Migration Program); <a href="https://www.wa.gov.au/system/files/2026-09/dtwd_annual_report_2025_26.pdf">WA DTWD Annual Report 2025–26</a> (483 employers endorsed for 6,293 positions in 2025–26)</li>
     <li><a href="https://dtbar.nt.gov.au/workforce-population/northern-territory-designated-area-migration-agreement/nt-dama-occupations-list">NT Government: NT DAMA occupations list</a> and <a href="https://dtbar.nt.gov.au/workforce-population/northern-territory-designated-area-migration-agreement/qualifications-experience-age-requirements-overseas-workers">qualification and experience categories</a> (Cert III + 1 year at 20+ hrs/wk for care; experience within the last 5 years)</li>
     <li><a href="https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)">Home Affairs: DAMAs</a> (transition to state and territory-led DAMAs)</li>
     <li><a href="https://www.flightconnections.com/flights-from-per-to-dps">FlightConnections: Perth–Denpasar</a> (about 47 direct flights a week, 5 airlines, 3 h 45)</li>
@@ -178,37 +182,47 @@ details.more summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 
 <script>
 {
 const BSD=[106.652,-6.302];
-const FUJI={c:[106.641,-6.304],d:'Japanese caregiver training centre (LPK), Biomedical Campus, Digital Hub, BSD City. Opened Nov 2025.<br>Reported at our site visit (Dec 2026) as 100% Japanese-owned, enabled by the BSD special economic zone (KEK); not registry-verified.<br>6-month course: Japanese to JLPT level, caregiving practice, interview preparation.<br>600+ trainees sent to Japan by Oct 2025; 264 awaiting departure.<br>Group-wide (operator\'s site, Dec 2026): 1,905 placed, 1,071 of them caregivers; 369 offered a job, not yet left.<br>Operator: PT Japan Care Support Indonesia (Denpasar, Bali; est. 2017; first school 2019). Reported parent: Careoth Holdings, Fukuyama, Hiroshima.<br>Technical Intern (Ginou Jisshusei) and SSW (Tokutei Ginou) routes.'};
-const TC={1:'var(--t1)',2:'var(--t2)',3:'var(--t3)',4:'var(--t4)'};
+const FUJI={c:[106.641,-6.304],d:'Japanese caregiver training centre (LPK), Biomedical Campus, Digital Hub, BSD City. Opened Nov 2025.<br>Reported by the operator and industry partners (Dec 2026) as 100% Japanese-owned; not verified against the corporate registry.<br>6-month course: Japanese to JLPT level, caregiving practice, interview preparation.<br>600+ trainees sent to Japan by Oct 2025; 264 awaiting departure.<br>Group-wide (operator\'s site, Dec 2026): 1,905 placed, 1,071 of them caregivers; 369 offered a job, not yet left.<br>Operator: PT Japan Care Support Indonesia (Denpasar, Bali; est. 2017; first school 2019). Reported parent: Careoth Holdings, Fukuyama, Hiroshima.<br>Technical Intern (Ginou Jisshusei) and SSW (Tokutei Ginou) routes.'};
+const TC={1:'var(--t1)',2:'var(--t2)',3:'var(--t3)',4:'var(--t4)',5:'var(--t5)'};
 const P=[
  {r:1,id:'cqu',n:'CQUniversity',t:1,home:'Rockhampton QLD',h:[150.51,-23.38],st:'Ongoing since 1992',
   s:[{n:'Balikpapan Training Centre (Thiess)',c:[116.83,-1.27],d:'Cert III mobile plant / diesel; 54 students in 2025'}]},
- {r:2,id:'hol',n:'Holmesglen',t:1,home:'Melbourne VIC',h:[145.08,-37.88],st:'Active since 2014',
-  s:[{n:'Universitas Muhammadiyah Tangerang',c:[106.62,-6.17],d:'English language training centre with Muhammadiyah'}]},
+ {r:2,id:'hol',n:'Holmesglen',t:1,home:'Melbourne VIC',h:[145.08,-37.88],st:'UMT centre 2014–2020; TSDC (PT ODG) ongoing',
+  s:[{n:'Universitas Muhammadiyah Tangerang',c:[106.62,-6.17],d:'English language training centre with Muhammadiyah, 2014–2020'},
+     {n:'TSDC (PT ODG), Cipayung, East Jakarta',c:[107.00,-6.36],d:'Electrotechnology on Holmesglen curriculum, with PT ODG Nusantara Jaya (approx. position)'}]},
  {r:3,id:'une',n:'UNE',t:1,home:'Armidale NSW',h:[151.67,-30.50],st:'Ongoing cohorts (2025–26)',
   s:[{n:'Binawan University, Jakarta',c:[106.865,-6.255],d:'Cert III Individual Support with Talent Connect'}]},
  {r:4,id:'mp',n:'Melbourne Polytechnic',t:1,home:'Melbourne VIC',h:[145.00,-37.74],st:'Campus open',
-  s:[{n:'IHMS culinary campus, Bali',c:[115.22,-8.65],d:'Commercial cookery, dual certification (town not published)'}]},
+  s:[{n:'IHMS culinary campus, Bali',c:[115.22,-8.65],d:'Commercial cookery, dual certification — Jl. Buluh Indah No.56, Denpasar'}]},
  {r:5,id:'cdu',n:'CDU TAFE',t:2,home:'Darwin NT',h:[130.87,-12.37],st:'Projects; Dili delivery',
   s:[{n:'Dili, Timor-Leste',c:[125.57,-8.56],d:'Cert III Individual Support delivered offshore'}]},
- {r:6,id:'tq',n:'TAFE Queensland',t:2,home:'Brisbane QLD',h:[153.03,-27.47],st:'APTC ongoing; Indonesian projects (sites not published)',
-  s:[{n:'APTC Fiji, Suva',c:[178.44,-18.14],d:'Australian Cert III–Diploma'},
+ {r:6,id:'tq',n:'TAFE Queensland',t:2,home:'Brisbane QLD',h:[153.03,-27.47],st:'APTC ongoing; Indonesia: Surabaya + online',
+  s:[{n:'Ciputra University, Surabaya',c:[112.63,-7.29],d:'Digital literacy training with Katalis and Traveloka (July 2024)'},
+     {n:'APTC Fiji, Suva',c:[178.44,-18.14],d:'Australian Cert III–Diploma'},
      {n:'APTC PNG, Port Moresby',c:[147.18,-9.44],d:'Incl. Cert III Light Vehicle Mechanical Technology'},
      {n:'APTC Samoa, Apia',c:[-171.76,-13.83],d:'APTC campus'},
      {n:'APTC Solomon Islands, Honiara',c:[159.95,-9.43],d:'APTC campus'},
      {n:'APTC Vanuatu, Port Vila',c:[168.32,-17.73],d:'APTC campus'}]},
  {r:7,id:'gor',n:'The Gordon',t:2,home:'Geelong VIC',h:[144.36,-38.15],st:'One project (2026)',
-  s:[{n:'Butchery Training Centre, Jakarta',c:[106.78,-6.24],d:'Food safety; meat preparation and cookery'}]},
- {r:8,id:'smt',n:'South Metro TAFE',t:3,home:'Fremantle WA',h:[115.75,-32.06],st:'Timor-Leste agreement',
-  s:[{n:'Timor-Leste (Bayu-Undan personnel)',c:[125.62,-8.60],d:'Cert II with Clough Wood'}]},
+  s:[{n:'Butchery Training Centre, Jakarta',c:[106.78,-6.24],d:'Food safety; meat preparation and cookery (from July 2026; batch 2 by Oct)'}]},
+ {r:8,id:'smt',n:'South Metro TAFE',t:3,home:'Perth WA',h:[115.86,-31.95],st:'Offshore since 2005 (Mauritius); Clough Wood agreement (delivery location TBC)',
+  s:[{n:'Charles Telfair Campus, Mauritius',c:[57.47,-20.21],om:1,sh:'North Metro TAFE',d:'Business, health and early-childhood qualifications since 2005'}]},
  {r:9,id:'bh',n:'Box Hill Institute',t:3,home:'Melbourne VIC',h:[145.12,-37.82],st:'Licensed partners',
   s:[{n:'Singapore',c:[103.82,1.35],d:'Licensed partner delivery'}]},
  {r:10,id:'wa',n:'William Angliss',t:3,home:'Melbourne VIC',h:[144.96,-37.81],st:'Campus and partners',
   s:[{n:'William Angliss Singapore campus',c:[103.85,1.29],d:'Hospitality qualifications'},
-     {n:'Dong A University, Da Nang',c:[108.22,16.05],d:'Vocational hospitality program'}]}
+     {n:'Dong A University, Da Nang',c:[108.22,16.05],d:'Vocational hospitality program'}]},
+ {r:11,id:'nmt',n:'North Metro TAFE',t:4,home:'Perth WA',h:[115.86,-31.95],st:'Offshore partner in Mauritius',
+  s:[{n:'Charles Telfair Campus, Mauritius',c:[57.50,-20.24],om:1,sh:'South Metro TAFE',d:'Graphic Design and Interior Design under offshore delivery agreement'}]},
+ {r:12,id:'kan',n:'Kangan Institute',t:4,home:'Melbourne VIC',h:[144.96,-37.81],st:'Offshore delivery partnerships in China and India',
+  s:[{n:'China (partner colleges and universities)',c:[104,35],om:1,d:'Offshore delivery partnerships; locations not published'},
+     {n:'India (partner colleges and universities)',c:[79,21],om:1,d:'Offshore delivery partnerships; locations not published'}]},
+ {r:13,id:'srt',n:'South Regional TAFE',t:5,home:'Bunbury WA',h:[115.64,-33.33],st:'No offshore delivery found',s:[]},
+ {r:14,id:'crt',n:'Central Regional TAFE',t:5,home:'Geraldton WA',h:[114.61,-28.77],st:'No offshore delivery found',s:[]},
+ {r:15,id:'nrt',n:'North Regional TAFE',t:5,home:'Karratha WA',h:[116.85,-20.74],st:'No offshore delivery found',s:[]}
 ];
 const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[1]-a[1])*r,dn=(b[0]-a[0])*r,x=Math.sin(dl/2)**2+Math.cos(a[1]*r)*Math.cos(b[1]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
-P.forEach(p=>{p.near=Math.min(...p.s.map(s=>km(BSD,s.c)))});
+P.forEach(p=>{const ds=p.s.filter(s=>!s.om).map(s=>km(BSD,s.c));p.near=ds.length?Math.min(...ds):Infinity});
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let sel=null,tz=false;
 
@@ -217,12 +231,12 @@ chips.innerHTML=`<button class="chip" aria-pressed="true" data-id="">All provide
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;sel=b.dataset.id||null;for(const c of chips.children)c.setAttribute('aria-pressed',String((c.dataset.id||null)===sel));paint()});
 
 const tb=document.querySelector('#tbl tbody');
-const OFF={cqu:['Motor Mechanics (heavy diesel); Welders (fabrication)','~55'],hol:['None of the nine (English, electrotechnology)','~800*'],une:['Personal Care Workers; Aged and Disabled Carers','~40–50'],mp:['Cooks','Not published'],cdu:['Personal Care Workers; Aged and Disabled Carers','Not published'],tq:['Motor Mechanics (APTC PNG)','1,200+*'],gor:['Cooks (short courses: meat preparation and cookery, not a full Cert III)','Not published'],smt:['None of the nine (Cert II, oil and gas)','Not published'],bh:['Not published','Not published'],wa:['Hospitality qualifications (not specific to Cook or Chef)','Not published']};
+const OFF={cqu:['Motor Mechanics (heavy diesel); Welders (fabrication)','~55'],hol:['None of the nine (English, electrotechnology)','~800*'],une:['Personal Care Workers; Aged and Disabled Carers','~40–50'],mp:['Cooks','Not published'],cdu:['Personal Care Workers; Aged and Disabled Carers','Not published'],tq:['Motor Mechanics (APTC PNG)','1,200+*'],gor:['Cooks (short courses: meat preparation and cookery, not a full Cert III)','Not published'],smt:['None of the nine (Mauritius: business/health; historical oil & gas)','Not published'],nmt:['None of the nine (design qualifications)','Not published'],bh:['Not published','Not published'],wa:['Hospitality qualifications (not specific to Cook or Chef)','Not published'],kan:['None of the nine (EV skill sets; onshore)','Not published'],srt:['Care and Cookery (international course list; onshore)','Not published'],crt:['None found','Not published'],nrt:['None found','Not published']};
 document.getElementById('tblJp').innerHTML=`<tr class="jp" data-id="fuji"><td>–</td><td><span class="lbl">Japan benchmark</span><span class="tier"><i class="dot" style="background:var(--jp);border-radius:0;transform:rotate(45deg)"></i>Fuji Academy (PT Japan Care Support Indonesia)</span></td><td>Fukuyama, Japan (operator in Bali)</td><td>BSD City (Digital Hub); plus 3 care campuses in Bali</td><td>Operating; BSD campus since Nov 2025</td><td>Care, for Japan's caregiver pathway (not CHC33021)</td><td class="n">~150 caregivers†</td><td class="n">In BSD City</td></tr>`;
-tb.innerHTML=P.map(p=>`<tr data-id="${p.id}"><td>${p.r}</td><td><span class="tier"><i class="dot" style="background:${TC[p.t]}"></i>${esc(p.n)}</span></td><td>${esc(p.home)}</td><td>${p.s.map(s=>esc(s.n)).join('; ')}</td><td>${esc(p.st)}</td><td>${esc((OFF[p.id]||['–'])[0])}</td><td class="n">${esc((OFF[p.id]||['','–'])[1])}</td><td class="n">${Math.round(p.near).toLocaleString()} km</td></tr>`).join('');
+tb.innerHTML=P.map(p=>`<tr data-id="${p.id}"><td>${p.r}</td><td><span class="tier"><i class="dot" style="background:${TC[p.t]}"></i>${esc(p.n)}</span></td><td>${esc(p.home)}</td><td>${p.s.map(s=>esc(s.n)+(s.sh?' (shared with '+esc(s.sh)+')':'')).join('; ')}</td><td>${esc(p.st)}</td><td>${esc((OFF[p.id]||['–'])[0])}</td><td class="n">${esc((OFF[p.id]||['','–'])[1])}</td><td class="n">${Number.isFinite(p.near)?Math.round(p.near).toLocaleString()+' km':'–'}</td></tr>`).join('');
 
 const OCC={cqu:'○-○◆○◆○--',hol:'○○○-○○○○-',une:'◆-◆------',mp:'-◆----○○○',cdu:'◆✔◆○○○✔--',tq:'○○○◆○○○○○',gor:'-◇-------',smt:'○○○○○○○○○',bh:'○○○✔--○--',wa:'-✔------✔',nmt:'○○○○○○○○○',kan:'○-○✔-----',srt:'✔✔✔······',crt:'·········',nrt:'·········'};
-const OX=[...P.map(p=>({r:p.r,id:p.id,n:p.n,t:p.t})),{r:11,id:'nmt',n:'North Metro TAFE',t:4},{r:'–',id:'kan',n:'Kangan Institute (ruled out: no offshore delivery)',t:4},{r:'–',id:'srt',n:'South Regional TAFE, WA (ruled out: no offshore delivery found)',t:4},{r:'–',id:'crt',n:'Central Regional TAFE, WA (ruled out: no offshore delivery found)',t:4},{r:'–',id:'nrt',n:'North Regional TAFE, WA (ruled out: no offshore delivery found)',t:4}];
+const OX=P.map(p=>({r:p.r,id:p.id,n:p.n,t:p.t}));
 document.querySelector('#occ tbody').innerHTML=OX.map(p=>`<tr data-id="${p.id}"><td>${p.r}</td><td><span class="tier"><i class="dot" style="background:${TC[p.t]}"></i>${esc(p.n)}</span></td>${[...(OCC[p.id]||'---------')].map(c=>`<td class="m">${c==='-'?'–':c==='·'?'<span class="mute">·</span>':c}</td>`).join('')}</tr>`).join('');
 const near=P.filter(p=>p.near<60);
 document.getElementById('kNear').textContent=near.length;
@@ -260,10 +274,12 @@ const TZB=[
 // Zone labels, hours ahead of Jakarta: [text, lon/lat, size, colour]
 const TZL=[['Jakarta time (UTC+7)',[109.6,-4.3],12,'var(--bsd)'],['+1 h',[114.5,9]],['+1 h',[121.5,-25]],['+2 h',[131,-4.5]],['+2.5 h',[133.5,-22]],['+3 h',[145,-22]],['+3 h',[145.5,-6.5]],['NSW, Vic: +4 h in summer',[149.6,-34.6],10.5],['+4 h',[166.5,-12.5]],['+5 h',[175.5,-19]],['+5 h',[174.5,-39]],['+6 h',[185,-21]]];
 const IDL=[[180,40],[180,5],[200,5],[200,-10],[189,-10],[187.5,-15],[187.5,-30],[180,-46],[180,-62]];
-function drawTZ(svg,proj){
+function drawTZ(svg,proj,W,H){
  const lg=d3.line().x(d=>proj(d)[0]).y(d=>proj(d)[1]),g=svg.append('g').attr('pointer-events','none');
- TZB.forEach(l=>g.append('path').attr('d',lg(l)).attr('fill','none').attr('stroke','var(--mute)').attr('stroke-width',1.1).attr('stroke-linejoin','round').attr('opacity',.8));
- g.append('path').attr('d',lg(IDL)).attr('fill','none').attr('stroke','var(--mute)').attr('stroke-width',1.6).attr('stroke-dasharray','8 4');
+ const edge=(p,q)=>{const dx=q[0]-p[0],dy=q[1]-p[1];if(!dx&&!dy)return q;const ts=[dx>0?(W-p[0])/dx:dx<0?-p[0]/dx:Infinity,dy>0?(H-p[1])/dy:dy<0?-p[1]/dy:Infinity].filter(v=>isFinite(v)&&v>=0);const t=Math.min(...ts);return [p[0]+dx*t,p[1]+dy*t];};
+ const ext=pts=>{const qs=pts.map(d=>proj(d));if(qs.length>1){qs[0]=edge(qs[1],qs[0]);qs[qs.length-1]=edge(qs[qs.length-2],qs[qs.length-1]);}return qs;};
+ TZB.forEach(l=>g.append('path').attr('d',lg(ext(l))).attr('fill','none').attr('stroke','var(--mute)').attr('stroke-width',1.1).attr('stroke-linejoin','round').attr('opacity',.8));
+ g.append('path').attr('d',lg(ext(IDL))).attr('fill','none').attr('stroke','var(--mute)').attr('stroke-width',1.6).attr('stroke-dasharray','8 4');
  const il=proj([180,14]);g.append('text').attr('x',il[0]-6).attr('y',il[1]).attr('text-anchor','end').attr('font-size',11).attr('font-weight',700).attr('fill','var(--mute)').text('International Date Line');
  TZL.forEach(([t,c,s,col])=>{const xy=proj(c);g.append('text').attr('x',xy[0]).attr('y',xy[1]).attr('text-anchor','middle').attr('paint-order','stroke').attr('stroke','var(--bg)').attr('stroke-width',3.5).attr('stroke-linejoin','round').attr('font-size',s||13).attr('font-weight',800).attr('fill',col||'var(--ink)').attr('opacity',col?1:.8).text(t)});
 }
@@ -276,7 +292,7 @@ function drawMain(){
  const small=W<520;
  // arcs
  const g=svg.append('g').attr('fill','none');
- P.forEach(p=>p.s.forEach(s=>{
+ P.forEach(p=>p.s.filter(s=>!s.om).forEach(s=>{
   const a=proj(p.h),b=proj(s.c),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1];
   const on=!sel||sel===p.id;
   g.append('path').attr('d',`M${a}Q${mx-dy*.18},${my+dx*.18} ${b}`).attr('stroke',TC[p.t]).attr('stroke-width',on&&sel?2.2:1.2).attr('opacity',on?(sel?.95:.45):.06);
@@ -290,8 +306,19 @@ function drawMain(){
   if(!small||on&&sel)gg.append('text').attr('x',xy[0]+9).attr('y',xy[1]+4).attr('font-size',12).attr('font-weight',700).attr('fill','var(--ink)').text(c+(ps.length>1?` (${ps.length})`:''));
   gg.on('mousemove',ev=>show(ev,`<b>${esc(c)}</b><br>${ps.map(p=>esc(p.n)).join('<br>')}`)).on('mouseleave',hide);
  });
+ // off-frame sites (e.g. Mauritius): dashed stubs pointing west from the home campus
+ {const omAll=P.flatMap(p=>p.s.filter(s=>s.om).map(s=>({p,s})));
+  const byKey=new Map();
+  omAll.forEach(({p,s})=>{const k=Math.round(s.c[0]*100)+','+Math.round(s.c[1]*100);const arr=byKey.get(k)||[];arr.push({p,s});byKey.set(k,arr);});
+  [...byKey.values()].forEach((items,i)=>{
+   const a=proj(items[0].p.h),on=!sel||items.some(({p})=>p.id===sel);
+   const label=items.map(({p})=>p.n).join(' + ')+' → '+items[0].s.n.split(',')[0]+' (off map)';
+   svg.append('path').attr('d',`M${a}l-30,${-7+i*4}`).attr('fill','none').attr('stroke',TC[items[0].p.t]).attr('stroke-width',1.4).attr('stroke-dasharray','4 3').attr('opacity',on?.9:.15);
+   svg.append('text').attr('x',a[0]-36).attr('y',a[1]-9+i*14).attr('text-anchor','end').attr('opacity',on?1:.3).attr('paint-order','stroke').attr('stroke','var(--bg)').attr('stroke-width',3).attr('font-size',11).attr('font-weight',700).attr('fill',TC[items[0].p.t]).text(label)
+    .on('mousemove',ev=>show(ev,`<b>${label}</b>`+items.map(({p,s})=>`<br>${esc(p.n)}: ${esc(s.d)}`).join('')+`<br>West of Indonesia — outside the map frame; listed in the table below.`)).on('mouseleave',hide);
+  });}
  // offshore sites
- P.forEach(p=>p.s.forEach(s=>{
+ P.forEach(p=>p.s.filter(s=>!s.om).forEach(s=>{
   const xy=proj(s.c),on=!sel||sel===p.id;
   svg.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',on&&sel?7:5.5).attr('fill',TC[p.t]).attr('stroke','var(--edge)').attr('stroke-width',1.5).attr('opacity',on?1:.15)
    .on('mousemove',ev=>show(ev,`<b>${esc(p.n)}</b><br>${esc(s.n)}<br>${esc(s.d)}<br>${Math.round(km(BSD,s.c)).toLocaleString()} km from BSD`)).on('mouseleave',hide);
@@ -305,7 +332,7 @@ function drawMain(){
   const lab=[['Indonesia',[113,-0.5]],['Australia',[134,-25]],['Pacific',[172,-8]]];
   lab.forEach(([t,c])=>{const xy=proj(c);svg.append('text').attr('x',xy[0]).attr('y',xy[1]).attr('font-size',13).attr('fill','var(--mute)').attr('text-anchor','middle').text(t)});
  }
- if(tz)drawTZ(svg,proj);
+ if(tz)drawTZ(svg,proj,W,H);
 }
 
 const itip=document.createElement('div');itip.className='tip';document.addEventListener('DOMContentLoaded',()=>{});
@@ -314,7 +341,7 @@ function hideI(){itip.style.opacity=0}
 function drawInset(){
  const svg=d3.select('#is'),el=document.getElementById('inset'),W=el.clientWidth,H=el.clientHeight,c=W<480;
  svg.attr('viewBox',`0 0 ${W} ${H}`).selectAll('*').remove();
- const proj=d3.geoMercator().fitExtent(c?[[12,12],[W-12,H-12]]:[[24,24],[W-24,H-24]],{type:'MultiPoint',coordinates:c?[[106.57,-6.1],[106.9,-6.37]]:[[106.55,-6.09],[106.92,-6.38]]});
+ const proj=d3.geoMercator().fitExtent(c?[[12,12],[W-12,H-12]]:[[24,24],[W-24,H-24]],{type:'MultiPoint',coordinates:c?[[106.55,-6.08],[107.03,-6.40]]:[[106.53,-6.06],[107.05,-6.42]]});
  const path=d3.geoPath(proj);
  svg.append('g').selectAll('path').data(java.features).join('path').attr('d',path).attr('fill','var(--idn)');
  if(bsd){bsd.features.slice().sort((a,b)=>a.properties.k==='plan'?-1:1).forEach(f=>{const plan=f.properties.k==='plan';svg.append('path').attr('d',path(f)).attr('fill',plan?'var(--bsdplan)':'var(--bsdnow)').attr('stroke','var(--bsd)').attr('stroke-width',plan?1.2:1.5).attr('stroke-dasharray',plan?'5 3':null)})}
@@ -379,5 +406,6 @@ document.getElementById('tzBtn').addEventListener('click',e=>{tz=!tz;e.currentTa
 const ro=new ResizeObserver(()=>paint());ro.observe(document.getElementById('main'));ro.observe(document.getElementById('inset'));ro.observe(document.querySelector('.key'));
 }
 </script>
-</body>
-</html>
+
+
+</body></html>
