@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RTO Offshore Footprint</title>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: audit report — finding first, calm, factual.
@@ -66,6 +66,7 @@ pre,.scroll{overflow-x:auto}
         <span><i class="dot" style="background:var(--t3)"></i>Tier 3: Pacific / SE Asia only</span>
         <span><i class="dot" style="background:var(--t4)"></i>Tier 4: offshore elsewhere</span>
         <span><i class="dot" style="background:var(--t5)"></i>Tier 5: no offshore delivery found</span>
+        <span><i class="dot" style="background:var(--bg);box-shadow:inset 0 0 0 2px var(--mute)"></i>Historical / concluded delivery (hollow, in tier colour)</span>
         <span><i class="sq" style="background:var(--ink)"></i>Australian home campus</span>
         <span><i class="dot" style="background:var(--bsd);outline:2px solid var(--bsd);outline-offset:2px"></i>BSD City (proposed site)</span>
       </div>
@@ -77,11 +78,11 @@ pre,.scroll{overflow-x:auto}
       <div class="legend" id="insetLegend"><div class="lrow" style="min-height:32px"><span><i class="sq" style="background:var(--bsdnow);outline:1.5px solid var(--bsd)"></i>BSD City, developed</span><span><i class="sq" style="background:var(--bsdplan);outline:1.5px dashed var(--bsd)"></i>BSD City, not yet developed</span></div><div class="lrow"><span><i class="sq" style="background:var(--road);height:3px"></i>Toll roads</span><span><i class="sq" style="background:var(--rail);height:4px"></i>KRL Rangkasbitung Line</span></div><div class="lrow"><span><i class="sq" style="background:var(--jp);transform:rotate(45deg);width:9px;height:9px"></i>Fuji Academy: Japanese caregiver school</span></div></div>
           
   </div>
-      <p class="small mute" id="tzNote" hidden="">Time zones: simplified boundaries, following country and state borders where the clock changes. Labels show hours ahead of Jakarta (UTC+7) in Australia's winter. In summer (Oct–Apr) NSW, Victoria and Tasmania move to +4 h, South Australia to +3.5 h and New Zealand to +6 h; Western Australia, the Northern Territory and Queensland do not change. The International Date Line is simplified.</p>
+      <p class="small mute" id="tzNote" hidden>Time zones: simplified boundaries, following country and state borders where the clock changes. Labels show hours ahead of Jakarta (UTC+7) in Australia's winter. In summer (Oct–Apr) NSW, Victoria and Tasmania move to +4 h, South Australia to +3.5 h and New Zealand to +6 h; Western Australia, the Northern Territory and Queensland do not change. The International Date Line is simplified.</p>
     </aside>
   </div>
   <details class="mapnotes small mute"><summary>Map notes</summary>
-    <p><b>Main map.</b> Site positions are at campus level where published, otherwise city level (e.g. The Gordon's Jakarta site; TSDC's position is approximate). Melbourne Polytechnic's Bali campus is at IHMS, Jl. Buluh Indah No.56, Denpasar (published). TAFE Queensland's Indonesian site is Ciputra University, Surabaya; its BINUS micro-credentials are online and not pinned. Sites outside the Asia–Pacific frame (Mauritius for both Perth TAFEs; China and India for Kangan) are shown as dashed stubs pointing west from the home campuses, with hover details, and are listed in the table.</p>
+    <p><b>Main map.</b> Site positions are at campus level where published, otherwise city level (e.g. The Gordon's Jakarta site; TSDC's position is approximate). Melbourne Polytechnic's Bali campus is at IHMS, Jl. Buluh Indah No.56, Denpasar (published). TAFE Queensland's Indonesian site is Ciputra University, Surabaya. Hollow pins mark historical or concluded delivery: Holmesglen's UMT centre (2014–2020) and South Metro TAFE's pre-2016 work for Expro Marine (pinned at the company's Kuala Lumpur head office; delivery venue not published) and the Singapore Furniture Industries Council. Sites outside the Asia–Pacific frame (Mauritius for both Perth TAFEs; China and India for Kangan) are shown as dashed stubs pointing west from the home campuses, with hover details, and are listed in the table.</p>
     <p><b>Greater Jakarta close-up.</b> BSD City outline: OpenStreetMap (about 5,300 ha mapped), split into developed and not-yet-developed areas following the BSD City developer's published map (2025). The developer reports 5,950 ha permitted, with Phase III (2,450 ha) now being developed. Outlines are indicative. Toll roads and the KRL Rangkasbitung Line (Tanah Abang–Rangkasbitung, the KRL Commuter Line route serving BSD City; BSD City stations are drawn larger): OpenStreetMap, simplified. Jakarta's MRT does not reach BSD. TSDC (PT ODG × Holmesglen) sits in East Jakarta, about 39 km from BSD — inside the frame but outside the 25 km ring. Fuji Academy is shown as a benchmark: a Japanese caregiver training centre (LPK) in BSD City's Digital Hub, run from Bali by a Japanese group based in Fukuyama, Hiroshima. Across its campuses it has placed about 1,900 Indonesians in jobs in Japan, 1,071 of them caregivers (operator's site, Dec 2026). It shows that an offshore training-to-work pipeline already operates on the BSD City site.</p>
     <p><b>Glossary.</b> RTO: Registered Training Organisation. APTC: Australia-Pacific Training Coalition. DAMA: Designated Area Migration Agreement. TAC: WA's Training Accreditation Council. TNE: transnational education. LPK: Indonesian private training institute. Cert III: Certificate III; CHC33021 is the Cert III in Individual Support. KRL: Jakarta commuter rail. MRT: Jakarta metro (does not reach BSD).</p>
   </details>
@@ -114,7 +115,7 @@ details.more summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 
     <li><b>The longest-running model is outside Java.</b> CQU has trained Thiess apprentices at the Balikpapan Training Centre since 1992 (54 students in 2025).</li>
     <li><b>The Pacific shows delivery at scale.</b> TAFE Queensland is the RTO for the APTC's five campuses (Fiji, PNG, Samoa, Solomon Islands, Vanuatu), which issue Australian Cert IIIs, including light-vehicle mechanics.</li>
     <li><b>Darwin is the closest Australian base.</b> CDU TAFE (Darwin) already delivers the Cert III in Individual Support in Dili.</li>
-    <li><b>Not mapped, because delivery was virtual, historical or unverifiable:</b> TAFE Queensland's marketing skill set for Papuan students (virtual from Cairns; students at the SAGU Foundation, Jayapura); South Metro TAFE's Malaysia and Singapore work (Expro Marine; Singapore Furniture Industries Council — historical, pre-2016); North Metro TAFE's consultancy (WA TVET consortium — its offshore delivery partner, Charles Telfair Campus in Mauritius, is outside the map frame); and CDU's Katalis courses in Indonesia (no public listing found — citation needed).</li>
+    <li><b>Every delivery site we could verify is mapped.</b> Online-only work is footnoted, not pinned: TAFE Queensland's marketing skill set for Papuan students (virtual from Cairns, 2021–22; students at the SAGU Foundation, Jayapura) and its BINUS micro-credentials. Not pinned: CDU's Katalis courses in Indonesia (no public listing found — citation needed) and North Metro TAFE's WA TVET consortium consultancy (advisory work, no training site).</li>
   </ul>
   <h3 style="font-size:16px;margin:22px 0 6px">Sources</h3>
   <ul class="small mute" style="margin:0;padding-left:20px">
@@ -188,8 +189,8 @@ const P=[
  {r:1,id:'cqu',n:'CQUniversity',t:1,home:'Rockhampton QLD',h:[150.51,-23.38],st:'Ongoing since 1992',
   s:[{n:'Balikpapan Training Centre (Thiess)',c:[116.83,-1.27],d:'Cert III mobile plant / diesel; 54 students in 2025'}]},
  {r:2,id:'hol',n:'Holmesglen',t:1,home:'Melbourne VIC',h:[145.08,-37.88],st:'UMT centre 2014–2020; TSDC (PT ODG) ongoing',
-  s:[{n:'Universitas Muhammadiyah Tangerang',c:[106.62,-6.17],d:'English language training centre with Muhammadiyah, 2014–2020'},
-     {n:'TSDC (PT ODG), Cipayung, East Jakarta',c:[107.00,-6.36],d:'Electrotechnology on Holmesglen curriculum, with PT ODG Nusantara Jaya (approx. position)'}]},
+  s:[{n:'Universitas Muhammadiyah Tangerang',c:[106.62,-6.17],h:1,d:'English language training centre with Muhammadiyah, 2014–2020'},
+     {n:'TSDC (PT ODG), Cipayung, East Jakarta',c:[107.00,-6.36],ix:1,d:'Electrotechnology on Holmesglen curriculum, with PT ODG Nusantara Jaya (approx. position)'}]},
  {r:3,id:'une',n:'UNE',t:1,home:'Armidale NSW',h:[151.67,-30.50],st:'Ongoing cohorts (2025–26)',
   s:[{n:'Binawan University, Jakarta',c:[106.865,-6.255],d:'Cert III Individual Support with Talent Connect'}]},
  {r:4,id:'mp',n:'Melbourne Polytechnic',t:1,home:'Melbourne VIC',h:[145.00,-37.74],st:'Campus open',
@@ -206,7 +207,9 @@ const P=[
  {r:7,id:'gor',n:'The Gordon',t:2,home:'Geelong VIC',h:[144.36,-38.15],st:'One project (2026)',
   s:[{n:'Butchery Training Centre, Jakarta',c:[106.78,-6.24],d:'Food safety; meat preparation and cookery (from July 2026; batch 2 by Oct)'}]},
  {r:8,id:'smt',n:'South Metro TAFE',t:3,home:'Perth WA',h:[115.86,-31.95],st:'Offshore since 2005 (Mauritius); Clough Wood agreement (delivery location TBC)',
-  s:[{n:'Charles Telfair Campus, Mauritius',c:[57.47,-20.21],om:1,sh:'North Metro TAFE',d:'Business, health and early-childhood qualifications since 2005'}]},
+  s:[{n:'Charles Telfair Campus, Mauritius',c:[57.47,-20.21],om:1,sh:'North Metro TAFE',d:'Business, health and early-childhood qualifications since 2005'},
+     {n:'Expro Marine, Kuala Lumpur (historical)',c:[101.69,3.14],h:1,d:'Cert IV TAE and Cert II Process Plant Operations skill sets for an oil and gas services company, pre-2016 (pinned at its head office; delivery venue not published)'},
+     {n:'Singapore Furniture Industries Council (historical)',c:[103.74,1.33],h:1,d:'Qualification delivery, pre-2016; SFIC, 9 Jurong Town Hall Road'}]},
  {r:9,id:'bh',n:'Box Hill Institute',t:3,home:'Melbourne VIC',h:[145.12,-37.82],st:'Licensed partners',
   s:[{n:'Singapore',c:[103.82,1.35],d:'Licensed partner delivery'}]},
  {r:10,id:'wa',n:'William Angliss',t:3,home:'Melbourne VIC',h:[144.96,-37.81],st:'Campus and partners',
@@ -233,7 +236,7 @@ chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)retur
 const tb=document.querySelector('#tbl tbody');
 const OFF={cqu:['Motor Mechanics (heavy diesel); Welders (fabrication)','~55'],hol:['None of the nine (English, electrotechnology)','~800*'],une:['Personal Care Workers; Aged and Disabled Carers','~40–50'],mp:['Cooks','Not published'],cdu:['Personal Care Workers; Aged and Disabled Carers','Not published'],tq:['Motor Mechanics (APTC PNG)','1,200+*'],gor:['Cooks (short courses: meat preparation and cookery, not a full Cert III)','Not published'],smt:['None of the nine (Mauritius: business/health; historical oil & gas)','Not published'],nmt:['None of the nine (design qualifications)','Not published'],bh:['Not published','Not published'],wa:['Hospitality qualifications (not specific to Cook or Chef)','Not published'],kan:['None of the nine (EV skill sets; onshore)','Not published'],srt:['Care and Cookery (international course list; onshore)','Not published'],crt:['None found','Not published'],nrt:['None found','Not published']};
 document.getElementById('tblJp').innerHTML=`<tr class="jp" data-id="fuji"><td>–</td><td><span class="lbl">Japan benchmark</span><span class="tier"><i class="dot" style="background:var(--jp);border-radius:0;transform:rotate(45deg)"></i>Fuji Academy (PT Japan Care Support Indonesia)</span></td><td>Fukuyama, Japan (operator in Bali)</td><td>BSD City (Digital Hub); plus 3 care campuses in Bali</td><td>Operating; BSD campus since Nov 2025</td><td>Care, for Japan's caregiver pathway (not CHC33021)</td><td class="n">~150 caregivers†</td><td class="n">In BSD City</td></tr>`;
-tb.innerHTML=P.map(p=>`<tr data-id="${p.id}"><td>${p.r}</td><td><span class="tier"><i class="dot" style="background:${TC[p.t]}"></i>${esc(p.n)}</span></td><td>${esc(p.home)}</td><td>${p.s.map(s=>esc(s.n)+(s.sh?' (shared with '+esc(s.sh)+')':'')).join('; ')}</td><td>${esc(p.st)}</td><td>${esc((OFF[p.id]||['–'])[0])}</td><td class="n">${esc((OFF[p.id]||['','–'])[1])}</td><td class="n">${Number.isFinite(p.near)?Math.round(p.near).toLocaleString()+' km':'–'}</td></tr>`).join('');
+tb.innerHTML=P.map(p=>`<tr data-id="${p.id}"><td>${p.r}</td><td><span class="tier"><i class="dot" style="background:${TC[p.t]}"></i>${esc(p.n)}</span></td><td>${esc(p.home)}</td><td>${p.s.length?p.s.map(s=>esc(s.n)+(s.sh?' (shared with '+esc(s.sh)+')':'')).join('; '):'–'}</td><td>${esc(p.st)}</td><td>${esc((OFF[p.id]||['–'])[0])}</td><td class="n">${esc((OFF[p.id]||['','–'])[1])}</td><td class="n">${Number.isFinite(p.near)?Math.round(p.near).toLocaleString()+' km':'–'}</td></tr>`).join('');
 
 const OCC={cqu:'○-○◆○◆○--',hol:'○○○-○○○○-',une:'◆-◆------',mp:'-◆----○○○',cdu:'◆✔◆○○○✔--',tq:'○○○◆○○○○○',gor:'-◇-------',smt:'○○○○○○○○○',bh:'○○○✔--○--',wa:'-✔------✔',nmt:'○○○○○○○○○',kan:'○-○✔-----',srt:'✔✔✔······',crt:'·········',nrt:'·········'};
 const OX=P.map(p=>({r:p.r,id:p.id,n:p.n,t:p.t}));
@@ -308,19 +311,25 @@ function drawMain(){
  });
  // off-frame sites (e.g. Mauritius): dashed stubs pointing west from the home campus
  {const omAll=P.flatMap(p=>p.s.filter(s=>s.om).map(s=>({p,s})));
-  const byKey=new Map();
-  omAll.forEach(({p,s})=>{const k=Math.round(s.c[0]*100)+','+Math.round(s.c[1]*100);const arr=byKey.get(k)||[];arr.push({p,s});byKey.set(k,arr);});
-  [...byKey.values()].forEach((items,i)=>{
-   const a=proj(items[0].p.h),on=!sel||items.some(({p})=>p.id===sel);
-   const label=items.map(({p})=>p.n).join(' + ')+' → '+items[0].s.n.split(',')[0]+' (off map)';
-   svg.append('path').attr('d',`M${a}l-30,${-7+i*4}`).attr('fill','none').attr('stroke',TC[items[0].p.t]).attr('stroke-width',1.4).attr('stroke-dasharray','4 3').attr('opacity',on?.9:.15);
-   svg.append('text').attr('x',a[0]-36).attr('y',a[1]-9+i*14).attr('text-anchor','end').attr('opacity',on?1:.3).attr('paint-order','stroke').attr('stroke','var(--bg)').attr('stroke-width',3).attr('font-size',11).attr('font-weight',700).attr('fill',TC[items[0].p.t]).text(label)
-    .on('mousemove',ev=>show(ev,`<b>${label}</b>`+items.map(({p,s})=>`<br>${esc(p.n)}: ${esc(s.d)}`).join('')+`<br>West of Indonesia — outside the map frame; listed in the table below.`)).on('mouseleave',hide);
+  // one entry per off-frame site (a shared campus lists every provider), then one label per provider group
+  const bySite=d3.groups(omAll,({s})=>s.n).map(([n,it])=>({ps:[...new Set(it.map(({p})=>p))],it}));
+  const groups=d3.groups(bySite,g=>g.ps.map(p=>p.id).join('+')).map(([k,gs])=>({ps:gs[0].ps,it:gs.flatMap(g=>g.it),sites:gs.map(g=>g.it[0].s.n)}));
+  const short=n=>n.replace(/ TAFE$/,'').replace(/ Institute$/,'');
+  groups.forEach((g,i)=>{
+   const p0=g.ps[0],a=proj(p0.h),on=!sel||g.ps.some(p=>p.id===sel),col=TC[p0.t];
+   const who=g.ps.length>1?g.ps.map(p=>short(p.n)).join(' + ')+' TAFE':short(p0.n);
+   const label=who+' → '+g.sites.map(n=>n.split(',').pop().split('(')[0].trim()).join(', ')+' (off map)';
+   const st=svg.append('path').attr('fill','none').attr('stroke',col).attr('stroke-width',1.4).attr('stroke-dasharray','4 3').attr('opacity',on?.9:.15);
+   const tt=svg.append('text').attr('opacity',on?1:.3).attr('paint-order','stroke').attr('stroke','var(--bg)').attr('stroke-width',3).attr('font-size',11).attr('font-weight',700).attr('fill',col).text(label)
+    .on('mousemove',ev=>show(ev,`<b>${esc(label)}</b>`+g.it.map(({p,s})=>`<br>${esc(p.n)}: ${esc(s.n)}. ${esc(s.d)}`).join('')+`<br>Outside the map frame; listed in the table below.`)).on('mouseleave',hide);
+   const w=tt.node().getComputedTextLength();
+   if(a[0]-36-w>=6){st.attr('d',`M${a}l-30,10`);tt.attr('x',a[0]-36).attr('y',a[1]+16).attr('text-anchor','end')}
+   else{st.attr('d',`M${a}l-14,28`);tt.attr('x',6).attr('y',a[1]+42).attr('text-anchor','start')}  // keep the label inside the frame
   });}
  // offshore sites
  P.forEach(p=>p.s.filter(s=>!s.om).forEach(s=>{
   const xy=proj(s.c),on=!sel||sel===p.id;
-  svg.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',on&&sel?7:5.5).attr('fill',TC[p.t]).attr('stroke','var(--edge)').attr('stroke-width',1.5).attr('opacity',on?1:.15)
+  svg.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',on&&sel?7:5.5).attr('fill',s.h?'var(--bg)':TC[p.t]).attr('stroke',s.h?TC[p.t]:'var(--edge)').attr('stroke-width',s.h?2:1.5).attr('opacity',on?1:.15)
    .on('mousemove',ev=>show(ev,`<b>${esc(p.n)}</b><br>${esc(s.n)}<br>${esc(s.d)}<br>${Math.round(km(BSD,s.c)).toLocaleString()} km from BSD`)).on('mouseleave',hide);
  }));
  // BSD
@@ -341,7 +350,7 @@ function hideI(){itip.style.opacity=0}
 function drawInset(){
  const svg=d3.select('#is'),el=document.getElementById('inset'),W=el.clientWidth,H=el.clientHeight,c=W<480;
  svg.attr('viewBox',`0 0 ${W} ${H}`).selectAll('*').remove();
- const proj=d3.geoMercator().fitExtent(c?[[12,12],[W-12,H-12]]:[[24,24],[W-24,H-24]],{type:'MultiPoint',coordinates:c?[[106.55,-6.08],[107.03,-6.40]]:[[106.53,-6.06],[107.05,-6.42]]});
+ const proj=d3.geoMercator().fitExtent(c?[[12,12],[W-12,H-12]]:[[24,24],[W-24,H-24]],{type:'MultiPoint',coordinates:c?[[106.57,-6.1],[106.9,-6.37]]:[[106.55,-6.09],[106.92,-6.38]]});
  const path=d3.geoPath(proj);
  svg.append('g').selectAll('path').data(java.features).join('path').attr('d',path).attr('fill','var(--idn)');
  if(bsd){bsd.features.slice().sort((a,b)=>a.properties.k==='plan'?-1:1).forEach(f=>{const plan=f.properties.k==='plan';svg.append('path').attr('d',path(f)).attr('fill',plan?'var(--bsdplan)':'var(--bsdnow)').attr('stroke','var(--bsd)').attr('stroke-width',plan?1.2:1.5).attr('stroke-dasharray',plan?'5 3':null)})}
@@ -366,7 +375,7 @@ function drawInset(){
     const O=(c&&k==='end')?[-8,4,'end']:{'Rawa Buntu':[14,16,'start'],'Serpong':[8,-10,'start'],'Cisauk (BSD Intermoda)':[4,24,'start'],'Cicayur':[-8,-10,'end']}[n];if(O){t.attr('x',xy[0]+O[0]).attr('y',xy[1]+O[1]).attr('text-anchor',O[2])}
     t.text(k==='end'?(c?n:n+' (central Jakarta)'):n)}});
  }
- const pts=[];P.forEach(p=>p.s.forEach(s=>{if(km(BSD,s.c)<60)pts.push({p,s})}));
+ const pts=[];P.forEach(p=>p.s.forEach(s=>{if(km(BSD,s.c)<60&&!s.ix)pts.push({p,s})}));
 
  const jk=proj(c?[106.85,-6.16]:[106.835,-6.175]);svg.append('text').attr('x',jk[0]).attr('y',jk[1]).attr('text-anchor','middle').attr('font-size',c?12:14).attr('font-weight',800).attr('fill','var(--mute)').attr('letter-spacing','.08em').text('JAKARTA');
  const b=proj(BSD);
@@ -377,13 +386,15 @@ function drawInset(){
  pts.forEach(({p,s})=>{const xy=proj(s.c),on=!sel||sel===p.id;
   svg.append('line').attr('x1',bxy[0]).attr('y1',bxy[1]).attr('x2',xy[0]).attr('y2',xy[1]).attr('stroke',TC[p.t]).attr('stroke-width',2).attr('stroke-dasharray','6 4').attr('opacity',on?.9:.15);});
  pts.forEach(({p,s})=>{const xy=proj(s.c),on=!sel||sel===p.id,d=Math.round(km(BSD,s.c));
-  svg.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',c?8:11).attr('fill',TC[p.t]).attr('stroke','#fff').attr('stroke-width',c?2.5:3).attr('opacity',on?1:.25)
+  svg.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',c?8:11).attr('fill',s.h?'var(--bg)':TC[p.t]).attr('stroke',s.h?TC[p.t]:'#fff').attr('stroke-width',c?2.5:3).attr('opacity',on?1:.25)
    .on('mousemove',ev=>showI(ev,`<b>${esc(p.n)}</b><br>${esc(s.n)}<br>${esc(s.d)}<br>${d} km from BSD City`)).on('mouseleave',hideI);
   const o=(c?{hol:[0,-16,'middle'],une:[-10,22,'end'],gor:[-12,-24,'end']}:{hol:[-16,-14,'end'],une:[16,-12,'start'],gor:[-16,-16,'end']})[p.id]||[16,-8,'start'];
   const t=svg.append('text').attr('x',xy[0]+o[0]).attr('y',xy[1]+o[1]).attr('text-anchor',o[2]).attr('opacity',on?1:.3).attr('paint-order','stroke').attr('stroke','var(--idn)').attr('stroke-width',4).attr('stroke-linejoin','round');
   t.append('tspan').attr('font-size',c?12.5:15).attr('font-weight',800).attr('fill','var(--ink)').text(p.n);
   t.append('tspan').attr('x',xy[0]+o[0]).attr('dy',c?14:17).attr('font-size',c?11:12.5).attr('font-weight',700).attr('fill','var(--mute)').text(c?`${d} km from BSD`:`${d} km from BSD · ${s.n.split(',')[0]}`);
  });
+ // TSDC sits just east of the frame: point to it rather than widen the inset
+ {const e=proj(c?[106.86,-6.36]:[106.90,-6.36]);svg.append('text').attr('x',e[0]-6).attr('y',e[1]+4).attr('text-anchor','end').attr('font-size',c?10.5:12).attr('font-weight',700).attr('fill',TC[1]).attr('paint-order','stroke').attr('stroke','var(--idn)').attr('stroke-width',3).text(`TSDC (Holmesglen), East Jakarta, ${Math.round(km(BSD,[107.00,-6.36]))} km →`)}
  // Japan benchmark: Fuji Academy, Biomedical Campus (Digital Hub), BSD City
  {const f=proj(FUJI.c),g=svg.append('g'),L=72;
   g.append('rect').attr('x',f[0]-8).attr('y',f[1]-8).attr('width',16).attr('height',16).attr('transform',`rotate(45 ${f[0]} ${f[1]})`).attr('fill','var(--jp)').attr('stroke','#fff').attr('stroke-width',2.5)
@@ -408,4 +419,5 @@ const ro=new ResizeObserver(()=>paint());ro.observe(document.getElementById('mai
 </script>
 
 
-</body></html>
+</body>
+</html>
