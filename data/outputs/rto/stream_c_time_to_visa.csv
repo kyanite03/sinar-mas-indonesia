@@ -1,9 +1,9 @@
 occupation,qualification,course_weeks,placement_in_course,paid_work_after_weeks,source,total_weeks,total_years,suited_to_stream_c
-"Care (PCW, Aged Carer)",CHC33021,26.0,120 hours,0.0,UNE Indonesian cohorts (6-month Cert III),26.0,0.5,True
+"Care (PCW, Aged Carer)",CHC33021,26.0,120 hours,0.0,"UNE, Binawan and Living Well Jakarta program: 120 hours placement (IA-CEPA Katalis press release, 7 Aug 2024); about 6 months as reported in the press",26.0,0.5,True
 Cooks,SIT30821,52.0,48 service periods,52.0,TAFE SA international course page; Victoria University (48 service periods),104.0,2.0,True
 Motor Mechanics,AUR30620,52.0,152 hours,52.0,TAFE SA international course page,104.0,2.0,True
-Welders and Fabricators,MEM31922,92.0,Workplace evidence,52.0,"Study Australia course search, median of private-college listings",144.0,2.8,True
-Painters,CPC30620,92.0,Workplace evidence,52.0,"Study Australia course search, median of private-college listings",144.0,2.8,True
+Welders and Fabricators,MEM31925,94.0,Workplace evidence,52.0,94 weeks in MEM31922 CRICOS listings (Lead College 112571M; Superior Training Centre NSW). MEM31922 was superseded by MEM31925 on 4 Sep 2025 (training.gov.au); MEM31925 listings run 52-104 weeks,146.0,2.8,True
+Painters,CPC30620,92.0,Workplace evidence,52.0,92 weeks in CRICOS listings (Baxter Institute 119322E; DIC 108754E); listings run 52-104 weeks,144.0,2.8,True
 Carpenters,CPC30220,104.0,400 hours,52.0,TAFE SA international course page,156.0,3.0,True
 Metal Fitters,MEM30219,,Apprenticeship only,,CDU MEM30219 course information: training contract or trade recognition only (not suited to Stream C),,,False
 Chef,SIT40521,,Cert IV (skill level 2),,Not suited to Stream C,,,False
