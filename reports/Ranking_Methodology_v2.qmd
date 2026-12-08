@@ -1,0 +1,438 @@
+---
+title: "How Occupations Are Ranked (v2): Demand → Visa → Visa × Demand → Certifiability → Realism"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 3
+    fig-cap-location: bottom
+    tbl-cap-location: top
+---
+
+*3 Dec 2026 · reproducible from `code/analysis/05_jobs_visa_funnel.py` · replaces the v1 geometric-mean score*
+
+## Summary
+
+- **The goal sets the method.** The Talent Hub does **not** produce apprentices. It recruits Indonesians who can **work unsupervised after a short adaptation period in Australia**. So we rank on real job counts and real visa use, measure how many years it takes to become a professional, and remove jobs that are unrealistic for this model.
+- **Six steps**, each producing its own list: (1) demand in jobs; (2) visa grants and pathway, where jobs with no pathway leave the funnel; (3) Visa × Demand; (4) certifiability, split into skilled and unskilled; (5) an unrealistic list with explicit rules; (6) an Indonesian supply check, which asks whether experienced Indonesian workers exist for each occupation; (7) a final re-rank that factors in existing Indonesian penetration in Australia.
+- **Final list: 8 occupation groups, plus Chef as a named exception.** Only these have demand, a visa route, published evidence that employers sponsor overseas workers, and a supply of experienced Indonesians. The brief asks for a top 10, but only 8 groups (9 with Chef) pass every test, and we report that honestly rather than pad the list:
+
+| # | Occupation group | Years of experience to professional | Indonesian penetration index | Change from Visa × Demand order |
+|---|---|---|---|---|
+| 1 | Personal Care Workers (4233) | 1 | 1.3 | – |
+| 2 | Cooks (3514) | 3 | 4.4 | ▲ from 6 |
+| 3 | Aged and Disabled Carers (4231) | 1 | 0.9 | – |
+| 4 | Motor Mechanics (3212) | 3 | 0.3 | ▼ from 2 |
+| 5 | Metal Fitters and Machinists (3232) | 3 | 0.2 | ▼ from 4 |
+| 6 | Welders and Fabricators (3223) | 3 | 0.2 | ▲ from 7 |
+| 7 | Carpenters and Joiners (3312) | 3 | 0.1 | ▼ from 5 |
+| 8 | Painters (3322) | 3 | 0.3 | – |
+| 9* | Chef (named exception, ANZSCO skill level 2; 3,280 grants, the largest 482 occupation) | 3 | 4.5 | – |
+
+The order includes a 20% weight for how many Indonesians already work in each occupation in Australia (§3.6). Visa × Demand still carries 80%, so penetration adjusts the order rather than setting it.
+
+- **High-demand jobs that are ruled out:** electricians and plumbers (licensing), child carers (child safety), truck drivers and plant operators (employer trust), and 10 trades with a visa route but no published sponsorship evidence: bricklayers, bakers, butchers, gardeners and others (U8).
+- **Agriculture and meat processing are not recommended.** Farm work has no employer-sponsored visa for Indonesians, and meat processing jobs are shrinking and already supplied by the PALM scheme (§3.4).
+
+---
+
+## 1. Why unit groups (4-digit ANZSCO)
+
+- Job ads, employment projections and employment counts are all published at unit-group level [R2][R3][R4].
+- In the 6-digit screen, several occupations reuse their unit group's figures. For example, "Carpenter and Joiner" and "Fire Protection Plumber" both carry the full unit-group employment. Adding up 6-digit rows would therefore double count.
+- **Universe:** the 122 unit groups that contain our 379 blue-collar occupations. These are ANZSCO major groups 3, 4, 7 and 8 at skill levels 3–5 [R1]. JSA still publishes agricultural groups on ANZSCO 2013 codes, so the new 2022 codes are mapped back: Gardeners, Arborists and Landscape Gardeners are mapped to 3622, Shearers to 3612, and the 2022 farm worker groups to the 2013 minor group 841.
+- **Excluded from the universe:** Chef (ANZSCO skill level 2) sits outside it. It is the largest 482 visa occupation (3,280 grants in Jul–Dec 2025), so it should be shown as a **named exception** alongside Cooks.
+
+---
+
+## 2. The five steps
+
+![Figure 03. From 379 occupations to the final nine](../figures/2_occupation_access/03_funnel.png){fig-alt="Figure 03. From 379 occupations to the final nine" width="100%"}
+
+### Step 1: Demand, measured in jobs
+
+**Job openings = current job ads + projected new jobs, May 2025 to May 2030**
+
+- Current job ads: JSA Internet Vacancy Index, October 2026, 3-month average [R2].
+- Projected new jobs: JSA Employment Projections [R3].
+
+All 122 unit groups are ranked, highest number of job openings first.
+
+| Rank | Unit group | Employed | Job ads (Oct 2026) | New jobs 2025–30 | **Job openings** | Visa pathway |
+|---|---|---|---|---|---|---|
+| 1 | Aged and Disabled Carers (4231) | 376,300 | 3,649 | 39,773 | 43,422 | Labour agreement |
+| 2 | Nursing Support and Personal Care Workers (4233) | 110,400 | 1,482 | 15,876 | 17,358 | Labour agreement |
+| 3 | Electricians (3411) | 197,300 | 3,107 | 13,017 | 16,124 | CSOL |
+| 4 | Storepersons (7411) | 166,600 | 2,455 | 12,682 | 15,137 | None → removed at Step 2 |
+| 5 | Delivery Drivers (7321) | 85,500 | 1,012 | 11,957 | 12,969 | None → removed at Step 2 |
+| 6 | Carpenters and Joiners (3312) | 149,600 | 1,010 | 9,589 | 10,599 | CSOL |
+| 7 | Waiters (4315) | 129,300 | 1,961 | 6,614 | 8,575 | None → removed at Step 2 |
+| 8 | Bar Attendants and Baristas (4311) | 118,800 | 1,382 | 6,293 | 7,675 | None → removed at Step 2 |
+| 9 | Plumbers (3341) | 107,600 | 1,392 | 5,385 | 6,777 | CSOL |
+| 10 | Metal Fitters and Machinists (3232) | 119,900 | 3,007 | 3,643 | 6,650 | CSOL |
+| 11 | Motor Mechanics (3212) | 112,600 | 3,427 | 2,965 | 6,392 | CSOL |
+| 12 | Kitchenhands (8513) | 149,500 | 1,084 | 5,008 | 6,092 | None → removed at Step 2 |
+| 13 | Child Carers (4211) | 184,600 | 3,123 | 1,705 | 4,828 | CSOL |
+| 14 | Other Miscellaneous Labourers (8999) | 73,300 | 4,112 | 564 | 4,676 | None → removed at Step 2 |
+| 15 | Gardeners, Arborists and Landscape Gardeners (3622) | 87,000 | 987 | 3,627 | 4,614 | CSOL |
+| 16 | Dental Assistants (4232) | 27,300 | 757 | 3,787 | 4,544 | None → removed at Step 2 |
+| 17 | Truck Drivers (7331) | 195,800 | 3,154 | 1,150 | 4,304 | DAMA (12) |
+| 18 | Structural Steel and Welding Trades Workers (3223) | 79,100 | 1,669 | 2,265 | 3,934 | CSOL |
+| 19 | Cooks (3514) | 30,700 | 1,302 | 2,357 | 3,659 | CSOL |
+| 20 | Drillers, Miners and Shot Firers (7122) | 72,000 | 1,012 | 2,406 | 3,418 | DAMA (6) |
+
+*Full list: `step1_demand_all_unit_groups.csv`.*
+
+### Step 2: Visa access, measured in grants, with a pathway gate
+
+**Pathway gate.** A unit group stays in the funnel if at least one of its occupations has one of these routes:
+
+| Route | Source |
+|---|---|
+| On the Core Skills Occupation List (482 / 186) | [R5] |
+| On a 494 regional list | [R5] |
+| A labour agreement: the aged care industry labour agreement, or the Meat Industry Labour Agreement (831211, 831212) | [R6] |
+| Listed on **at least 3 of the 13 DAMAs** (same threshold as gate G1 in `DAMA_framework_v2`) | [R7] |
+
+**57 of the 122 unit groups pass. The other 65 leave the funnel here.**
+
+**Visa grants** = primary 482 visas granted in Jul–Dec 2025, summed across the unit group's occupations [R8]. All groups that pass the gate are then ranked by grants.
+
+| Rank | Unit group | **482 grants, Jul–Dec 2025** | Pathway | Main visa occupation | Job openings |
+|---|---|---|---|---|---|
+| 1 | Motor Mechanics (3212) | 1,720 | CSOL | Motor Mechanic (General) | 6,392 |
+| 2 | Nursing Support and Personal Care Workers (4233) | 710 | Labour agreement | Personal Care Assistant | 17,358 |
+| 2 | Cooks (3514) | 710 | CSOL | Cook | 3,659 |
+| 4 | Child Carers (4211) | 510 | CSOL | Child Care Worker | 4,828 |
+| 5 | Structural Steel and Welding Trades Workers (3223) | 190 | CSOL | Metal Fabricator | 3,934 |
+| 6 | Painting Trades Workers (3322) | 170 | CSOL | Painter | 2,545 |
+| 7 | Metal Fitters and Machinists (3232) | 160 | CSOL | Fitter (General) | 6,650 |
+| 8 | Aged and Disabled Carers (4231) | 150 | Labour agreement | Aged or Disabled Carer | 43,422 |
+| 9 | Carpenters and Joiners (3312) | 70 | CSOL | Carpenter and Joiner | 10,599 |
+| 10 | Glaziers (3331) | 12 | CSOL | Glazier | 98 |
+
+**45 of the 57 groups show 0 grants.** This means they don't appear in Home Affairs' published tables, not that nobody was sponsored. The national table lists only the top 15 occupations (the smallest has 380 grants), and each state table lists only its own top occupations; everything else is grouped as "Other". These groups' grants are small, but not necessarily zero. Electricians and plumbers are in this group despite being on the CSOL: sponsoring them is legal, but uncommon.
+
+*Full list: `step2_visa_pathway_unit_groups.csv`.*
+
+### Step 3: Visa × Demand
+
+**Visa × Demand = √( pct(job openings) × pct(482 grants) )**
+
+- pct is the percentile rank within the 57 groups that passed the gate, on a 0–100 scale. Percentiles stop Aged Carers (43,000 openings) and Motor Mechanics (1,720 grants) from swamping everything else.
+- The square root of the product is a geometric mean, so a group must score on **both** measures. Strong demand cannot make up for nobody being sponsored.
+- Groups with no published grants share the same low visa percentile (40.4).
+
+**Worked example, Carpenters and Joiners:** demand percentile 94.7, visa percentile 86.0 → √(94.7 × 86.0) = **90.2**.
+
+| Rank | Unit group | Job openings | Demand pct | 482 grants | Visa pct | **Visa × Demand** | Outcome |
+|---|---|---|---|---|---|---|---|
+| 1 | Nursing Support and Personal Care Workers (4233) | 17,358 | 98.2 | 710 | 97.4 | 97.8 | Unskilled |
+| 2 | Motor Mechanics (3212) | 6,392 | 89.5 | 1,720 | 100.0 | 94.6 | Skilled |
+| 3 | Aged and Disabled Carers (4231) | 43,422 | 100.0 | 150 | 87.7 | 93.6 | Unskilled |
+| 4 | Child Carers (4211) | 4,828 | 87.7 | 510 | 94.7 | 91.1 | Unrealistic (U5) |
+| 5 | Metal Fitters and Machinists (3232) | 6,650 | 91.2 | 160 | 89.5 | 90.3 | Skilled |
+| 6 | Carpenters and Joiners (3312) | 10,599 | 94.7 | 70 | 86.0 | 90.2 | Skilled |
+| 7 | Cooks (3514) | 3,659 | 80.7 | 710 | 97.4 | 88.7 | Skilled |
+| 8 | Structural Steel and Welding Trades Workers (3223) | 3,934 | 82.5 | 190 | 93.0 | 87.6 | Skilled |
+| 9 | Painting Trades Workers (3322) | 2,545 | 75.4 | 170 | 91.2 | 82.9 | Skilled |
+| 10 | Electricians (3411) | 16,124 | 96.5 | 0 | 40.4 | 62.4 | Unrealistic (U1) |
+| 11 | Plumbers (3341) | 6,777 | 93.0 | 0 | 40.4 | 61.3 | Unrealistic (U1) |
+| 12 | Gardeners, Arborists and Landscape Gardeners (3622) | 4,614 | 86.0 | 0 | 40.4 | 58.9 | Skilled |
+| 13 | Truck Drivers (7331) | 4,304 | 84.2 | 0 | 40.4 | 58.3 | Unrealistic (U6) |
+| 14 | Drillers, Miners and Shot Firers (7122) | 3,418 | 78.9 | 0 | 40.4 | 56.5 | Unrealistic (U2, U6) |
+| 15 | Other Miscellaneous Technicians and Trades Workers (3999) | 2,911 | 77.2 | 0 | 40.4 | 55.8 | Unrealistic (U7) |
+| 16 | Bus and Coach Drivers (7312) | 1,998 | 73.7 | 0 | 40.4 | 54.6 | Unrealistic (U2) |
+| 17 | Earthmoving Plant Operators (7212) | 1,965 | 71.9 | 0 | 40.4 | 53.9 | Unrealistic (U6) |
+| 18 | Bricklayers and Stonemasons (3311) | 1,476 | 70.2 | 0 | 40.4 | 53.3 | Skilled |
+| 19 | Bakers and Pastrycooks (3511) | 1,462 | 68.4 | 0 | 40.4 | 52.6 | Skilled |
+| 20 | Animal Attendants and Trainers (3611) | 1,461 | 66.7 | 0 | 40.4 | 51.9 | Unrealistic (U7) |
+
+### Step 4: Certifiability (years before someone is a professional)
+
+This replaces v1's "Trainability" score. That score measured how short and non-academic a qualification is, which favoured labouring and factory jobs that have no visa route.
+
+**Certifiability = years of relevant experience that ANZSCO accepts in place of the formal qualification** [R1]:
+
+| ANZSCO skill level | Formal qualification | Experience accepted instead | Our category |
+|---|---|---|---|
+| 3 | Certificate IV, or Certificate III plus at least 2 years of on-the-job training | **At least 3 years** | **Skilled** |
+| 4 | Certificate II or III | **At least 1 year** | **Unskilled** |
+| 5 | Certificate I or school | None | Unskilled (none pass Step 5) |
+
+**Why experience years are the measure.** The Talent Hub recruits Indonesians who already have these years and closes the gap to Australian standards. It does not train people from scratch. For comparison, we also show the **years from scratch**: the nominal term of the Australian apprenticeship or traineeship. Most trades are 48 months, Commercial Cookery 36 months, and Individual Support (aged care) 24 months [R9].
+
+**What this measure can and can't do.** It splits occupations into two tiers but does not rank within them. Within each tier, order comes from Visa × Demand.
+
+### Step 5: The unrealistic list
+
+An occupation group is moved to **Unrealistic** if it fails any of these rules, even when it has demand and a visa pathway:
+
+| Rule | Test | Evidence |
+|---|---|---|
+| **U1** | A state licence plus a compulsory practical assessment in Australia, so the worker can't be job-ready on arrival | Electricians and plumbers: OSAP and state licensing [R10] |
+| **U2** | The only route is a DAMA, and the DAMA gate test verdict was FAIL or UNPROVEN | `DAMA_framework_v2` [R7] |
+| **U3** | Fewer than 5,000 employed nationally, too small to absorb repeat cohorts | JSA occupation profiles [R4] |
+| **U4** | Fewer than 500 job openings (too few jobs, or employment shrinking) | Step 1 |
+| **U5** | Child-safety and reputational risk | A WWCC is needed before starting work, and a National Early Childhood Worker Register has applied since 27 Feb 2026 [R12] |
+| **U6** | High employer trust needed before unsupervised work: trust rated High, or DAMA-only with Medium trust | Trust ratings in `Apprentice_Trust_v3` |
+| **U7** | Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists | Judgement: Veterinary Nurses (3613; a D3 diploma in Indonesia), Optical Dispensers and other technicians (3999; a D3 diploma), Animal Attendants and Trainers (3611; track riders, pet groomers), Performing Arts Technicians (3995) |
+| **U8** | **No published sponsorship evidence.** The occupation group does not appear in any Home Affairs 482 grant table, national or state. If Home Affairs doesn't record enough sponsorships to list the occupation, there is no evidence an employer market exists for repeat cohorts. **Exception:** keep the occupation if a large employer recruits it in bulk under an existing labour agreement. None of the 10 groups removed has such an employer in our 35-employer database | Home Affairs BR0008 [R8]; `combined_employer_database.csv` |
+
+
+![Figure A1. Occupation groups removed by each unrealistic rule](../figures/2_occupation_access/A1_unrealistic_rules.png){fig-alt="Figure A1. Occupation groups removed by each unrealistic rule" width="100%"}
+
+### Step 6: Indonesian supply check (do experienced workers exist in Indonesia?)
+
+Every realistic occupation needs 1–3 years of experience (Step 4), so we have to show that a pool of **experienced Indonesian workers, ideally under 30**, already exists.
+
+**What the data allows.** BPS's public Sakernas tables [R16] give occupation only at the broadest level (10 groups), and **never cross occupation with age**. An exact count of under-30 workers by trade needs Sakernas microdata from BPS SILASTIK (about Rp 12 million, roughly A$1,100). **We recommend buying it.** The cross-tab to request is KBJI 2014 4-digit occupation × age group × employment status, plus years in the current job if it is available.
+
+**What we can show now:**
+- **Broad groups (BPS, 2025–26):** 43.2 million Indonesians work in production, transport and labouring jobs, and 8.7 million in services. 24.2% of all employed Indonesians are aged 15–29. If the trades have the same age profile, that gives **about 10.5 million under-30 production workers and 2.1 million under-30 service workers**. This is an assumption, not a measured figure. Data: `data/indonesia/` files 01 and 08.
+- **Construction (Kementerian PU, 2025):** 538,841 registered construction workers hold 708,735 competency certificates (SKK). Not broken down by trade in our data. Data: `data/indonesia/` file 12.
+- **Japan's Specified Skilled Worker (SSW) program, June 2025 [R15].** This is the best occupation-level proof. SSW workers have passed a skills test and a Japanese-language test in their field, and most are in their 20s. Indonesians are 69,384 of 333,123 SSW workers (21%):
+
+| Australian occupation group | Indonesian equivalent evidence | Japan SSW Indonesians (share of field) | Supply verdict |
+|---|---|---|---|
+| Aged Carers, Personal Care Workers | Caregiving (kaigo) | **16,249 (30%)** | **Verified** |
+| Metal Fitters, Welders and Fabricators | Industrial manufacturing + shipbuilding | **9,388 (18%) + 2,240 (21%)** | **Verified** |
+| Bricklayers, Painters, Plasterers, Tilers, Carpenters | Construction; 538,841 certified construction workers at home | 4,915 (11%) | **Verified** (carpentry methods differ) |
+| Cooks | Food service | 2,555 (7%) | Partial |
+| Bakers, Butchers | Food and beverage manufacturing (factory work, not trade) | 15,403 (18%) | Partial |
+| Motor Mechanics | Automobile maintenance | 479 (13%) | Partial: a small SSW field, but a large domestic auto sector |
+| Gardeners and Landscape Gardeners | Agriculture (farm work, not landscaping) | 12,565 (36%) | Unverified |
+| Air-conditioning Mechanics, Cabinetmakers, Automotive Electricians, Electronics Trades | No specific evidence | – | Unverified: needs microdata |
+
+*Data: `data/international/japan_ssw_indonesians_jun2025.csv`.*
+
+![Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025](../figures/4_worker_supply/18_ssw_supply.png){fig-alt="Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025" width="100%"}
+
+![Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)](../figures/4_worker_supply/20_pmi_destinations.png){fig-alt="Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)" width="100%"}
+
+![Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)](../figures/4_worker_supply/16_unemployment_map.png){fig-alt="Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)" width="100%"}
+
+**How to read it.** "Verified" means there is occupation-specific evidence of tested, working Indonesians. It is not a count of the under-30 pool in Indonesia, which only the microdata can give.
+
+---
+
+## 3. Results
+
+### 3.1 Realistic: Unskilled (1 year of experience to professional)
+
+| Unit group | Years of experience | Years from scratch | Australian qualification | Visa × Demand (rank) | Job openings | 482 grants |
+|---|---|---|---|---|---|---|
+| Nursing Support and Personal Care Workers (4233) | 1 | 2 | CHC33021 | 97.8 (1) | 17,358 | 710 |
+| Aged and Disabled Carers (4231) | 1 | 2 | CHC33021 | 93.6 (3) | 43,422 | 150 |
+
+### 3.2 Realistic: Skilled (3 years of experience to professional)
+
+| Unit group | Years of experience | Years from scratch | Australian qualification | Visa × Demand (rank) | Job openings | 482 grants |
+|---|---|---|---|---|---|---|
+| Motor Mechanics (3212) | 3 | 4 | AUR30620 | 94.6 (2) | 6,392 | 1,720 |
+| Metal Fitters and Machinists (3232) | 3 | 4 | MEM30219 | 90.3 (5) | 6,650 | 160 |
+| Carpenters and Joiners (3312) | 3 | 4 | CPC30220 | 90.2 (6) | 10,599 | 70 |
+| Cooks (3514) | 3 | 3 | SIT30821 | 88.7 (7) | 3,659 | 710 |
+| Structural Steel and Welding Trades Workers (3223) | 3 | 4 | MEM31925 | 87.6 (8) | 3,934 | 190 |
+| Painting Trades Workers (3322) | 3 | 4 | CPC30620 | 82.9 (9) | 2,545 | 170 |
+
+**Removed by U8 (no published sponsorship evidence):** Gardeners and Landscape Gardeners (#12), Bricklayers (#18), Bakers (#19), Air-conditioning Mechanics (#22), Cabinetmakers (#23), Plasterers (#24), Butchers (#25), Wall and Floor Tilers (#27), Automotive Electricians (#28), Electronics Trades (#29). Each has a legal visa route, but none appears in any published grant table, so there is no evidence of the employer demand needed for repeat cohorts. None has a bulk recruiter with a labour agreement in our employer database, so the exception doesn't apply. If one is found (for example, a large meat or bakery group with a company labour agreement), that occupation comes back in.
+
+**Flag for review:** Carpenters may need a longer adaptation period, because Australian housing uses timber framing while Indonesian housing is mainly concrete and masonry. Still to be confirmed with industry.
+
+### 3.3 Unrealistic (main cases; full list of 49 in the CSV)
+
+| Visa × Demand rank | Unit group | Job openings | 482 grants | Rule(s) failed |
+|---|---|---|---|---|
+| 4 | Child Carers (4211) | 4,828 | 510 | U5 |
+| 10 | Electricians (3411) | 16,124 | 0 | U1 |
+| 11 | Plumbers (3341) | 6,777 | 0 | U1 |
+| 13 | Truck Drivers (7331) | 4,304 | 0 | U6 (trust High) |
+| 14 | Drillers, Miners and Shot Firers (7122) | 3,418 | 0 | U2 (UNPROVEN), U6 |
+| 15 | Other Misc. Technicians and Trades Workers (3999) | 2,911 | 0 | U7 |
+| 16 | Bus and Coach Drivers (7312) | 1,998 | 0 | U2 (FAIL) |
+| 17 | Earthmoving Plant Operators (7212) | 1,965 | 0 | U6 (Medium trust + DAMA-only) |
+| 20–21 | Animal Attendants (3611), Veterinary Nurses (3613) | 1,461 / 1,195 | 0 | U7 |
+| 26 | Structural Steel Construction Workers (8217) | 747 | 0 | U2, U6 |
+| 31 | Sheetmetal Trades Workers (3222) | 682 | 0 | U3 |
+| 30+ | Glaziers, Floor Finishers, Signwriters, Panelbeaters, Vehicle Painters, Meat Boners and Slaughterers and others | under 500 | 0–12 | U4 |
+
+**Optional employer-led pilot.** Plant operators could still be piloted if a specific DAMA employer commits upfront to experienced operators from the developer's Indonesian sites, where the employer can verify their work. An example is Corps Earthmoving under the Pilbara DAMA.
+
+*Full list: `step3_5_visa_x_demand_categorised.csv`.*
+
+### 3.4 Why we do not recommend agriculture or meat processing
+
+Both are priority sectors in the brief, so the report needs to say plainly why the funnel drops them.
+
+**Agriculture and horticulture**
+
+| Group | Funnel outcome | Reason |
+|---|---|---|
+| Farm, forestry and garden workers: crop, livestock and fruit and vegetable pickers (841) | Removed at **Step 2** | About 106,100 employed but only about 750 job openings, with employment projected flat (−0.1% to 2030). There is **no employer-sponsored visa** for these jobs |
+| Senior farm workers and farm supervisors (3631, 3632) | Removed at Step 2 | No visa pathway |
+| Agricultural and forestry plant operators (7211) | Removed at Step 2 | No pathway; about 37 job openings; shrinking |
+| Nurserypersons (3624), Florists (3621), Greenkeepers (3623) | Unrealistic (U3/U4) or removed at Step 2 | Too few jobs |
+| Gardeners, Arborists and Landscape Gardeners (3622) | Unrealistic (**U8**) | On the CSOL with 4,614 job openings, but not in any published grant table. This is landscaping, not farming |
+
+**Why farm work has no route for Indonesians.** Australia fills farm labour through two channels, and neither suits the Talent Hub:
+- **The PALM scheme**, which is open only to 9 Pacific island countries and Timor-Leste. Indonesia is not one of them. It supplied 18,295 agricultural workers in March 2026 [R13] (data: `palm_workers_by_sector_mar2026.csv`).
+- **The Work and Holiday visa (462)**, the only farm-work visa open to Indonesians. It is not an employer-sponsored placement route:
+  - It is for tertiary-educated people aged 18–30, for up to 12 months of travel and casual work, with at most 6 months with any one employer [R14].
+  - Indonesia's cap is 5,000 first visas a year, now allocated by ballot [R14].
+
+**Meat processing**
+
+| Group | Funnel outcome | Reason |
+|---|---|---|
+| Meat Boners and Slicers, and Slaughterers (8312) | Unrealistic (**U4**) | A route exists through the Meat Industry Labour Agreement, but job openings are **negative (−272)**: employment is projected at −5.6% to 2030 and job ads (39) are falling. The agreement needs 2 years of plant experience and a video-recorded MINTRAC skills assessment. It caps overseas workers at one-third of a plant's workforce and bans labour hire (`Section2X_Meat_and_Assessments`) |
+| Meat, Poultry and Seafood Process Workers (8313) | Removed at **Step 2** | No visa route except a couple of DAMAs on Skilled Meat Worker terms; projected −4.5% to 2030 |
+| Butchers and Smallgoods Makers (3512) | Unrealistic (**U8**) | On the CSOL, but only 787 job openings and not in any published grant table |
+
+**Competition.** The PALM scheme already supplies 11,675 meat processing workers (March 2026) [R13] (data: `palm_workers_by_sector_mar2026.csv`). Industry reports a long-term shortfall, but it comes from people leaving the workforce, not from growth, and the PALM scheme already fills it.
+
+**Conclusion.** Agriculture fails on **visa access**: there is no sponsored route for farm workers from Indonesia. Meat processing fails on **demand**: jobs are shrinking and already covered by Pacific workers. The two that have a visa route, landscape gardening and butchering, are removed because there is no published evidence that employers sponsor overseas workers for them (U8).
+
+### 3.5 Indonesians already in Australia (temporary visa holders)
+
+**At 30 September 2026, 63,620 Indonesian citizens held a temporary visa in Australia** (primary and secondary applicants) [R17]:
+
+| Visa | Indonesians | Share of all holders of that visa |
+|---|---|---|
+| Student (500) | 21,487 | 3.9% |
+| Bridging | 12,920 | 2.9% |
+| Work and Holiday (462) | 11,914 | 5.5% |
+| Visitor (600) | 6,325 | 1.8% |
+| Temporary Graduate (485) | 5,327 | 1.9% |
+| **Skills in Demand (482)** | **4,334** (2,696 primary) | **1.6%** |
+| Other employment and other temporary | 1,313 | – |
+| **Total** | **63,620** | **2.2%** |
+
+**Indonesia ranks 14th for 482 visa holders.** The Philippines has 42,785 (25,428 primary), almost 10 times Indonesia's number. Indonesians are over-represented on the visas without an employer sponsor (Work and Holiday, students) and under-represented on the employer-sponsored one. That is the gap the Talent Hub would fill.
+
+*Data: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` (snapshot 30 September 2026); chart: `code/figures.py` (figure 01).*
+
+![Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026](../figures/1_opportunity/01_temp_visas.png){fig-alt="Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026" width="100%"}
+
+**Indonesian penetration index (Census 2021) [R18].** Penetration index = (Indonesia-born share of the occupation) ÷ (Indonesia-born share of all employed people). Indonesia-born people are 0.44% of all employed (52,459 of 11.8 million), so an index of 1.0 means average; above 1 means over-represented.
+
+| Occupation | Indonesia-born workers | All workers | Indonesian share | **Penetration index: Indonesia** | Philippines | Vietnam | India |
+|---|---|---|---|---|---|---|---|
+| Chefs | 1,798 | 90,453 | 1.99% | **4.5** | 2.2 | 2.4 | 2.5 |
+| Cooks | 716 | 36,937 | 1.94% | **4.4** | 2.3 | 2.3 | 1.7 |
+| Nursing Support and Personal Care Workers | 626 | 105,403 | 0.59% | **1.3** | 5.1 | 0.6 | 2.0 |
+| Aged and Disabled Carers | 911 | 227,535 | 0.40% | **0.9** | 2.2 | 0.7 | 1.3 |
+| Painting Trades Workers | 60 | 41,191 | 0.15% | **0.3** | 0.4 | 0.5 | 1.0 |
+| Motor Mechanics | 125 | 90,793 | 0.14% | **0.3** | 1.6 | 0.5 | 0.9 |
+| Structural Steel and Welding Trades Workers | 65 | 62,776 | 0.10% | **0.2** | 2.9 | 1.0 | 0.4 |
+| Metal Fitters and Machinists | 82 | 86,520 | 0.09% | **0.2** | 1.2 | 0.2 | 0.5 |
+| Carpenters and Joiners | 62 | 113,362 | 0.05% | **0.1** | 0.2 | 0.3 | 0.2 |
+
+**What it shows:**
+- **Hospitality is the established Indonesian niche.** Indonesia-born people are about 4.5 times over-represented among chefs and cooks, more than the Philippines, Vietnam or India.
+- **Care is about average.** Indonesian presence is around parity (index 0.9–1.3), while the Philippines is at 2–5.
+- **The trades are almost empty of Indonesians.** Indices are 0.1–0.3, against 1.2–2.9 for the Philippines in welding, fitting and mechanics. This is the gap the Talent Hub would fill, but it also means Australian employers have no track record with Indonesian tradespeople.
+
+Measure: Indonesia-born (includes people who are now citizens or permanent residents), place of usual residence, persons 15+ employed, 2021. ABS randomly adjusts small cells, so counts under about 100 are indicative. Data: `data/outputs/ranking/indonesian_penetration_index_9occ.csv` (built from `data/australia/abs/census2021_occupation_by_birthplace.csv`).
+
+---
+
+
+![Figure 02. Indonesian penetration index by occupation, compared with the Philippines (Census 2021)](../figures/1_opportunity/02_penetration_index.png){fig-alt="Figure 02. Indonesian penetration index by occupation, compared with the Philippines (Census 2021)" width="100%"}
+
+### 3.6 Final order: factoring in Indonesian penetration (Step 7)
+
+**Why.** Occupations where Indonesians already work in Australia have proven supply, diaspora networks and employers who have hired Indonesians before. That makes a cohort program easier to start. Low penetration is a market gap, but it is also an untested one. We therefore factor penetration in, without letting it override demand and visa access.
+
+**Formula.**
+- Penetration score = log(penetration index), scaled 0–100 across the 8 groups. The log stops chefs and cooks (4.4×) from swamping the differences among the trades (0.1–0.3×).
+- **Adjusted score = 0.8 × Visa × Demand + 0.2 × Penetration score.**
+
+| New rank | Occupation | Visa × Demand (old rank) | Penetration index | Penetration score | **Adjusted score** |
+|---|---|---|---|---|---|
+| 1 | Personal Care Workers | 97.8 (1) | 1.34 | 67.1 | **91.7** |
+| 2 | Cooks | 88.7 (6) | 4.37 | 100.0 | **91.0** |
+| 3 | Aged and Disabled Carers | 93.6 (3) | 0.90 | 56.0 | **86.1** |
+| 4 | Motor Mechanics | 94.6 (2) | 0.31 | 26.4 | **81.0** |
+| 5 | Metal Fitters and Machinists | 90.3 (4) | 0.21 | 15.6 | **75.4** |
+| 6 | Welders and Fabricators | 87.6 (7) | 0.23 | 18.1 | **73.7** |
+| 7 | Carpenters and Joiners | 90.2 (5) | 0.12 | 0.0 | **72.2** |
+| 8 | Painters | 82.9 (8) | 0.33 | 28.1 | **71.9** |
+
+Chef stays a named exception outside the funnel (skill level 2). Its penetration index of 4.5, the highest of the nine, supports keeping it.
+
+**What moved:** Cooks rise from 6th to 2nd. Motor mechanics drop from 2nd to 4th but stay the top trade. Carpenters fall from 5th to 7th because almost no Indonesians work in the trade. The weight (20%) is our judgement; at 25%, Cooks would rank 1st. Script: `code/analysis/05_jobs_visa_funnel.py` (step 7); data: `occupation_rerank_penetration.csv`.
+
+---
+
+
+![Figure 04. Effect of the Indonesian penetration re-rank on the final order](../figures/2_occupation_access/04_rerank.png){fig-alt="Figure 04. Effect of the Indonesian penetration re-rank on the final order" width="100%"}
+
+## 4. How v2 differs from v1
+
+### 4.1 What changed from our previous ranking (v1), and why
+
+**In one sentence:** v1 scored every occupation on four 0–100 sub-scores and multiplied them. v2 is a funnel: count the jobs, keep only those with a real visa route, rank by jobs × visas, then sort by years to professional and remove what's unrealistic for a program that places job-ready workers.
+
+| | v1: Talent Hub score | v2: funnel | Why we changed |
+|---|---|---|---|
+| **Question** | Which occupation scores best overall? | Which jobs can a job-ready Indonesian actually be placed into? | The Talent Hub places workers who can work unsupervised, not apprentices |
+| **Level** | 379 occupations (6-digit) | 122 unit groups (4-digit) | Job and employment data are published at 4-digit level; 6-digit rows double counted |
+| **Demand** | Percentile score: shortage rating, size, job ads, growth, age | **Job counts**: current ads + new jobs to 2030 | Counts are easier to explain ("how many jobs") and not distorted by small occupations |
+| **Visa** | 0–100 score: list points + uptake + wage | **Pass/fail pathway gate**, then **real 482 grant counts** | v1 gave points for being on a list even when nobody is sponsored. v2 asks whether a route exists, then whether employers actually use it |
+| **Trainability** | Training score (skill level, no-degree share, apprenticeship flag) | **Certifiability**: years of experience to professional (1 or 3) | v1 rewarded quick-to-train labouring and factory jobs (footwear workers ranked #3 on trainability). Not relevant if we recruit experienced workers |
+| **Combining** | Geometric mean of four scores (demand ½, trainability ¼, visa ¼) | Gate → Visa × Demand → certifiability tier | v1's result was hard to trace; each v2 step is a separate list |
+| **Realism** | Judgement applied after scoring | **Eight explicit rules (U1–U8)** | Makes exclusions transparent and arguable |
+
+**Top list, v1 vs v2:**
+
+| # | v1 (379 occupations, geometric mean) | v2 (122 unit groups, funnel) |
+|---|---|---|
+| 1 | Electrician | Personal Care Workers |
+| 2 | Carpenter | Motor Mechanics |
+| 3 | Motor Mechanic | Aged and Disabled Carers |
+| 4 | Fitter (General) | Metal Fitters and Machinists |
+| 5 | Cook | Carpenters and Joiners |
+| 6 | Metal Fabricator | Cooks |
+| 7 | Carpenter and Joiner | Welders and Fabricators |
+| 8 | Plumber | Painters |
+| 9 | Welder (First Class) | (Chef, named exception) |
+| 10 | Diesel Motor Mechanic | – |
+
+**What moved, and why:**
+- **Care moves into the top 3** (v1: Aged Carer #16). v1's visa score gave no points for labour agreements, which made care look weak. v2 counts the labour agreement as a pathway and measures real grants (Personal Care Assistants: 710).
+- **Electricians and plumbers drop out** (v1: #1 and #8). Demand is high, but they need state licensing and a compulsory practical assessment in Australia, and recorded no 482 grants (U1).
+- **Duplicate trades collapse.** v1 listed Carpenter, Carpenter and Joiner, Motor Mechanic, Diesel Motor Mechanic, Fitter, Metal Fabricator and Welder separately. In v2 each is part of one unit group, which frees space for Painters.
+- **Unchanged core:** mechanics, fitters, carpenters, cooks and welders/fabricators are in both top 10s, so the main trade streams hold up under either method.
+
+---
+
+## 5. Limitations
+
+- **482 grants cover all nationalities**, not just Indonesians. Home Affairs only publishes each table's top occupations (national top 15; state top lists), so "0" means "below the published lists", not literally zero. Suppressed cells under 5 also count as 0. DAMA and company labour agreement grants are not published by occupation, so DAMA-only groups show 0 grants.
+- **DAMA coverage is only verified for 13 focus occupations.** Other groups with no list route may in fact be on DAMAs.
+- **Job openings add a snapshot (current ads) to a 5-year flow (new jobs).** They don't include replacement demand from retirements, so ageing workforces such as care workers are understated.
+- **Rules U5–U7 involve judgement**, and the doc states them openly. U6 relies on our own trust ratings.
+- **Certifiability only separates two tiers**, so ranking within each tier relies on Visa × Demand.
+
+## References
+
+- R1. ABS, ANZSCO skill level definitions (Appendix 2) and ANZSCO 2022. https://www.abs.gov.au/Ausstats/abs@.nsf/0/C4BECE1704987586CA257089001A9181
+- R2. Jobs and Skills Australia, Internet Vacancy Index, Oct 2026. https://www.jobsandskills.gov.au/data/internet-vacancy-index
+- R3. Jobs and Skills Australia, Employment Projections May 2025–May 2035. https://www.jobsandskills.gov.au/data/employment-projections
+- R4. Jobs and Skills Australia, Occupation and industry profiles, Feb 2026. https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles
+- R5. Department of Home Affairs, Skilled occupation list (captured 25 Nov 2026). https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list
+- R6. Department of Home Affairs, Labour agreements (aged care industry LA; Meat Industry LA). https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements
+- R7. Department of Home Affairs, Designated area migration agreements. https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-agreements/designated-area-migration-agreements
+- R8. Department of Home Affairs, Temporary resident (skilled) report, 31 Dec 2025. https://www.homeaffairs.gov.au/research-and-stats/files/temp-res-skilled-report-31-dec-2025.pdf
+- R9. Tasmania Department of State Growth, apprenticeship and traineeship nominal terms. https://laureldw.stategrowth.tas.gov.au
+- R10. Trades Recognition Australia, OSAP. https://www.tradesrecognitionaustralia.gov.au
+- R12. ACECQA, National Early Childhood Worker Register (27 Feb 2026); Department of Education, national child safety reforms. https://www.acecqa.gov.au/latest-news/national-early-childhood-worker-register-launched-27-february-2026
+- R13. PALM scheme, participating countries and quarterly data report (Mar 2026). https://palmscheme.gov.au/countries
+- R14. Australian Embassy Indonesia, Work and Holiday visa (subclass 462). https://indonesia.embassy.gov.au/jakt/Checklist_WHol.html
+- R15. Immigration Services Agency of Japan, Specified Skilled Worker (i) holders by nationality and field, end of June 2025 (preliminary), via MAFF council papers. https://www.jfa.maff.go.jp/j/kikaku/attach/pdf/tokuteikyogikai-42.pdf
+- R16. BPS Sakernas tables and Kementerian PU construction workforce data, compiled in `data/indonesia/` (files 01, 08, 12).
+- R17. Department of Home Affairs, BP0019 Number of temporary visa holders in Australia, at 30 September 2026 (data.gov.au). https://www.data.gov.au/data/dataset/temporary-entrants-visa-holders
+- R18. ABS, Census of Population and Housing 2021, TableBuilder (counting persons 15 years and over; OCCP 4-digit × BPLP), extracted 3 Dec 2026.
+
+**Files:** `code/analysis/05_jobs_visa_funnel.py`; `data/outputs/ranking/step1_demand_all_unit_groups.csv`, `step2_visa_pathway_unit_groups.csv`, `step3_5_visa_x_demand_categorised.csv`. Step 6: `data/international/japan_ssw_indonesians_jun2025.csv`; `data/indonesia/` files 01, 08, 12. Step 7: `code/analysis/05_jobs_visa_funnel.py (step 7)` → `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/outputs/ranking/indonesian_penetration_index_9occ.csv`. §3.4: `data/international/palm_workers_by_sector_mar2026.csv`. §3.5: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv`. Charts: `code/figures.py`.
