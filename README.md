@@ -31,7 +31,7 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 ## Reproducing the results
 
-Requires Python 3 with `pandas`, `numpy`, `scipy`, `matplotlib` and `openpyxl`; the unemployment map also needs `geopandas`.
+Requires Python 3 with `pandas`, `numpy`, `scipy`, `matplotlib` and `openpyxl`; the unemployment map also needs `geopandas`. The tested versions are pinned in `requirements.txt` (`pip install -r requirements.txt`).
 
 ```bash
 for s in code/analysis/0*.py; do python3 "$s"; done   # rebuilds data/outputs/

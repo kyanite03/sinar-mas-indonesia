@@ -277,7 +277,6 @@ def jsa_abs_home_affairs(R, O, report_txt):
 
 
     def strip(h):
-        h = re.sub(r"<div class='hide'.*", '', h, flags=re.S) if False else h
         return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
 
 

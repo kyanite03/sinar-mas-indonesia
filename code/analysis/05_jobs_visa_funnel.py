@@ -10,7 +10,8 @@ Unit groups are used because job ads, projections and employment are all publish
 Step 1  DEMAND (jobs)      Job openings = current job ads (JSA IVI, Oct 2026, 3-month avg)
                                          + projected new jobs May 2025 -> May 2030 (JSA projections)
 Step 2  VISA (jobs)        Visa grants = primary 482 grants Jul-Dec 2025, summed over the unit group's 6-digit occupations
-                                         (Home Affairs BR0008 table 1.18; cells < 5 suppressed -> counted as 0)
+                                         (Home Affairs BR0008 tables 1.18/x.03; occupations below the published
+                                          lists -> 0; suppressed '<5' cells -> 2, an estimate, see extract.py)
                            Pathway gate = any occupation in the unit group on CSOL, 494 list, a labour agreement
                                           (aged care; Meat Industry LA for 831211/831212) or >= 3 of 13 DAMAs.
                            Unit groups with no pathway leave the funnel here.
@@ -36,6 +37,7 @@ import os, numpy as np, pandas as pd
 from pathlib import Path
 DATA = Path(__file__).resolve().parents[2] / "data"
 OUT = DATA / "outputs" / "ranking"
+OUT.mkdir(parents=True, exist_ok=True)
 SC = DATA / "outputs" / "screen" / "academy_occupation_scores.csv"
 J = lambda p: DATA / p
 

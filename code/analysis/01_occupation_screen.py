@@ -15,6 +15,7 @@ import glob, os, numpy as np, pandas as pd
 from pathlib import Path
 DATA = Path(__file__).resolve().parents[2] / "data"
 OUT = DATA / "outputs" / "screen" / "academy_occupation_scores.csv"
+OUT.parent.mkdir(parents=True, exist_ok=True)
 CSIT = 79423  # Core Skills Income Threshold, nominations lodged 1 Jul 2026 - 30 Jun 2027
 _FILES = {os.path.basename(p): p for d in ("australia", "market") for p in glob.glob(f"{DATA / d}/**/*.csv", recursive=True)}
 rd = lambda f: pd.read_csv(_FILES[f], dtype=str)

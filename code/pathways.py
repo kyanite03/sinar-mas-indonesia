@@ -15,6 +15,7 @@ from matplotlib.patches import FancyBboxPatch
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "figures" / "3_delivery_model"
+OUT.mkdir(parents=True, exist_ok=True)
 
 GREY, SIDE = "#d9d9d9", "#ececec"
 ROUTE = {"standard": "#8fb3e8", "dama": "#95d18c", "labour": "#a99de6", "onhire": "#f0a54a"}
@@ -69,7 +70,7 @@ def diagram(name, title, subtitle, rows, build, source):
     build(ax, ys)
     ax.text(3, -(n - 0.2) * ROW_H - 0.55, textwrap.fill(source, 150), fontsize=8, color="#555", va="center")
     for ext in ("png", "svg"):
-        fig.savefig(OUT / f"{name}.{ext}", dpi=200)
+        fig.savefig(OUT / f"{name}.{ext}", dpi=200, metadata={"Date": None} if ext == "svg" else None)
     plt.close(fig)
 
 
@@ -185,6 +186,7 @@ def programmed(ax, y):
 
 if __name__ == "__main__":
     plt.rcParams["font.family"] = "DejaVu Sans"
+    plt.rcParams["svg.hashsalt"] = "bsd"  # deterministic SVG clip-path ids
     rules = "Rules as at November 2026. Sources: docs/SOURCES.md (visa, assessment and English rules: refs 6, 27–30, 33, 56; employers: §3)."
     diagram("10_pathway_care", "Care pathway", None,
             ["Occupation", "Certificate", "Completed in", "Assessment", "English", "Visa route", "Employers"], care, rules)

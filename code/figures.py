@@ -20,6 +20,7 @@ J = lambda *p: os.path.join(D, *p)
 INK, MUTE, GRID = "#191919", "#666666", "#e6e6e6"
 BLUE, ORANGE, AQUA, YELLOW = "#257de0", "#f47230", "#00b894", "#f2a600"
 SEQ = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
+plt.rcParams["svg.hashsalt"] = "bsd"  # deterministic SVG clip-path ids
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": GRID,
     "axes.labelcolor": MUTE, "xtick.color": MUTE, "ytick.color": INK, "axes.spines.top": False,
     "axes.spines.right": False, "axes.spines.left": False, "figure.dpi": 160})
@@ -180,6 +181,7 @@ import geopandas as gpd, numpy as np
 from matplotlib.colors import BoundaryNorm, ListedColormap
 from matplotlib.lines import Line2D
 plt.rcdefaults()   # the map keeps its own styling
+plt.rcParams["svg.hashsalt"] = "bsd"
 GEO = J("indonesia", "indonesia-prov.geojson")
 out = str(FIG / "4_worker_supply" / "16_unemployment_map")
 g=gpd.read_file(GEO)
@@ -224,6 +226,6 @@ bh=[Line2D([],[],marker="o",ls="",markersize=np.sqrt(v/1786425*K),markerfacecolo
 ax.legend(bh,["100k","500k","1m"],title="Number unemployed",loc="upper right",bbox_to_anchor=(1.0,1.0),fontsize=7,title_fontsize=7.5,frameon=False,ncol=3,borderpad=0.6,columnspacing=1.8,handletextpad=1.1,labelspacing=1.2)
 fig.text(0.04,0.03,"Source: BPS Sakernas, February 2026 (Angkatan Kerja menurut Provinsi); data file 04. Papua's six provinces shown as the two pre-2022 provinces (counts summed);\nKalimantan Utara and Papua Selatan unemployment corrected to labour force minus employed. Boundaries: BIG/Dukcapil via ans-4175/peta-indonesia-geojson.",fontsize=5.8,color="#6b6b6b")
 plt.subplots_adjust(left=0.02,right=0.98,top=0.87,bottom=0.09)
-fig.savefig(out+".png",dpi=300); fig.savefig(out+".svg")
+fig.savefig(out+".png",dpi=300); fig.savefig(out+".svg", metadata={"Date": None})
 plt.close(fig)
 print("figures written to", FIG)

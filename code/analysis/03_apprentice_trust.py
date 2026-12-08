@@ -14,6 +14,7 @@ import csv
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "outputs" / "ranking" / "apprentice_trust_analysis.csv"
+OUT.parent.mkdir(parents=True, exist_ok=True)
 
 # Trust ratings: Low = productive quickly; Medium = significant supervision;
 # High = extensive supervision; Very High = years of proven experience required.
