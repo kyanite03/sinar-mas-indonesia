@@ -19,7 +19,7 @@ format:
 - **Feasible, through a partner rather than a self-registered RTO.** Registering a new RTO with ASQA (the national training regulator) would take a year or more and require an Australian entity. An existing ASQA-regulated RTO that already has the qualification on its scope can deliver in Indonesia without separate ASQA approval. It just notifies ASQA of the overseas delivery site [R1].
 - **Model:** the BSD vocational school provides English, facilities and students. The Australian RTO delivers and certifies the Australian qualification under a third-party agreement. Brand service centres and workplaces provide the paid experience. Australian employers sponsor the visas.
 - **Difficulty: moderate**, about 6–12 months to the first cohort. Most of that time goes on due diligence, the agreement, trainer credentials, equipment and site notification.
-- **Partner landscape:** 12 Australian providers have an Indonesian or offshore track record (full list in Appendix A). Ranked first by presence in Indonesia, then by offshore experience (preferably Pacific/Southeast Asia), then by coverage of our priority occupations, the recommended shortlist is **CQUniversity, Holmesglen, UNE, Melbourne Polytechnic, CDU TAFE and TAFE Queensland** (§4). Kangan is ruled out, having no offshore experience.
+- **Partner landscape:** 15 Australian providers are ranked in Appendix A — 12 with an Indonesian or offshore track record, plus Kangan (China/India only) and the three WA regional TAFEs at the bottom. Ranked first by presence in Indonesia, then by offshore experience (preferably Pacific/Southeast Asia), then by coverage of our priority occupations, the recommended shortlist is **CQUniversity, Holmesglen, UNE, Melbourne Polytechnic, CDU TAFE and TAFE Queensland** (§4).
 - **A certificate plus English is not enough on its own** for trades and cooks: the 482 also needs at least 1 year of paid work in the occupation. Aged care is the exception, where a Cert III can lead directly to a visa under the labour agreement (§2.1).
 
 ---
@@ -106,26 +106,29 @@ format:
 
 ## 4. Partner landscape: recommended RTOs (ranked)
 
-We found 12 Australian providers with relevant offshore or Indonesian experience. The full list, with evidence, is in **Appendix A**. They are ranked in strict order of three tests:
+We ranked 15 Australian providers (Appendix A). Twelve have relevant offshore or Indonesian experience; Kangan and the three WA regional TAFEs rank at the bottom. The order is strict:
 
 1. **Presence in Indonesia.** Tier 1: an ongoing delivery site or program in Indonesia. Tier 2: has delivered training in Indonesia, but only as projects or short courses.
-2. **Other offshore experience**, preferably in the Pacific or Southeast Asia. Tier 3: offshore delivery in the Pacific or Southeast Asia, but none in Indonesia. Tier 4: offshore experience elsewhere only. **Providers with no offshore experience are ruled out.**
+2. **Other offshore experience**, preferably in the Pacific or Southeast Asia. Tier 3: offshore delivery in the Pacific or Southeast Asia, but none in Indonesia. Tier 4: offshore experience elsewhere only. Tier 5: no offshore delivery found — ranked last for completeness, not ruled out.
 3. **Within each tier: occupation coverage**, weighted by our occupation ranking (Ranking Methodology v2, §3.6). Each occupation gets a weight from 9 (Personal Care Workers, rank 1) down to 2 (Painters, rank 8), and 1 for Chef. A provider scores the full weight for each occupation with evidence (✔) and half for each that is likely but unverified (○). Maximum: 45. Large multi-sector TAFEs score higher here because they cover more occupations.
 
 | Rank | Provider | Tier | Indonesia | Other offshore (Pacific/SE Asia in bold) | Coverage score (of 45) |
 |---|---|---|---|---|---|
 | 1 | **CQUniversity** | 1 | Training Thiess's Indonesian workforce for 32 years, to a CQU Cert III [R8] | – | 20.0 |
-| 2 | **Holmesglen Institute** | 1 | Electrical and engineering training in Indonesia since 2014, with Muhammadiyah [R11] | – | 19.0 |
+| 2 | **Holmesglen Institute** | 1 | English training centre with Muhammadiyah 2014–2020; TSDC (PT ODG) electrotechnology facility, East Jakarta, ongoing [R11][R46] | – | 19.0 |
 | 3 | **UNE** | 1 | Cert III Individual Support delivered in Jakarta with Binawan University [R15] | – | 16.0 |
 | 4 | **Melbourne Polytechnic** | 1 | Commercial cookery campus in Bali with IHMS [R12] | – | 11.0 |
-| 5 | **CDU TAFE** | 2 | Two Katalis short courses in Indonesia [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 34.5 |
+| 5 | **CDU TAFE** | 2 | Katalis short courses (no public listing found — citation needed) [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 34.5 |
 | 6 | **TAFE Queensland** | 2 | Projects in Indonesia (digital literacy with Katalis and Traveloka; marketing skill set for Papuan students) [R5][R31] | **APTC (Pacific), Nauru, East Timor**; China, Korea, Taiwan, Middle East [R4][R6] | 25.5 |
 | 7 | The Gordon | 2 | One short-course project (food safety, meat, cookery) [R14] | – | 4.0 |
-| 8 | South Metropolitan TAFE | 3 | None found | **Malaysia, Singapore**; China, India, Kazakhstan, UAE, Mauritius [R22] | 22.5 |
+| 8 | South Metropolitan TAFE | 3 | None found | **Malaysia, Singapore** (historical, pre-2016); Mauritius (Charles Telfair Campus, since 2005); China, India, Kazakhstan, UAE [R22][R45] | 22.5 |
 | 9 | Box Hill Institute | 3 | None found | **Singapore**; partner campuses in China and elsewhere [R32] | 19.5 |
 | 10 | William Angliss Institute | 3 | None found | **Vietnam**; China, Sri Lanka [R13] | 9.0 |
-| 11 | North Metropolitan TAFE | 4 | None found | Consultancy for international governments, countries not stated [R24] | 22.5 |
-| – | Kangan Institute | Ruled out | None found | None found | 14.0 |
+| 11 | North Metropolitan TAFE | 4 | None found | Mauritius: Charles Telfair Campus, Graphic Design and Interior Design under offshore delivery agreement [R24] | 22.5 |
+| 12 | Kangan Institute | 4 | None found | China and India (outside the region and the nine occupations) [R44] | 14.0 |
+| 13 | South Regional TAFE | 5 | None found | None found | 24.0 |
+| 14 | Central Regional TAFE | 5 | None found | None found | 0.0 |
+| 15 | North Regional TAFE | 5 | None found | None found | 0.0 |
 
 *Data: `data/market/rto_provider_evidence.csv` (tier and ✔/○ status per occupation); scores computed by `code/analysis/06_rto_and_streams.py` → `data/outputs/rto/rto_partner_ranking.csv`. Offshore sites (map): `data/market/rto_offshore_sites.csv`.*
 
@@ -150,6 +153,7 @@ We found 12 Australian providers with relevant offshore or Indonesian experience
 - **UNE's program runs with Talent Connect** (Living Well Seniors Communities). This is not a conflict for the BSD City developer. As BSD's landlord and developer, its interest is in occupying land and buildings, so existing operators such as Talent Connect are potential tenants or anchor occupants of a BSD training campus, not competitors.
 - **WA-only scenario:** South Metropolitan TAFE (rank 8) becomes the trades partner, subject to the WA conditions in Appendix A.
 - **The tiers rest on public evidence.** Whether CQU's Thiess program and Holmesglen's work are still running, and whether TAFE Queensland has an ongoing program in Indonesia, needs confirming.
+- **CDU's Indonesian evidence needs checking.** Its tier-2 placement rests on a conference abstract for two Katalis short courses [R16]; no public listing of the courses was found. Confirm before relying on it.
 
 **Darwin and Perth providers.** Proximity is a real advantage:
 - Darwin and Perth are the closest Australian cities to Indonesia, and Perth is only one hour ahead of Jakarta. That makes flying trainers in and running joint assessments cheaper.
@@ -207,16 +211,19 @@ Key to the last column, "Our 9 occupations": **✔** = evidence found that the p
 |---|---|---|---|---|---|
 | 1 | **TAFE Queensland** | Automotive and EV, trades, hospitality | Has delivered offshore training (TNE) in Indonesia, East Timor, South Korea, Taiwan and the Middle East [R4]. Worked with IA-CEPA Katalis and Traveloka [R5]. Manages the APTC program, which delivers Australian Cert III–Diploma qualifications in the Pacific [R6]. Received Tesla EV training equipment in 2026 [R7] | Automotive/EV and trades; the APTC model is the closest precedent | ✔ Motor Mechanic [R7][R19] · ○ Fitter, Welder/Fabricator, Carpenter, Painter, Cook, Chef, Care (a large multi-sector TAFE) |
 | 2 | **CQUniversity (TAFE division)** | Heavy vehicle and mobile plant mechanics | Has trained Thiess's Indonesian workforce for 32 years; graduates receive a CQU Certificate III that one graduate says he can use to work in Australia [R8] | Automotive and diesel stream; proof the model already works in Indonesia | ✔ Motor Mechanic, heavy/diesel side (Cert III Mobile Technology, delivered in Indonesia) [R8] · ○ Fitter, Welder/Fabricator, Carpenter, Care |
-| 3 | **Kangan Institute** (Automotive Centre of Excellence) | EV, automotive | Dedicated EV lab and EV-specific skill sets [R9] | EV specialisation units; check regulator (Victoria) | ✔ Motor Mechanic, including EV units [R9] · ○ Care |
+| 3 | **Kangan Institute** (Automotive Centre of Excellence) | EV, automotive | Dedicated EV lab and EV-specific skill sets [R9]; offshore delivery partnerships with colleges and universities in China and India [R44] | EV specialisation units; ranks last among providers with offshore experience because that work is outside the region and the nine occupations; check regulator (Victoria) | ✔ Motor Mechanic, including EV units [R9] · ○ Care |
 | 4 | **Box Hill Institute** | Automotive and EV | Developing EV skill sets for automotive apprenticeships; delivers in 4 countries [R10] | Alternative EV and automotive partner | ✔ Motor Mechanic, including EV units [R10] · ○ Cook, Carpenter, Care |
-| 5 | **Holmesglen Institute** | Electrical, engineering, metal trades | Active in Indonesia since 2014 in electrical and engineering training, including helping establish an electrical trades training facility; works with Muhammadiyah [R11] | Welding, fabrication and fitting stream | ○ Fitter, Welder/Fabricator (engineering training in Indonesia [R11]) · ○ Carpenter, Painter, Cook, Care |
+| 5 | **Holmesglen Institute** | Electrical, engineering, metal trades | Ran an English training centre with Muhammadiyah 2014–2020 and now delivers electrotechnology with PT ODG at the TSDC facility, East Jakarta [R11][R46] | Welding, fabrication and fitting stream | ○ Fitter, Welder/Fabricator (engineering training in Indonesia [R11]) · ○ Carpenter, Painter, Cook, Care |
 | 6 | **Melbourne Polytechnic** | Commercial cookery | Has launched a culinary campus in Bali with IHMS, delivering its commercial cookery curriculum with dual certification [R12] | Cook stream; the closest existing Indonesian model | ✔ Cook (delivered in Bali) [R12] · ○ Chef, Carpenter, Painter |
 | 7 | **William Angliss Institute** | Cookery, hospitality | Australia's largest specialist hospitality trainer, with offshore partnerships in China, Sri Lanka and Vietnam [R13] (none in Indonesia yet) | Alternative cook/chef partner looking to enter Indonesia | ✔ Cook (SIT30821), ✔ Chef (SIT40521) [R20] |
 | 8 | **The Gordon Institute of TAFE** | Cookery, meat | Completed its first TNE project in Indonesia: food safety and foundational meat preparation and cookery [R14] | Smaller hospitality partner | ○ Cook (its Indonesian project was short courses, not the full Cert III [R14]) |
 | 9 | **University of New England (UNE)** | Care (Cert III Individual Support) | Delivers Australian aged care training in Jakarta with Binawan University and Living Well Seniors Communities (Talent Connect) [R15] | Care stream; Talent Connect is a potential BSD tenant or anchor occupant | ✔ Care (Cert III Individual Support, delivered for Indonesian cohorts) [R15] |
-| 10 | **CDU TAFE (Darwin)** | Care, trades | Co-designed and delivered two short courses in Indonesia through Katalis (Food Safety; Livestock Wellbeing and Productivity) [R16], and delivers the Cert III in Individual Support offshore in Timor-Leste [R17]. Closest provider to Indonesia; its NT links match Tier 1 employers ARRCS and Voyages | Care and trades, plus NT employer links | ✔ Care (offshore in Timor-Leste) [R17] · ✔ Carpenter, ✔ Cook [R21] · ○ Motor Mechanic, Fitter, Welder/Fabricator |
+| 10 | **CDU TAFE (Darwin)** | Care, trades | Delivers the Cert III in Individual Support offshore in Timor-Leste [R17]. A conference abstract lists two Katalis short courses in Indonesia [R16], but no public listing of the courses was found — citation needed. Closest provider to Indonesia; its NT links match Tier 1 employers ARRCS and Voyages | Care and trades, plus NT employer links | ✔ Care (offshore in Timor-Leste) [R17] · ✔ Carpenter, ✔ Cook [R21] · ○ Motor Mechanic, Fitter, Welder/Fabricator |
 | 11 | **South Metropolitan TAFE (Perth)** | Trades, automotive, hospitality, resources | Offshore third-party delivery since 2005 (Mauritius) and 2007 (Abu Dhabi); offshore experience in China, India, Kazakhstan, Malaysia, UAE and Singapore [R22]. No Indonesian project found. Registered with WA's regulator (TAC), not ASQA [R23][R25]. Offshore delivery appears to stay within TAC registration because offshore students are neither interstate nor student-visa holders, the two triggers for ASQA; this is our reading and needs confirming with TAC. WA TAFEs need the WA Minister's approval before signing an overseas contract [R26] | Trades partner for WA employers (Civmec, Pilbara contractors) | ○ Motor Mechanic, Fitter, Welder/Fabricator, Carpenter, Painter, Cook, Chef, Care (large multi-sector TAFE) |
-| 12 | **North Metropolitan TAFE (Perth)** | Trades, construction, hospitality | Offers training consultancy to international governments and institutions [R24]; no Indonesian project found | Back-up WA partner | ○ as for South Metropolitan TAFE |
+| 12 | **North Metropolitan TAFE (Perth)** | Trades, construction, hospitality | Holds an offshore delivery agreement at Charles Telfair Campus, Mauritius (Graphic Design and Interior Design) [R24]; no Indonesian project found | Back-up WA partner | ○ as for South Metropolitan TAFE |
+| 13 | **South Regional TAFE (Bunbury)** | Care, cookery | International students taught in Australia only (TAFE International WA); its international course list includes Individual Support and Cookery | Listed for completeness; no offshore delivery found | ✔ Care, ✔ Cook (Australian scope, onshore only) |
+| 14 | **Central Regional TAFE (Geraldton)** | Multi-sector | No offshore delivery found (TAFE International WA) | Listed for completeness | – |
+| 15 | **North Regional TAFE (Karratha)** | Multi-sector | No offshore delivery found (TAFE International WA) | Listed for completeness | – |
 
 ---
 
@@ -265,3 +272,6 @@ Key to the last column, "Our 9 occupations": **✔** = evidence found that the p
 - R41. Department of Education, Fact sheet: changes to offshore education delivery. https://www.education.gov.au/download/19887/fact-sheet-changes-offshore-education-delivery/43859/document/pdf
 - R42. JDIH Kemnaker, Peraturan Menteri Ketenagakerjaan Nomor 14 Tahun 2025. https://jdih.kemnaker.go.id/peraturan/detail/2790/peraturan-menteri-ketenagakerjaan-nomor-14-tahun-2025
 - R43. KBLI.co.id, KBLI 85571: Private technical vocational training. https://kbli.co.id/85571
+- R44. Kangan Institute, Named one of the best 50 vocational colleges in Asia Pacific (offshore delivery in China and India). https://www.kangan.edu.au/news-and-resources/news/kangan-institute-named-one-of-the-best-50-vocational-colleges-in-asia-pacific
+- R45. South Metropolitan TAFE, Charles Telfair Campus, Mauritius. https://www.southmetrotafe.wa.edu.au/charles-telfair-campus
+- R46. TSDC, Technical Skill Development Centre course (Holmesglen × PT ODG, East Jakarta). https://tsdc.co.id/course/
