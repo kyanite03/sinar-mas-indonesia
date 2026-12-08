@@ -1,0 +1,839 @@
+employer,listings_workforce_australia,listings_seek,listings_total,positions_workforce_australia,regional_listings_workforce_australia,sectors,states,keywords,anzsco_occupations,any_listing_mentions_visa_or_sponsorship,name_suggests_agency
+Recruitment Innovations Pty Ltd,103,0,103,380,69,agriculture_horticulture;construction;manufacturing;meat_processing,NSW;NT;QLD;SA;VIC;WA,boner slicer;bricklayer;carpenter;construction labourer;electrician;farm hand;horticulture worker;livestock farm worker;machine operator;meat packer;meat processing;plumber;process worker;welder,"1213 Livestock Farmers;312114 Construction Estimator;3211 Automotive Electricians;321212 Diesel Motor Mechanic;322313 Welder (First Class);331112 Stonemason;331212 Carpenter;334111 Plumber (General);3411 Electricians;342314 Electronic Instrument Trades Worker (General);3512 Butchers and Smallgoods Makers;7115 Plastics and Rubber Production Machine Operators;831211 Meat Boner and Slicer;8313 Meat, Poultry and Seafood Process Workers;8415 Livestock Farm Workers",False,True
+Mygration Pty Ltd,46,0,46,75,43,aged_care_healthcare;agriculture_horticulture;construction;hospitality;manufacturing;meat_processing,NSW;QLD;SA;VIC;WA,abattoir;aged care worker;assistant in nursing;boner slicer;carpenter;chef;cook;disability support worker;electrician;farm hand;horticulture worker;livestock farm worker;meat packer;meat processing;personal care worker;process worker;welder,"1112 General Managers;254412 Registered Nurse (Aged Care);312512 Mechanical Engineering Technician;322313 Welder (First Class);331212 Carpenter;3411 Electricians;3512 Butchers and Smallgoods Makers;3513 Chefs;3514 Cooks;3624 Nurserypersons;411711 Community Worker;411715 Residential Care Officer;421111 Child Care Worker;4231 Aged and Disabled Carers;423312 Nursing Support Worker;423313 Personal Care Assistant;831211 Meat Boner and Slicer;8313 Meat, Poultry and Seafood Process Workers;8412 Crop Farm Workers;8415 Livestock Farm Workers",False,False
+Global Skilled Employment Services,23,0,23,272,17,agriculture_horticulture;hospitality;manufacturing;meat_processing,NSW;TAS;VIC,cook;farm hand;livestock farm worker;machine operator;meat processing;process worker,3514 Cooks;7213 Forklift Drivers;8415 Livestock Farm Workers,False,True
+11 Recruitment Pty Ltd,13,0,13,15,3,agriculture_horticulture;construction;hospitality;manufacturing,NSW;QLD;WA,carpenter;chef;concreter;construction labourer;cook;horticulture worker;process worker,1331 Construction Managers;3222 Sheetmetal Trades Workers;331212 Carpenter;3334 Wall and Floor Tilers;3513 Chefs;3514 Cooks,False,True
+Teys Australia,9,4,13,490,23,construction;manufacturing;meat_processing,NSW;QLD;SA,abattoir;boner slicer;electrician;meat packer;meat processing;process worker,"3411 Electricians;831211 Meat Boner and Slicer;8313 Meat, Poultry and Seafood Process Workers;8399 Other Factory Process Workers",False,False
+SocialbleTech,12,0,12,12,1,agriculture_horticulture;construction,NSW;VIC;WA,bricklayer;concreter;fruit picker,542112 Admissions Clerk,False,False
+APPRISE CONSULTING PTY LTD,11,0,11,13,5,agriculture_horticulture;construction;manufacturing,NSW;NT;QLD,electrician;farm hand;livestock farm worker;machine operator;plumber;welder,1213 Livestock Farmers;3211 Automotive Electricians;322311 Metal Fabricator;334111 Plumber (General);3411 Electricians;3922 Graphic Pre-press Trades Workers,False,False
+Zeolla Solutions,10,0,10,15,2,aged_care_healthcare;construction;hospitality,NSW;QLD;SA;VIC,aged care worker;assistant in nursing;carpenter;chef;cook;disability support worker;personal care worker;plumber,254412 Registered Nurse (Aged Care);331212 Carpenter;334115 Roof Plumber;3513 Chefs;3514 Cooks;4231 Aged and Disabled Carers;423313 Personal Care Assistant,False,False
+Nunez Holdings Pty Ltd,10,0,10,60,17,aged_care_healthcare;agriculture_horticulture,NSW;VIC,aged care worker;disability support worker;farm hand;horticulture worker;livestock farm worker;personal care worker,1213 Livestock Farmers;1214 Mixed Crop and Livestock Farmers;411711 Community Worker;8415 Livestock Farm Workers,False,False
+AMA Group Solutions,10,0,10,10,6,construction,ACT;NSW;QLD;VIC,electrician,3211 Automotive Electricians,False,False
+etcltd,9,0,9,40,2,hospitality;manufacturing,NSW;QLD,factory hand;housekeeper;process worker,322313 Welder (First Class);591116 Warehouse Administrator;8114 Housekeepers;8322 Product Assemblers;8399 Other Factory Process Workers;8993 Handypersons,False,False
+WhitePage Consultancy,8,0,8,10,0,aged_care_healthcare;construction;hospitality,ACT;NSW;NT;SA;VIC,aged care worker;assistant in nursing;carpenter;cook;housekeeper;personal care worker,331212 Carpenter;3514 Cooks;4231 Aged and Disabled Carers;423313 Personal Care Assistant;8112 Commercial Cleaners,False,False
+JOBSTAR PTY LTD,8,0,8,17,0,aged_care_healthcare;agriculture_horticulture;construction;manufacturing;meat_processing,NSW;QLD;WA,aged care worker;construction labourer;disability support worker;factory hand;farm hand;fruit picker;livestock farm worker;machine operator;meat packer;personal care worker,"254422 Registered Nurse (Mental Health);4231 Aged and Disabled Carers;7111 Clay, Concrete, Glass and Stone Processing Machine Operators;821111 Builder's Labourer;821711 Construction Rigger;8321 Packers;8416 Mixed Crop and Livestock Farm Workers",False,False
+Labour Support Group,8,0,8,9,3,aged_care_healthcare;hospitality;manufacturing,NT;QLD;VIC;WA,cook;disability support worker;personal care worker;welder,254412 Registered Nurse (Aged Care);322313 Welder (First Class);3514 Cooks;411715 Residential Care Officer;4231 Aged and Disabled Carers,False,False
+AQMIND PTY LTD,8,0,8,22,22,agriculture_horticulture,NSW;QLD,farm hand;fruit picker;horticulture worker;livestock farm worker,3113 Primary Products Inspectors;8412 Crop Farm Workers,False,False
+KILCOY GLOBAL FOODS,5,3,8,701,7,construction;manufacturing;meat_processing,QLD;VIC,boner slicer;electrician;meat packer;meat processing;process worker,"312512 Mechanical Engineering Technician;831211 Meat Boner and Slicer;8313 Meat, Poultry and Seafood Process Workers",False,False
+Aspire Hospitality Group Pty Ltd,8,0,8,20,8,hospitality,WA,chef;cook,3513 Chefs;3514 Cooks,True,False
+Seven Migration,7,0,7,10,5,aged_care_healthcare;agriculture_horticulture;construction;hospitality,QLD;VIC;WA,aged care worker;bricklayer;carpenter;cook;disability support worker;farm hand;livestock farm worker;personal care worker;plumber,331111 Bricklayer;331212 Carpenter;334111 Plumber (General);3514 Cooks;4231 Aged and Disabled Carers;8415 Livestock Farm Workers,False,False
+Get Your Visa,7,0,7,9,5,aged_care_healthcare;agriculture_horticulture;construction;hospitality;manufacturing,WA,aged care worker;carpenter;cook;horticulture worker;housekeeper;machine operator;personal care worker;process worker,2411 Early Childhood (Pre-primary School) Teachers;331212 Carpenter;3514 Cooks;721216 Loader Operator;8114 Housekeepers;8399 Other Factory Process Workers,False,False
+coact,7,0,7,80,2,agriculture_horticulture;hospitality;meat_processing,QLD,fruit picker;housekeeper;meat packer,7213 Forklift Drivers;8114 Housekeepers;8321 Packers,False,False
+FLEXIFORCE AUSTRALIA PTY LTD,7,0,7,13,9,agriculture_horticulture;construction;manufacturing,NSW,construction labourer;factory hand;horticulture worker;process worker;welder,322311 Metal Fabricator;7411 Storepersons;8399 Other Factory Process Workers,False,False
+OPEN DOOR PUB CO. PTY LIMITED,7,0,7,8,0,hospitality,NSW;NT;QLD;SA;TAS;VIC;WA,chef;kitchen hand,3513 Chefs,False,False
+Bigturn Pty Ltd,7,0,7,7,4,hospitality,NSW;VIC,chef;cook,3513 Chefs;3514 Cooks,False,False
+SKILLS AND HANDS NT PTY LTD,6,0,6,8,1,aged_care_healthcare;construction;hospitality;manufacturing,NT,aged care worker;carpenter;chef;construction labourer;electrician;factory hand,3211 Automotive Electricians;331212 Carpenter;3513 Chefs;4231 Aged and Disabled Carers;821111 Builder's Labourer;8993 Handypersons,False,False
+Business Nest,6,0,6,11,7,aged_care_healthcare;agriculture_horticulture;construction;hospitality;manufacturing,NSW;NT;QLD;VIC,aged care worker;carpenter;disability support worker;factory hand;fruit picker;horticulture worker;kitchen hand;machine operator;personal care worker,331212 Carpenter;411711 Community Worker;411713 Family Support Worker;721211 Earthmoving Plant Operator (General);8412 Crop Farm Workers;8513 Kitchenhands,True,False
+SAGE ADVISORY PTY LTD,6,0,6,908,6,agriculture_horticulture;meat_processing,NSW;QLD;SA;TAS;VIC,horticulture worker;meat processing,"8313 Meat, Poultry and Seafood Process Workers;8412 Crop Farm Workers;8416 Mixed Crop and Livestock Farm Workers",False,False
+Talent Recruitment,6,0,6,7,4,construction;hospitality,ACT;NSW;QLD;VIC,chef;cook;electrician,3211 Automotive Electricians;3513 Chefs;3514 Cooks,False,True
+JINDY HOSPITALITY GROUP PTY LTD,6,0,6,8,6,hospitality,NSW,chef;cook,3513 Chefs;3514 Cooks,False,False
+THE KARTHIKEYA WA PTY LTD,6,0,6,9,0,hospitality,WA,chef;cook,3513 Chefs;3514 Cooks,False,False
+BaptistCare NSW & ACT,0,6,6,0,0,aged_care_healthcare,NSW;VIC,aged care worker;assistant in nursing;personal care worker,,False,False
+KYSHAN PTY LIMITED,5,0,5,4060,9,agriculture_horticulture;construction;manufacturing;meat_processing,NSW;QLD;SA;TAS,construction labourer;farm hand;fruit picker;horticulture worker;livestock farm worker;meat packer;meat processing;process worker,"8313 Meat, Poultry and Seafood Process Workers;8412 Crop Farm Workers",False,False
+MADEC AUSTRALIA,5,0,5,210,0,agriculture_horticulture;manufacturing,SA,fruit picker;horticulture worker;process worker,"7411 Storepersons;8313 Meat, Poultry and Seafood Process Workers;8412 Crop Farm Workers",False,False
+Summit Workforce,5,0,5,22,2,construction;hospitality;manufacturing,QLD;WA,carpenter;housekeeper;process worker,"331212 Carpenter;8112 Commercial Cleaners;8313 Meat, Poultry and Seafood Process Workers",False,False
+HQ Migration Solutions,5,0,5,7,5,construction;hospitality;manufacturing;meat_processing,NSW;QLD;WA,electrician;kitchen hand;machine operator;meat packer;meat processing;plumber;process worker,"3211 Automotive Electricians;334111 Plumber (General);721913 Paving Plant Operator;8313 Meat, Poultry and Seafood Process Workers;8513 Kitchenhands",False,False
+JBS,0,5,5,0,0,meat_processing,NSW;QLD;TAS,abattoir;boner slicer;meat packer;meat processing,,False,False
+The Midfield Group,4,0,4,665,10,agriculture_horticulture;hospitality;manufacturing;meat_processing,SA;VIC,farm hand;kitchen hand;livestock farm worker;machine operator;meat packer;meat processing;process worker,"233513 Production or Plant Engineer;831211 Meat Boner and Slicer;8313 Meat, Poultry and Seafood Process Workers;8415 Livestock Farm Workers",False,False
+Skill Match Recruit,4,0,4,5,4,agriculture_horticulture;construction,NSW;QLD;VIC;WA,construction labourer;farm hand;livestock farm worker,"1213 Livestock Farmers;1331 Construction Managers;8313 Meat, Poultry and Seafood Process Workers",False,True
+cvgt,4,0,4,6,4,agriculture_horticulture;hospitality;manufacturing,NSW;TAS;VIC,factory hand;farm hand;housekeeper,3111 Agricultural Technicians;8114 Housekeepers;821111 Builder's Labourer;8399 Other Factory Process Workers,False,False
+Labour2U,4,0,4,17,0,construction;manufacturing,NSW;NT;QLD;VIC,bricklayer;concreter;construction labourer;welder,322311 Metal Fabricator;331111 Bricklayer;8212 Concreters,False,False
+UD COMPANY PTY LTD,4,0,4,4,0,hospitality,NSW;QLD,chef,3513 Chefs,False,False
+Warehouse Academy,4,0,4,5,0,manufacturing;meat_processing,NSW,factory hand;machine operator;meat packer;process worker,7411 Storepersons;8311 Food and Drink Factory Workers;8322 Product Assemblers,False,False
+Complete Staff Solutions,0,4,4,0,0,construction;hospitality;meat_processing,NSW,concreter;construction labourer;housekeeper;kitchen hand;meat packer,,False,False
+Jacks Plumbing,0,4,4,0,0,construction,QLD;SA;VIC;WA,plumber,,False,False
+LOCKHART RIVER,3,0,3,4,0,aged_care_healthcare;hospitality,QLD,aged care worker;housekeeper;kitchen hand,4231 Aged and Disabled Carers;8114 Housekeepers;8513 Kitchenhands,False,False
+Abilifly Support Services,3,0,3,44,8,aged_care_healthcare;manufacturing,QLD,assistant in nursing;disability support worker;personal care worker;process worker,4231 Aged and Disabled Carers;423312 Nursing Support Worker,False,False
+Medical Jobs Australia,3,0,3,40,3,aged_care_healthcare;hospitality,SA;TAS,assistant in nursing;housekeeper,542112 Admissions Clerk,False,False
+Top of The Crop Labour Hire,3,0,3,1200,5,agriculture_horticulture;construction,TAS;VIC,construction labourer;farm hand;fruit picker;horticulture worker;livestock farm worker,839412 Sawmill or Timber Yard Worker;8412 Crop Farm Workers,False,True
+ELMTREE SERVICES PTY LTD,3,0,3,4,3,agriculture_horticulture;manufacturing;meat_processing,SA;VIC,abattoir;fruit picker;machine operator,2611 ICT Business and Systems Analysts;7115 Plastics and Rubber Production Machine Operators;7213 Forklift Drivers,False,False
+READY MIGRATION PTY LTD,3,0,3,11,3,construction;hospitality,QLD,carpenter;chef;cook,331212 Carpenter;3513 Chefs,False,False
+Efficient Recruitment Services Pty Ltd,3,0,3,3,0,construction;hospitality,SA;VIC,carpenter;chef,331212 Carpenter;3513 Chefs,False,True
+LINK-FORCE AU PTY LTD,3,0,3,3,0,construction;manufacturing,WA,bricklayer;carpenter;welder,312512 Mechanical Engineering Technician;331112 Stonemason;331212 Carpenter,False,False
+USINCH PTY LIMITED,3,0,3,505,6,construction;manufacturing;meat_processing,NSW,electrician;meat packer;meat processing;process worker,"3411 Electricians;8313 Meat, Poultry and Seafood Process Workers",False,False
+HILLTOP MEATS PTY LTD,3,0,3,260,6,construction;manufacturing;meat_processing,NSW,electrician;meat packer;meat processing;process worker,"3411 Electricians;8313 Meat, Poultry and Seafood Process Workers",False,False
+SUVA SHAKTI PTY LTD,3,0,3,5,2,hospitality,NSW,chef;cook,3513 Chefs;3514 Cooks,False,False
+Harvey Industries Group Pty Ltd,3,0,3,35,7,meat_processing,WA,boner slicer;meat packer;meat processing,831211 Meat Boner and Slicer;831212 Slaughterer,False,False
+St Vincent's Care Services,0,3,3,0,0,aged_care_healthcare,QLD,aged care worker;assistant in nursing;personal care worker,,False,False
+Healthcare Australia,0,3,3,0,0,aged_care_healthcare,QLD;SA,aged care worker;assistant in nursing;personal care worker,,False,False
+TLC Aged Care,0,3,3,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+APG Workforce,0,3,3,0,0,agriculture_horticulture;meat_processing,SA;VIC,abattoir;boner slicer;farm hand;horticulture worker;livestock farm worker;meat packer;meat processing,,False,False
+Haymond Consulting Group Pty Ltd,0,3,3,0,0,agriculture_horticulture;meat_processing,NSW,farm hand;livestock farm worker;meat packer;meat processing,,False,True
+Costa Group,0,3,3,0,0,agriculture_horticulture,TAS,fruit picker,,False,False
+Downer,0,3,3,0,0,construction,NSW;QLD;SA,carpenter;electrician,,False,False
+Now Careers,0,3,3,0,0,construction;manufacturing,NSW;QLD,construction labourer;machine operator,,False,False
+Irwin's Plumbing,0,3,3,0,0,construction,QLD;SA;VIC,plumber,,False,False
+Kev's Plumbing,0,3,3,0,0,construction,QLD;VIC,plumber,,False,False
+Aurum Catering,0,3,3,0,0,hospitality,WA,kitchen hand,,False,False
+Minor Hotels,0,3,3,0,0,hospitality,NSW;QLD;SA,housekeeper,,False,False
+Just Recruitment,0,3,3,0,0,manufacturing,VIC,factory hand;machine operator;process worker,,False,True
+Excel Recruitment,0,3,3,0,0,manufacturing;meat_processing,QLD;SA;VIC,abattoir;machine operator;meat packer;meat processing;process worker,,False,True
+CoreStaff,0,3,3,0,0,manufacturing,NSW;QLD;WA,machine operator,,False,False
+RISU CARE PTY LTD,2,0,2,5,0,aged_care_healthcare,VIC,aged care worker;assistant in nursing;disability support worker;personal care worker,4231 Aged and Disabled Carers;423312 Nursing Support Worker,False,False
+J.S. RILEY PHYSIOTHERAPY PTY LIMITED,2,0,2,2,1,aged_care_healthcare,NSW,aged care worker,2525 Physiotherapists,False,False
+MW Employment Solutions,2,0,2,4,0,aged_care_healthcare;manufacturing;meat_processing,WA,aged care worker;meat processing;personal care worker;process worker,421111 Child Care Worker;8399 Other Factory Process Workers,True,False
+MIGRATION GATE PTY LTD,2,0,2,3,0,aged_care_healthcare;construction,NSW;VIC,aged care worker;carpenter;personal care worker,331212 Carpenter;421111 Child Care Worker,False,False
+PROMISE SERVICES PTY LTD,2,0,2,3,0,aged_care_healthcare,NSW,aged care worker;disability support worker,411711 Community Worker,False,False
+ZEAL RIT PTY LTD T/A NEXT GEN Talent,2,0,2,2,0,aged_care_healthcare;hospitality,NSW;SA,aged care worker;cook,3514 Cooks;4231 Aged and Disabled Carers,False,True
+VeiraMal Consulting,2,0,2,4,2,aged_care_healthcare;agriculture_horticulture,VIC,disability support worker;farm hand;livestock farm worker;personal care worker,411711 Community Worker;8415 Livestock Farm Workers,False,False
+tursa,2,0,2,4,2,aged_care_healthcare;hospitality,NSW,disability support worker;kitchen hand,411712 Disabilities Services Officer;8513 Kitchenhands,False,False
+SUNPORK CONSOLIDATED PTY LTD,2,0,2,6,2,agriculture_horticulture,QLD;VIC,farm hand,312312 Electrical Engineering Technician;312512 Mechanical Engineering Technician,False,False
+CLIPPER PEARLS PTY LTD,2,0,2,2,2,agriculture_horticulture,NT,farm hand,133512 Production Manager (Manufacturing),False,False
+Castro Orchards,2,0,2,160,4,agriculture_horticulture,WA,fruit picker;horticulture worker,8412 Crop Farm Workers,False,False
+Rapha (QLD) Pty Ltd,2,0,2,518,3,agriculture_horticulture,QLD,fruit picker,8412 Crop Farm Workers,False,False
+yourtown,2,0,2,15,0,agriculture_horticulture;manufacturing,QLD,factory hand;fruit picker,7411 Storepersons;8321 Packers,False,False
+"GREENHOW, ANDREW SCOTT",2,0,2,4,1,agriculture_horticulture;manufacturing,QLD,factory hand;horticulture worker,3622 Gardeners;8213 Fencers,False,False
+AMG,2,0,2,520,0,agriculture_horticulture;manufacturing;meat_processing,VIC,boner slicer;horticulture worker;meat packer;meat processing;process worker,831211 Meat Boner and Slicer;8399 Other Factory Process Workers,False,False
+OConnor Contracting,2,0,2,6,0,construction;manufacturing,WA,carpenter;machine operator,331212 Carpenter;721211 Earthmoving Plant Operator (General),False,False
+BANI & GURI PTY LTD,2,0,2,2,0,construction,NSW;VIC,bricklayer,331111 Bricklayer,False,False
+SMARTRONIX PTY LTD,2,0,2,2,0,construction;hospitality,VIC,bricklayer;cook,331111 Bricklayer;3514 Cooks,False,False
+YUELAMU,2,0,2,2,2,construction,NT,construction labourer,821111 Builder's Labourer;821714 Structural Steel Erector,False,False
+Mini Recruitment,2,0,2,2,0,construction,VIC,construction labourer,821111 Builder's Labourer,False,True
+EMECO INTERNATIONAL PTY LIMITED,2,0,2,31,2,construction,NSW;WA,electrician,321212 Diesel Motor Mechanic,False,False
+AMTAV PTY LTD,2,0,2,3,2,hospitality,NSW,chef;cook,3513 Chefs;3514 Cooks,False,False
+Giro Migration,2,0,2,3,0,hospitality,WA,chef;cook,3513 Chefs;3514 Cooks,False,False
+MAHA RESTAURANT PTY LTD,2,0,2,2,0,hospitality,VIC,chef,3513 Chefs,False,False
+Ecco Bistro,2,0,2,2,0,hospitality,QLD,chef,3513 Chefs,False,False
+BANWALA BROTHERS PTY LTD,2,0,2,2,0,hospitality,SA,chef,3513 Chefs,False,False
+Nucleus International Recruitment,2,0,2,3,2,hospitality,NSW,cook,3514 Cooks,False,True
+TALENTLEAF PTY LTD,2,0,2,2,0,hospitality,QLD,cook,3514 Cooks,False,True
+George Migration,2,0,2,3,0,hospitality,VIC,cook,3514 Cooks,True,False
+ARARAT ABATTOIRS PTY LTD,1,1,2,10,5,manufacturing;meat_processing,VIC,abattoir;boner slicer;meat packer;meat processing;process worker,"8313 Meat, Poultry and Seafood Process Workers",False,False
+BLAZING LABOUR PTY LTD,2,0,2,720,0,meat_processing,VIC,boner slicer;meat packer;meat processing,"8313 Meat, Poultry and Seafood Process Workers",False,False
+CADOPEN Pty Ltd T/A Tallangatta Meat Processors,2,0,2,90,6,meat_processing,VIC,boner slicer;meat packer;meat processing,831211 Meat Boner and Slicer,False,False
+GREENMOUNTAIN FOOD PROCESSING PTY LTD,1,1,2,4,0,agriculture_horticulture;meat_processing,QLD,livestock farm worker;meat processing,323211 Fitter (General),False,False
+Shannize Sekaran,2,0,2,80,0,meat_processing,QLD,meat packer,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Homage,0,2,2,0,0,aged_care_healthcare,VIC,aged care worker,,False,False
+Southern Cross Care NSW & ACT,0,2,2,0,0,aged_care_healthcare,NSW,aged care worker,,False,False
+Scovier Care,0,2,2,0,0,aged_care_healthcare,NSW,aged care worker;personal care worker,,False,False
+Silverchain,0,2,2,0,0,aged_care_healthcare,QLD,aged care worker,,False,False
+Uniting NSW & ACT,0,2,2,0,0,aged_care_healthcare,NSW,aged care worker,,False,False
+Right at Home,0,2,2,0,0,aged_care_healthcare,QLD;WA,aged care worker;personal care worker,,False,False
+Homewell,0,2,2,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+H1 Group,0,2,2,0,0,aged_care_healthcare,NSW;SA,disability support worker,,False,False
+Cato Care Pty Ltd,0,2,2,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Regis,0,2,2,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+Calvary,0,2,2,0,0,aged_care_healthcare;hospitality,NSW;TAS,assistant in nursing;cook,,False,False
+Midway Limited,0,2,2,0,0,agriculture_horticulture,QLD,farm hand;livestock farm worker,,False,False
+Inghams Enterprises,0,2,2,0,0,agriculture_horticulture,NSW;QLD,farm hand;livestock farm worker,,False,False
+Range Workforce Solutions,0,2,2,0,0,agriculture_horticulture,VIC,fruit picker,,False,True
+Redland Premium Fruit,0,2,2,0,0,agriculture_horticulture,VIC;WA,fruit picker,,False,False
+Roses Only Pty Ltd,0,2,2,0,0,agriculture_horticulture,ACT;QLD,fruit picker,,False,False
+Amalgam Recruitment,0,2,2,0,0,agriculture_horticulture;manufacturing,WA,fruit picker;machine operator,,False,True
+Ecosure,0,2,2,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Timberwolf,0,2,2,0,0,agriculture_horticulture,NSW;VIC,horticulture worker,,False,False
+The Plant Management Company,0,2,2,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Fetch Recruitment,0,2,2,0,0,construction,VIC;WA,carpenter;concreter,,False,True
+Red Oak Carpentry,0,2,2,0,0,construction,NSW,carpenter,,False,False
+QLD Complete Contracting Services,0,2,2,0,0,construction,QLD,carpenter;concreter,,False,False
+Labourly,0,2,2,0,0,construction,VIC,carpenter;construction labourer,,False,False
+Civmec,0,2,2,0,0,construction,WA,bricklayer;concreter,,False,False
+Fast Labour Hire,0,2,2,0,0,construction,QLD,construction labourer,,False,True
+AWX,0,2,2,0,0,construction;meat_processing,QLD,construction labourer;meat processing,,False,False
+Duratec,0,2,2,0,0,construction,WA,concreter,,False,False
+H People,0,2,2,0,0,construction;manufacturing,QLD,concreter;factory hand;process worker,,False,False
+SEM Group,0,2,2,0,0,construction,NT,electrician,,False,False
+Kelaher Industrial Services,0,2,2,0,0,construction,NSW,electrician,,False,False
+Catering HQ,0,2,2,0,0,hospitality,NSW,kitchen hand,,False,False
+Big4 Holiday Parks,0,2,2,0,0,hospitality,QLD;VIC,housekeeper;kitchen hand,,False,False
+Programmed,0,2,2,0,0,manufacturing,NSW;VIC,process worker,,False,False
+C and S Recruitment,0,2,2,0,0,manufacturing;meat_processing,VIC,meat packer;meat processing;process worker,,False,True
+Randstad,0,2,2,0,0,manufacturing,SA,process worker;welder,,False,False
+Primo Smallgoods,0,2,2,0,0,manufacturing,QLD,process worker,,False,False
+Tip Top,0,2,2,0,0,manufacturing,NSW;QLD,process worker,,False,False
+Workforce Extensions,0,2,2,0,0,manufacturing,NSW;VIC,factory hand;process worker,,False,False
+Labourpower,0,2,2,0,0,manufacturing;meat_processing,NSW;QLD,abattoir;meat packer;meat processing;process worker,,False,True
+Kanji Group,0,2,2,0,0,manufacturing,QLD;TAS,factory hand;machine operator,,False,True
+Express Employment Professionals,0,2,2,0,0,manufacturing;meat_processing,NSW,factory hand;meat processing,,False,False
+Frontline Human Resources,0,2,2,0,0,manufacturing,QLD;SA,factory hand;machine operator,,False,False
+Workforce International,0,2,2,0,0,manufacturing;meat_processing,NSW,meat packer;meat processing;welder,,False,True
+AirSWIFT,0,2,2,0,0,manufacturing,WA,welder,,False,False
+C&H Recruitment,0,2,2,0,0,manufacturing,NSW,machine operator;welder,,False,True
+People2U,0,2,2,0,0,manufacturing,VIC,machine operator;welder,,False,False
+Synergie Australia,0,2,2,0,0,manufacturing,SA,machine operator,,False,False
+Golflands Pork,0,2,2,0,0,meat_processing,SA,abattoir;meat packer;meat processing,,False,False
+Harvey Beef,0,2,2,0,0,meat_processing,WA,abattoir;boner slicer,,False,False
+Australian Meat Group,0,2,2,0,0,meat_processing,NSW;VIC,abattoir;boner slicer;meat packer,,False,False
+Thomas Foods International,0,2,2,0,0,meat_processing,SA,abattoir,,False,False
+Western Meat Packers,0,2,2,0,0,meat_processing,WA,meat packer,,False,False
+ANGEL HEALTH SUPPORT PTY LTD,1,0,1,3,0,aged_care_healthcare,WA,aged care worker;disability support worker;personal care worker,4231 Aged and Disabled Carers,False,False
+UMOONA AGED CARE ABORIGINAL CORPORATION,1,0,1,2,0,aged_care_healthcare,SA,aged care worker;personal care worker,423313 Personal Care Assistant,True,False
+Peopleone Consulting Pty Ltd,1,0,1,2,0,aged_care_healthcare,WA,aged care worker;disability support worker,4231 Aged and Disabled Carers,False,False
+COWRA RETIREMENT VILLAGE LTD,1,0,1,4,2,aged_care_healthcare,NSW,aged care worker;personal care worker,423313 Personal Care Assistant,False,False
+BLUE FLAX PTY LTD,1,0,1,6,0,aged_care_healthcare,WA,aged care worker,4231 Aged and Disabled Carers,False,False
+Springs of Hope,1,0,1,4,0,aged_care_healthcare;agriculture_horticulture,WA,aged care worker;disability support worker;horticulture worker;personal care worker,4231 Aged and Disabled Carers,False,False
+ILLAWARRA AGED CARE GPS PTY LTD,1,0,1,1,1,aged_care_healthcare,NSW,aged care worker,253111 General Practitioner,False,False
+YES STAFFING SOLUTIONS PTY LTD,1,0,1,10,0,aged_care_healthcare,WA,aged care worker,254412 Registered Nurse (Aged Care),False,True
+MARANATHA HOUSE,1,0,1,1,1,aged_care_healthcare,NSW,aged care worker,3514 Cooks,False,False
+FRESH IDEA GROUP PTY LTD,1,0,1,40,0,aged_care_healthcare,WA,aged care worker;personal care worker,423313 Personal Care Assistant,False,False
+ARIAS DISABILITY CARE PTY LTD,1,0,1,4,0,aged_care_healthcare;agriculture_horticulture,QLD,aged care worker;disability support worker;horticulture worker;personal care worker,411712 Disabilities Services Officer,False,False
+OSHA TECHNOLOGIES PTY LTD,1,0,1,10,0,aged_care_healthcare,WA,aged care worker,4231 Aged and Disabled Carers,False,False
+Target Business Services,1,0,1,2,0,aged_care_healthcare,VIC,aged care worker;personal care worker,421111 Child Care Worker,False,False
+Just Better Care Eastern Suburbs Group,1,0,1,16,0,aged_care_healthcare;agriculture_horticulture,NSW,aged care worker;disability support worker;horticulture worker;personal care worker,423312 Nursing Support Worker,False,False
+BUSHLAND HEALTH GROUP LIMITED,1,0,1,40,2,aged_care_healthcare,NSW,aged care worker;personal care worker,423313 Personal Care Assistant,False,False
+The Trustee for THE GOOD SHEPHERD HOMES CHARITABLE,1,0,1,75,3,aged_care_healthcare,QLD,aged care worker;personal care worker,423313 Personal Care Assistant,False,False
+DISABILITY AND HEALTHCARE SUPPORT PTY LTD.,1,0,1,9,0,aged_care_healthcare,NSW,aged care worker;disability support worker;personal care worker,423313 Personal Care Assistant,False,False
+NurseU,1,0,1,200,0,aged_care_healthcare,VIC,aged care worker;personal care worker,423313 Personal Care Assistant,False,False
+EMBRACE HEALTHCARE SOLUTIONS PTY LTD,1,0,1,9,0,aged_care_healthcare,WA,aged care worker;disability support worker;personal care worker,4231 Aged and Disabled Carers,False,False
+GALIWINKU,1,0,1,1,0,aged_care_healthcare,NT,aged care worker,411711 Community Worker,False,False
+Pineview Residential Care,1,0,1,1,1,aged_care_healthcare,VIC,personal care worker,423313 Personal Care Assistant,False,False
+Lyden Law Pty Ltd,1,0,1,1,1,aged_care_healthcare,NSW,personal care worker,423313 Personal Care Assistant,False,False
+SILVER YEARS SUPPORT PTY LTD,1,0,1,12,0,aged_care_healthcare;agriculture_horticulture;manufacturing,QLD,disability support worker;horticulture worker;personal care worker;process worker,4231 Aged and Disabled Carers,False,False
+Care&Health,1,0,1,2,0,aged_care_healthcare,NSW,disability support worker;personal care worker,4231 Aged and Disabled Carers,False,False
+IMALA CORPORATIONS PTY LTD,1,0,1,20,2,aged_care_healthcare,QLD,disability support worker;personal care worker,411711 Community Worker,False,False
+DESTINY COMMUNITY SERVICES PTY LTD,1,0,1,30,2,aged_care_healthcare,TAS,disability support worker;personal care worker,4231 Aged and Disabled Carers,False,False
+Workforce Engine,1,0,1,1,1,aged_care_healthcare,QLD,personal care worker,411715 Residential Care Officer,False,False
+THE TRUSTEE FOR THE RUBY STONE TRUST,1,0,1,6,0,aged_care_healthcare,QLD,disability support worker;personal care worker,4231 Aged and Disabled Carers,False,False
+FRIENDS CARE SERVICES PTY LTD,1,0,1,3,3,aged_care_healthcare;manufacturing,WA,disability support worker;personal care worker;process worker,4231 Aged and Disabled Carers,False,False
+MyLifeAbility,1,0,1,2,0,aged_care_healthcare;agriculture_horticulture,SA,disability support worker;horticulture worker,4231 Aged and Disabled Carers,False,False
+SENSOWAYS PTY LTD,1,0,1,1,1,aged_care_healthcare,NSW,disability support worker,4231 Aged and Disabled Carers,False,False
+DAVEHEMA GROUP OF COMPANY PTY LTD,1,0,1,1,0,aged_care_healthcare,VIC,disability support worker,423313 Personal Care Assistant,False,False
+THE TRUSTEE FOR EMINENT CARE TRUST,1,0,1,1,0,aged_care_healthcare,VIC,disability support worker,411711 Community Worker,False,False
+SCMS,1,0,1,2,2,aged_care_healthcare;agriculture_horticulture,VIC,disability support worker;horticulture worker,411711 Community Worker,False,False
+PROFESSIONAL TOMATOES PRUNING PTY LTD,1,0,1,60,1,agriculture_horticulture,QLD,farm hand,8412 Crop Farm Workers,False,False
+Koala Farms,1,0,1,40,2,agriculture_horticulture,QLD,farm hand;horticulture worker,8412 Crop Farm Workers,False,False
+Tasmanian Berries Pty Ltd,1,0,1,140,1,agriculture_horticulture,TAS,farm hand,8412 Crop Farm Workers,False,False
+OAKEY ISLAND OYSTER PTY LTD,1,0,1,2,2,agriculture_horticulture;manufacturing,NSW,factory hand;farm hand,"8313 Meat, Poultry and Seafood Process Workers",False,False
+INNOSEEDS PTY LTD,1,0,1,2,0,agriculture_horticulture,SA,farm hand,8412 Crop Farm Workers,False,False
+CHOCOLATES ON YOUR PILLOW PTY. LTD.,1,0,1,40,1,agriculture_horticulture,VIC,farm hand,8412 Crop Farm Workers,False,False
+Talent Trail For Ramana Group Pty Ltd- Utchee Cree,1,0,1,12,2,agriculture_horticulture,QLD,farm hand;horticulture worker,8412 Crop Farm Workers,False,True
+"TURNER, LIONEL EDWARD",1,0,1,6,3,agriculture_horticulture,WA,farm hand;horticulture worker;livestock farm worker,8412 Crop Farm Workers,False,False
+Marlin Blue Farms,1,0,1,25,1,agriculture_horticulture,QLD,farm hand,1214 Mixed Crop and Livestock Farmers,False,False
+AURORA DAIRIES PTY LTD,1,0,1,1,1,agriculture_horticulture,SA,farm hand,8415 Livestock Farm Workers,False,False
+VJK Labour Solutions Pty Ltd,1,0,1,300,2,agriculture_horticulture,QLD,farm hand;horticulture worker,8412 Crop Farm Workers,False,False
+T & S MCDONALD PROPERTIES PTY LTD,1,0,1,2,2,agriculture_horticulture,WA,farm hand,8412 Crop Farm Workers,False,False
+CORESTAFF TAS PTY LTD,1,0,1,15,3,agriculture_horticulture,VIC,farm hand;fruit picker;horticulture worker,8412 Crop Farm Workers,False,False
+Kununurra,1,0,1,2,1,agriculture_horticulture,WA,farm hand,8412 Crop Farm Workers,False,False
+GUNNIBLE PASTORAL COMPANY PTY. LIMITED,1,0,1,10,2,agriculture_horticulture,NSW,fruit picker;horticulture worker,8412 Crop Farm Workers,False,False
+Reema Nag,1,0,1,1,0,agriculture_horticulture,VIC,fruit picker,8911 Freight and Furniture Handlers,False,False
+Danizaq quines,1,0,1,1,0,agriculture_horticulture,WA,fruit picker,7411 Storepersons,False,False
+BLUEPRINT BUSINESS ADVISORS PTY LTD.,1,0,1,1,0,agriculture_horticulture,QLD,horticulture worker,721111 Agricultural and Horticultural Mobile Plant Operator,False,False
+Seeka Australia Pty Ltd,1,0,1,1,1,agriculture_horticulture,VIC,horticulture worker,8412 Crop Farm Workers,False,False
+Chap Pak Pty Ltd,1,0,1,100,2,agriculture_horticulture,QLD,horticulture worker;livestock farm worker,8416 Mixed Crop and Livestock Farm Workers,False,False
+KOOMPARTU FARMS PTY LTD,1,0,1,1,1,agriculture_horticulture,SA,horticulture worker,721111 Agricultural and Horticultural Mobile Plant Operator,False,False
+Caitie Allen,1,0,1,100,0,agriculture_horticulture,VIC,horticulture worker,3622 Gardeners,False,False
+IMMAC-AIR PTY LTD,1,0,1,1,0,agriculture_horticulture,NSW,horticulture worker,3222 Sheetmetal Trades Workers,False,False
+MQ GRIFFITH PTY LTD,1,0,1,10,1,agriculture_horticulture,NSW,livestock farm worker,7331 Truck Drivers,False,False
+ONSITE MAINTENANCE & ENGINEERING PTY LTD,1,0,1,1,1,construction,TAS,carpenter,331212 Carpenter,False,False
+SPYDER MOTORS PTY LTD,1,0,1,1,1,construction,WA,carpenter,331212 Carpenter,False,False
+Kogan People Solutions,1,0,1,1,0,construction,NSW,carpenter,331212 Carpenter,False,False
+SOLIDBASE PROJECTS PTY LTD,1,0,1,1,0,construction,NSW,carpenter,331212 Carpenter,False,False
+Chaleen Botha Pty Ltd t/a Chaleen Botha Recruiter,1,0,1,1,1,construction,QLD,carpenter,331212 Carpenter,False,True
+Job Capital Pty Ltd as Trustee for Job Capital Uni,1,0,1,1,0,construction,NSW,carpenter,821111 Builder's Labourer,False,False
+HANDS ON LABOUR PTY LTD,1,0,1,1,0,construction,NSW,carpenter,331212 Carpenter,False,False
+ZND PROPERTY SERVICES PTY LTD,1,0,1,1,0,construction,VIC,carpenter,331212 Carpenter,False,False
+FOLTON PTY LTD,1,0,1,2,0,construction,SA,carpenter,331212 Carpenter,False,False
+HF Landscaping Pty Ltd,1,0,1,1,1,construction,NSW,carpenter,331212 Carpenter,False,False
+AURELIEN BERSON CONSTRUCTION PTY LTD,1,0,1,2,0,construction,QLD,carpenter,331212 Carpenter,False,False
+PLACED.AU PTY LTD,1,0,1,1,0,construction,VIC,carpenter,331212 Carpenter,False,False
+WELDWORKS AUSTRALIA PTY LTD,1,0,1,1,0,construction,NSW,carpenter,331212 Carpenter,False,False
+UNIVERSAL SOLUTION CONTRACTER PTY LTD,1,0,1,8,0,construction,WA,carpenter,821111 Builder's Labourer,False,False
+Dongara Marine Pty Ltd,1,0,1,2,1,construction,WA,carpenter,331212 Carpenter,False,False
+Ironbrij,1,0,1,1,0,construction,VIC,carpenter,331212 Carpenter,False,False
+VOC BUILD PTY LTD,1,0,1,1,0,construction,NSW,carpenter,331212 Carpenter,False,False
+THE TRUSTEE FOR ZEBRA BUILDING & CONSTRUCTION TRUS,1,0,1,1,0,construction,QLD,carpenter,331212 Carpenter,False,False
+CZER CONSTRUCTION PTY LTD,1,0,1,1,0,construction,QLD,bricklayer,331111 Bricklayer,False,False
+Recruitment 24/7,1,0,1,10,0,construction,QLD,construction labourer,821111 Builder's Labourer,False,True
+FERRYCARRIG CONSTRUCTION PTY. LTD.,1,0,1,1,0,construction,NSW,construction labourer,1331 Construction Managers,False,False
+atwork,1,0,1,3,0,construction,SA,construction labourer,8212 Concreters,False,False
+Temporary Erections Rail Hire,1,0,1,1,0,construction,QLD,construction labourer,821111 Builder's Labourer,False,False
+JMC CONSTRUCTION & DEVELOPMENTS PTY. LTD.,1,0,1,1,0,construction,QLD,construction labourer,334113 Drainer,False,False
+Laia Fraile,1,0,1,1,0,construction,QLD,concreter,8212 Concreters,False,False
+Sarah Benny,1,0,1,6,0,construction,QLD,concreter,821111 Builder's Labourer,False,False
+Grace Mews,1,0,1,3,1,construction,QLD,concreter,323211 Fitter (General),False,False
+Premier Constructions Australia,1,0,1,10,0,construction,SA,concreter,1331 Construction Managers,False,False
+JOBCOM HOLDINGS PTY LTD,1,0,1,1,0,construction,WA,concreter,331212 Carpenter,True,False
+TRANS REMOTE ASSISTANCE,1,0,1,1,1,construction,NT,plumber,334111 Plumber (General),False,False
+HIRE BLOOM PTY LTD,1,0,1,1,0,construction,NSW,plumber,334115 Roof Plumber,False,False
+Charlotte Gamon,1,0,1,5,1,construction,QLD,plumber,3411 Electricians,False,False
+Hannah Hill,1,0,1,1,1,construction,QLD,plumber,334111 Plumber (General),False,False
+YAKR PTY LTD,1,0,1,1,1,construction,NSW,electrician,3211 Automotive Electricians,False,False
+RCPM ENTERPRISES PTY LTD,1,0,1,1,1,construction,QLD,electrician,3211 Automotive Electricians,False,False
+ACT CABS PTY LTD,1,0,1,1,0,construction,ACT,electrician,3211 Automotive Electricians,False,False
+EILBECK CRANES,1,0,1,1,1,construction,NSW,electrician,3411 Electricians,False,False
+MACA MINING PTY LTD,1,0,1,10,0,construction,WA,electrician,3211 Automotive Electricians,False,False
+JOB CAPITAL PTY. LTD.,1,0,1,1,0,construction,QLD,electrician,3411 Electricians,False,False
+AusLabourBank,1,0,1,2,0,hospitality;manufacturing,VIC,factory hand;kitchen hand,8513 Kitchenhands,False,False
+Talent connector Pty Ltd,1,0,1,1,1,hospitality,QLD,kitchen hand,8513 Kitchenhands,False,True
+Turbo Chute Australia Pty Ltd,1,0,1,10,0,hospitality,NSW,kitchen hand,8513 Kitchenhands,False,False
+BAM & BC ASSOCIATES PTY LTD,1,0,1,1,0,hospitality,QLD,kitchen hand,7321 Delivery Drivers,False,False
+KOALA SOLUTIONS,1,0,1,4,0,hospitality;manufacturing,NSW,factory hand;kitchen hand,313112 ICT Customer Support Officer,True,False
+T&J CONCEPTS PTY LTD,1,0,1,1,1,hospitality,WA,kitchen hand,8513 Kitchenhands,False,False
+ALBERT & GEORGE PTY LTD,1,0,1,2,1,hospitality,WA,chef,3513 Chefs,False,False
+Kempsey Macleay RSL Club,1,0,1,1,1,hospitality,NSW,chef,3513 Chefs,False,False
+ISHRAQUE AHMAD AND ASSOCIATES LEGAL SERVICES PTY L,1,0,1,1,1,hospitality,VIC,chef,3513 Chefs,False,False
+Humble HR,1,0,1,1,1,hospitality,QLD,chef,3513 Chefs,False,False
+WORK PLACEMENT PTY LTD,1,0,1,1,0,hospitality,NSW,chef,3513 Chefs,False,False
+FLAVOUR OF VIETNAM PTY LTD,1,0,1,1,1,hospitality,QLD,chef,3513 Chefs,False,False
+Brisbane Deutscher Turn-Verein INC,1,0,1,2,0,hospitality,QLD,chef,3513 Chefs,False,False
+SODEXO AUSTRALIA PTY LIMITED,1,0,1,20,0,hospitality,WA,chef,3513 Chefs,False,False
+YW DESIGN GROUP PTY LTD,1,0,1,1,1,hospitality,QLD,chef,3513 Chefs,False,False
+THE TRUSTEE FOR PENNY YOUNG GROUP UNIT TRUST,1,0,1,1,0,hospitality,VIC,chef,3513 Chefs,False,False
+ALICE CHOICE CATERERS PTY LTD,1,0,1,2,1,hospitality,NT,chef,3513 Chefs,False,False
+EDGARS INN PTY LTD,1,0,1,2,0,hospitality,ACT,chef,3513 Chefs,False,False
+THE NEST ESPRESSO BAR & KITCHEN PTY LTD,1,0,1,2,0,hospitality,SA,chef,3513 Chefs,False,False
+Pavoni Plus Pty Ltd,1,0,1,4,0,hospitality,NSW,chef,3513 Chefs,False,False
+Golden House Restaurant,1,0,1,1,0,hospitality,QLD,cook,3514 Cooks,False,False
+Markeptra Trading P/L,1,0,1,1,0,hospitality,WA,cook,3514 Cooks,False,False
+Our Other Company,1,0,1,1,0,hospitality,VIC,cook,3514 Cooks,False,False
+SHIVA HOSPITALITY PTY LTD,1,0,1,1,1,hospitality,WA,cook,3514 Cooks,False,False
+MATHA SAHAYAM PTY LTD,1,0,1,2,0,hospitality,NSW,cook,3514 Cooks,True,False
+The kitchen at the bay,1,0,1,2,0,hospitality,NSW,cook,3513 Chefs,False,False
+Excel Consulting Services,1,0,1,1,0,hospitality,VIC,cook,3514 Cooks,False,False
+THE TRUSTEE FOR KANTAHRAO FAMILY TRUST,1,0,1,1,0,hospitality,WA,cook,3514 Cooks,False,False
+Turquoise Turkish Restaurant,1,0,1,1,0,hospitality,NSW,cook,3514 Cooks,False,False
+BOBCHA,1,0,1,1,1,hospitality,WA,cook,3514 Cooks,False,False
+TINY MOUNTAIN BREWERY HOLDINGS PTY LTD,1,0,1,1,1,hospitality,QLD,cook,3514 Cooks,False,False
+Aussizz Group,1,0,1,1,0,hospitality,WA,cook,3514 Cooks,False,False
+MAYBACH HOLDING INVESTMENTS PTY LTD,1,0,1,1,0,hospitality,NSW,cook,3514 Cooks,True,False
+South Hedland,1,0,1,20,0,hospitality,WA,housekeeper,411711 Community Worker,False,False
+NETYOURJOB AUSTRALIA PTY LTD,1,0,1,1,0,hospitality,NT,housekeeper,8114 Housekeepers,False,False
+TWM (AUST) PTY LTD,1,0,1,10,1,manufacturing,NSW,process worker,621911 Materials Recycler,False,False
+George Weston Foods (VIC) PTY LTD,1,0,1,20,1,manufacturing,VIC,process worker,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Junee Prime Lamb,1,0,1,300,3,manufacturing;meat_processing,NSW,meat packer;meat processing;process worker,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Fresh Island Seafood,1,0,1,1,1,manufacturing,QLD,process worker,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Thomas Foods International Tamworth,1,0,1,160,2,manufacturing;meat_processing,NSW,meat processing;process worker,"8313 Meat, Poultry and Seafood Process Workers",False,False
+BEELINE MIGRATION PTY LTD,1,0,1,1,1,manufacturing,NSW,process worker,8311 Food and Drink Factory Workers,False,False
+ENIRGI POWER STORAGE RECYCLING PTY LTD,1,0,1,2,1,manufacturing,NSW,process worker,8399 Other Factory Process Workers,False,False
+METAL SEPARATION AND TRADING COMPANY PTY LTD,1,0,1,2,0,manufacturing;meat_processing,VIC,meat processing;process worker,133512 Production Manager (Manufacturing),False,False
+Bulmer Farms Pty Ltd,1,0,1,10,1,manufacturing,VIC,process worker,8412 Crop Farm Workers,False,False
+940 Koo Wee Rup Rd,1,0,1,45,0,manufacturing;meat_processing,VIC,meat packer;meat processing;process worker,831211 Meat Boner and Slicer,False,False
+Vinod Sivakumaran,1,0,1,10,0,manufacturing,SA,factory hand,8399 Other Factory Process Workers,False,False
+WATERSTONE HOLDINGS PTY. LTD.,1,0,1,2,0,manufacturing,VIC,factory hand,839413 Wood and Wood Products Factory Worker,False,False
+Marni Williams,1,0,1,2,0,manufacturing,NSW,factory hand,8399 Other Factory Process Workers,False,False
+SLS ENVIRONMENTAL PTY LTD,1,0,1,1,1,manufacturing,QLD,factory hand,399212 Gas or Petroleum Operator,False,False
+Bobby Narayan,1,0,1,1,0,manufacturing,NSW,welder,322313 Welder (First Class),False,False
+USVD Consultants,1,0,1,2,0,manufacturing,NSW,welder,322313 Welder (First Class),False,False
+WALPETT ENGINEERING PTY. LIMITED,1,0,1,1,0,manufacturing,NSW,welder,322311 Metal Fabricator,False,False
+"HARRISON, WAYNE ROBERT",1,0,1,4,0,manufacturing,VIC,welder,322313 Welder (First Class),True,False
+Sherry Consultant Services Pty Ltd,1,0,1,1,0,manufacturing,VIC,welder,322313 Welder (First Class),False,False
+AUSTRALIA NETWORK SERVICES PTY LTD,1,0,1,1,0,manufacturing,NSW,welder,322313 Welder (First Class),False,False
+Felton Industries,1,0,1,1,1,manufacturing,NSW,welder,322313 Welder (First Class),False,False
+Dashing Group,1,0,1,1,0,manufacturing,NSW,machine operator,3923 Printers,False,False
+A. J. A. A. DISTRIBUTORS PTY. LIMITED,1,0,1,1,0,manufacturing,NSW,machine operator,394213 Wood Machinist,False,False
+ATLANTIC (AUST) PTY LTD,1,0,1,1,0,manufacturing,WA,machine operator,721211 Earthmoving Plant Operator (General),False,False
+DVR Engineering Pty Ltd,1,0,1,2,0,manufacturing,VIC,machine operator,3222 Sheetmetal Trades Workers,False,False
+HILLSIDE MEAT PROCESSORS PTY LTD,1,0,1,3,3,meat_processing,WA,abattoir;meat packer;meat processing,234312 Environmental Consultant,False,False
+GALATI GROUP PTY LTD,1,0,1,3,0,meat_processing,WA,boner slicer;meat packer;meat processing,3512 Butchers and Smallgoods Makers,False,False
+Labourpower Recruitment Services,1,0,1,20,0,meat_processing,NSW,meat packer;meat processing,"8313 Meat, Poultry and Seafood Process Workers",False,True
+Jashwini Karunaharan,1,0,1,1,0,meat_processing,VIC,meat processing,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Paul Trenerry,1,0,1,100,1,meat_processing,NSW,boner slicer,"8313 Meat, Poultry and Seafood Process Workers",False,False
+Biro Strategy,1,0,1,1,0,meat_processing,VIC,abattoir,131112 Sales and Marketing Manager,False,False
+Fairway Bayside Aged Care,0,1,1,0,0,aged_care_healthcare,VIC,aged care worker;personal care worker,,False,False
+Altaira,0,1,1,0,0,aged_care_healthcare,SA,aged care worker;personal care worker,,False,False
+Oryx Communities,0,1,1,0,0,aged_care_healthcare,WA,aged care worker,,False,False
+Department for Correctional Services SA,0,1,1,0,0,aged_care_healthcare,SA,aged care worker,,False,False
+Anglicare Southern Queensland,0,1,1,0,0,aged_care_healthcare,QLD,aged care worker;personal care worker,,False,False
+Elite Aged Care Home Services,0,1,1,0,0,aged_care_healthcare,QLD,aged care worker,,False,False
+Lynden Aged Care,0,1,1,0,0,aged_care_healthcare,VIC,aged care worker;assistant in nursing;personal care worker,,False,False
+Elderbloom Community Care Centres,0,1,1,0,0,aged_care_healthcare,WA,aged care worker;personal care worker,,False,False
+St Agnes' Catholic Parish,0,1,1,0,0,aged_care_healthcare,NSW,aged care worker;personal care worker,,False,False
+Prescare,0,1,1,0,0,aged_care_healthcare,QLD,aged care worker;personal care worker,,False,False
+CPE Group,0,1,1,0,0,aged_care_healthcare,WA,aged care worker;personal care worker,,False,False
+St Basil's Homes,0,1,1,0,0,aged_care_healthcare,NSW,aged care worker,,False,False
+Alzheimer's WA,0,1,1,0,0,aged_care_healthcare,WA,aged care worker,,False,False
+Doutta Galla Aged Care,0,1,1,0,0,aged_care_healthcare,VIC,aged care worker,,False,False
+Stable Home Care,0,1,1,0,0,aged_care_healthcare,QLD,personal care worker,,False,False
+Accent Home Care,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+UPA Aged Care Solutions,0,1,1,0,0,aged_care_healthcare,NSW,personal care worker,,False,False
+Uniting AgeWell,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+Hellenic Community Aged Care,0,1,1,0,0,aged_care_healthcare,WA,personal care worker,,False,False
+Arcare,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+Medical & Aged Care Group,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+Prom Country Aged Care,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+Hospital in Your Home,0,1,1,0,0,aged_care_healthcare,QLD,personal care worker,,False,False
+Crewe Sharp,0,1,1,0,0,aged_care_healthcare,SA,personal care worker,,False,False
+Bolton Clarke,0,1,1,0,0,aged_care_healthcare,VIC,personal care worker,,False,False
+Accessible Living Homes,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Proactive Community Services,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Good Company Disability Services,0,1,1,0,0,aged_care_healthcare,WA,disability support worker,,False,False
+myGoal Australia,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Complete Care Team,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Love and Care Disability Services,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Veluna Community Services,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Able Australia,0,1,1,0,0,aged_care_healthcare,TAS,disability support worker,,False,False
+Enabled Disability Services Pty Ltd,0,1,1,0,0,aged_care_healthcare,ACT,disability support worker,,False,False
+Hillview House,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Kirinari Community Services,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Beyond Independence,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Innerworks Disability Services,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+Care & Co Support Services.,0,1,1,0,0,aged_care_healthcare,SA,disability support worker,,False,False
+Quad Care,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Balanced Coordination Support Services,0,1,1,0,0,aged_care_healthcare,NT,disability support worker,,False,False
+Qualita Care & Support,0,1,1,0,0,aged_care_healthcare,WA,disability support worker,,False,False
+Calm Tree,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Liberty Health Services,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Zoee,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Hope Support Services,0,1,1,0,0,aged_care_healthcare,QLD,disability support worker,,False,False
+Care Hero,0,1,1,0,0,aged_care_healthcare,NSW,disability support worker,,False,False
+More about the Journey,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Westpeak Support Services,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Careco Services,0,1,1,0,0,aged_care_healthcare,SA,disability support worker,,False,False
+Support Worker Co,0,1,1,0,0,aged_care_healthcare,SA,disability support worker,,False,False
+Social Recovery Pty Ltd,0,1,1,0,0,aged_care_healthcare,VIC,disability support worker,,False,False
+Norwest Private Hospital,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,False
+Alliance Nursing,0,1,1,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+Mater Group,0,1,1,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+The Nursing Partners,0,1,1,0,0,aged_care_healthcare,ACT,assistant in nursing,,False,False
+Bethesda Hospital,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+MyCare Talent,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,True
+Hardi Aged Care,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,False
+Ozcare,0,1,1,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+Aroha Services,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+Australian Red Cross Lifeblood,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+Ramsay Health Care,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,False
+Estia Health,0,1,1,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+WA Country Health Service,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+Beleura Private Hospital,0,1,1,0,0,aged_care_healthcare,VIC,assistant in nursing,,False,False
+Lumia Care Group,0,1,1,0,0,aged_care_healthcare,SA,assistant in nursing,,False,False
+Aegis Aged Care Group,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+IVFAustralia,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,False
+Limestone Coast Local Health Network,0,1,1,0,0,aged_care_healthcare,SA,assistant in nursing,,False,False
+Townsville Hospital and Health Service,0,1,1,0,0,aged_care_healthcare,QLD,assistant in nursing,,False,False
+Sanctuary Recruitment,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,True
+St John of God Health Care,0,1,1,0,0,aged_care_healthcare,WA,assistant in nursing,,False,False
+Opal HealthCare,0,1,1,0,0,aged_care_healthcare,NSW,assistant in nursing,,False,False
+Graincott Farming,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Howe Farming Enterprises,0,1,1,0,0,agriculture_horticulture,QLD,farm hand;fruit picker;livestock farm worker,,False,False
+N & C Lawrence Family Trust,0,1,1,0,0,agriculture_horticulture,TAS,farm hand;livestock farm worker,,False,False
+Growth Farms,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Dawson Ag,0,1,1,0,0,agriculture_horticulture,VIC,farm hand;livestock farm worker,,False,False
+Glenesk Farming,0,1,1,0,0,agriculture_horticulture,QLD,farm hand;livestock farm worker,,False,False
+Eagle Hawk Farm (Tas) Pty Ltd atf The Hortle Family Trust,0,1,1,0,0,agriculture_horticulture,TAS,farm hand;livestock farm worker,,False,False
+Clear Mountain Fairview,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+ALTMANN FARMS Trust,0,1,1,0,0,agriculture_horticulture,SA,farm hand;livestock farm worker,,False,False
+Zanthe Farms,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+BRENAIR PARK,0,1,1,0,0,agriculture_horticulture,VIC,farm hand;livestock farm worker,,False,False
+Pallathorpe Enterprises,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Humpty Doo Barramundi,0,1,1,0,0,agriculture_horticulture,NT,farm hand;livestock farm worker,,False,False
+Orara Farms,0,1,1,0,0,agriculture_horticulture,NSW,farm hand,,False,False
+Schmelzer Farms,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Tea Extracts Australia Pty Ltd,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Erindoon farms,0,1,1,0,0,agriculture_horticulture,WA,farm hand;livestock farm worker,,False,False
+RL & TL Wishart,0,1,1,0,0,agriculture_horticulture,VIC,farm hand;livestock farm worker,,False,False
+Hinkler Park Plantation,0,1,1,0,0,agriculture_horticulture,QLD,farm hand,,False,False
+Sunraysia Employment Company,0,1,1,0,0,agriculture_horticulture,NSW,farm hand,,False,False
+Roemahkita Poll Merino Stud,0,1,1,0,0,agriculture_horticulture,SA,farm hand;livestock farm worker,,False,False
+Reedy Creek Partners,0,1,1,0,0,agriculture_horticulture,NSW,farm hand;livestock farm worker,,False,False
+Glenbrook,0,1,1,0,0,agriculture_horticulture,SA,farm hand;livestock farm worker,,False,False
+Luskintyre Farm,0,1,1,0,0,agriculture_horticulture,NSW,farm hand;livestock farm worker,,False,False
+Delgrosso Apple Juice,0,1,1,0,0,agriculture_horticulture,VIC,fruit picker,,False,False
+Simon George & Sons,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+Rum City Foods,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+Omni Recruit,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,True
+Virgona Fresh Food Group,0,1,1,0,0,agriculture_horticulture,VIC,fruit picker,,False,False
+Cheema Family Pty Ltd,0,1,1,0,0,agriculture_horticulture,NSW,fruit picker,,False,False
+Spud Shed,0,1,1,0,0,agriculture_horticulture,WA,fruit picker,,False,False
+Scicluna's Real Food Merchants,0,1,1,0,0,agriculture_horticulture,VIC,fruit picker,,False,False
+Job Connect,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+Morcofresh,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+Cairns Produce,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+B & K Group Australia,0,1,1,0,0,agriculture_horticulture,NSW,fruit picker;horticulture worker,,False,False
+Beemart Enterprises,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+Barron River Orchards,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+FRUIT KING WHOLESALERS PTY LTD,0,1,1,0,0,agriculture_horticulture,QLD,fruit picker,,False,False
+R + A Baggio and sons,0,1,1,0,0,agriculture_horticulture,VIC,fruit picker,,False,False
+Slade Wholesale Industries Pty Ltd,0,1,1,0,0,agriculture_horticulture,NSW,fruit picker,,False,False
+Mountford Berries,0,1,1,0,0,agriculture_horticulture,TAS,fruit picker,,False,False
+Lenswood Apples,0,1,1,0,0,agriculture_horticulture,SA,fruit picker,,False,False
+Inland Distributors,0,1,1,0,0,agriculture_horticulture,NSW,fruit picker,,False,False
+Industrious Group Pty Ltd,0,1,1,0,0,agriculture_horticulture,WA,horticulture worker,,False,False
+Ibrox Park Nursery,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+City of West Torrens,0,1,1,0,0,agriculture_horticulture,SA,horticulture worker,,False,False
+The Garden Company Tasmania,0,1,1,0,0,agriculture_horticulture,TAS,horticulture worker,,False,False
+Technigro,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Green by Nature,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Dans Plants,0,1,1,0,0,agriculture_horticulture,VIC,horticulture worker,,False,False
+Feingold Flowergrowers P/L,0,1,1,0,0,agriculture_horticulture,VIC,horticulture worker,,False,False
+Woolmers Foundation Inc,0,1,1,0,0,agriculture_horticulture,TAS,horticulture worker,,False,False
+Everich Horticulture,0,1,1,0,0,agriculture_horticulture,VIC,horticulture worker,,False,False
+Perth Zoo,0,1,1,0,0,agriculture_horticulture,WA,horticulture worker,,False,False
+Vintage Management Services,0,1,1,0,0,agriculture_horticulture,NSW,horticulture worker,,False,False
+Second Nature Conservancy Inc.,0,1,1,0,0,agriculture_horticulture,SA,horticulture worker,,False,False
+Ipswich City Council,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Delta Wholesale Nurseries,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Grandiflora Nurseries,0,1,1,0,0,agriculture_horticulture,VIC,horticulture worker,,False,False
+Tweed Shire Council,0,1,1,0,0,agriculture_horticulture,NSW,horticulture worker,,False,False
+Industrial recruitment partners,0,1,1,0,0,agriculture_horticulture,WA,horticulture worker,,False,True
+Andreasens Green,0,1,1,0,0,agriculture_horticulture,NSW,horticulture worker,,False,False
+Avagoodweekend Greenscapes,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Findmea,0,1,1,0,0,agriculture_horticulture,QLD,horticulture worker,,False,False
+Baldwin Living,0,1,1,0,0,agriculture_horticulture,TAS,horticulture worker,,False,False
+Fogarty Hall Fine Wine Estates,0,1,1,0,0,agriculture_horticulture,WA,horticulture worker,,False,False
+All Seasons Horticultural Services,0,1,1,0,0,agriculture_horticulture,NSW,horticulture worker,,False,False
+Willows Prime Lamb Genetics,0,1,1,0,0,agriculture_horticulture;meat_processing,NSW,abattoir;livestock farm worker,,False,False
+Baker Pastoral,0,1,1,0,0,agriculture_horticulture,NSW,livestock farm worker,,False,False
+People In Paddocks,0,1,1,0,0,agriculture_horticulture,VIC,livestock farm worker,,False,False
+Cloven Hills,0,1,1,0,0,agriculture_horticulture,VIC,livestock farm worker,,False,False
+People Garden,0,1,1,0,0,agriculture_horticulture,SA,livestock farm worker,,False,False
+Nosswick Pty Ltd,0,1,1,0,0,agriculture_horticulture,TAS,livestock farm worker,,False,False
+Longtrail Pty Ltd,0,1,1,0,0,agriculture_horticulture,SA,livestock farm worker,,False,False
+Staff 360,0,1,1,0,0,agriculture_horticulture,VIC,livestock farm worker,,False,False
+Sunny Valley Farms,0,1,1,0,0,agriculture_horticulture,WA,livestock farm worker,,False,False
+Proten,0,1,1,0,0,agriculture_horticulture,VIC,livestock farm worker,,False,False
+Smithfield Cattle Company,0,1,1,0,0,agriculture_horticulture,QLD,livestock farm worker,,False,False
+RPF Building,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Murphy Operator Pty Ltd,0,1,1,0,0,construction,QLD,carpenter,,False,False
+KTC Build,0,1,1,0,0,construction,NT,carpenter,,False,False
+Ascent Carpentry,0,1,1,0,0,construction,NSW,carpenter,,False,False
+Sunshine Coast Shower Dr.,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Advance carpentry,0,1,1,0,0,construction,WA,carpenter,,False,False
+Hunter Homes,0,1,1,0,0,construction,NSW,carpenter,,False,False
+Mitterer Constructions Pty Ltd,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Simply Skylights,0,1,1,0,0,construction,NSW,carpenter,,False,False
+Clark & Co Carpentry Services,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Collaborative Construction Group Pty Ltd,0,1,1,0,0,construction,NSW,carpenter,,False,False
+S P Thorne Homes,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Bentley Constructions,0,1,1,0,0,construction,QLD,carpenter,,False,False
+ACQ Projects,0,1,1,0,0,construction,QLD,carpenter,,False,False
+NT Total Maintenance,0,1,1,0,0,construction,NT,carpenter,,False,False
+Blue cattle construction,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Lovett construction group pty ltd,0,1,1,0,0,construction,NSW,carpenter,,False,False
+Signature Staff,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Anco Carpentry & Constructions,0,1,1,0,0,construction,QLD,carpenter,,False,False
+JP Osborn Building Pty Ltd,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Teekay constructions,0,1,1,0,0,construction,VIC,carpenter,,False,False
+Fleurieu Civil and Construction Pty Ltd,0,1,1,0,0,construction,SA,carpenter,,False,False
+Walt Construction Group,0,1,1,0,0,construction,QLD,carpenter,,False,False
+Pambou Pty Ltd,0,1,1,0,0,construction,WA,carpenter,,False,False
+S&D O'Keefe Pty Ltd,0,1,1,0,0,construction,VIC,carpenter,,False,False
+BF Roofing P/L,0,1,1,0,0,construction,WA,carpenter,,False,False
+DC Retaining,0,1,1,0,0,construction,WA,bricklayer,,False,False
+Queensland Terrazzo Repairs,0,1,1,0,0,construction,QLD,bricklayer;construction labourer,,False,False
+Coastline bricklaying pty ltd,0,1,1,0,0,construction,VIC,bricklayer,,False,False
+Wardrobe Refractories,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+Ryan's Bricklaying Pty Ltd,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+Paragon Services Nsw Pty Ltd,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+J & A Bricklaying Pty Ltd,0,1,1,0,0,construction,VIC,bricklayer,,False,False
+HSR Aust Group,0,1,1,0,0,construction,SA,bricklayer,,False,False
+TJ Building Construction Pty Ltd,0,1,1,0,0,construction,WA,bricklayer,,False,False
+S&S HOMES WA PTY LTD,0,1,1,0,0,construction,WA,bricklayer,,False,False
+Vendi Bricklying,0,1,1,0,0,construction,VIC,bricklayer,,False,False
+Supreme bricklaying cbr,0,1,1,0,0,construction,ACT,bricklayer,,False,False
+Grillo Masonry,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+ZQ Bricklaying,0,1,1,0,0,construction,SA,bricklayer,,False,False
+BricknBlockCo,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+BGX Bricklaying,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+Kaefer,0,1,1,0,0,construction,WA,bricklayer,,False,False
+AJP Bricklaying,0,1,1,0,0,construction,VIC,bricklayer,,False,False
+Talent Source Recruitment Solutions,0,1,1,0,0,construction,QLD,bricklayer,,False,True
+BLOCKHAUS CO PTY LTD,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+Stone Pipeline and Civil,0,1,1,0,0,construction,QLD,bricklayer,,False,False
+Briclay,0,1,1,0,0,construction,WA,bricklayer,,False,False
+RAW Structures,0,1,1,0,0,construction,SA,bricklayer,,False,False
+BWC,0,1,1,0,0,construction,QLD,bricklayer,,False,False
+ABBTF,0,1,1,0,0,construction,SA,bricklayer,,False,False
+2Hire Recruitment,0,1,1,0,0,construction,VIC,bricklayer,,False,True
+First Class Limestone,0,1,1,0,0,construction,WA,bricklayer,,False,False
+Toowoomba Regional Council,0,1,1,0,0,construction,QLD,bricklayer,,False,False
+Eagle Hawk Facility Services Pty Ltd,0,1,1,0,0,construction,ACT,bricklayer,,False,False
+TrilogyBuilds,0,1,1,0,0,construction,WA,bricklayer,,False,False
+Backam Group,0,1,1,0,0,construction,NSW,bricklayer,,False,False
+Jaytex Constructions,0,1,1,0,0,construction,NT,construction labourer,,False,False
+Roadside Safety Solutions,0,1,1,0,0,construction,VIC,construction labourer,,False,False
+Cronulla Pools,0,1,1,0,0,construction,NSW,concreter;construction labourer,,False,False
+Morson Edge,0,1,1,0,0,construction,QLD,construction labourer,,False,False
+Yakama,0,1,1,0,0,construction,NSW,construction labourer,,False,False
+Merge,0,1,1,0,0,construction,WA,construction labourer,,False,False
+ROUNDWOOD ENGINEERING & CIVIL PTY LTD,0,1,1,0,0,construction,VIC,construction labourer,,False,False
+JV Recruitment,0,1,1,0,0,construction,NSW,construction labourer,,True,True
+Veterans in Construction,0,1,1,0,0,construction,QLD,construction labourer,,False,False
+First Grade Recruitment,0,1,1,0,0,construction,QLD,construction labourer,,False,True
+SJB COMMERCIAL,0,1,1,0,0,construction,VIC,construction labourer,,False,False
+Elite Resource Australia,0,1,1,0,0,construction,QLD,construction labourer,,False,False
+Oz Building and Construction Services Pty Ltd,0,1,1,0,0,construction,NSW,construction labourer,,False,False
+PPI Property Group,0,1,1,0,0,construction,QLD,construction labourer,,False,False
+Adelaide Classic Pools,0,1,1,0,0,construction,SA,construction labourer,,False,False
+Your Crew,0,1,1,0,0,construction,VIC,construction labourer,,False,False
+Coolibah Building and Design,0,1,1,0,0,construction,NSW,construction labourer,,False,False
+Aitken Civil Engineering,0,1,1,0,0,construction,NSW,construction labourer,,False,False
+Global Turf,0,1,1,0,0,construction,VIC,construction labourer,,False,False
+TRP Recruitment,0,1,1,0,0,construction,VIC,construction labourer,,False,True
+Advanced Sporting & Construction,0,1,1,0,0,construction,SA,construction labourer,,False,False
+Quickway Constructions,0,1,1,0,0,construction,NSW,construction labourer,,False,False
+AA Concrete Co,0,1,1,0,0,construction,VIC,concreter,,False,False
+Tompsett Traffic Pty Ltd,0,1,1,0,0,construction,VIC,concreter,,False,False
+QTM Building Services P/L,0,1,1,0,0,construction,QLD,concreter,,False,False
+South East Services,0,1,1,0,0,construction,QLD,concreter,,False,False
+GBM Contractors,0,1,1,0,0,construction,VIC,concreter,,False,False
+Pearl Recruitment Group,0,1,1,0,0,construction,WA,concreter,,False,True
+Dass Labour Hire,0,1,1,0,0,construction,ACT,concreter,,False,True
+Australian Permeable Concrete Pty Ltd,0,1,1,0,0,construction,VIC,concreter,,False,False
+NAVI CONSTRUCTION,0,1,1,0,0,construction,WA,concreter,,False,False
+High-end Concrete Construction Pty Ltd,0,1,1,0,0,construction,VIC,concreter,,False,False
+VGBC Group,0,1,1,0,0,construction,VIC,concreter,,False,False
+Third Dimension Concrete,0,1,1,0,0,construction,SA,concreter,,False,False
+NA Group,0,1,1,0,0,construction,NSW,concreter,,False,False
+Pinnacle Concreting NQ Pty Ltd,0,1,1,0,0,construction,QLD,concreter,,False,False
+Flanco,0,1,1,0,0,construction,WA,concreter,,False,False
+MCP Oz,0,1,1,0,0,construction,WA,concreter,,False,False
+Belconnen Concrete Services,0,1,1,0,0,construction,ACT,concreter,,False,False
+AMC Concrete Constructions,0,1,1,0,0,construction,VIC,concreter,,False,False
+Fusion People,0,1,1,0,0,construction,QLD,concreter,,False,False
+BDK Labour Hire,0,1,1,0,0,construction,VIC,concreter,,False,True
+JWB CONCRETE,0,1,1,0,0,construction,NSW,concreter,,False,False
+Joseph Iaria Concreting,0,1,1,0,0,construction,VIC,concreter,,False,False
+AWCON,0,1,1,0,0,construction,NSW,concreter,,False,False
+Whitta Plumbing & Gasfitting Pty Ltd,0,1,1,0,0,construction,QLD,plumber,,False,False
+C.G Plumbing NT,0,1,1,0,0,construction,NT,plumber,,False,False
+Fletcher's Plumbing & Gas Fitting,0,1,1,0,0,construction,NT,plumber,,False,False
+LMP Project Services,0,1,1,0,0,construction,QLD,plumber,,False,False
+Drains Kleen,0,1,1,0,0,construction,QLD,plumber,,False,False
+Brown and Moodie,0,1,1,0,0,construction,NSW,plumber,,False,False
+Palmer Coolum Resort,0,1,1,0,0,construction,QLD,plumber,,False,False
+Sydney Inline Plumbing,0,1,1,0,0,construction,NSW,plumber,,False,False
+Jim Monger Plumbing and Gas,0,1,1,0,0,construction,QLD,plumber,,False,False
+Reactive Plumbing Services,0,1,1,0,0,construction,QLD,plumber,,False,False
+Global Group,0,1,1,0,0,construction,QLD,plumber,,False,False
+National Pumping & Irrigation,0,1,1,0,0,construction,QLD,plumber,,False,False
+Hussey,0,1,1,0,0,construction,QLD,plumber,,False,False
+Elite Plumbing Group,0,1,1,0,0,construction,NSW,plumber,,False,False
+Qld Coastal Plumbing,0,1,1,0,0,construction,QLD,plumber,,False,False
+Pace Plumbing and Gas,0,1,1,0,0,construction,QLD,plumber,,False,False
+Q Plumbing & Drains,0,1,1,0,0,construction,QLD,plumber,,False,False
+KPM Plumbing,0,1,1,0,0,construction,QLD,plumber,,False,False
+Sun City Hot Water & Plumbing,0,1,1,0,0,construction,QLD,plumber,,False,False
+Zip Water,0,1,1,0,0,construction,NSW,plumber,,False,False
+TMP Civil Services Pty Ltd,0,1,1,0,0,construction,QLD,plumber,,False,False
+On Tap Services,0,1,1,0,0,construction,WA,plumber,,False,False
+Gold Coast Electrical,0,1,1,0,0,construction,QLD,electrician,,False,False
+BGL Electrical Pty Ltd,0,1,1,0,0,construction,NSW,electrician,,False,False
+RecruitShop,0,1,1,0,0,construction,QLD,electrician,,False,True
+Coal Coast Mining,0,1,1,0,0,construction,QLD,electrician,,False,False
+Manildra Group,0,1,1,0,0,construction,NSW,electrician,,False,False
+TJ Electrical Group Pty Ltd,0,1,1,0,0,construction,QLD,electrician,,False,False
+Macquarie Electric Pty Ltd,0,1,1,0,0,construction,SA,electrician,,False,False
+C2O Group Pty Ltd,0,1,1,0,0,construction,NSW,electrician,,False,False
+Triforce Electrical and Air PTY LTD,0,1,1,0,0,construction,QLD,electrician,,False,False
+JAWS Contracting (NT) Pty Ltd,0,1,1,0,0,construction,NT,electrician,,False,False
+Lai Switchboards Australia,0,1,1,0,0,construction,SA,electrician,,False,False
+HV Power Mount Isa,0,1,1,0,0,construction,QLD,electrician,,False,False
+Marshall Electrical,0,1,1,0,0,construction,WA,electrician,,False,False
+Newmont,0,1,1,0,0,construction,NT,electrician,,False,False
+Liquip Sales NQ,0,1,1,0,0,construction,QLD,electrician,,False,False
+Just In Time electrical,0,1,1,0,0,construction,QLD,electrician,,False,False
+RG Electrical,0,1,1,0,0,construction,QLD,electrician,,False,False
+Dave Griffith Electrical Mackay,0,1,1,0,0,construction,QLD,electrician,,False,False
+Watts needed Electrical,0,1,1,0,0,construction,ACT,electrician,,False,False
+Bev-Tech Engineering,0,1,1,0,0,construction,QLD,electrician,,False,False
+Kiama Electrical Services,0,1,1,0,0,construction,NSW,electrician,,False,False
+Ballantyne,0,1,1,0,0,construction,WA,electrician,,False,False
+The Big Group,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+Alseasons Hospitality Agency,0,1,1,0,0,hospitality,NSW,kitchen hand,,False,False
+Central Coast Sports College,0,1,1,0,0,hospitality,NSW,kitchen hand,,False,False
+The Settlement Hotel,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+The Park Werribee,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+General Public Food Co,0,1,1,0,0,hospitality,WA,cook;kitchen hand,,False,False
+Woodcut Sydney Pty Ltd,0,1,1,0,0,hospitality,NSW,kitchen hand,,False,False
+Moonee Valley Racing Club,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+The Joint,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+Bakery,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Grandalfs Burgers and Tacos,0,1,1,0,0,hospitality,SA,kitchen hand,,False,False
+Plaza Premium Lounge,0,1,1,0,0,hospitality,NSW,kitchen hand,,False,False
+FD Catering Service PTY LTD,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+House of Bread & Pastries,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+Tassis Group,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Queensland Art Gallery,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Applejack Hospitality,0,1,1,0,0,hospitality,NSW,kitchen hand,,False,False
+Green Leaves Early Learning,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Industry Beans,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+ManpowerGroup,0,1,1,0,0,hospitality,VIC,kitchen hand,,False,False
+The Lakes Supermarket,0,1,1,0,0,hospitality,WA,kitchen hand,,False,False
+Queensland Performing Arts Centre,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Minima Restaurant,0,1,1,0,0,hospitality,ACT,kitchen hand,,False,False
+Orana Gardens,0,1,1,0,0,hospitality,NSW,cook;kitchen hand,,False,False
+Platform Pho,0,1,1,0,0,hospitality,QLD,kitchen hand,,False,False
+Gate Gourmet,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Entertainment Enterprises,0,1,1,0,0,hospitality,WA,chef,,False,False
+Parndana Hotel,0,1,1,0,0,hospitality,SA,chef,,False,False
+The Beet Bar,0,1,1,0,0,hospitality,QLD,chef;cook,,False,False
+Leonay Golf Club,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Velvet Espresso & Cafe,0,1,1,0,0,hospitality,TAS,chef;cook,,False,False
+The Grand Hotel Labrador,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Meals on Wheels Fraser Community,0,1,1,0,0,hospitality,QLD,chef;cook,,False,False
+The Commonwealth Club,0,1,1,0,0,hospitality,ACT,chef,,False,False
+Christmas Hills Raspberry Farm Cafe,0,1,1,0,0,hospitality,TAS,chef,,False,False
+Farmhouse Kedron,0,1,1,0,0,hospitality,QLD,chef,,False,False
+The Elanora Hotel,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Lusso buffet,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Sox Hospitality Group,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Willie Smith's Tasmanian,0,1,1,0,0,hospitality,TAS,chef,,False,False
+SecondBite,0,1,1,0,0,hospitality,VIC,chef,,False,False
+Ceremony Holdings Pty Ltd,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Kirra Beach House,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Nerang RSL & Memorial Club,0,1,1,0,0,hospitality,QLD,chef;cook,,False,False
+Coastal Birds Pty Ltd,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Mummy's Cafe,0,1,1,0,0,hospitality,QLD,chef,,False,False
+The Co-Op Gerringong,0,1,1,0,0,hospitality,NSW,chef,,False,False
+Sofia's Restaurant and Bar,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Morphett Arms Hotel,0,1,1,0,0,hospitality,SA,chef,,False,False
+Pulse on Green Cafe,0,1,1,0,0,hospitality,VIC,chef,,False,False
+Bribie Island Bowls Club,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Whalebone Wharf Restaurant,0,1,1,0,0,hospitality,NSW,chef,,False,False
+The Trustee For The Stebbeings Family Trust,0,1,1,0,0,hospitality,QLD,chef,,False,False
+Jamberoo Pub,0,1,1,0,0,hospitality,NSW,chef;cook,,False,False
+Rydges Hotels & Resorts,0,1,1,0,0,hospitality,NSW,chef,,False,False
+UnitingSA,0,1,1,0,0,hospitality,SA,chef,,False,False
+Friendly Grocer Scarborough Beach,0,1,1,0,0,hospitality,QLD,cook,,False,False
+Newcastle Meals on Wheels,0,1,1,0,0,hospitality,NSW,cook,,False,False
+Lagardère AWPL,0,1,1,0,0,hospitality,QLD,cook,,False,False
+Grey and Bliss,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Malvernvale Hotel,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Complete Recruitment Solutions,0,1,1,0,0,hospitality,NSW,cook,,False,True
+Village Birdhouse,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Airport Retail Group,0,1,1,0,0,hospitality,NSW,cook,,False,False
+Palm Lake Group,0,1,1,0,0,hospitality,QLD,cook,,True,False
+Preston Fresh,0,1,1,0,0,hospitality,QLD,cook,,False,False
+Jamaica Blue,0,1,1,0,0,hospitality,QLD,cook,,False,False
+Elixir Coffee,0,1,1,0,0,hospitality,QLD,cook,,False,False
+Ettalong Bowling Club,0,1,1,0,0,hospitality,NSW,cook,,False,False
+St Johns Park Bowling Club,0,1,1,0,0,hospitality,NSW,cook,,False,False
+Sidekicker,0,1,1,0,0,hospitality,ACT,cook,,False,False
+Bene Aged Care,0,1,1,0,0,hospitality,SA,cook,,False,False
+Three Hungry Birds,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Oriental Teahouse,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Your Own Way Australia,0,1,1,0,0,hospitality,VIC,cook,,False,False
+Northbourne Group,0,1,1,0,0,hospitality,ACT,cook,,False,False
+Manuka Cafe Pty Ltd,0,1,1,0,0,hospitality,NSW,cook,,False,False
+G8 Education,0,1,1,0,0,hospitality,NSW,cook,,False,False
+Lex Education,0,1,1,0,0,hospitality,WA,cook,,False,False
+Seasons By The Sea,0,1,1,0,0,hospitality,TAS,cook,,False,False
+Good Nights Launceston,0,1,1,0,0,hospitality,TAS,housekeeper,,False,False
+Eden Retreat,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+Fresh Sheets,0,1,1,0,0,hospitality,VIC,housekeeper,,False,False
+Merewether Motel,0,1,1,0,0,hospitality,NSW,housekeeper,,False,False
+GIAN HOSPITALITY ENTERPRISES PTY LTD,0,1,1,0,0,hospitality,VIC,housekeeper,,False,False
+The Macleay,0,1,1,0,0,hospitality,NSW,housekeeper,,False,False
+BEETSON HOTEL,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+James Home Services Townsville,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+The Benson Hotel,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+Happy Housekeeping Co,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+White Story,0,1,1,0,0,hospitality,VIC,housekeeper,,False,False
+Complete Host,0,1,1,0,0,hospitality,VIC,housekeeper,,False,False
+Direct Collective,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+Mi-Rin Farm,0,1,1,0,0,hospitality,VIC,housekeeper,,False,False
+The Sails Motel,0,1,1,0,0,hospitality,NSW,housekeeper,,False,False
+Silk Hospitality,0,1,1,0,0,hospitality,WA,housekeeper,,False,False
+The Crocodile Hunter Lodge,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+Launceston Short Stay Management,0,1,1,0,0,hospitality,TAS,housekeeper,,False,False
+Quest Apartment Hotels,0,1,1,0,0,hospitality,QLD,housekeeper,,False,False
+NRG Cleaners,0,1,1,0,0,hospitality,NSW,housekeeper,,False,False
+Cloudstreet Enterprises,0,1,1,0,0,hospitality,WA,housekeeper,,False,False
+Yellow House Investments,0,1,1,0,0,hospitality,NSW,housekeeper,,False,False
+Millers Foods,0,1,1,0,0,manufacturing,WA,process worker,,False,False
+Pinnacle Foods,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+Nifty Foods,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+Rexco People,0,1,1,0,0,manufacturing,SA,process worker,,False,False
+Staff Australia,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+Chandler Macleod Group,0,1,1,0,0,manufacturing;meat_processing,WA,meat processing;process worker,,False,False
+Somerville Retail Services,0,1,1,0,0,manufacturing;meat_processing,VIC,meat processing;process worker,,False,False
+National Workforce,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+NX Blue,0,1,1,0,0,manufacturing,QLD,process worker,,False,False
+Chini Company,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+Alsco Uniforms,0,1,1,0,0,manufacturing,NSW,process worker,,False,False
+Fuse Recruitment,0,1,1,0,0,manufacturing,QLD,process worker,,False,True
+Comgroup Supplies,0,1,1,0,0,manufacturing,QLD,process worker,,False,False
+Blaze Staffing Solutions,0,1,1,0,0,manufacturing,VIC,process worker,,False,True
+Health Focus Manufacturers,0,1,1,0,0,manufacturing,QLD,process worker,,False,False
+Findstaff,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Labour Hire Services,0,1,1,0,0,manufacturing,VIC,factory hand,,False,True
+The Maker Designer Kitchens,0,1,1,0,0,manufacturing,WA,factory hand,,False,False
+LAMFAB,0,1,1,0,0,manufacturing,SA,factory hand,,False,False
+Lakewood Kitchens,0,1,1,0,0,manufacturing,VIC,factory hand,,False,False
+Metrix Group,0,1,1,0,0,manufacturing,VIC,factory hand,,False,False
+Cooling Brothers Glass,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Screw Flights Australia,0,1,1,0,0,manufacturing,VIC,factory hand,,False,False
+Variflow PTY LTD,0,1,1,0,0,manufacturing,WA,factory hand,,False,False
+Shamrock Joinery,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Jobwire,0,1,1,0,0,manufacturing,SA,factory hand,,False,False
+Stafflink Workforce Management,0,1,1,0,0,manufacturing,QLD,factory hand,,False,False
+Borgo,0,1,1,0,0,manufacturing,QLD,factory hand,,False,False
+DFV Australia,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Davcon Security Screens,0,1,1,0,0,manufacturing,QLD,factory hand,,False,False
+DENAI,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Northern Sharpening Services Pty Ltd,0,1,1,0,0,manufacturing,VIC,factory hand,,False,False
+Can Do International,0,1,1,0,0,manufacturing,WA,factory hand,,False,False
+Mainstar Australia,0,1,1,0,0,manufacturing,NSW,factory hand,,False,False
+Adecco,0,1,1,0,0,manufacturing,WA,factory hand,,False,False
+Gold Coast Blinds and Shutters,0,1,1,0,0,manufacturing,QLD,factory hand,,False,False
+Dynamo Parts & Service,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+ADN Earthworks,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Rockpress,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+Northern Beaches Council,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Burgess Personnel,0,1,1,0,0,manufacturing,WA,welder,,False,True
+Ahrens Group,0,1,1,0,0,manufacturing,SA,welder,,False,False
+Nobul,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+S A PINE,0,1,1,0,0,manufacturing,SA,welder,,False,False
+ProWay Livestock Equipment,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Limitless Chassis,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+ALH Recruitment,0,1,1,0,0,manufacturing,QLD,welder,,False,True
+Oly Homes,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+Krause Bricks Pty Ltd,0,1,1,0,0,manufacturing,VIC,welder,,False,False
+Altrad,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Moore Australia,0,1,1,0,0,manufacturing,NT,welder,,False,False
+Workforce Success,0,1,1,0,0,manufacturing,QLD,welder,,False,False
+H-E Parts International,0,1,1,0,0,manufacturing,WA,welder,,False,False
+Applied Engineering Services Griffith,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Rambler Welding Industries Pty Ltd,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Glamworn,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Vic Crane Sales & Service,0,1,1,0,0,manufacturing,VIC,welder,,False,False
+Symmetry Human Resources,0,1,1,0,0,manufacturing,NSW,welder,,False,False
+Pro Piping & Engineering,0,1,1,0,0,manufacturing,VIC,welder,,False,False
+Flex Recruit Pty Ltd,0,1,1,0,0,manufacturing,WA,welder,,False,True
+Construct Personnel,0,1,1,0,0,manufacturing,VIC,welder,,False,True
+Surteco Australia,0,1,1,0,0,manufacturing,NSW,machine operator,,False,False
+Synergy Placements,0,1,1,0,0,manufacturing,QLD,machine operator,,False,False
+Multi-Color Corporation,0,1,1,0,0,manufacturing,VIC,machine operator,,False,False
+Stratco,0,1,1,0,0,manufacturing,SA,machine operator,,False,False
+Cornerstone HR,0,1,1,0,0,manufacturing,NSW,machine operator,,False,False
+Hoban Recruitment,0,1,1,0,0,manufacturing,VIC,machine operator,,False,True
+Pope Packaging,0,1,1,0,0,manufacturing,SA,machine operator,,False,False
+Nu-Pure Beverages,0,1,1,0,0,manufacturing,VIC,machine operator,,False,False
+Connect Precision,0,1,1,0,0,manufacturing,VIC,machine operator,,False,False
+Vulcan Steel,0,1,1,0,0,manufacturing,NSW,machine operator,,False,False
+Mploy HR Group Pty Ltd,0,1,1,0,0,manufacturing,QLD,machine operator,,False,False
+PepsiCo,0,1,1,0,0,manufacturing,QLD,machine operator,,False,False
+Zoom Recruitment,0,1,1,0,0,manufacturing,VIC,machine operator,,False,True
+Rover Recruitment,0,1,1,0,0,manufacturing,QLD,machine operator,,False,True
+Detmold Group,0,1,1,0,0,manufacturing,SA,machine operator,,False,False
+LIPA Pharmaceuticals,0,1,1,0,0,manufacturing,NSW,machine operator,,False,False
+JPEX Recruitment,0,1,1,0,0,manufacturing,VIC,machine operator,,False,True
+Linktal Recruitment,0,1,1,0,0,manufacturing,NSW,machine operator,,False,True
+Inventive Foods,0,1,1,0,0,meat_processing,SA,abattoir;meat packer;meat processing,,False,False
+D'Orsogna,0,1,1,0,0,meat_processing,VIC,meat packer;meat processing,,False,False
+CG Recruitment,0,1,1,0,0,meat_processing,NSW,meat packer;meat processing,,False,True
+World Workers Training Centre,0,1,1,0,0,meat_processing,NSW,meat processing,,False,False
+Russel's Poultry and Meats,0,1,1,0,0,meat_processing,VIC,meat packer;meat processing,,False,False
+Chou International Pty Ltd,0,1,1,0,0,meat_processing,NSW,abattoir;meat packer;meat processing,,False,False
+Haverick Meats,0,1,1,0,0,meat_processing,NSW,abattoir;meat packer;meat processing,,False,False
+Tallangatta Meat Processors,0,1,1,0,0,meat_processing,VIC,abattoir;meat packer;meat processing,,False,False
+Gourmet Poultry,0,1,1,0,0,meat_processing,SA,meat packer;meat processing,,False,False
+Rogue Royalty,0,1,1,0,0,meat_processing,NSW,meat packer;meat processing,,False,False
+Dick Stone,0,1,1,0,0,meat_processing,NSW,meat packer;meat processing,,False,False
+Hewitt Foods,0,1,1,0,0,meat_processing,NSW,abattoir;meat processing,,False,False
+Strategy One Human Resources,0,1,1,0,0,meat_processing,QLD,meat processing,,False,False
+Thomas Borthwick & Sons,0,1,1,0,0,meat_processing,QLD,abattoir;boner slicer,,False,False
+Stanbroke,0,1,1,0,0,meat_processing,QLD,boner slicer,,False,False
+Milner Meat & Seafood,0,1,1,0,0,meat_processing,NT,boner slicer,,False,False
+Wagstaff Cranbourne,0,1,1,0,0,meat_processing,VIC,boner slicer,,False,False
+Osawa Enterprises,0,1,1,0,0,meat_processing,VIC,boner slicer,,False,False
+R Radford and Son,0,1,1,0,0,meat_processing,VIC,boner slicer,,False,False
+Casino Food Company,0,1,1,0,0,meat_processing,NSW,boner slicer,,False,False
+Eyes Pastoral Company PTY LTD,0,1,1,0,0,meat_processing,NSW,abattoir,,False,False
+Indigenous Land and Sea Corporation,0,1,1,0,0,meat_processing,NT,abattoir,,False,False
+V & V Wholesale Meats,0,1,1,0,0,meat_processing,VIC,abattoir,,False,False
+Greenham,0,1,1,0,0,meat_processing,TAS,abattoir,,False,False
+Ralphs Meat Company,0,1,1,0,0,meat_processing,VIC,abattoir;meat packer,,False,False
+IGA,0,1,1,0,0,meat_processing,VIC,abattoir,,False,False
+Sanikleen,0,1,1,0,0,meat_processing,TAS,abattoir,,False,False
+Regency Food Services Australia,0,1,1,0,0,meat_processing,WA,abattoir,,False,False
+Minibeasts Enterprises,0,1,1,0,0,meat_processing,VIC,abattoir,,False,False
+Wholefarms,0,1,1,0,0,meat_processing,NSW,abattoir,,False,False
+Grange Meat Co,0,1,1,0,0,meat_processing,VIC,meat packer,,False,False
+Australian Meat Emporium,0,1,1,0,0,meat_processing,NSW,meat packer,,False,False
+Specialty Foods,0,1,1,0,0,meat_processing,SA,meat packer,,False,False
+Flinders + Co,0,1,1,0,0,meat_processing,VIC,meat packer,,False,False
+MAP WA,0,1,1,0,0,meat_processing,WA,meat packer,,False,False
+Costco,0,1,1,0,0,meat_processing,QLD,meat packer,,False,False
+Top Cut Foods,0,1,1,0,0,meat_processing,QLD,meat packer,,False,False
+Cogent Resources,0,1,1,0,0,meat_processing,NSW,meat packer,,False,False
