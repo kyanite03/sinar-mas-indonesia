@@ -1,0 +1,325 @@
+period,sector,sector_bps,education,value,unit,source
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",No schooling,1845709,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",No schooling,1031946,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Primary not completed,9387151,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Primary not completed,9001938,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Primary (SD),14857555,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Primary (SD),15136880,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Junior secondary (SMP),7456890,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Junior secondary (SMP),7283567,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",General senior secondary (SMA),5386549,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",General senior secondary (SMA),5742095,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Vocational senior secondary (SMK),1771431,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Vocational senior secondary (SMK),2163886,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Diploma (D1-D3),207882,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Diploma (D1-D3),198343,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",University (D4/S1+),695969,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",University (D4/S1+),688462,persons,BPS var 1971
+2025-02,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Total,41609136,persons,BPS var 1971
+2025-08,"Agriculture, forestry & fishing","Pertanian, Kehutanan, dan Perikanan",Total,41247117,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,No schooling,7035,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,No schooling,3580,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Primary not completed,127719,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Primary not completed,192228,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Primary (SD),317059,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Primary (SD),398674,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Junior secondary (SMP),270670,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Junior secondary (SMP),313440,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,General senior secondary (SMA),570363,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,General senior secondary (SMA),478069,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Vocational senior secondary (SMK),235335,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Vocational senior secondary (SMK),205323,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Diploma (D1-D3),33201,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Diploma (D1-D3),26589,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,University (D4/S1+),83010,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,University (D4/S1+),110911,persons,BPS var 1971
+2025-02,Mining & quarrying,Pertambangan dan Penggalian,Total,1644392,persons,BPS var 1971
+2025-08,Mining & quarrying,Pertambangan dan Penggalian,Total,1728814,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,No schooling,104124,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,No schooling,86307,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Primary not completed,1318751,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Primary not completed,1462997,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Primary (SD),4011443,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Primary (SD),4213062,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Junior secondary (SMP),4215091,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Junior secondary (SMP),4016707,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,General senior secondary (SMA),4488513,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,General senior secondary (SMA),4666247,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Vocational senior secondary (SMK),4152073,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Vocational senior secondary (SMK),4535802,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Diploma (D1-D3),322808,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Diploma (D1-D3),346855,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,University (D4/S1+),989397,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,University (D4/S1+),980708,persons,BPS var 1971
+2025-02,Manufacturing,Industri Pengolahan,Total,19602200,persons,BPS var 1971
+2025-08,Manufacturing,Industri Pengolahan,Total,20308685,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,No schooling,1583,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,No schooling,0,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Primary not completed,13056,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Primary not completed,9275,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Primary (SD),21190,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Primary (SD),24763,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Junior secondary (SMP),26307,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Junior secondary (SMP),33783,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,General senior secondary (SMA),108384,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,General senior secondary (SMA),103798,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Vocational senior secondary (SMK),103284,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Vocational senior secondary (SMK),110821,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Diploma (D1-D3),17449,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Diploma (D1-D3),21633,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,University (D4/S1+),67528,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,University (D4/S1+),59914,persons,BPS var 1971
+2025-02,Electricity & gas,Pengadaan Listrik dan Gas,Total,358781,persons,BPS var 1971
+2025-08,Electricity & gas,Pengadaan Listrik dan Gas,Total,363987,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",No schooling,11763,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",No schooling,3498,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Primary not completed,103648,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Primary not completed,116662,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Primary (SD),192380,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Primary (SD),150630,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Junior secondary (SMP),108782,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Junior secondary (SMP),87751,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",General senior secondary (SMA),102005,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",General senior secondary (SMA),104635,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Vocational senior secondary (SMK),57703,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Vocational senior secondary (SMK),90454,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Diploma (D1-D3),7216,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Diploma (D1-D3),7072,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",University (D4/S1+),43021,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",University (D4/S1+),35863,persons,BPS var 1971
+2025-02,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Total,626518,persons,BPS var 1971
+2025-08,Water supply & waste,"Pengadaan Air, Pengelolaan Sampah, Limbah, dan Daur Ulang",Total,596565,persons,BPS var 1971
+2025-02,Construction,Konstruksi,No schooling,27613,persons,BPS var 1971
+2025-08,Construction,Konstruksi,No schooling,28257,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Primary not completed,700213,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Primary not completed,837685,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Primary (SD),2876486,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Primary (SD),2964082,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Junior secondary (SMP),2339140,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Junior secondary (SMP),2445596,persons,BPS var 1971
+2025-02,Construction,Konstruksi,General senior secondary (SMA),1564464,persons,BPS var 1971
+2025-08,Construction,Konstruksi,General senior secondary (SMA),1676163,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Vocational senior secondary (SMK),875941,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Vocational senior secondary (SMK),1170381,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Diploma (D1-D3),67884,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Diploma (D1-D3),84035,persons,BPS var 1971
+2025-02,Construction,Konstruksi,University (D4/S1+),248440,persons,BPS var 1971
+2025-08,Construction,Konstruksi,University (D4/S1+),337059,persons,BPS var 1971
+2025-02,Construction,Konstruksi,Total,8700181,persons,BPS var 1971
+2025-08,Construction,Konstruksi,Total,9543258,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",No schooling,114590,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",No schooling,85566,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Primary not completed,2155251,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Primary not completed,2042047,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Primary (SD),5707130,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Primary (SD),5130185,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Junior secondary (SMP),5486336,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Junior secondary (SMP),5124325,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",General senior secondary (SMA),7124333,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",General senior secondary (SMA),7306935,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Vocational senior secondary (SMK),4996922,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Vocational senior secondary (SMK),5234097,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Diploma (D1-D3),686336,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Diploma (D1-D3),557595,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",University (D4/S1+),1802569,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",University (D4/S1+),1972202,persons,BPS var 1971
+2025-02,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Total,28073467,persons,BPS var 1971
+2025-08,Wholesale & retail trade; vehicle repair,"Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor",Total,27452952,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,No schooling,6000,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,No schooling,8034,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Primary not completed,405092,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Primary not completed,322443,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Primary (SD),1130046,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Primary (SD),1029062,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Junior secondary (SMP),1247670,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Junior secondary (SMP),1066667,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,General senior secondary (SMA),1615085,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,General senior secondary (SMA),1900439,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Vocational senior secondary (SMK),1274475,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Vocational senior secondary (SMK),1369876,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Diploma (D1-D3),128481,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Diploma (D1-D3),167565,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,University (D4/S1+),360774,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,University (D4/S1+),406834,persons,BPS var 1971
+2025-02,Transport & warehousing,Transportasi dan Pergudangan,Total,6167623,persons,BPS var 1971
+2025-08,Transport & warehousing,Transportasi dan Pergudangan,Total,6270920,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,No schooling,60076,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,No schooling,38949,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Primary not completed,879330,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Primary not completed,931328,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Primary (SD),2599003,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Primary (SD),2424409,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Junior secondary (SMP),2568283,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Junior secondary (SMP),2458256,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,General senior secondary (SMA),2832763,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,General senior secondary (SMA),2911339,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Vocational senior secondary (SMK),1818240,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Vocational senior secondary (SMK),2113776,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Diploma (D1-D3),222707,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Diploma (D1-D3),244095,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,University (D4/S1+),499558,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,University (D4/S1+),570427,persons,BPS var 1971
+2025-02,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Total,11479960,persons,BPS var 1971
+2025-08,Accommodation & food services,Penyediaan Akomodasi dan Makan Minum,Total,11692579,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,No schooling,204,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,No schooling,483,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Primary not completed,4829,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Primary not completed,3530,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Primary (SD),47632,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Primary (SD),44572,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Junior secondary (SMP),74123,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Junior secondary (SMP),87643,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,General senior secondary (SMA),433072,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,General senior secondary (SMA),306205,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Vocational senior secondary (SMK),342621,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Vocational senior secondary (SMK),253531,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Diploma (D1-D3),65027,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Diploma (D1-D3),54828,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,University (D4/S1+),280937,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,University (D4/S1+),313565,persons,BPS var 1971
+2025-02,Information & communication,Informasi dan Komunikasi,Total,1248445,persons,BPS var 1971
+2025-08,Information & communication,Informasi dan Komunikasi,Total,1064357,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,No schooling,0,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,No schooling,380,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Primary not completed,4350,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Primary not completed,7671,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Primary (SD),32727,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Primary (SD),27757,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Junior secondary (SMP),68835,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Junior secondary (SMP),66951,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,General senior secondary (SMA),411906,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,General senior secondary (SMA),438558,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Vocational senior secondary (SMK),279020,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Vocational senior secondary (SMK),309183,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Diploma (D1-D3),152431,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Diploma (D1-D3),95202,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,University (D4/S1+),710379,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,University (D4/S1+),704375,persons,BPS var 1971
+2025-02,Finance & insurance,Jasa Keuangan dan Asuransi,Total,1659648,persons,BPS var 1971
+2025-08,Finance & insurance,Jasa Keuangan dan Asuransi,Total,1650077,persons,BPS var 1971
+2025-02,Real estate,Real Estat,No schooling,1955,persons,BPS var 1971
+2025-08,Real estate,Real Estat,No schooling,28,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Primary not completed,16278,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Primary not completed,24316,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Primary (SD),62930,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Primary (SD),69793,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Junior secondary (SMP),68549,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Junior secondary (SMP),63121,persons,BPS var 1971
+2025-02,Real estate,Real Estat,General senior secondary (SMA),183677,persons,BPS var 1971
+2025-08,Real estate,Real Estat,General senior secondary (SMA),147681,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Vocational senior secondary (SMK),91945,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Vocational senior secondary (SMK),81430,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Diploma (D1-D3),15824,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Diploma (D1-D3),24121,persons,BPS var 1971
+2025-02,Real estate,Real Estat,University (D4/S1+),57315,persons,BPS var 1971
+2025-08,Real estate,Real Estat,University (D4/S1+),98664,persons,BPS var 1971
+2025-02,Real estate,Real Estat,Total,498473,persons,BPS var 1971
+2025-08,Real estate,Real Estat,Total,509154,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,No schooling,3779,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,No schooling,4559,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Primary not completed,76711,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Primary not completed,84166,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Primary (SD),221731,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Primary (SD),176064,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Junior secondary (SMP),236026,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Junior secondary (SMP),298811,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,General senior secondary (SMA),704678,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,General senior secondary (SMA),737275,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Vocational senior secondary (SMK),593604,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Vocational senior secondary (SMK),597656,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Diploma (D1-D3),123237,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Diploma (D1-D3),114088,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,University (D4/S1+),573213,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,University (D4/S1+),568997,persons,BPS var 1971
+2025-02,Business services,Jasa Perusahaan,Total,2532979,persons,BPS var 1971
+2025-08,Business services,Jasa Perusahaan,Total,2581616,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",No schooling,1950,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",No schooling,1352,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Primary not completed,27774,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Primary not completed,30152,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Primary (SD),128655,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Primary (SD),128658,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Junior secondary (SMP),184638,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Junior secondary (SMP),140413,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",General senior secondary (SMA),1830643,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",General senior secondary (SMA),1677625,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Vocational senior secondary (SMK),620685,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Vocational senior secondary (SMK),633567,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Diploma (D1-D3),298471,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Diploma (D1-D3),262936,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",University (D4/S1+),2230820,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",University (D4/S1+),2255767,persons,BPS var 1971
+2025-02,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Total,5323636,persons,BPS var 1971
+2025-08,Public administration & defence,"Administrasi Pemerintahan, Pertahanan, dan Jaminan Sosial Wajib",Total,5130470,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,No schooling,0,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,No schooling,755,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Primary not completed,19298,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Primary not completed,43902,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Primary (SD),168168,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Primary (SD),146431,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Junior secondary (SMP),179794,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Junior secondary (SMP),191383,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,General senior secondary (SMA),982014,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,General senior secondary (SMA),1052419,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Vocational senior secondary (SMK),356276,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Vocational senior secondary (SMK),360251,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Diploma (D1-D3),254689,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Diploma (D1-D3),201353,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,University (D4/S1+),5388124,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,University (D4/S1+),5417231,persons,BPS var 1971
+2025-02,Education services,Jasa Pendidikan,Total,7348363,persons,BPS var 1971
+2025-08,Education services,Jasa Pendidikan,Total,7413725,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,No schooling,8471,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,No schooling,5148,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Primary not completed,59198,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Primary not completed,66080,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Primary (SD),87947,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Primary (SD),95486,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Junior secondary (SMP),102980,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Junior secondary (SMP),89986,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,General senior secondary (SMA),341449,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,General senior secondary (SMA),321688,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Vocational senior secondary (SMK),235769,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Vocational senior secondary (SMK),220381,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Diploma (D1-D3),771887,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Diploma (D1-D3),734076,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,University (D4/S1+),899541,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,University (D4/S1+),925722,persons,BPS var 1971
+2025-02,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Total,2507242,persons,BPS var 1971
+2025-08,Health & social work,Jasa Kesehatan dan Kegiatan Sosial,Total,2458567,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,No schooling,33601,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,No schooling,17672,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Primary not completed,627659,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Primary not completed,674042,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Primary (SD),1693242,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Primary (SD),1594704,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Junior secondary (SMP),1322466,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Junior secondary (SMP),1311586,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,General senior secondary (SMA),1397062,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,General senior secondary (SMA),1475371,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Vocational senior secondary (SMK),912557,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Vocational senior secondary (SMK),910999,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Diploma (D1-D3),110530,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Diploma (D1-D3),110512,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,University (D4/S1+),293019,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,University (D4/S1+),434535,persons,BPS var 1971
+2025-02,Other services,Jasa Lainnya,Total,6390136,persons,BPS var 1971
+2025-08,Other services,Jasa Lainnya,Total,6529421,persons,BPS var 1971
+2025-02,Total,Total,No schooling,2228453,persons,BPS var 1971
+2025-08,Total,Total,No schooling,1316514,persons,BPS var 1971
+2025-02,Total,Total,Primary not completed,15926308,persons,BPS var 1971
+2025-08,Total,Total,Primary not completed,15850462,persons,BPS var 1971
+2025-02,Total,Total,Primary (SD),34155324,persons,BPS var 1971
+2025-08,Total,Total,Primary (SD),33755212,persons,BPS var 1971
+2025-02,Total,Total,Junior secondary (SMP),25956580,persons,BPS var 1971
+2025-08,Total,Total,Junior secondary (SMP),25079986,persons,BPS var 1971
+2025-02,Total,Total,General senior secondary (SMA),30076960,persons,BPS var 1971
+2025-08,Total,Total,General senior secondary (SMA),31046542,persons,BPS var 1971
+2025-02,Total,Total,Vocational senior secondary (SMK),18717881,persons,BPS var 1971
+2025-08,Total,Total,Vocational senior secondary (SMK),20361414,persons,BPS var 1971
+2025-02,Total,Total,Diploma (D1-D3),3486060,persons,BPS var 1971
+2025-08,Total,Total,Diploma (D1-D3),3250898,persons,BPS var 1971
+2025-02,Total,Total,University (D4/S1+),15223614,persons,BPS var 1971
+2025-08,Total,Total,University (D4/S1+),15881236,persons,BPS var 1971
+2025-02,Total,Total,Total,145771180,persons,BPS var 1971
+2025-08,Total,Total,Total,146542264,persons,BPS var 1971

@@ -1,0 +1,39 @@
+province_code_bps,province,island_group
+11,Aceh,Sumatra
+12,Sumatera Utara,Sumatra
+13,Sumatera Barat,Sumatra
+14,Riau,Sumatra
+15,Jambi,Sumatra
+16,Sumatera Selatan,Sumatra
+17,Bengkulu,Sumatra
+18,Lampung,Sumatra
+19,Kepulauan Bangka Belitung,Sumatra
+21,Kepulauan Riau,Sumatra
+31,DKI Jakarta,Java
+32,Jawa Barat,Java
+33,Jawa Tengah,Java
+34,DI Yogyakarta,Java
+35,Jawa Timur,Java
+36,Banten,Java
+51,Bali,Bali & Nusa Tenggara
+52,Nusa Tenggara Barat,Bali & Nusa Tenggara
+53,Nusa Tenggara Timur,Bali & Nusa Tenggara
+61,Kalimantan Barat,Kalimantan
+62,Kalimantan Tengah,Kalimantan
+63,Kalimantan Selatan,Kalimantan
+64,Kalimantan Timur,Kalimantan
+65,Kalimantan Utara,Kalimantan
+71,Sulawesi Utara,Sulawesi
+72,Sulawesi Tengah,Sulawesi
+73,Sulawesi Selatan,Sulawesi
+74,Sulawesi Tenggara,Sulawesi
+75,Gorontalo,Sulawesi
+76,Sulawesi Barat,Sulawesi
+81,Maluku,Maluku
+82,Maluku Utara,Maluku
+91,Papua Barat,Papua
+92,Papua Barat Daya,Papua
+94,Papua,Papua
+95,Papua Selatan,Papua
+96,Papua Tengah,Papua
+97,Papua Pegunungan,Papua

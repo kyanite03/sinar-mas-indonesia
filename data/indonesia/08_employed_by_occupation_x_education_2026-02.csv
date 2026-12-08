@@ -1,0 +1,64 @@
+period,occupation_group,occupation_group_bps,education,value,unit,source
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",Primary or below,,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",Junior secondary (SMP),396673,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",General senior secondary (SMA),1663197,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",Vocational senior secondary (SMK),941117,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",Diploma (D1-D3),893209,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",University (D4/S1+),6733939,persons,BPS var 2339
+2026-02,"Professionals, technicians & related","0/1. Tenaga Profesional, Teknisi dan yang Sejenis",Total,11229747,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,Primary or below,163036,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,Junior secondary (SMP),152207,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,General senior secondary (SMA),405078,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,Vocational senior secondary (SMK),157042,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,Diploma (D1-D3),76168,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,University (D4/S1+),740718,persons,BPS var 2339
+2026-02,Managers & administrators,2. Tenaga Kepemimpinan dan Ketatalaksanaan,Total,1694249,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,Primary or below,335202,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,Junior secondary (SMP),338956,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,General senior secondary (SMA),2145356,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,Vocational senior secondary (SMK),1381044,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,Diploma (D1-D3),578389,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,University (D4/S1+),2923817,persons,BPS var 2339
+2026-02,Clerical & related,3. Tenaga Tata Usaha dan yang Sejenis,Total,7702764,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,Primary or below,9515592,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,Junior secondary (SMP),6254468,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,General senior secondary (SMA),7806610,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,Vocational senior secondary (SMK),4528268,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,Diploma (D1-D3),729518,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,University (D4/S1+),2332799,persons,BPS var 2339
+2026-02,Sales,4. Tenaga Usaha Penjualan,Total,31167255,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,Primary or below,2706787,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,Junior secondary (SMP),1811846,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,General senior secondary (SMA),2102922,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,Vocational senior secondary (SMK),1311493,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,Diploma (D1-D3),228396,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,University (D4/S1+),554317,persons,BPS var 2339
+2026-02,Services,5. Tenaga Usaha Jasa,Total,8715761,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",Primary or below,25443795,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",Junior secondary (SMP),7408976,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",General senior secondary (SMA),5211707,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",Vocational senior secondary (SMK),2173081,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",Diploma (D1-D3),414247,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",University (D4/S1+),903785,persons,BPS var 2339
+2026-02,"Agriculture, forestry, hunting & fishing","6. Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan",Total,41555591,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",Primary or below,13369938,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",Junior secondary (SMP),9484313,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",General senior secondary (SMA),9974608,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",Vocational senior secondary (SMK),8295822,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",Diploma (D1-D3),610627,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",University (D4/S1+),1453432,persons,BPS var 2339
+2026-02,"Production, transport equipment operators & labourers","7/8/9. Tenaga Produksi, Operator Alat-Alat Angkutan dan Pekerja Kasar",Total,43188740,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,Primary or below,272296,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,Junior secondary (SMP),195534,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,General senior secondary (SMA),1219262,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,Vocational senior secondary (SMK),512900,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,Diploma (D1-D3),270261,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,University (D4/S1+),186505,persons,BPS var 2339
+2026-02,Other,X/00. Lainnya,Total,2413523,persons,BPS var 2339
+2026-02,Total,Jumlah,Primary or below,52408258,persons,BPS var 2339
+2026-02,Total,Jumlah,Junior secondary (SMP),26042973,persons,BPS var 2339
+2026-02,Total,Jumlah,General senior secondary (SMA),30528740,persons,BPS var 2339
+2026-02,Total,Jumlah,Vocational senior secondary (SMK),19300767,persons,BPS var 2339
+2026-02,Total,Jumlah,Diploma (D1-D3),3557580,persons,BPS var 2339
+2026-02,Total,Jumlah,University (D4/S1+),15829312,persons,BPS var 2339
+2026-02,Total,Jumlah,Total,147667630,persons,BPS var 2339

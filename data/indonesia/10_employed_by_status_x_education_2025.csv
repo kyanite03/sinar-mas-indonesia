@@ -1,0 +1,113 @@
+period,employment_status,employment_status_bps,education,value,unit,source
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Primary not completed or no schooling,4661086,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Primary not completed or no schooling,4870842,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Primary (SD),8441613,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Primary (SD),8720259,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Junior secondary (SMP),5984117,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Junior secondary (SMP),5904373,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Senior secondary (SMA + SMK),9250322,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Senior secondary (SMA + SMK),9968660,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Diploma (D1-D3),455998,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Diploma (D1-D3),480860,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,University (D4/S1+),1200797,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,University (D4/S1+),1414020,persons,BPS var 1126
+2025-02,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Total,29993933,persons,BPS var 1126
+2025-08,Own-account worker,Berusaha sendiri tanpa dibantu orang lain,Total,31359014,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Primary not completed or no schooling,4967131,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Primary not completed or no schooling,3991959,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Primary (SD),7712753,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Primary (SD),6782288,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Junior secondary (SMP),4196010,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Junior secondary (SMP),3645442,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Senior secondary (SMA + SMK),5617980,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Senior secondary (SMA + SMK),5045795,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Diploma (D1-D3),261513,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Diploma (D1-D3),216478,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,University (D4/S1+),633996,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,University (D4/S1+),626171,persons,BPS var 1126
+2025-02,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Total,23389383,persons,BPS var 1126
+2025-08,Employer with temporary/unpaid workers,Berusaha dibantu buruh tidak tetap/buruh tak dibayar,Total,20308133,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Primary not completed or no schooling,504648,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Primary not completed or no schooling,502267,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Primary (SD),1092175,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Primary (SD),1082444,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Junior secondary (SMP),853258,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Junior secondary (SMP),853565,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Senior secondary (SMA + SMK),1833685,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Senior secondary (SMA + SMK),1847012,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Diploma (D1-D3),163516,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Diploma (D1-D3),148730,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,University (D4/S1+),682120,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,University (D4/S1+),629104,persons,BPS var 1126
+2025-02,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Total,5129402,persons,BPS var 1126
+2025-08,Employer with permanent/paid workers,Berusaha dibantu buruh tetap/buruh dibayar,Total,5063122,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Primary not completed or no schooling,2098864,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Primary not completed or no schooling,2344536,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Primary (SD),6836728,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Primary (SD),7197499,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Junior secondary (SMP),7446489,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Junior secondary (SMP),7332686,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Senior secondary (SMA + SMK),23664141,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Senior secondary (SMA + SMK),25521382,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Diploma (D1-D3),2322786,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Diploma (D1-D3),2174822,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,University (D4/S1+),11691107,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,University (D4/S1+),12206498,persons,BPS var 1126
+2025-02,Employee,Buruh/Karyawan/Pegawai,Total,54060115,persons,BPS var 1126
+2025-08,Employee,Buruh/Karyawan/Pegawai,Total,56777423,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Primary not completed or no schooling,1486090,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Primary not completed or no schooling,1646279,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Primary (SD),2233939,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Primary (SD),2598050,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Junior secondary (SMP),1033075,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Junior secondary (SMP),1231915,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Senior secondary (SMA + SMK),672808,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Senior secondary (SMA + SMK),969515,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Diploma (D1-D3),8354,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Diploma (D1-D3),6443,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,University (D4/S1+),14301,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,University (D4/S1+),19037,persons,BPS var 1126
+2025-02,"Casual worker, agriculture",Pekerja bebas di pertanian,Total,5448567,persons,BPS var 1126
+2025-08,"Casual worker, agriculture",Pekerja bebas di pertanian,Total,6471239,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Primary not completed or no schooling,798017,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Primary not completed or no schooling,830658,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Primary (SD),2435735,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Primary (SD),2251734,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Junior secondary (SMP),1820787,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Junior secondary (SMP),1829061,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Senior secondary (SMA + SMK),2152679,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Senior secondary (SMA + SMK),2318278,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Diploma (D1-D3),69822,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Diploma (D1-D3),55931,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,University (D4/S1+),315465,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,University (D4/S1+),281941,persons,BPS var 1126
+2025-02,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Total,7592505,persons,BPS var 1126
+2025-08,"Casual worker, non-agriculture",Pekerja bebas di nonpertanian,Total,7567603,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Primary not completed or no schooling,3638925,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Primary not completed or no schooling,2980435,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Primary (SD),5402381,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Primary (SD),5122938,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Junior secondary (SMP),4622844,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Junior secondary (SMP),4282944,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Senior secondary (SMA + SMK),5603226,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Senior secondary (SMA + SMK),5737314,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Diploma (D1-D3),204071,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Diploma (D1-D3),167634,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,University (D4/S1+),685828,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,University (D4/S1+),704465,persons,BPS var 1126
+2025-02,Unpaid family worker,Pekerja keluarga/tak dibayar,Total,20157275,persons,BPS var 1126
+2025-08,Unpaid family worker,Pekerja keluarga/tak dibayar,Total,18995730,persons,BPS var 1126
+2025-02,Total,Total,Primary not completed or no schooling,18154761,persons,BPS var 1126
+2025-08,Total,Total,Primary not completed or no schooling,17166976,persons,BPS var 1126
+2025-02,Total,Total,Primary (SD),34155324,persons,BPS var 1126
+2025-08,Total,Total,Primary (SD),33755212,persons,BPS var 1126
+2025-02,Total,Total,Junior secondary (SMP),25956580,persons,BPS var 1126
+2025-08,Total,Total,Junior secondary (SMP),25079986,persons,BPS var 1126
+2025-02,Total,Total,Senior secondary (SMA + SMK),48794841,persons,BPS var 1126
+2025-08,Total,Total,Senior secondary (SMA + SMK),51407956,persons,BPS var 1126
+2025-02,Total,Total,Diploma (D1-D3),3486060,persons,BPS var 1126
+2025-08,Total,Total,Diploma (D1-D3),3250898,persons,BPS var 1126
+2025-02,Total,Total,University (D4/S1+),15223614,persons,BPS var 1126
+2025-08,Total,Total,University (D4/S1+),15881236,persons,BPS var 1126
+2025-02,Total,Total,Total,145771180,persons,BPS var 1126
+2025-08,Total,Total,Total,146542264,persons,BPS var 1126

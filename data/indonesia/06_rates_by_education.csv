@@ -1,0 +1,73 @@
+year,age_group,education,indicator,value,unit,source
+2025,15+,Primary or below,unemployment_rate,2.3,percent,BPS var 1179
+2025,15+,Junior secondary (SMP),unemployment_rate,3.8,percent,BPS var 1179
+2025,15+,General senior secondary (SMA),unemployment_rate,6.88,percent,BPS var 1179
+2025,15+,Vocational senior secondary (SMK),unemployment_rate,8.63,percent,BPS var 1179
+2025,15+,Diploma (D1-D3),unemployment_rate,4.31,percent,BPS var 1179
+2025,15+,University (D4/S1+),unemployment_rate,5.39,percent,BPS var 1179
+2025,15+,Primary or below,underemployment_rate,8.81,percent,BPS var 1184
+2025,15+,Junior secondary (SMP),underemployment_rate,8.58,percent,BPS var 1184
+2025,15+,General senior secondary (SMA),underemployment_rate,8.34,percent,BPS var 1184
+2025,15+,Vocational senior secondary (SMK),underemployment_rate,6.81,percent,BPS var 1184
+2025,15+,Diploma (D1-D3),underemployment_rate,4.58,percent,BPS var 1184
+2025,15+,University (D4/S1+),underemployment_rate,5.29,percent,BPS var 1184
+2025,15+,Primary or below,informal_share_nonagricultural_employment,68.43,percent,BPS var 1166
+2025,15+,Junior secondary (SMP),informal_share_nonagricultural_employment,60.1,percent,BPS var 1166
+2025,15+,General senior secondary (SMA),informal_share_nonagricultural_employment,43.75,percent,BPS var 1166
+2025,15+,Vocational senior secondary (SMK),informal_share_nonagricultural_employment,35.84,percent,BPS var 1166
+2025,15+,Diploma (D1-D3),informal_share_nonagricultural_employment,25.63,percent,BPS var 1166
+2025,15+,University (D4/S1+),informal_share_nonagricultural_employment,16.63,percent,BPS var 1166
+2020,15-24,No schooling,neet_rate,58.36,percent,BPS var 2657
+2021,15-24,No schooling,neet_rate,60.05,percent,BPS var 2657
+2022,15-24,No schooling,neet_rate,47.4,percent,BPS var 2657
+2023,15-24,No schooling,neet_rate,47.86,percent,BPS var 2657
+2024,15-24,No schooling,neet_rate,45.77,percent,BPS var 2657
+2025,15-24,No schooling,neet_rate,47.71,percent,BPS var 2657
+2020,15-24,Primary not completed,neet_rate,39.21,percent,BPS var 2657
+2021,15-24,Primary not completed,neet_rate,41.16,percent,BPS var 2657
+2022,15-24,Primary not completed,neet_rate,41.22,percent,BPS var 2657
+2023,15-24,Primary not completed,neet_rate,42.26,percent,BPS var 2657
+2024,15-24,Primary not completed,neet_rate,42.04,percent,BPS var 2657
+2025,15-24,Primary not completed,neet_rate,37.3,percent,BPS var 2657
+2020,15-24,Primary (SD),neet_rate,27.66,percent,BPS var 2657
+2021,15-24,Primary (SD),neet_rate,23.96,percent,BPS var 2657
+2022,15-24,Primary (SD),neet_rate,26.21,percent,BPS var 2657
+2023,15-24,Primary (SD),neet_rate,25.02,percent,BPS var 2657
+2024,15-24,Primary (SD),neet_rate,21.97,percent,BPS var 2657
+2025,15-24,Primary (SD),neet_rate,22.3,percent,BPS var 2657
+2020,15-24,Junior secondary (SMP),neet_rate,14.19,percent,BPS var 2657
+2021,15-24,Junior secondary (SMP),neet_rate,12.35,percent,BPS var 2657
+2022,15-24,Junior secondary (SMP),neet_rate,12.97,percent,BPS var 2657
+2023,15-24,Junior secondary (SMP),neet_rate,11.39,percent,BPS var 2657
+2024,15-24,Junior secondary (SMP),neet_rate,9.99,percent,BPS var 2657
+2025,15-24,Junior secondary (SMP),neet_rate,9.57,percent,BPS var 2657
+2020,15-24,General senior secondary (SMA),neet_rate,28.49,percent,BPS var 2657
+2021,15-24,General senior secondary (SMA),neet_rate,26.82,percent,BPS var 2657
+2022,15-24,General senior secondary (SMA),neet_rate,29.22,percent,BPS var 2657
+2023,15-24,General senior secondary (SMA),neet_rate,29.05,percent,BPS var 2657
+2024,15-24,General senior secondary (SMA),neet_rate,26.23,percent,BPS var 2657
+2025,15-24,General senior secondary (SMA),neet_rate,25.01,percent,BPS var 2657
+2020,15-24,Vocational senior secondary (SMK),neet_rate,31.72,percent,BPS var 2657
+2021,15-24,Vocational senior secondary (SMK),neet_rate,29.09,percent,BPS var 2657
+2022,15-24,Vocational senior secondary (SMK),neet_rate,29,percent,BPS var 2657
+2023,15-24,Vocational senior secondary (SMK),neet_rate,27.66,percent,BPS var 2657
+2024,15-24,Vocational senior secondary (SMK),neet_rate,26.12,percent,BPS var 2657
+2025,15-24,Vocational senior secondary (SMK),neet_rate,24.34,percent,BPS var 2657
+2020,15-24,Diploma (D1-D3),neet_rate,27.98,percent,BPS var 2657
+2021,15-24,Diploma (D1-D3),neet_rate,25.79,percent,BPS var 2657
+2022,15-24,Diploma (D1-D3),neet_rate,23.14,percent,BPS var 2657
+2023,15-24,Diploma (D1-D3),neet_rate,23.79,percent,BPS var 2657
+2024,15-24,Diploma (D1-D3),neet_rate,22.43,percent,BPS var 2657
+2025,15-24,Diploma (D1-D3),neet_rate,20.89,percent,BPS var 2657
+2020,15-24,University (D4/S1+),neet_rate,29.96,percent,BPS var 2657
+2021,15-24,University (D4/S1+),neet_rate,28.28,percent,BPS var 2657
+2022,15-24,University (D4/S1+),neet_rate,31.76,percent,BPS var 2657
+2023,15-24,University (D4/S1+),neet_rate,29.38,percent,BPS var 2657
+2024,15-24,University (D4/S1+),neet_rate,29.65,percent,BPS var 2657
+2025,15-24,University (D4/S1+),neet_rate,28.75,percent,BPS var 2657
+2020,15-24,Total,neet_rate,24.28,percent,BPS var 2657
+2021,15-24,Total,neet_rate,22.4,percent,BPS var 2657
+2022,15-24,Total,neet_rate,23.22,percent,BPS var 2657
+2023,15-24,Total,neet_rate,22.25,percent,BPS var 2657
+2024,15-24,Total,neet_rate,20.31,percent,BPS var 2657
+2025,15-24,Total,neet_rate,19.44,percent,BPS var 2657
