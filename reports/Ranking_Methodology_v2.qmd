@@ -409,7 +409,7 @@ Chef stays a named exception outside the funnel (skill level 2). Its penetration
 
 ## 5. Limitations
 
-- **482 grants cover all nationalities**, not just Indonesians. Home Affairs only publishes each table's top occupations (national top 15; state top lists), so "0" means "below the published lists", not literally zero. Suppressed cells under 5 also count as 0. DAMA and company labour agreement grants are not published by occupation, so DAMA-only groups show 0 grants.
+- **482 grants cover all nationalities**, not just Indonesians. Home Affairs only publishes each table's top occupations (national top 15; state top lists), so "0" means "below the published lists", not literally zero. Suppressed state cells ("<5") are counted as 2, the midpoint of 1–4, so those totals are estimates. DAMA and company labour agreement grants are not published by occupation, so DAMA-only groups show 0 grants.
 - **DAMA coverage is only verified for 13 focus occupations.** Other groups with no list route may in fact be on DAMAs.
 - **Job openings add a snapshot (current ads) to a 5-year flow (new jobs).** They don't include replacement demand from retirements, so ageing workforces such as care workers are understated.
 - **Rules U5–U7 involve judgement**, and the doc states them openly. U6 relies on our own trust ratings.
