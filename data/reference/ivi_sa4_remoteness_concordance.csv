@@ -1,0 +1,89 @@
+sa4_code,sa4_name,jsa_remoteness,northern_australia_proxy
+101,Capital Region,Regional,No
+102,Central Coast,Major City,No
+103,New South Wales - Central West,Regional,No
+104,Coffs Harbour - Grafton,Regional,No
+105,Far West and Orana,Regional,No
+106,Hunter Valley exc Newcastle,Regional,No
+107,Illawarra,Regional,No
+108,Mid North Coast,Regional,No
+109,Murray,Regional,No
+110,New England and North West,Regional,No
+111,Newcastle and Lake Macquarie,Regional,No
+112,Richmond - Tweed,Regional,No
+113,Riverina,Regional,No
+114,Southern Highlands and Shoalhaven,Regional,No
+115,Sydney - Baulkham Hills and Hawkesbury,Major City,No
+116,Sydney - Blacktown,Major City,No
+117,Sydney - City and Inner South,Major City,No
+118,Sydney - Eastern Suburbs,Major City,No
+119,Sydney - Inner South West,Major City,No
+120,Sydney - Inner West,Major City,No
+121,Sydney - North Sydney and Hornsby,Major City,No
+122,Sydney - Northern Beaches,Major City,No
+123,Sydney - Outer South West,Major City,No
+124,Sydney - Outer West and Blue Mountains,Major City,No
+125,Sydney - Parramatta,Major City,No
+126,Sydney - Ryde,Major City,No
+127,Sydney - South West,Major City,No
+128,Sydney - Sutherland,Major City,No
+201,Ballarat,Regional,No
+202,Bendigo,Regional,No
+203,Geelong,Regional,No
+204,Hume,Regional,No
+205,Latrobe - Gippsland,Regional,No
+206,Melbourne - Inner,Major City,No
+207,Melbourne - Inner East,Major City,No
+208,Melbourne - Inner South,Major City,No
+209,Melbourne - North East,Major City,No
+210,Melbourne - North West,Major City,No
+211,Melbourne - Outer East,Major City,No
+212,Melbourne - South East,Major City,No
+213,Melbourne - West,Major City,No
+214,Mornington Peninsula,Major City,No
+215,Victoria - North West,Regional,No
+216,Shepparton,Regional,No
+217,Warrnambool and South West,Regional,No
+301,Brisbane - East,Major City,No
+302,Brisbane - North,Major City,No
+303,Brisbane - South,Major City,No
+304,Brisbane - West,Major City,No
+305,Brisbane Inner City,Major City,No
+306,Cairns,Regional,Yes
+307,Darling Downs - Maranoa,Regional,No
+308,Central Queensland,Regional,Yes
+309,Gold Coast,Regional,No
+310,Ipswich,Major City,No
+311,Logan - Beaudesert,Major City,No
+312,Mackay - Isaac - Whitsunday,Regional,Yes
+313,Moreton Bay - North,Major City,No
+314,Moreton Bay - South,Major City,No
+315,Queensland - Outback,Regional,Yes
+316,Sunshine Coast,Regional,No
+317,Toowoomba,Regional,No
+318,Townsville,Regional,Yes
+319,Wide Bay,Regional,No
+401,Adelaide - Central and Hills,Major City,No
+402,Adelaide - North,Major City,No
+403,Adelaide - South,Major City,No
+404,Adelaide - West,Major City,No
+405,Barossa - Yorke - Mid North,Regional,No
+406,South Australia - Outback,Regional,No
+407,South Australia - South East,Regional,No
+501,Bunbury,Regional,No
+502,Mandurah,Major City,No
+503,Perth - Inner,Major City,No
+504,Perth - North East,Major City,No
+505,Perth - North West,Major City,No
+506,Perth - South East,Major City,No
+507,Perth - South West,Major City,No
+509,Western Australia - Wheat Belt,Regional,No
+510,Western Australia - Outback (North),Regional,Yes
+511,Western Australia - Outback (South),Regional,No
+601,Greater Hobart,Regional,No
+602,Launceston and North East,Regional,No
+603,Tasmania - South East,Regional,No
+604,Tasmania - West and North West,Regional,No
+701,Darwin,Regional,Yes
+702,Northern Territory - Outback,Regional,Yes
+801,Australian Capital Territory,Major City,No

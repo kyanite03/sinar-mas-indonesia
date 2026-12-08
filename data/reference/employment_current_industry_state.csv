@@ -1,0 +1,2579 @@
+anzsic_code,industry,state,latest_quarter,employed_latest_quarter,employed_4qtr_avg
+010,Agriculture nfd,Australian Capital Territory,2026-02-01,466,287
+010,Agriculture nfd,New South Wales,2026-02-01,7842,8555
+010,Agriculture nfd,Northern Territory,2026-02-01,248,223
+010,Agriculture nfd,Queensland,2026-02-01,5202,6856
+010,Agriculture nfd,South Australia,2026-02-01,5051,4868
+010,Agriculture nfd,Tasmania,2026-02-01,1581,903
+010,Agriculture nfd,Victoria,2026-02-01,5469,8030
+010,Agriculture nfd,Western Australia,2026-02-01,4561,4880
+011,Nursery and Floriculture Production,Australian Capital Territory,2026-02-01,277,117
+011,Nursery and Floriculture Production,New South Wales,2026-02-01,2863,2234
+011,Nursery and Floriculture Production,Northern Territory,2026-02-01,17,17
+011,Nursery and Floriculture Production,Queensland,2026-02-01,3328,2550
+011,Nursery and Floriculture Production,South Australia,2026-02-01,794,894
+011,Nursery and Floriculture Production,Tasmania,2026-02-01,1200,546
+011,Nursery and Floriculture Production,Victoria,2026-02-01,3681,4396
+011,Nursery and Floriculture Production,Western Australia,2026-02-01,1621,1813
+012,Mushroom and Vegetable Growing,Australian Capital Territory,2026-02-01,0,0
+012,Mushroom and Vegetable Growing,New South Wales,2026-02-01,1147,1845
+012,Mushroom and Vegetable Growing,Northern Territory,2026-02-01,229,252
+012,Mushroom and Vegetable Growing,Queensland,2026-02-01,6778,4814
+012,Mushroom and Vegetable Growing,South Australia,2026-02-01,1617,2157
+012,Mushroom and Vegetable Growing,Tasmania,2026-02-01,1096,992
+012,Mushroom and Vegetable Growing,Victoria,2026-02-01,5445,3569
+012,Mushroom and Vegetable Growing,Western Australia,2026-02-01,1517,3578
+013,Fruit and Tree Nut Growing,Australian Capital Territory,2026-02-01,1,115
+013,Fruit and Tree Nut Growing,New South Wales,2026-02-01,2390,4491
+013,Fruit and Tree Nut Growing,Northern Territory,2026-02-01,22,48
+013,Fruit and Tree Nut Growing,Queensland,2026-02-01,4180,7379
+013,Fruit and Tree Nut Growing,South Australia,2026-02-01,3875,4643
+013,Fruit and Tree Nut Growing,Tasmania,2026-02-01,1561,1292
+013,Fruit and Tree Nut Growing,Victoria,2026-02-01,9327,6272
+013,Fruit and Tree Nut Growing,Western Australia,2026-02-01,1636,1832
+014,"Sheep, Beef Cattle and Grain Farming",Australian Capital Territory,2026-02-01,1,136
+014,"Sheep, Beef Cattle and Grain Farming",New South Wales,2026-02-01,46336,37593
+014,"Sheep, Beef Cattle and Grain Farming",Northern Territory,2026-02-01,1560,1720
+014,"Sheep, Beef Cattle and Grain Farming",Queensland,2026-02-01,26168,24696
+014,"Sheep, Beef Cattle and Grain Farming",South Australia,2026-02-01,16388,15767
+014,"Sheep, Beef Cattle and Grain Farming",Tasmania,2026-02-01,3414,3374
+014,"Sheep, Beef Cattle and Grain Farming",Victoria,2026-02-01,25437,26420
+014,"Sheep, Beef Cattle and Grain Farming",Western Australia,2026-02-01,13084,13798
+015,Other Crop Growing,Australian Capital Territory,2026-02-01,0,187
+015,Other Crop Growing,New South Wales,2026-02-01,749,1906
+015,Other Crop Growing,Northern Territory,2026-02-01,6,6
+015,Other Crop Growing,Queensland,2026-02-01,4856,3157
+015,Other Crop Growing,South Australia,2026-02-01,3,567
+015,Other Crop Growing,Tasmania,2026-02-01,140,123
+015,Other Crop Growing,Victoria,2026-02-01,3,385
+015,Other Crop Growing,Western Australia,2026-02-01,42,667
+016,Dairy Cattle Farming,Australian Capital Territory,2026-02-01,0,0
+016,Dairy Cattle Farming,New South Wales,2026-02-01,1240,692
+016,Dairy Cattle Farming,Northern Territory,2026-02-01,0,72
+016,Dairy Cattle Farming,Queensland,2026-02-01,1806,1072
+016,Dairy Cattle Farming,South Australia,2026-02-01,1325,1112
+016,Dairy Cattle Farming,Tasmania,2026-02-01,1144,1606
+016,Dairy Cattle Farming,Victoria,2026-02-01,3183,4625
+016,Dairy Cattle Farming,Western Australia,2026-02-01,1186,809
+017,Poultry Farming,Australian Capital Territory,2026-02-01,2,2
+017,Poultry Farming,New South Wales,2026-02-01,26,661
+017,Poultry Farming,Northern Territory,2026-02-01,0,0
+017,Poultry Farming,Queensland,2026-02-01,4229,1752
+017,Poultry Farming,South Australia,2026-02-01,228,258
+017,Poultry Farming,Tasmania,2026-02-01,0,103
+017,Poultry Farming,Victoria,2026-02-01,2034,2197
+017,Poultry Farming,Western Australia,2026-02-01,5,668
+018,Deer Farming,New South Wales,2026-02-01,0,0
+018,Deer Farming,South Australia,2026-02-01,0,0
+018,Deer Farming,Tasmania,2026-02-01,0,0
+018,Deer Farming,Victoria,2026-02-01,0,0
+018,Deer Farming,Western Australia,2026-02-01,0,0
+019,Other Livestock Farming,Australian Capital Territory,2026-02-01,1,1
+019,Other Livestock Farming,New South Wales,2026-02-01,4016,3198
+019,Other Livestock Farming,Northern Territory,2026-02-01,5,67
+019,Other Livestock Farming,Queensland,2026-02-01,41,2057
+019,Other Livestock Farming,South Australia,2026-02-01,472,1471
+019,Other Livestock Farming,Tasmania,2026-02-01,102,284
+019,Other Livestock Farming,Victoria,2026-02-01,595,2202
+019,Other Livestock Farming,Western Australia,2026-02-01,1030,783
+020,Aquaculture,Australian Capital Territory,2026-02-01,0,60
+020,Aquaculture,New South Wales,2026-02-01,1960,1128
+020,Aquaculture,Northern Territory,2026-02-01,167,178
+020,Aquaculture,Queensland,2026-02-01,1964,1241
+020,Aquaculture,South Australia,2026-02-01,717,414
+020,Aquaculture,Tasmania,2026-02-01,3127,1914
+020,Aquaculture,Victoria,2026-02-01,4,4
+020,Aquaculture,Western Australia,2026-02-01,503,769
+030,Forestry and Logging,Australian Capital Territory,2026-02-01,0,65
+030,Forestry and Logging,New South Wales,2026-02-01,676,1098
+030,Forestry and Logging,Northern Territory,2026-02-01,78,28
+030,Forestry and Logging,Queensland,2026-02-01,1091,933
+030,Forestry and Logging,South Australia,2026-02-01,885,1342
+030,Forestry and Logging,Tasmania,2026-02-01,1084,1242
+030,Forestry and Logging,Victoria,2026-02-01,1112,1007
+030,Forestry and Logging,Western Australia,2026-02-01,1357,1036
+040,"Fishing, Hunting and Trapping nfd",New South Wales,2026-02-01,0,0
+040,"Fishing, Hunting and Trapping nfd",Northern Territory,2026-02-01,4,23
+040,"Fishing, Hunting and Trapping nfd",Queensland,2026-02-01,1580,397
+040,"Fishing, Hunting and Trapping nfd",South Australia,2026-02-01,278,70
+040,"Fishing, Hunting and Trapping nfd",Tasmania,2026-02-01,0,0
+040,"Fishing, Hunting and Trapping nfd",Victoria,2026-02-01,0,0
+040,"Fishing, Hunting and Trapping nfd",Western Australia,2026-02-01,0,0
+041,Fishing,Australian Capital Territory,2026-02-01,0,0
+041,Fishing,New South Wales,2026-02-01,1602,1486
+041,Fishing,Northern Territory,2026-02-01,22,22
+041,Fishing,Queensland,2026-02-01,1060,482
+041,Fishing,South Australia,2026-02-01,371,600
+041,Fishing,Tasmania,2026-02-01,723,723
+041,Fishing,Victoria,2026-02-01,446,394
+041,Fishing,Western Australia,2026-02-01,109,596
+042,Hunting and Trapping,Australian Capital Territory,2026-02-01,0,0
+042,Hunting and Trapping,New South Wales,2026-02-01,606,777
+042,Hunting and Trapping,Northern Territory,2026-02-01,2,2
+042,Hunting and Trapping,Queensland,2026-02-01,20,20
+042,Hunting and Trapping,South Australia,2026-02-01,1,154
+042,Hunting and Trapping,Tasmania,2026-02-01,0,0
+042,Hunting and Trapping,Victoria,2026-02-01,0,0
+042,Hunting and Trapping,Western Australia,2026-02-01,4,4
+050,"Agriculture, Forestry and Fishing Support Services nfd",Australian Capital Territory,2026-02-01,0,0
+050,"Agriculture, Forestry and Fishing Support Services nfd",New South Wales,2026-02-01,2,2
+050,"Agriculture, Forestry and Fishing Support Services nfd",Northern Territory,2026-02-01,0,0
+050,"Agriculture, Forestry and Fishing Support Services nfd",Queensland,2026-02-01,0,0
+050,"Agriculture, Forestry and Fishing Support Services nfd",South Australia,2026-02-01,0,195
+050,"Agriculture, Forestry and Fishing Support Services nfd",Tasmania,2026-02-01,0,0
+051,Forestry Support Services,Australian Capital Territory,2026-02-01,1,1
+051,Forestry Support Services,New South Wales,2026-02-01,1467,912
+051,Forestry Support Services,Northern Territory,2026-02-01,214,257
+051,Forestry Support Services,Queensland,2026-02-01,1228,778
+051,Forestry Support Services,South Australia,2026-02-01,30,207
+051,Forestry Support Services,Tasmania,2026-02-01,234,225
+051,Forestry Support Services,Victoria,2026-02-01,1209,1470
+051,Forestry Support Services,Western Australia,2026-02-01,1515,1114
+052,Agriculture and Fishing Support Services,Australian Capital Territory,2026-02-01,2,2
+052,Agriculture and Fishing Support Services,New South Wales,2026-02-01,5665,3128
+052,Agriculture and Fishing Support Services,Northern Territory,2026-02-01,86,154
+052,Agriculture and Fishing Support Services,Queensland,2026-02-01,6273,5733
+052,Agriculture and Fishing Support Services,South Australia,2026-02-01,3907,2849
+052,Agriculture and Fishing Support Services,Tasmania,2026-02-01,1422,1339
+052,Agriculture and Fishing Support Services,Victoria,2026-02-01,7820,5428
+052,Agriculture and Fishing Support Services,Western Australia,2026-02-01,1086,3818
+060,Coal Mining,Australian Capital Territory,2026-02-01,1,1
+060,Coal Mining,New South Wales,2026-02-01,15173,17610
+060,Coal Mining,Northern Territory,2026-02-01,21,207
+060,Coal Mining,Queensland,2026-02-01,23288,26152
+060,Coal Mining,South Australia,2026-02-01,51,305
+060,Coal Mining,Tasmania,2026-02-01,130,36
+060,Coal Mining,Victoria,2026-02-01,16,307
+060,Coal Mining,Western Australia,2026-02-01,1457,2082
+070,Oil and Gas Extraction,Australian Capital Territory,2026-02-01,1,1
+070,Oil and Gas Extraction,New South Wales,2026-02-01,38,345
+070,Oil and Gas Extraction,Northern Territory,2026-02-01,437,621
+070,Oil and Gas Extraction,Queensland,2026-02-01,7979,7609
+070,Oil and Gas Extraction,South Australia,2026-02-01,1797,1671
+070,Oil and Gas Extraction,Tasmania,2026-02-01,256,222
+070,Oil and Gas Extraction,Victoria,2026-02-01,2399,2339
+070,Oil and Gas Extraction,Western Australia,2026-02-01,12042,11584
+080,Metal Ore Mining,Australian Capital Territory,2026-02-01,217,57
+080,Metal Ore Mining,New South Wales,2026-02-01,10969,8801
+080,Metal Ore Mining,Northern Territory,2026-02-01,3311,2437
+080,Metal Ore Mining,Queensland,2026-02-01,18147,18917
+080,Metal Ore Mining,South Australia,2026-02-01,8557,9122
+080,Metal Ore Mining,Tasmania,2026-02-01,2683,2404
+080,Metal Ore Mining,Victoria,2026-02-01,6927,5279
+080,Metal Ore Mining,Western Australia,2026-02-01,86567,83626
+090,Non-Metallic Mineral Mining and Quarrying nfd,Australian Capital Territory,2026-02-01,0,0
+090,Non-Metallic Mineral Mining and Quarrying nfd,New South Wales,2026-02-01,1658,715
+090,Non-Metallic Mineral Mining and Quarrying nfd,Northern Territory,2026-02-01,5,5
+090,Non-Metallic Mineral Mining and Quarrying nfd,Queensland,2026-02-01,1092,777
+090,Non-Metallic Mineral Mining and Quarrying nfd,South Australia,2026-02-01,551,198
+090,Non-Metallic Mineral Mining and Quarrying nfd,Tasmania,2026-02-01,0,118
+090,Non-Metallic Mineral Mining and Quarrying nfd,Victoria,2026-02-01,457,482
+090,Non-Metallic Mineral Mining and Quarrying nfd,Western Australia,2026-02-01,1336,637
+091,Construction Material Mining,Australian Capital Territory,2026-02-01,548,137
+091,Construction Material Mining,New South Wales,2026-02-01,1522,548
+091,Construction Material Mining,Northern Territory,2026-02-01,10,25
+091,Construction Material Mining,Queensland,2026-02-01,4173,2628
+091,Construction Material Mining,South Australia,2026-02-01,11,83
+091,Construction Material Mining,Tasmania,2026-02-01,4,64
+091,Construction Material Mining,Victoria,2026-02-01,950,825
+091,Construction Material Mining,Western Australia,2026-02-01,892,1927
+099,Other Non-Metallic Mineral Mining and Quarrying,Australian Capital Territory,2026-02-01,0,0
+099,Other Non-Metallic Mineral Mining and Quarrying,New South Wales,2026-02-01,608,481
+099,Other Non-Metallic Mineral Mining and Quarrying,Northern Territory,2026-02-01,0,32
+099,Other Non-Metallic Mineral Mining and Quarrying,Queensland,2026-02-01,69,445
+099,Other Non-Metallic Mineral Mining and Quarrying,South Australia,2026-02-01,680,2040
+099,Other Non-Metallic Mineral Mining and Quarrying,Tasmania,2026-02-01,105,54
+099,Other Non-Metallic Mineral Mining and Quarrying,Victoria,2026-02-01,3,401
+099,Other Non-Metallic Mineral Mining and Quarrying,Western Australia,2026-02-01,4559,6403
+100,Exploration and Other Mining Support Services nfd,New South Wales,2026-02-01,1,162
+100,Exploration and Other Mining Support Services nfd,Northern Territory,2026-02-01,1,1
+100,Exploration and Other Mining Support Services nfd,Queensland,2026-02-01,1504,860
+100,Exploration and Other Mining Support Services nfd,South Australia,2026-02-01,315,310
+100,Exploration and Other Mining Support Services nfd,Tasmania,2026-02-01,0,34
+100,Exploration and Other Mining Support Services nfd,Victoria,2026-02-01,0,0
+100,Exploration and Other Mining Support Services nfd,Western Australia,2026-02-01,359,554
+101,Exploration,Australian Capital Territory,2026-02-01,0,0
+101,Exploration,New South Wales,2026-02-01,3740,2307
+101,Exploration,Northern Territory,2026-02-01,198,371
+101,Exploration,Queensland,2026-02-01,11395,6960
+101,Exploration,South Australia,2026-02-01,2347,1203
+101,Exploration,Tasmania,2026-02-01,10,109
+101,Exploration,Victoria,2026-02-01,3277,1593
+101,Exploration,Western Australia,2026-02-01,10255,10935
+109,Other Mining Support Services,Australian Capital Territory,2026-02-01,295,74
+109,Other Mining Support Services,New South Wales,2026-02-01,3576,5154
+109,Other Mining Support Services,Northern Territory,2026-02-01,261,404
+109,Other Mining Support Services,Queensland,2026-02-01,21284,15398
+109,Other Mining Support Services,South Australia,2026-02-01,1369,1776
+109,Other Mining Support Services,Tasmania,2026-02-01,265,517
+109,Other Mining Support Services,Victoria,2026-02-01,830,1232
+109,Other Mining Support Services,Western Australia,2026-02-01,20882,23003
+110,Food Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+110,Food Product Manufacturing nfd,New South Wales,2026-02-01,8001,6965
+110,Food Product Manufacturing nfd,Northern Territory,2026-02-01,5,5
+110,Food Product Manufacturing nfd,Queensland,2026-02-01,1919,2077
+110,Food Product Manufacturing nfd,South Australia,2026-02-01,2133,2515
+110,Food Product Manufacturing nfd,Tasmania,2026-02-01,411,265
+110,Food Product Manufacturing nfd,Victoria,2026-02-01,6624,7687
+110,Food Product Manufacturing nfd,Western Australia,2026-02-01,1695,1189
+111,Meat and Meat Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+111,Meat and Meat Product Manufacturing,New South Wales,2026-02-01,10466,9669
+111,Meat and Meat Product Manufacturing,Northern Territory,2026-02-01,40,39
+111,Meat and Meat Product Manufacturing,Queensland,2026-02-01,13532,14738
+111,Meat and Meat Product Manufacturing,South Australia,2026-02-01,2848,3557
+111,Meat and Meat Product Manufacturing,Tasmania,2026-02-01,572,761
+111,Meat and Meat Product Manufacturing,Victoria,2026-02-01,12078,12128
+111,Meat and Meat Product Manufacturing,Western Australia,2026-02-01,6147,5296
+112,Seafood Processing,Australian Capital Territory,2026-02-01,0,0
+112,Seafood Processing,New South Wales,2026-02-01,7,7
+112,Seafood Processing,Northern Territory,2026-02-01,0,0
+112,Seafood Processing,Queensland,2026-02-01,19,19
+112,Seafood Processing,South Australia,2026-02-01,1333,500
+112,Seafood Processing,Tasmania,2026-02-01,85,230
+112,Seafood Processing,Victoria,2026-02-01,0,0
+112,Seafood Processing,Western Australia,2026-02-01,22,117
+113,Dairy Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+113,Dairy Product Manufacturing,New South Wales,2026-02-01,1981,3237
+113,Dairy Product Manufacturing,Northern Territory,2026-02-01,2,2
+113,Dairy Product Manufacturing,Queensland,2026-02-01,679,1550
+113,Dairy Product Manufacturing,South Australia,2026-02-01,997,912
+113,Dairy Product Manufacturing,Tasmania,2026-02-01,1013,1107
+113,Dairy Product Manufacturing,Victoria,2026-02-01,9631,10568
+113,Dairy Product Manufacturing,Western Australia,2026-02-01,785,1206
+114,Fruit and Vegetable Processing,Australian Capital Territory,2026-02-01,0,0
+114,Fruit and Vegetable Processing,New South Wales,2026-02-01,1422,1157
+114,Fruit and Vegetable Processing,Northern Territory,2026-02-01,0,29
+114,Fruit and Vegetable Processing,Queensland,2026-02-01,13,513
+114,Fruit and Vegetable Processing,South Australia,2026-02-01,738,623
+114,Fruit and Vegetable Processing,Tasmania,2026-02-01,559,417
+114,Fruit and Vegetable Processing,Victoria,2026-02-01,1702,2441
+114,Fruit and Vegetable Processing,Western Australia,2026-02-01,4,72
+115,Oil and Fat Manufacturing,Australian Capital Territory,2026-02-01,0,0
+115,Oil and Fat Manufacturing,New South Wales,2026-02-01,1,536
+115,Oil and Fat Manufacturing,Northern Territory,2026-02-01,0,56
+115,Oil and Fat Manufacturing,Queensland,2026-02-01,762,190
+115,Oil and Fat Manufacturing,South Australia,2026-02-01,0,0
+115,Oil and Fat Manufacturing,Tasmania,2026-02-01,0,0
+115,Oil and Fat Manufacturing,Victoria,2026-02-01,738,700
+115,Oil and Fat Manufacturing,Western Australia,2026-02-01,1,142
+116,Grain Mill and Cereal Product Manufacturing,Australian Capital Territory,2026-02-01,0,185
+116,Grain Mill and Cereal Product Manufacturing,New South Wales,2026-02-01,4711,3418
+116,Grain Mill and Cereal Product Manufacturing,Northern Territory,2026-02-01,1,1
+116,Grain Mill and Cereal Product Manufacturing,Queensland,2026-02-01,546,258
+116,Grain Mill and Cereal Product Manufacturing,South Australia,2026-02-01,1249,728
+116,Grain Mill and Cereal Product Manufacturing,Tasmania,2026-02-01,123,31
+116,Grain Mill and Cereal Product Manufacturing,Victoria,2026-02-01,615,962
+116,Grain Mill and Cereal Product Manufacturing,Western Australia,2026-02-01,4,4
+117,Bakery Product Manufacturing,Australian Capital Territory,2026-02-01,170,546
+117,Bakery Product Manufacturing,New South Wales,2026-02-01,11376,16898
+117,Bakery Product Manufacturing,Northern Territory,2026-02-01,692,297
+117,Bakery Product Manufacturing,Queensland,2026-02-01,8918,12942
+117,Bakery Product Manufacturing,South Australia,2026-02-01,4371,4056
+117,Bakery Product Manufacturing,Tasmania,2026-02-01,2268,2180
+117,Bakery Product Manufacturing,Victoria,2026-02-01,21532,21171
+117,Bakery Product Manufacturing,Western Australia,2026-02-01,7201,7313
+118,Sugar and Confectionery Manufacturing,Australian Capital Territory,2026-02-01,2,2
+118,Sugar and Confectionery Manufacturing,New South Wales,2026-02-01,2502,2678
+118,Sugar and Confectionery Manufacturing,Northern Territory,2026-02-01,0,0
+118,Sugar and Confectionery Manufacturing,Queensland,2026-02-01,2435,1955
+118,Sugar and Confectionery Manufacturing,South Australia,2026-02-01,1497,623
+118,Sugar and Confectionery Manufacturing,Tasmania,2026-02-01,707,711
+118,Sugar and Confectionery Manufacturing,Victoria,2026-02-01,3784,2772
+118,Sugar and Confectionery Manufacturing,Western Australia,2026-02-01,390,530
+119,Other Food Product Manufacturing,Australian Capital Territory,2026-02-01,1,38
+119,Other Food Product Manufacturing,New South Wales,2026-02-01,4151,6291
+119,Other Food Product Manufacturing,Northern Territory,2026-02-01,3,3
+119,Other Food Product Manufacturing,Queensland,2026-02-01,6585,5071
+119,Other Food Product Manufacturing,South Australia,2026-02-01,3686,2418
+119,Other Food Product Manufacturing,Tasmania,2026-02-01,606,391
+119,Other Food Product Manufacturing,Victoria,2026-02-01,10662,8537
+119,Other Food Product Manufacturing,Western Australia,2026-02-01,13,505
+120,Beverage and Tobacco Product Manufacturing nfd,New South Wales,2026-02-01,0,151
+120,Beverage and Tobacco Product Manufacturing nfd,Queensland,2026-02-01,0,252
+120,Beverage and Tobacco Product Manufacturing nfd,South Australia,2026-02-01,320,80
+120,Beverage and Tobacco Product Manufacturing nfd,Tasmania,2026-02-01,0,0
+120,Beverage and Tobacco Product Manufacturing nfd,Victoria,2026-02-01,0,0
+120,Beverage and Tobacco Product Manufacturing nfd,Western Australia,2026-02-01,4,4
+121,Beverage Manufacturing,Australian Capital Territory,2026-02-01,227,119
+121,Beverage Manufacturing,New South Wales,2026-02-01,5718,9102
+121,Beverage Manufacturing,Northern Territory,2026-02-01,410,170
+121,Beverage Manufacturing,Queensland,2026-02-01,3488,5356
+121,Beverage Manufacturing,South Australia,2026-02-01,5136,4817
+121,Beverage Manufacturing,Tasmania,2026-02-01,604,918
+121,Beverage Manufacturing,Victoria,2026-02-01,4211,6490
+121,Beverage Manufacturing,Western Australia,2026-02-01,2344,2280
+122,Cigarette and Tobacco Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,New South Wales,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,Northern Territory,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,Queensland,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,South Australia,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,Tasmania,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,Victoria,2026-02-01,0,0
+122,Cigarette and Tobacco Product Manufacturing,Western Australia,2026-02-01,0,0
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",New South Wales,2026-02-01,490,258
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Northern Territory,2026-02-01,0,0
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Queensland,2026-02-01,2,188
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",South Australia,2026-02-01,0,0
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Tasmania,2026-02-01,1,1
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Victoria,2026-02-01,543,447
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Western Australia,2026-02-01,0,98
+131,Textile Manufacturing,Australian Capital Territory,2026-02-01,0,0
+131,Textile Manufacturing,New South Wales,2026-02-01,751,325
+131,Textile Manufacturing,Northern Territory,2026-02-01,0,0
+131,Textile Manufacturing,Queensland,2026-02-01,1,94
+131,Textile Manufacturing,South Australia,2026-02-01,1,67
+131,Textile Manufacturing,Tasmania,2026-02-01,69,42
+131,Textile Manufacturing,Victoria,2026-02-01,1,296
+131,Textile Manufacturing,Western Australia,2026-02-01,734,724
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Australian Capital Territory,2026-02-01,0,0
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",New South Wales,2026-02-01,1,1
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Northern Territory,2026-02-01,0,0
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Queensland,2026-02-01,565,711
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",South Australia,2026-02-01,0,88
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Tasmania,2026-02-01,125,31
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Victoria,2026-02-01,668,572
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Western Australia,2026-02-01,1085,837
+133,Textile Product Manufacturing,Australian Capital Territory,2026-02-01,1,1
+133,Textile Product Manufacturing,New South Wales,2026-02-01,3252,4347
+133,Textile Product Manufacturing,Northern Territory,2026-02-01,0,0
+133,Textile Product Manufacturing,Queensland,2026-02-01,3250,2005
+133,Textile Product Manufacturing,South Australia,2026-02-01,1006,1174
+133,Textile Product Manufacturing,Tasmania,2026-02-01,1,1
+133,Textile Product Manufacturing,Victoria,2026-02-01,6568,4246
+133,Textile Product Manufacturing,Western Australia,2026-02-01,928,912
+134,Knitted Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+134,Knitted Product Manufacturing,New South Wales,2026-02-01,0,0
+134,Knitted Product Manufacturing,Northern Territory,2026-02-01,0,0
+134,Knitted Product Manufacturing,Queensland,2026-02-01,0,0
+134,Knitted Product Manufacturing,South Australia,2026-02-01,0,0
+134,Knitted Product Manufacturing,Tasmania,2026-02-01,0,0
+134,Knitted Product Manufacturing,Victoria,2026-02-01,0,0
+134,Knitted Product Manufacturing,Western Australia,2026-02-01,1,1
+135,Clothing and Footwear Manufacturing,Australian Capital Territory,2026-02-01,1,1
+135,Clothing and Footwear Manufacturing,New South Wales,2026-02-01,6996,5545
+135,Clothing and Footwear Manufacturing,Northern Territory,2026-02-01,145,136
+135,Clothing and Footwear Manufacturing,Queensland,2026-02-01,3591,4032
+135,Clothing and Footwear Manufacturing,South Australia,2026-02-01,571,649
+135,Clothing and Footwear Manufacturing,Tasmania,2026-02-01,348,249
+135,Clothing and Footwear Manufacturing,Victoria,2026-02-01,3259,3260
+135,Clothing and Footwear Manufacturing,Western Australia,2026-02-01,1460,1454
+140,Wood Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+140,Wood Product Manufacturing nfd,New South Wales,2026-02-01,0,0
+140,Wood Product Manufacturing nfd,Northern Territory,2026-02-01,0,0
+140,Wood Product Manufacturing nfd,Queensland,2026-02-01,1,1
+140,Wood Product Manufacturing nfd,Tasmania,2026-02-01,0,28
+140,Wood Product Manufacturing nfd,Victoria,2026-02-01,0,0
+140,Wood Product Manufacturing nfd,Western Australia,2026-02-01,1,1
+141,Log Sawmilling and Timber Dressing,Australian Capital Territory,2026-02-01,0,47
+141,Log Sawmilling and Timber Dressing,New South Wales,2026-02-01,4135,1742
+141,Log Sawmilling and Timber Dressing,Northern Territory,2026-02-01,3,3
+141,Log Sawmilling and Timber Dressing,Queensland,2026-02-01,1927,1501
+141,Log Sawmilling and Timber Dressing,South Australia,2026-02-01,1548,880
+141,Log Sawmilling and Timber Dressing,Tasmania,2026-02-01,453,591
+141,Log Sawmilling and Timber Dressing,Victoria,2026-02-01,2150,1568
+141,Log Sawmilling and Timber Dressing,Western Australia,2026-02-01,1803,1082
+149,Other Wood Product Manufacturing,Australian Capital Territory,2026-02-01,2,66
+149,Other Wood Product Manufacturing,New South Wales,2026-02-01,11918,10019
+149,Other Wood Product Manufacturing,Northern Territory,2026-02-01,1,36
+149,Other Wood Product Manufacturing,Queensland,2026-02-01,4887,3541
+149,Other Wood Product Manufacturing,South Australia,2026-02-01,800,1462
+149,Other Wood Product Manufacturing,Tasmania,2026-02-01,506,744
+149,Other Wood Product Manufacturing,Victoria,2026-02-01,5849,7293
+149,Other Wood Product Manufacturing,Western Australia,2026-02-01,780,2183
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Australian Capital Territory,2026-02-01,0,0
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",New South Wales,2026-02-01,1349,868
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Northern Territory,2026-02-01,0,0
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Queensland,2026-02-01,510,267
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",South Australia,2026-02-01,1,60
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Tasmania,2026-02-01,0,79
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Victoria,2026-02-01,1169,1929
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Western Australia,2026-02-01,818,206
+151,"Pulp, Paper and Paperboard Manufacturing",Australian Capital Territory,2026-02-01,0,0
+151,"Pulp, Paper and Paperboard Manufacturing",New South Wales,2026-02-01,1210,931
+151,"Pulp, Paper and Paperboard Manufacturing",Northern Territory,2026-02-01,0,0
+151,"Pulp, Paper and Paperboard Manufacturing",Queensland,2026-02-01,4,715
+151,"Pulp, Paper and Paperboard Manufacturing",South Australia,2026-02-01,241,472
+151,"Pulp, Paper and Paperboard Manufacturing",Tasmania,2026-02-01,125,118
+151,"Pulp, Paper and Paperboard Manufacturing",Victoria,2026-02-01,5003,3235
+151,"Pulp, Paper and Paperboard Manufacturing",Western Australia,2026-02-01,0,0
+152,Converted Paper Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+152,Converted Paper Product Manufacturing,New South Wales,2026-02-01,1200,1655
+152,Converted Paper Product Manufacturing,Northern Territory,2026-02-01,1,1
+152,Converted Paper Product Manufacturing,Queensland,2026-02-01,7,961
+152,Converted Paper Product Manufacturing,South Australia,2026-02-01,511,846
+152,Converted Paper Product Manufacturing,Tasmania,2026-02-01,1,1
+152,Converted Paper Product Manufacturing,Victoria,2026-02-01,5322,3339
+152,Converted Paper Product Manufacturing,Western Australia,2026-02-01,358,609
+160,Printing (including the Reproduction of Recorded Media) nfd,Australian Capital Territory,2026-02-01,0,0
+160,Printing (including the Reproduction of Recorded Media) nfd,New South Wales,2026-02-01,0,0
+160,Printing (including the Reproduction of Recorded Media) nfd,Queensland,2026-02-01,0,0
+160,Printing (including the Reproduction of Recorded Media) nfd,South Australia,2026-02-01,0,0
+160,Printing (including the Reproduction of Recorded Media) nfd,Tasmania,2026-02-01,0,0
+160,Printing (including the Reproduction of Recorded Media) nfd,Victoria,2026-02-01,0,127
+160,Printing (including the Reproduction of Recorded Media) nfd,Western Australia,2026-02-01,0,0
+161,Printing and Printing Support Services,Australian Capital Territory,2026-02-01,157,306
+161,Printing and Printing Support Services,New South Wales,2026-02-01,5803,7335
+161,Printing and Printing Support Services,Northern Territory,2026-02-01,9,48
+161,Printing and Printing Support Services,Queensland,2026-02-01,5233,5370
+161,Printing and Printing Support Services,South Australia,2026-02-01,999,1633
+161,Printing and Printing Support Services,Tasmania,2026-02-01,220,231
+161,Printing and Printing Support Services,Victoria,2026-02-01,4380,7670
+161,Printing and Printing Support Services,Western Australia,2026-02-01,2168,1801
+162,Reproduction of Recorded Media,Australian Capital Territory,2026-02-01,0,0
+162,Reproduction of Recorded Media,New South Wales,2026-02-01,617,532
+162,Reproduction of Recorded Media,Northern Territory,2026-02-01,0,0
+162,Reproduction of Recorded Media,Queensland,2026-02-01,1,1
+162,Reproduction of Recorded Media,South Australia,2026-02-01,288,146
+162,Reproduction of Recorded Media,Tasmania,2026-02-01,0,0
+162,Reproduction of Recorded Media,Victoria,2026-02-01,0,0
+162,Reproduction of Recorded Media,Western Australia,2026-02-01,0,0
+170,Petroleum and Coal Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+170,Petroleum and Coal Product Manufacturing,New South Wales,2026-02-01,3223,1921
+170,Petroleum and Coal Product Manufacturing,Northern Territory,2026-02-01,0,41
+170,Petroleum and Coal Product Manufacturing,Queensland,2026-02-01,1169,698
+170,Petroleum and Coal Product Manufacturing,South Australia,2026-02-01,610,343
+170,Petroleum and Coal Product Manufacturing,Tasmania,2026-02-01,1,1
+170,Petroleum and Coal Product Manufacturing,Victoria,2026-02-01,2560,1165
+170,Petroleum and Coal Product Manufacturing,Western Australia,2026-02-01,751,1186
+180,Basic Chemical and Chemical Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+180,Basic Chemical and Chemical Product Manufacturing nfd,New South Wales,2026-02-01,548,1378
+180,Basic Chemical and Chemical Product Manufacturing nfd,Northern Territory,2026-02-01,0,0
+180,Basic Chemical and Chemical Product Manufacturing nfd,Queensland,2026-02-01,7,607
+180,Basic Chemical and Chemical Product Manufacturing nfd,South Australia,2026-02-01,360,190
+180,Basic Chemical and Chemical Product Manufacturing nfd,Tasmania,2026-02-01,0,0
+180,Basic Chemical and Chemical Product Manufacturing nfd,Victoria,2026-02-01,1387,1343
+180,Basic Chemical and Chemical Product Manufacturing nfd,Western Australia,2026-02-01,991,1683
+181,Basic Chemical Manufacturing,Australian Capital Territory,2026-02-01,0,0
+181,Basic Chemical Manufacturing,New South Wales,2026-02-01,1055,560
+181,Basic Chemical Manufacturing,Northern Territory,2026-02-01,72,42
+181,Basic Chemical Manufacturing,Queensland,2026-02-01,3124,1268
+181,Basic Chemical Manufacturing,South Australia,2026-02-01,7,85
+181,Basic Chemical Manufacturing,Tasmania,2026-02-01,0,40
+181,Basic Chemical Manufacturing,Victoria,2026-02-01,1032,1542
+181,Basic Chemical Manufacturing,Western Australia,2026-02-01,1281,1693
+182,Basic Polymer Manufacturing,Australian Capital Territory,2026-02-01,0,0
+182,Basic Polymer Manufacturing,New South Wales,2026-02-01,419,989
+182,Basic Polymer Manufacturing,Northern Territory,2026-02-01,0,0
+182,Basic Polymer Manufacturing,Queensland,2026-02-01,4,142
+182,Basic Polymer Manufacturing,South Australia,2026-02-01,254,63
+182,Basic Polymer Manufacturing,Tasmania,2026-02-01,0,0
+182,Basic Polymer Manufacturing,Victoria,2026-02-01,553,457
+182,Basic Polymer Manufacturing,Western Australia,2026-02-01,1,1
+183,Fertiliser and Pesticide Manufacturing,Australian Capital Territory,2026-02-01,1,1
+183,Fertiliser and Pesticide Manufacturing,New South Wales,2026-02-01,1626,753
+183,Fertiliser and Pesticide Manufacturing,Northern Territory,2026-02-01,0,0
+183,Fertiliser and Pesticide Manufacturing,Queensland,2026-02-01,1117,809
+183,Fertiliser and Pesticide Manufacturing,South Australia,2026-02-01,226,362
+183,Fertiliser and Pesticide Manufacturing,Tasmania,2026-02-01,153,38
+183,Fertiliser and Pesticide Manufacturing,Victoria,2026-02-01,475,1450
+183,Fertiliser and Pesticide Manufacturing,Western Australia,2026-02-01,379,701
+184,Pharmaceutical and Medicinal Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+184,Pharmaceutical and Medicinal Product Manufacturing,New South Wales,2026-02-01,11407,9805
+184,Pharmaceutical and Medicinal Product Manufacturing,Northern Territory,2026-02-01,3,3
+184,Pharmaceutical and Medicinal Product Manufacturing,Queensland,2026-02-01,1475,3853
+184,Pharmaceutical and Medicinal Product Manufacturing,South Australia,2026-02-01,537,510
+184,Pharmaceutical and Medicinal Product Manufacturing,Tasmania,2026-02-01,627,528
+184,Pharmaceutical and Medicinal Product Manufacturing,Victoria,2026-02-01,10627,10897
+184,Pharmaceutical and Medicinal Product Manufacturing,Western Australia,2026-02-01,1121,882
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Australian Capital Territory,2026-02-01,0,0
+185,Cleaning Compound and Toiletry Preparation Manufacturing,New South Wales,2026-02-01,2497,3241
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Northern Territory,2026-02-01,1,1
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Queensland,2026-02-01,1210,1228
+185,Cleaning Compound and Toiletry Preparation Manufacturing,South Australia,2026-02-01,300,395
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Tasmania,2026-02-01,1,1
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Victoria,2026-02-01,2499,1807
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Western Australia,2026-02-01,315,254
+189,Other Basic Chemical Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+189,Other Basic Chemical Product Manufacturing,New South Wales,2026-02-01,6,1010
+189,Other Basic Chemical Product Manufacturing,Northern Territory,2026-02-01,0,0
+189,Other Basic Chemical Product Manufacturing,Queensland,2026-02-01,1232,1768
+189,Other Basic Chemical Product Manufacturing,South Australia,2026-02-01,6,6
+189,Other Basic Chemical Product Manufacturing,Tasmania,2026-02-01,1,1
+189,Other Basic Chemical Product Manufacturing,Victoria,2026-02-01,1144,1189
+189,Other Basic Chemical Product Manufacturing,Western Australia,2026-02-01,466,377
+190,Polymer Product and Rubber Product Manufacturing nfd,New South Wales,2026-02-01,1,343
+190,Polymer Product and Rubber Product Manufacturing nfd,Queensland,2026-02-01,0,0
+190,Polymer Product and Rubber Product Manufacturing nfd,South Australia,2026-02-01,386,97
+190,Polymer Product and Rubber Product Manufacturing nfd,Tasmania,2026-02-01,0,0
+190,Polymer Product and Rubber Product Manufacturing nfd,Victoria,2026-02-01,439,202
+190,Polymer Product and Rubber Product Manufacturing nfd,Western Australia,2026-02-01,456,215
+191,Polymer Product Manufacturing,Australian Capital Territory,2026-02-01,1,1
+191,Polymer Product Manufacturing,New South Wales,2026-02-01,4831,6796
+191,Polymer Product Manufacturing,Northern Territory,2026-02-01,6,28
+191,Polymer Product Manufacturing,Queensland,2026-02-01,4544,3811
+191,Polymer Product Manufacturing,South Australia,2026-02-01,780,2500
+191,Polymer Product Manufacturing,Tasmania,2026-02-01,1,203
+191,Polymer Product Manufacturing,Victoria,2026-02-01,9435,9687
+191,Polymer Product Manufacturing,Western Australia,2026-02-01,2913,2121
+192,Natural Rubber Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+192,Natural Rubber Product Manufacturing,New South Wales,2026-02-01,2,537
+192,Natural Rubber Product Manufacturing,Northern Territory,2026-02-01,0,0
+192,Natural Rubber Product Manufacturing,Queensland,2026-02-01,6,6
+192,Natural Rubber Product Manufacturing,South Australia,2026-02-01,1,1
+192,Natural Rubber Product Manufacturing,Tasmania,2026-02-01,0,38
+192,Natural Rubber Product Manufacturing,Victoria,2026-02-01,0,442
+192,Natural Rubber Product Manufacturing,Western Australia,2026-02-01,314,297
+200,Non-Metallic Mineral Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+200,Non-Metallic Mineral Product Manufacturing nfd,New South Wales,2026-02-01,1722,659
+200,Non-Metallic Mineral Product Manufacturing nfd,Northern Territory,2026-02-01,0,0
+200,Non-Metallic Mineral Product Manufacturing nfd,Queensland,2026-02-01,618,154
+200,Non-Metallic Mineral Product Manufacturing nfd,South Australia,2026-02-01,0,57
+200,Non-Metallic Mineral Product Manufacturing nfd,Tasmania,2026-02-01,230,58
+200,Non-Metallic Mineral Product Manufacturing nfd,Victoria,2026-02-01,1227,459
+200,Non-Metallic Mineral Product Manufacturing nfd,Western Australia,2026-02-01,2,2
+201,Glass and Glass Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+201,Glass and Glass Product Manufacturing,New South Wales,2026-02-01,564,1030
+201,Glass and Glass Product Manufacturing,Northern Territory,2026-02-01,0,0
+201,Glass and Glass Product Manufacturing,Queensland,2026-02-01,3781,2460
+201,Glass and Glass Product Manufacturing,South Australia,2026-02-01,759,1149
+201,Glass and Glass Product Manufacturing,Tasmania,2026-02-01,1,58
+201,Glass and Glass Product Manufacturing,Victoria,2026-02-01,1092,3507
+201,Glass and Glass Product Manufacturing,Western Australia,2026-02-01,1,220
+202,Ceramic Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+202,Ceramic Product Manufacturing,New South Wales,2026-02-01,2536,2644
+202,Ceramic Product Manufacturing,Northern Territory,2026-02-01,158,74
+202,Ceramic Product Manufacturing,Queensland,2026-02-01,0,1110
+202,Ceramic Product Manufacturing,South Australia,2026-02-01,0,0
+202,Ceramic Product Manufacturing,Tasmania,2026-02-01,1,66
+202,Ceramic Product Manufacturing,Victoria,2026-02-01,672,979
+202,Ceramic Product Manufacturing,Western Australia,2026-02-01,5,491
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Australian Capital Territory,2026-02-01,1,1
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",New South Wales,2026-02-01,4854,4259
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Northern Territory,2026-02-01,88,71
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Queensland,2026-02-01,1996,2962
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",South Australia,2026-02-01,834,847
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Tasmania,2026-02-01,2,2
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Victoria,2026-02-01,2254,2009
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Western Australia,2026-02-01,1954,1683
+209,Other Non-Metallic Mineral Product Manufacturing,Australian Capital Territory,2026-02-01,166,111
+209,Other Non-Metallic Mineral Product Manufacturing,New South Wales,2026-02-01,1184,1625
+209,Other Non-Metallic Mineral Product Manufacturing,Northern Territory,2026-02-01,0,23
+209,Other Non-Metallic Mineral Product Manufacturing,Queensland,2026-02-01,1940,1983
+209,Other Non-Metallic Mineral Product Manufacturing,South Australia,2026-02-01,259,879
+209,Other Non-Metallic Mineral Product Manufacturing,Tasmania,2026-02-01,136,134
+209,Other Non-Metallic Mineral Product Manufacturing,Victoria,2026-02-01,2676,2691
+209,Other Non-Metallic Mineral Product Manufacturing,Western Australia,2026-02-01,724,1186
+210,Primary Metal and Metal Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+210,Primary Metal and Metal Product Manufacturing nfd,New South Wales,2026-02-01,1730,2702
+210,Primary Metal and Metal Product Manufacturing nfd,Northern Territory,2026-02-01,0,0
+210,Primary Metal and Metal Product Manufacturing nfd,Queensland,2026-02-01,1948,1104
+210,Primary Metal and Metal Product Manufacturing nfd,South Australia,2026-02-01,860,370
+210,Primary Metal and Metal Product Manufacturing nfd,Tasmania,2026-02-01,0,169
+210,Primary Metal and Metal Product Manufacturing nfd,Victoria,2026-02-01,0,1619
+210,Primary Metal and Metal Product Manufacturing nfd,Western Australia,2026-02-01,4,202
+211,Basic Ferrous Metal Manufacturing,Australian Capital Territory,2026-02-01,1,1
+211,Basic Ferrous Metal Manufacturing,New South Wales,2026-02-01,7656,7759
+211,Basic Ferrous Metal Manufacturing,Northern Territory,2026-02-01,3,26
+211,Basic Ferrous Metal Manufacturing,Queensland,2026-02-01,3180,2351
+211,Basic Ferrous Metal Manufacturing,South Australia,2026-02-01,2015,2136
+211,Basic Ferrous Metal Manufacturing,Tasmania,2026-02-01,112,326
+211,Basic Ferrous Metal Manufacturing,Victoria,2026-02-01,6599,6532
+211,Basic Ferrous Metal Manufacturing,Western Australia,2026-02-01,2494,2689
+212,Basic Ferrous Metal Product Manufacturing,Australian Capital Territory,2026-02-01,0,0
+212,Basic Ferrous Metal Product Manufacturing,New South Wales,2026-02-01,2976,880
+212,Basic Ferrous Metal Product Manufacturing,Northern Territory,2026-02-01,0,0
+212,Basic Ferrous Metal Product Manufacturing,Queensland,2026-02-01,4,951
+212,Basic Ferrous Metal Product Manufacturing,South Australia,2026-02-01,0,62
+212,Basic Ferrous Metal Product Manufacturing,Tasmania,2026-02-01,129,107
+212,Basic Ferrous Metal Product Manufacturing,Victoria,2026-02-01,1265,861
+212,Basic Ferrous Metal Product Manufacturing,Western Australia,2026-02-01,380,96
+213,Basic Non-Ferrous Metal Manufacturing,Australian Capital Territory,2026-02-01,0,137
+213,Basic Non-Ferrous Metal Manufacturing,New South Wales,2026-02-01,4910,3939
+213,Basic Non-Ferrous Metal Manufacturing,Northern Territory,2026-02-01,15,163
+213,Basic Non-Ferrous Metal Manufacturing,Queensland,2026-02-01,1711,3912
+213,Basic Non-Ferrous Metal Manufacturing,South Australia,2026-02-01,969,1295
+213,Basic Non-Ferrous Metal Manufacturing,Tasmania,2026-02-01,2665,2130
+213,Basic Non-Ferrous Metal Manufacturing,Victoria,2026-02-01,1876,1428
+213,Basic Non-Ferrous Metal Manufacturing,Western Australia,2026-02-01,6248,5902
+214,Basic Non-Ferrous Metal Product Manufacturing,Australian Capital Territory,2026-02-01,271,142
+214,Basic Non-Ferrous Metal Product Manufacturing,New South Wales,2026-02-01,1364,2656
+214,Basic Non-Ferrous Metal Product Manufacturing,Northern Territory,2026-02-01,1,25
+214,Basic Non-Ferrous Metal Product Manufacturing,Queensland,2026-02-01,1820,1910
+214,Basic Non-Ferrous Metal Product Manufacturing,South Australia,2026-02-01,889,763
+214,Basic Non-Ferrous Metal Product Manufacturing,Tasmania,2026-02-01,0,85
+214,Basic Non-Ferrous Metal Product Manufacturing,Victoria,2026-02-01,2256,808
+214,Basic Non-Ferrous Metal Product Manufacturing,Western Australia,2026-02-01,1484,819
+220,Fabricated Metal Product Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+220,Fabricated Metal Product Manufacturing nfd,New South Wales,2026-02-01,3680,1600
+220,Fabricated Metal Product Manufacturing nfd,Northern Territory,2026-02-01,0,0
+220,Fabricated Metal Product Manufacturing nfd,Queensland,2026-02-01,772,197
+220,Fabricated Metal Product Manufacturing nfd,South Australia,2026-02-01,309,425
+220,Fabricated Metal Product Manufacturing nfd,Tasmania,2026-02-01,272,137
+220,Fabricated Metal Product Manufacturing nfd,Victoria,2026-02-01,779,737
+220,Fabricated Metal Product Manufacturing nfd,Western Australia,2026-02-01,2,386
+221,Iron and Steel Forging,Australian Capital Territory,2026-02-01,0,0
+221,Iron and Steel Forging,New South Wales,2026-02-01,1166,417
+221,Iron and Steel Forging,Northern Territory,2026-02-01,0,0
+221,Iron and Steel Forging,Queensland,2026-02-01,0,0
+221,Iron and Steel Forging,South Australia,2026-02-01,0,59
+221,Iron and Steel Forging,Tasmania,2026-02-01,108,27
+221,Iron and Steel Forging,Victoria,2026-02-01,558,436
+221,Iron and Steel Forging,Western Australia,2026-02-01,0,0
+222,Structural Metal Product Manufacturing,Australian Capital Territory,2026-02-01,1,156
+222,Structural Metal Product Manufacturing,New South Wales,2026-02-01,7532,9951
+222,Structural Metal Product Manufacturing,Northern Territory,2026-02-01,279,228
+222,Structural Metal Product Manufacturing,Queensland,2026-02-01,6090,6280
+222,Structural Metal Product Manufacturing,South Australia,2026-02-01,2410,2340
+222,Structural Metal Product Manufacturing,Tasmania,2026-02-01,279,348
+222,Structural Metal Product Manufacturing,Victoria,2026-02-01,6273,6202
+222,Structural Metal Product Manufacturing,Western Australia,2026-02-01,4042,3471
+223,Metal Container Manufacturing,Australian Capital Territory,2026-02-01,0,0
+223,Metal Container Manufacturing,New South Wales,2026-02-01,624,2931
+223,Metal Container Manufacturing,Northern Territory,2026-02-01,5,36
+223,Metal Container Manufacturing,Queensland,2026-02-01,4333,2671
+223,Metal Container Manufacturing,South Australia,2026-02-01,554,780
+223,Metal Container Manufacturing,Tasmania,2026-02-01,391,125
+223,Metal Container Manufacturing,Victoria,2026-02-01,986,1478
+223,Metal Container Manufacturing,Western Australia,2026-02-01,1304,814
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Australian Capital Territory,2026-02-01,1,59
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),New South Wales,2026-02-01,1215,1898
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Northern Territory,2026-02-01,0,0
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Queensland,2026-02-01,5,764
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),South Australia,2026-02-01,908,570
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Tasmania,2026-02-01,0,83
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Victoria,2026-02-01,1754,515
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Western Australia,2026-02-01,1,231
+229,Other Fabricated Metal Product Manufacturing,Australian Capital Territory,2026-02-01,452,177
+229,Other Fabricated Metal Product Manufacturing,New South Wales,2026-02-01,8786,7171
+229,Other Fabricated Metal Product Manufacturing,Northern Territory,2026-02-01,580,268
+229,Other Fabricated Metal Product Manufacturing,Queensland,2026-02-01,7822,6694
+229,Other Fabricated Metal Product Manufacturing,South Australia,2026-02-01,1575,2379
+229,Other Fabricated Metal Product Manufacturing,Tasmania,2026-02-01,692,747
+229,Other Fabricated Metal Product Manufacturing,Victoria,2026-02-01,8908,7962
+229,Other Fabricated Metal Product Manufacturing,Western Australia,2026-02-01,2915,3821
+230,Transport Equipment Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+230,Transport Equipment Manufacturing nfd,New South Wales,2026-02-01,1,1
+230,Transport Equipment Manufacturing nfd,Northern Territory,2026-02-01,0,0
+230,Transport Equipment Manufacturing nfd,Queensland,2026-02-01,1,1
+230,Transport Equipment Manufacturing nfd,South Australia,2026-02-01,0,0
+230,Transport Equipment Manufacturing nfd,Tasmania,2026-02-01,0,25
+230,Transport Equipment Manufacturing nfd,Victoria,2026-02-01,1,1
+230,Transport Equipment Manufacturing nfd,Western Australia,2026-02-01,1,1
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Australian Capital Territory,2026-02-01,203,113
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,New South Wales,2026-02-01,4169,4842
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Northern Territory,2026-02-01,2,60
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Queensland,2026-02-01,12230,8419
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,South Australia,2026-02-01,2130,1787
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Tasmania,2026-02-01,143,595
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Victoria,2026-02-01,18031,16783
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Western Australia,2026-02-01,1728,1510
+239,Other Transport Equipment Manufacturing,Australian Capital Territory,2026-02-01,200,52
+239,Other Transport Equipment Manufacturing,New South Wales,2026-02-01,9949,7147
+239,Other Transport Equipment Manufacturing,Northern Territory,2026-02-01,467,381
+239,Other Transport Equipment Manufacturing,Queensland,2026-02-01,10189,7594
+239,Other Transport Equipment Manufacturing,South Australia,2026-02-01,3142,3917
+239,Other Transport Equipment Manufacturing,Tasmania,2026-02-01,1526,1275
+239,Other Transport Equipment Manufacturing,Victoria,2026-02-01,6687,5727
+239,Other Transport Equipment Manufacturing,Western Australia,2026-02-01,5844,5468
+240,Machinery and Equipment Manufacturing nfd,Australian Capital Territory,2026-02-01,0,0
+240,Machinery and Equipment Manufacturing nfd,New South Wales,2026-02-01,426,1446
+240,Machinery and Equipment Manufacturing nfd,Northern Territory,2026-02-01,0,33
+240,Machinery and Equipment Manufacturing nfd,Queensland,2026-02-01,4,1268
+240,Machinery and Equipment Manufacturing nfd,South Australia,2026-02-01,1925,1132
+240,Machinery and Equipment Manufacturing nfd,Tasmania,2026-02-01,1,136
+240,Machinery and Equipment Manufacturing nfd,Victoria,2026-02-01,1837,1997
+240,Machinery and Equipment Manufacturing nfd,Western Australia,2026-02-01,2559,1075
+241,Professional and Scientific Equipment Manufacturing,Australian Capital Territory,2026-02-01,526,479
+241,Professional and Scientific Equipment Manufacturing,New South Wales,2026-02-01,9219,10080
+241,Professional and Scientific Equipment Manufacturing,Northern Territory,2026-02-01,0,0
+241,Professional and Scientific Equipment Manufacturing,Queensland,2026-02-01,6100,5064
+241,Professional and Scientific Equipment Manufacturing,South Australia,2026-02-01,1654,1369
+241,Professional and Scientific Equipment Manufacturing,Tasmania,2026-02-01,1,1
+241,Professional and Scientific Equipment Manufacturing,Victoria,2026-02-01,5051,5849
+241,Professional and Scientific Equipment Manufacturing,Western Australia,2026-02-01,2851,1857
+242,Computer and Electronic Equipment Manufacturing,Australian Capital Territory,2026-02-01,272,69
+242,Computer and Electronic Equipment Manufacturing,New South Wales,2026-02-01,7278,7626
+242,Computer and Electronic Equipment Manufacturing,Northern Territory,2026-02-01,1,66
+242,Computer and Electronic Equipment Manufacturing,Queensland,2026-02-01,1885,2655
+242,Computer and Electronic Equipment Manufacturing,South Australia,2026-02-01,1872,1154
+242,Computer and Electronic Equipment Manufacturing,Tasmania,2026-02-01,2,89
+242,Computer and Electronic Equipment Manufacturing,Victoria,2026-02-01,7601,5499
+242,Computer and Electronic Equipment Manufacturing,Western Australia,2026-02-01,1555,739
+243,Electrical Equipment Manufacturing,Australian Capital Territory,2026-02-01,245,191
+243,Electrical Equipment Manufacturing,New South Wales,2026-02-01,6897,4092
+243,Electrical Equipment Manufacturing,Northern Territory,2026-02-01,1,1
+243,Electrical Equipment Manufacturing,Queensland,2026-02-01,4603,4995
+243,Electrical Equipment Manufacturing,South Australia,2026-02-01,1458,875
+243,Electrical Equipment Manufacturing,Tasmania,2026-02-01,109,72
+243,Electrical Equipment Manufacturing,Victoria,2026-02-01,9892,6966
+243,Electrical Equipment Manufacturing,Western Australia,2026-02-01,1964,1397
+244,Domestic Appliance Manufacturing,Australian Capital Territory,2026-02-01,0,0
+244,Domestic Appliance Manufacturing,New South Wales,2026-02-01,1746,1673
+244,Domestic Appliance Manufacturing,Northern Territory,2026-02-01,0,0
+244,Domestic Appliance Manufacturing,Queensland,2026-02-01,4,668
+244,Domestic Appliance Manufacturing,South Australia,2026-02-01,545,483
+244,Domestic Appliance Manufacturing,Tasmania,2026-02-01,1,1
+244,Domestic Appliance Manufacturing,Victoria,2026-02-01,1566,1737
+244,Domestic Appliance Manufacturing,Western Australia,2026-02-01,409,303
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Australian Capital Territory,2026-02-01,0,0
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",New South Wales,2026-02-01,1826,1134
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Northern Territory,2026-02-01,0,0
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Queensland,2026-02-01,715,316
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",South Australia,2026-02-01,371,180
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Tasmania,2026-02-01,89,22
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Victoria,2026-02-01,1281,1569
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Western Australia,2026-02-01,7,549
+246,Specialised Machinery and Equipment Manufacturing,Australian Capital Territory,2026-02-01,228,103
+246,Specialised Machinery and Equipment Manufacturing,New South Wales,2026-02-01,10998,8179
+246,Specialised Machinery and Equipment Manufacturing,Northern Territory,2026-02-01,0,0
+246,Specialised Machinery and Equipment Manufacturing,Queensland,2026-02-01,1944,3398
+246,Specialised Machinery and Equipment Manufacturing,South Australia,2026-02-01,1341,1073
+246,Specialised Machinery and Equipment Manufacturing,Tasmania,2026-02-01,705,435
+246,Specialised Machinery and Equipment Manufacturing,Victoria,2026-02-01,6737,6348
+246,Specialised Machinery and Equipment Manufacturing,Western Australia,2026-02-01,3882,3574
+249,Other Machinery and Equipment Manufacturing,Australian Capital Territory,2026-02-01,1,1
+249,Other Machinery and Equipment Manufacturing,New South Wales,2026-02-01,9397,5629
+249,Other Machinery and Equipment Manufacturing,Northern Territory,2026-02-01,512,412
+249,Other Machinery and Equipment Manufacturing,Queensland,2026-02-01,6281,5519
+249,Other Machinery and Equipment Manufacturing,South Australia,2026-02-01,1354,1438
+249,Other Machinery and Equipment Manufacturing,Tasmania,2026-02-01,295,440
+249,Other Machinery and Equipment Manufacturing,Victoria,2026-02-01,7923,5496
+249,Other Machinery and Equipment Manufacturing,Western Australia,2026-02-01,4533,4491
+250,Furniture and Other Manufacturing nfd,New South Wales,2026-02-01,0,0
+250,Furniture and Other Manufacturing nfd,Northern Territory,2026-02-01,0,0
+250,Furniture and Other Manufacturing nfd,Queensland,2026-02-01,712,547
+250,Furniture and Other Manufacturing nfd,South Australia,2026-02-01,0,148
+250,Furniture and Other Manufacturing nfd,Tasmania,2026-02-01,0,29
+250,Furniture and Other Manufacturing nfd,Victoria,2026-02-01,0,565
+250,Furniture and Other Manufacturing nfd,Western Australia,2026-02-01,0,146
+251,Furniture Manufacturing,Australian Capital Territory,2026-02-01,261,371
+251,Furniture Manufacturing,New South Wales,2026-02-01,9880,10801
+251,Furniture Manufacturing,Northern Territory,2026-02-01,4,28
+251,Furniture Manufacturing,Queensland,2026-02-01,6559,6259
+251,Furniture Manufacturing,South Australia,2026-02-01,2462,3352
+251,Furniture Manufacturing,Tasmania,2026-02-01,519,602
+251,Furniture Manufacturing,Victoria,2026-02-01,11829,11710
+251,Furniture Manufacturing,Western Australia,2026-02-01,4620,5147
+259,Other Manufacturing,Australian Capital Territory,2026-02-01,3,171
+259,Other Manufacturing,New South Wales,2026-02-01,9179,11442
+259,Other Manufacturing,Northern Territory,2026-02-01,49,138
+259,Other Manufacturing,Queensland,2026-02-01,3709,6646
+259,Other Manufacturing,South Australia,2026-02-01,1893,1692
+259,Other Manufacturing,Tasmania,2026-02-01,229,311
+259,Other Manufacturing,Victoria,2026-02-01,13462,10793
+259,Other Manufacturing,Western Australia,2026-02-01,3568,4308
+260,Electricity Supply nfd,Australian Capital Territory,2026-02-01,239,343
+260,Electricity Supply nfd,New South Wales,2026-02-01,8460,9288
+260,Electricity Supply nfd,Northern Territory,2026-02-01,166,215
+260,Electricity Supply nfd,Queensland,2026-02-01,6336,5869
+260,Electricity Supply nfd,South Australia,2026-02-01,1405,2466
+260,Electricity Supply nfd,Tasmania,2026-02-01,880,893
+260,Electricity Supply nfd,Victoria,2026-02-01,8903,6588
+260,Electricity Supply nfd,Western Australia,2026-02-01,4260,4342
+261,Electricity Generation,Australian Capital Territory,2026-02-01,433,174
+261,Electricity Generation,New South Wales,2026-02-01,9458,7530
+261,Electricity Generation,Northern Territory,2026-02-01,595,717
+261,Electricity Generation,Queensland,2026-02-01,6709,8013
+261,Electricity Generation,South Australia,2026-02-01,926,1240
+261,Electricity Generation,Tasmania,2026-02-01,1287,1461
+261,Electricity Generation,Victoria,2026-02-01,6349,5296
+261,Electricity Generation,Western Australia,2026-02-01,3805,13433
+262,Electricity Transmission,Australian Capital Territory,2026-02-01,1,1
+262,Electricity Transmission,New South Wales,2026-02-01,1298,2342
+262,Electricity Transmission,Northern Territory,2026-02-01,0,23
+262,Electricity Transmission,Queensland,2026-02-01,1995,2309
+262,Electricity Transmission,South Australia,2026-02-01,242,220
+262,Electricity Transmission,Tasmania,2026-02-01,335,172
+262,Electricity Transmission,Victoria,2026-02-01,2443,1348
+262,Electricity Transmission,Western Australia,2026-02-01,2,384
+263,Electricity Distribution,Australian Capital Territory,2026-02-01,649,603
+263,Electricity Distribution,New South Wales,2026-02-01,5582,6072
+263,Electricity Distribution,Northern Territory,2026-02-01,456,297
+263,Electricity Distribution,Queensland,2026-02-01,9441,9217
+263,Electricity Distribution,South Australia,2026-02-01,2520,2904
+263,Electricity Distribution,Tasmania,2026-02-01,720,839
+263,Electricity Distribution,Victoria,2026-02-01,9330,8000
+263,Electricity Distribution,Western Australia,2026-02-01,4547,3551
+264,On Selling Electricity and Electricity Market Operation,Australian Capital Territory,2026-02-01,182,46
+264,On Selling Electricity and Electricity Market Operation,New South Wales,2026-02-01,687,869
+264,On Selling Electricity and Electricity Market Operation,Northern Territory,2026-02-01,5,105
+264,On Selling Electricity and Electricity Market Operation,Queensland,2026-02-01,1689,957
+264,On Selling Electricity and Electricity Market Operation,South Australia,2026-02-01,1178,711
+264,On Selling Electricity and Electricity Market Operation,Tasmania,2026-02-01,333,289
+264,On Selling Electricity and Electricity Market Operation,Victoria,2026-02-01,5353,4572
+264,On Selling Electricity and Electricity Market Operation,Western Australia,2026-02-01,300,922
+270,Gas Supply,Australian Capital Territory,2026-02-01,1,1
+270,Gas Supply,New South Wales,2026-02-01,664,1791
+270,Gas Supply,Northern Territory,2026-02-01,168,257
+270,Gas Supply,Queensland,2026-02-01,1304,2902
+270,Gas Supply,South Australia,2026-02-01,838,1190
+270,Gas Supply,Tasmania,2026-02-01,233,180
+270,Gas Supply,Victoria,2026-02-01,3599,2700
+270,Gas Supply,Western Australia,2026-02-01,3142,2731
+281,"Water Supply, Sewerage and Drainage Services",Australian Capital Territory,2026-02-01,1089,835
+281,"Water Supply, Sewerage and Drainage Services",New South Wales,2026-02-01,13190,10404
+281,"Water Supply, Sewerage and Drainage Services",Northern Territory,2026-02-01,870,655
+281,"Water Supply, Sewerage and Drainage Services",Queensland,2026-02-01,9519,10423
+281,"Water Supply, Sewerage and Drainage Services",South Australia,2026-02-01,2584,3100
+281,"Water Supply, Sewerage and Drainage Services",Tasmania,2026-02-01,950,936
+281,"Water Supply, Sewerage and Drainage Services",Victoria,2026-02-01,10400,7405
+281,"Water Supply, Sewerage and Drainage Services",Western Australia,2026-02-01,8009,7730
+290,"Waste Collection, Treatment and Disposal Services nfd",Australian Capital Territory,2026-02-01,1,1
+290,"Waste Collection, Treatment and Disposal Services nfd",New South Wales,2026-02-01,619,730
+290,"Waste Collection, Treatment and Disposal Services nfd",Northern Territory,2026-02-01,0,71
+290,"Waste Collection, Treatment and Disposal Services nfd",Queensland,2026-02-01,545,1875
+290,"Waste Collection, Treatment and Disposal Services nfd",South Australia,2026-02-01,1418,799
+290,"Waste Collection, Treatment and Disposal Services nfd",Tasmania,2026-02-01,109,191
+290,"Waste Collection, Treatment and Disposal Services nfd",Victoria,2026-02-01,1868,1650
+290,"Waste Collection, Treatment and Disposal Services nfd",Western Australia,2026-02-01,497,304
+291,Waste Collection Services,Australian Capital Territory,2026-02-01,0,171
+291,Waste Collection Services,New South Wales,2026-02-01,6738,8513
+291,Waste Collection Services,Northern Territory,2026-02-01,840,493
+291,Waste Collection Services,Queensland,2026-02-01,5948,5086
+291,Waste Collection Services,South Australia,2026-02-01,1371,1512
+291,Waste Collection Services,Tasmania,2026-02-01,717,481
+291,Waste Collection Services,Victoria,2026-02-01,4316,7310
+291,Waste Collection Services,Western Australia,2026-02-01,4105,4491
+292,"Waste Treatment, Disposal and Remediation Services",Australian Capital Territory,2026-02-01,5,70
+292,"Waste Treatment, Disposal and Remediation Services",New South Wales,2026-02-01,2193,2885
+292,"Waste Treatment, Disposal and Remediation Services",Northern Territory,2026-02-01,16,48
+292,"Waste Treatment, Disposal and Remediation Services",Queensland,2026-02-01,4711,3310
+292,"Waste Treatment, Disposal and Remediation Services",South Australia,2026-02-01,855,1312
+292,"Waste Treatment, Disposal and Remediation Services",Tasmania,2026-02-01,611,375
+292,"Waste Treatment, Disposal and Remediation Services",Victoria,2026-02-01,6245,3647
+292,"Waste Treatment, Disposal and Remediation Services",Western Australia,2026-02-01,2825,2245
+300,Building Construction nfd,Australian Capital Territory,2026-02-01,1450,1511
+300,Building Construction nfd,New South Wales,2026-02-01,43002,43595
+300,Building Construction nfd,Northern Territory,2026-02-01,1327,986
+300,Building Construction nfd,Queensland,2026-02-01,29684,30100
+300,Building Construction nfd,South Australia,2026-02-01,9801,6773
+300,Building Construction nfd,Tasmania,2026-02-01,2142,1969
+300,Building Construction nfd,Victoria,2026-02-01,28574,31005
+300,Building Construction nfd,Western Australia,2026-02-01,17586,10311
+301,Residential Building Construction,Australian Capital Territory,2026-02-01,2346,2952
+301,Residential Building Construction,New South Wales,2026-02-01,53866,49707
+301,Residential Building Construction,Northern Territory,2026-02-01,818,990
+301,Residential Building Construction,Queensland,2026-02-01,29900,31093
+301,Residential Building Construction,South Australia,2026-02-01,8716,12656
+301,Residential Building Construction,Tasmania,2026-02-01,3526,3169
+301,Residential Building Construction,Victoria,2026-02-01,47040,42835
+301,Residential Building Construction,Western Australia,2026-02-01,22530,17487
+302,Non-Residential Building Construction,Australian Capital Territory,2026-02-01,1245,1263
+302,Non-Residential Building Construction,New South Wales,2026-02-01,19474,20814
+302,Non-Residential Building Construction,Northern Territory,2026-02-01,732,1008
+302,Non-Residential Building Construction,Queensland,2026-02-01,17869,16624
+302,Non-Residential Building Construction,South Australia,2026-02-01,5147,5133
+302,Non-Residential Building Construction,Tasmania,2026-02-01,2314,1223
+302,Non-Residential Building Construction,Victoria,2026-02-01,23712,20611
+302,Non-Residential Building Construction,Western Australia,2026-02-01,14691,8999
+310,Heavy and Civil Engineering Construction,Australian Capital Territory,2026-02-01,1223,605
+310,Heavy and Civil Engineering Construction,New South Wales,2026-02-01,42493,34826
+310,Heavy and Civil Engineering Construction,Northern Territory,2026-02-01,674,1149
+310,Heavy and Civil Engineering Construction,Queensland,2026-02-01,31975,32416
+310,Heavy and Civil Engineering Construction,South Australia,2026-02-01,6936,6739
+310,Heavy and Civil Engineering Construction,Tasmania,2026-02-01,2901,2382
+310,Heavy and Civil Engineering Construction,Victoria,2026-02-01,29218,23912
+310,Heavy and Civil Engineering Construction,Western Australia,2026-02-01,18264,19229
+320,Construction Services nfd,Australian Capital Territory,2026-02-01,1,177
+320,Construction Services nfd,New South Wales,2026-02-01,2459,7186
+320,Construction Services nfd,Northern Territory,2026-02-01,85,273
+320,Construction Services nfd,Queensland,2026-02-01,589,1187
+320,Construction Services nfd,South Australia,2026-02-01,8,400
+320,Construction Services nfd,Tasmania,2026-02-01,122,223
+320,Construction Services nfd,Victoria,2026-02-01,1180,4102
+320,Construction Services nfd,Western Australia,2026-02-01,1278,3102
+321,Land Development and Site Preparation Services,Australian Capital Territory,2026-02-01,769,720
+321,Land Development and Site Preparation Services,New South Wales,2026-02-01,20898,17107
+321,Land Development and Site Preparation Services,Northern Territory,2026-02-01,584,804
+321,Land Development and Site Preparation Services,Queensland,2026-02-01,13655,12444
+321,Land Development and Site Preparation Services,South Australia,2026-02-01,3986,4131
+321,Land Development and Site Preparation Services,Tasmania,2026-02-01,824,1691
+321,Land Development and Site Preparation Services,Victoria,2026-02-01,13675,9620
+321,Land Development and Site Preparation Services,Western Australia,2026-02-01,7925,9660
+322,Building Structure Services,Australian Capital Territory,2026-02-01,721,1387
+322,Building Structure Services,New South Wales,2026-02-01,33175,35697
+322,Building Structure Services,Northern Territory,2026-02-01,862,961
+322,Building Structure Services,Queensland,2026-02-01,24987,22802
+322,Building Structure Services,South Australia,2026-02-01,4302,5814
+322,Building Structure Services,Tasmania,2026-02-01,2929,2937
+322,Building Structure Services,Victoria,2026-02-01,26402,26326
+322,Building Structure Services,Western Australia,2026-02-01,13425,18309
+323,Building Installation Services,Australian Capital Territory,2026-02-01,5752,5153
+323,Building Installation Services,New South Wales,2026-02-01,102378,101874
+323,Building Installation Services,Northern Territory,2026-02-01,4300,3397
+323,Building Installation Services,Queensland,2026-02-01,61247,63241
+323,Building Installation Services,South Australia,2026-02-01,19378,21395
+323,Building Installation Services,Tasmania,2026-02-01,6291,5446
+323,Building Installation Services,Victoria,2026-02-01,88025,87728
+323,Building Installation Services,Western Australia,2026-02-01,38363,36929
+324,Building Completion Services,Australian Capital Territory,2026-02-01,3651,2100
+324,Building Completion Services,New South Wales,2026-02-01,69945,67633
+324,Building Completion Services,Northern Territory,2026-02-01,1488,1577
+324,Building Completion Services,Queensland,2026-02-01,48920,47999
+324,Building Completion Services,South Australia,2026-02-01,13757,13930
+324,Building Completion Services,Tasmania,2026-02-01,5943,5077
+324,Building Completion Services,Victoria,2026-02-01,51222,51942
+324,Building Completion Services,Western Australia,2026-02-01,20336,20277
+329,Other Construction Services,Australian Capital Territory,2026-02-01,2614,1779
+329,Other Construction Services,New South Wales,2026-02-01,42163,40416
+329,Other Construction Services,Northern Territory,2026-02-01,914,946
+329,Other Construction Services,Queensland,2026-02-01,22330,27033
+329,Other Construction Services,South Australia,2026-02-01,10816,10344
+329,Other Construction Services,Tasmania,2026-02-01,2607,2036
+329,Other Construction Services,Victoria,2026-02-01,36940,35355
+329,Other Construction Services,Western Australia,2026-02-01,17511,15569
+330,Basic Material Wholesaling nfd,Australian Capital Territory,2026-02-01,0,0
+330,Basic Material Wholesaling nfd,New South Wales,2026-02-01,1,1
+330,Basic Material Wholesaling nfd,Northern Territory,2026-02-01,0,0
+330,Basic Material Wholesaling nfd,Queensland,2026-02-01,0,0
+330,Basic Material Wholesaling nfd,South Australia,2026-02-01,0,0
+330,Basic Material Wholesaling nfd,Tasmania,2026-02-01,113,28
+330,Basic Material Wholesaling nfd,Victoria,2026-02-01,1,1033
+330,Basic Material Wholesaling nfd,Western Australia,2026-02-01,0,0
+331,Agricultural Product Wholesaling,Australian Capital Territory,2026-02-01,1,37
+331,Agricultural Product Wholesaling,New South Wales,2026-02-01,4275,3940
+331,Agricultural Product Wholesaling,Northern Territory,2026-02-01,53,103
+331,Agricultural Product Wholesaling,Queensland,2026-02-01,5600,3759
+331,Agricultural Product Wholesaling,South Australia,2026-02-01,2191,1789
+331,Agricultural Product Wholesaling,Tasmania,2026-02-01,255,384
+331,Agricultural Product Wholesaling,Victoria,2026-02-01,4473,3858
+331,Agricultural Product Wholesaling,Western Australia,2026-02-01,3556,3281
+332,"Mineral, Metal and Chemical Wholesaling",Australian Capital Territory,2026-02-01,0,0
+332,"Mineral, Metal and Chemical Wholesaling",New South Wales,2026-02-01,6509,4296
+332,"Mineral, Metal and Chemical Wholesaling",Northern Territory,2026-02-01,163,254
+332,"Mineral, Metal and Chemical Wholesaling",Queensland,2026-02-01,3823,5505
+332,"Mineral, Metal and Chemical Wholesaling",South Australia,2026-02-01,2030,1964
+332,"Mineral, Metal and Chemical Wholesaling",Tasmania,2026-02-01,391,413
+332,"Mineral, Metal and Chemical Wholesaling",Victoria,2026-02-01,9652,8285
+332,"Mineral, Metal and Chemical Wholesaling",Western Australia,2026-02-01,4834,7013
+333,Timber and Hardware Goods Wholesaling,Australian Capital Territory,2026-02-01,206,171
+333,Timber and Hardware Goods Wholesaling,New South Wales,2026-02-01,5160,8180
+333,Timber and Hardware Goods Wholesaling,Northern Territory,2026-02-01,323,178
+333,Timber and Hardware Goods Wholesaling,Queensland,2026-02-01,9524,8188
+333,Timber and Hardware Goods Wholesaling,South Australia,2026-02-01,3782,3096
+333,Timber and Hardware Goods Wholesaling,Tasmania,2026-02-01,694,735
+333,Timber and Hardware Goods Wholesaling,Victoria,2026-02-01,6706,7975
+333,Timber and Hardware Goods Wholesaling,Western Australia,2026-02-01,2415,3136
+340,Machinery and Equipment Wholesaling nfd,Australian Capital Territory,2026-02-01,0,0
+340,Machinery and Equipment Wholesaling nfd,New South Wales,2026-02-01,1158,1064
+340,Machinery and Equipment Wholesaling nfd,Northern Territory,2026-02-01,4,30
+340,Machinery and Equipment Wholesaling nfd,Queensland,2026-02-01,574,429
+340,Machinery and Equipment Wholesaling nfd,South Australia,2026-02-01,0,139
+340,Machinery and Equipment Wholesaling nfd,Tasmania,2026-02-01,1,34
+340,Machinery and Equipment Wholesaling nfd,Victoria,2026-02-01,1,847
+340,Machinery and Equipment Wholesaling nfd,Western Australia,2026-02-01,442,375
+341,Specialised Industrial Machinery and Equipment Wholesaling,Australian Capital Territory,2026-02-01,2,2
+341,Specialised Industrial Machinery and Equipment Wholesaling,New South Wales,2026-02-01,9192,7744
+341,Specialised Industrial Machinery and Equipment Wholesaling,Northern Territory,2026-02-01,385,221
+341,Specialised Industrial Machinery and Equipment Wholesaling,Queensland,2026-02-01,7822,5939
+341,Specialised Industrial Machinery and Equipment Wholesaling,South Australia,2026-02-01,1551,1890
+341,Specialised Industrial Machinery and Equipment Wholesaling,Tasmania,2026-02-01,232,147
+341,Specialised Industrial Machinery and Equipment Wholesaling,Victoria,2026-02-01,5557,5401
+341,Specialised Industrial Machinery and Equipment Wholesaling,Western Australia,2026-02-01,7069,4798
+349,Other Machinery and Equipment Wholesaling,Australian Capital Territory,2026-02-01,148,288
+349,Other Machinery and Equipment Wholesaling,New South Wales,2026-02-01,14781,21885
+349,Other Machinery and Equipment Wholesaling,Northern Territory,2026-02-01,93,319
+349,Other Machinery and Equipment Wholesaling,Queensland,2026-02-01,7579,10128
+349,Other Machinery and Equipment Wholesaling,South Australia,2026-02-01,4542,3910
+349,Other Machinery and Equipment Wholesaling,Tasmania,2026-02-01,841,557
+349,Other Machinery and Equipment Wholesaling,Victoria,2026-02-01,19210,14274
+349,Other Machinery and Equipment Wholesaling,Western Australia,2026-02-01,3990,4601
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Australian Capital Territory,2026-02-01,1,135
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,New South Wales,2026-02-01,6849,6347
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Northern Territory,2026-02-01,321,175
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Queensland,2026-02-01,1591,3999
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,South Australia,2026-02-01,877,1177
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Tasmania,2026-02-01,146,38
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Victoria,2026-02-01,5075,5596
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Western Australia,2026-02-01,2307,2868
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Australian Capital Territory,2026-02-01,199,362
+360,"Grocery, Liquor and Tobacco Product Wholesaling",New South Wales,2026-02-01,13423,18463
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Northern Territory,2026-02-01,627,322
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Queensland,2026-02-01,8502,10591
+360,"Grocery, Liquor and Tobacco Product Wholesaling",South Australia,2026-02-01,3859,4500
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Tasmania,2026-02-01,1298,1309
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Victoria,2026-02-01,16460,14368
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Western Australia,2026-02-01,7211,7156
+370,Other Goods Wholesaling nfd,Australian Capital Territory,2026-02-01,0,0
+370,Other Goods Wholesaling nfd,New South Wales,2026-02-01,2588,1189
+370,Other Goods Wholesaling nfd,Northern Territory,2026-02-01,0,0
+370,Other Goods Wholesaling nfd,Queensland,2026-02-01,1479,1426
+370,Other Goods Wholesaling nfd,South Australia,2026-02-01,1461,437
+370,Other Goods Wholesaling nfd,Tasmania,2026-02-01,0,0
+370,Other Goods Wholesaling nfd,Victoria,2026-02-01,600,999
+370,Other Goods Wholesaling nfd,Western Australia,2026-02-01,457,767
+371,"Textile, Clothing and Footwear Wholesaling",Australian Capital Territory,2026-02-01,1,54
+371,"Textile, Clothing and Footwear Wholesaling",New South Wales,2026-02-01,2605,2561
+371,"Textile, Clothing and Footwear Wholesaling",Northern Territory,2026-02-01,3,3
+371,"Textile, Clothing and Footwear Wholesaling",Queensland,2026-02-01,2001,1657
+371,"Textile, Clothing and Footwear Wholesaling",South Australia,2026-02-01,10,421
+371,"Textile, Clothing and Footwear Wholesaling",Tasmania,2026-02-01,1,26
+371,"Textile, Clothing and Footwear Wholesaling",Victoria,2026-02-01,4152,4883
+371,"Textile, Clothing and Footwear Wholesaling",Western Australia,2026-02-01,1,1114
+372,Pharmaceutical and Toiletry Goods Wholesaling,Australian Capital Territory,2026-02-01,156,249
+372,Pharmaceutical and Toiletry Goods Wholesaling,New South Wales,2026-02-01,7557,10703
+372,Pharmaceutical and Toiletry Goods Wholesaling,Northern Territory,2026-02-01,1,159
+372,Pharmaceutical and Toiletry Goods Wholesaling,Queensland,2026-02-01,2101,1977
+372,Pharmaceutical and Toiletry Goods Wholesaling,South Australia,2026-02-01,292,738
+372,Pharmaceutical and Toiletry Goods Wholesaling,Tasmania,2026-02-01,759,576
+372,Pharmaceutical and Toiletry Goods Wholesaling,Victoria,2026-02-01,4034,7547
+372,Pharmaceutical and Toiletry Goods Wholesaling,Western Australia,2026-02-01,1984,1216
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Australian Capital Territory,2026-02-01,4,119
+373,"Furniture, Floor Covering and Other Goods Wholesaling",New South Wales,2026-02-01,8585,11504
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Northern Territory,2026-02-01,95,118
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Queensland,2026-02-01,10544,6832
+373,"Furniture, Floor Covering and Other Goods Wholesaling",South Australia,2026-02-01,1724,1702
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Tasmania,2026-02-01,821,642
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Victoria,2026-02-01,10636,15907
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Western Australia,2026-02-01,4175,3134
+380,Commission-Based Wholesaling,Australian Capital Territory,2026-02-01,1,1
+380,Commission-Based Wholesaling,New South Wales,2026-02-01,1330,2181
+380,Commission-Based Wholesaling,Northern Territory,2026-02-01,80,87
+380,Commission-Based Wholesaling,Queensland,2026-02-01,1663,1474
+380,Commission-Based Wholesaling,South Australia,2026-02-01,600,758
+380,Commission-Based Wholesaling,Tasmania,2026-02-01,212,134
+380,Commission-Based Wholesaling,Victoria,2026-02-01,443,1563
+380,Commission-Based Wholesaling,Western Australia,2026-02-01,16,490
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Australian Capital Territory,2026-02-01,0,54
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,New South Wales,2026-02-01,1,225
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Queensland,2026-02-01,489,122
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,South Australia,2026-02-01,0,0
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Tasmania,2026-02-01,0,0
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Victoria,2026-02-01,0,161
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Western Australia,2026-02-01,1,602
+391,Motor Vehicle Retailing,Australian Capital Territory,2026-02-01,233,392
+391,Motor Vehicle Retailing,New South Wales,2026-02-01,17868,19368
+391,Motor Vehicle Retailing,Northern Territory,2026-02-01,863,725
+391,Motor Vehicle Retailing,Queensland,2026-02-01,13225,19184
+391,Motor Vehicle Retailing,South Australia,2026-02-01,5323,5078
+391,Motor Vehicle Retailing,Tasmania,2026-02-01,921,1228
+391,Motor Vehicle Retailing,Victoria,2026-02-01,15490,17078
+391,Motor Vehicle Retailing,Western Australia,2026-02-01,8192,9940
+392,Motor Vehicle Parts and Tyre Retailing,Australian Capital Territory,2026-02-01,1,88
+392,Motor Vehicle Parts and Tyre Retailing,New South Wales,2026-02-01,10733,8575
+392,Motor Vehicle Parts and Tyre Retailing,Northern Territory,2026-02-01,53,200
+392,Motor Vehicle Parts and Tyre Retailing,Queensland,2026-02-01,7675,8040
+392,Motor Vehicle Parts and Tyre Retailing,South Australia,2026-02-01,2202,1855
+392,Motor Vehicle Parts and Tyre Retailing,Tasmania,2026-02-01,541,498
+392,Motor Vehicle Parts and Tyre Retailing,Victoria,2026-02-01,7891,7280
+392,Motor Vehicle Parts and Tyre Retailing,Western Australia,2026-02-01,1984,2509
+400,Fuel Retailing,Australian Capital Territory,2026-02-01,709,478
+400,Fuel Retailing,New South Wales,2026-02-01,5010,9153
+400,Fuel Retailing,Northern Territory,2026-02-01,632,825
+400,Fuel Retailing,Queensland,2026-02-01,8476,9459
+400,Fuel Retailing,South Australia,2026-02-01,3242,4165
+400,Fuel Retailing,Tasmania,2026-02-01,1718,1248
+400,Fuel Retailing,Victoria,2026-02-01,9623,8461
+400,Fuel Retailing,Western Australia,2026-02-01,4652,5198
+410,Food Retailing nfd,Australian Capital Territory,2026-02-01,1,46
+410,Food Retailing nfd,New South Wales,2026-02-01,1927,901
+410,Food Retailing nfd,Northern Territory,2026-02-01,44,86
+410,Food Retailing nfd,Queensland,2026-02-01,29,117
+410,Food Retailing nfd,South Australia,2026-02-01,10,84
+410,Food Retailing nfd,Tasmania,2026-02-01,3,140
+410,Food Retailing nfd,Victoria,2026-02-01,619,525
+410,Food Retailing nfd,Western Australia,2026-02-01,458,1197
+411,Supermarket and Grocery Stores,Australian Capital Territory,2026-02-01,2190,3714
+411,Supermarket and Grocery Stores,New South Wales,2026-02-01,99212,100177
+411,Supermarket and Grocery Stores,Northern Territory,2026-02-01,2125,3047
+411,Supermarket and Grocery Stores,Queensland,2026-02-01,70512,71080
+411,Supermarket and Grocery Stores,South Australia,2026-02-01,23002,22535
+411,Supermarket and Grocery Stores,Tasmania,2026-02-01,8773,8980
+411,Supermarket and Grocery Stores,Victoria,2026-02-01,87290,78074
+411,Supermarket and Grocery Stores,Western Australia,2026-02-01,44268,38480
+412,Specialised Food Retailing,Australian Capital Territory,2026-02-01,815,957
+412,Specialised Food Retailing,New South Wales,2026-02-01,39534,35381
+412,Specialised Food Retailing,Northern Territory,2026-02-01,135,523
+412,Specialised Food Retailing,Queensland,2026-02-01,27669,23162
+412,Specialised Food Retailing,South Australia,2026-02-01,4631,7566
+412,Specialised Food Retailing,Tasmania,2026-02-01,1998,1771
+412,Specialised Food Retailing,Victoria,2026-02-01,33162,25977
+412,Specialised Food Retailing,Western Australia,2026-02-01,11711,9944
+420,Other Store-Based Retailing nfd,Australian Capital Territory,2026-02-01,822,349
+420,Other Store-Based Retailing nfd,New South Wales,2026-02-01,15032,9708
+420,Other Store-Based Retailing nfd,Northern Territory,2026-02-01,180,165
+420,Other Store-Based Retailing nfd,Queensland,2026-02-01,8488,7924
+420,Other Store-Based Retailing nfd,South Australia,2026-02-01,1803,1943
+420,Other Store-Based Retailing nfd,Tasmania,2026-02-01,208,335
+420,Other Store-Based Retailing nfd,Victoria,2026-02-01,9583,7962
+420,Other Store-Based Retailing nfd,Western Australia,2026-02-01,5,2945
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Australian Capital Territory,2026-02-01,221,590
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",New South Wales,2026-02-01,16657,18606
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Northern Territory,2026-02-01,475,321
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Queensland,2026-02-01,13202,11268
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",South Australia,2026-02-01,3701,3452
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Tasmania,2026-02-01,815,961
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Victoria,2026-02-01,15028,15994
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Western Australia,2026-02-01,5169,4341
+422,Electrical and Electronic Goods Retailing,Australian Capital Territory,2026-02-01,616,929
+422,Electrical and Electronic Goods Retailing,New South Wales,2026-02-01,17713,20693
+422,Electrical and Electronic Goods Retailing,Northern Territory,2026-02-01,528,590
+422,Electrical and Electronic Goods Retailing,Queensland,2026-02-01,9934,10252
+422,Electrical and Electronic Goods Retailing,South Australia,2026-02-01,3456,3638
+422,Electrical and Electronic Goods Retailing,Tasmania,2026-02-01,623,939
+422,Electrical and Electronic Goods Retailing,Victoria,2026-02-01,10723,15417
+422,Electrical and Electronic Goods Retailing,Western Australia,2026-02-01,7602,7632
+423,"Hardware, Building and Garden Supplies Retailing",Australian Capital Territory,2026-02-01,863,769
+423,"Hardware, Building and Garden Supplies Retailing",New South Wales,2026-02-01,27341,26214
+423,"Hardware, Building and Garden Supplies Retailing",Northern Territory,2026-02-01,1135,874
+423,"Hardware, Building and Garden Supplies Retailing",Queensland,2026-02-01,31699,24718
+423,"Hardware, Building and Garden Supplies Retailing",South Australia,2026-02-01,7206,5598
+423,"Hardware, Building and Garden Supplies Retailing",Tasmania,2026-02-01,2802,2485
+423,"Hardware, Building and Garden Supplies Retailing",Victoria,2026-02-01,28238,30670
+423,"Hardware, Building and Garden Supplies Retailing",Western Australia,2026-02-01,9533,11385
+424,Recreational Goods Retailing,Australian Capital Territory,2026-02-01,370,677
+424,Recreational Goods Retailing,New South Wales,2026-02-01,19802,14449
+424,Recreational Goods Retailing,Northern Territory,2026-02-01,904,680
+424,Recreational Goods Retailing,Queensland,2026-02-01,11615,9677
+424,Recreational Goods Retailing,South Australia,2026-02-01,5329,3513
+424,Recreational Goods Retailing,Tasmania,2026-02-01,857,1063
+424,Recreational Goods Retailing,Victoria,2026-02-01,14733,12675
+424,Recreational Goods Retailing,Western Australia,2026-02-01,4170,5118
+425,"Clothing, Footwear and Personal Accessory Retailing",Australian Capital Territory,2026-02-01,3479,2663
+425,"Clothing, Footwear and Personal Accessory Retailing",New South Wales,2026-02-01,38742,47548
+425,"Clothing, Footwear and Personal Accessory Retailing",Northern Territory,2026-02-01,807,924
+425,"Clothing, Footwear and Personal Accessory Retailing",Queensland,2026-02-01,22037,24663
+425,"Clothing, Footwear and Personal Accessory Retailing",South Australia,2026-02-01,9264,8978
+425,"Clothing, Footwear and Personal Accessory Retailing",Tasmania,2026-02-01,1603,1631
+425,"Clothing, Footwear and Personal Accessory Retailing",Victoria,2026-02-01,42208,41838
+425,"Clothing, Footwear and Personal Accessory Retailing",Western Australia,2026-02-01,20650,16610
+426,Department Stores,Australian Capital Territory,2026-02-01,2137,2139
+426,Department Stores,New South Wales,2026-02-01,20767,27919
+426,Department Stores,Northern Territory,2026-02-01,511,581
+426,Department Stores,Queensland,2026-02-01,13756,14623
+426,Department Stores,South Australia,2026-02-01,5725,6478
+426,Department Stores,Tasmania,2026-02-01,1618,1814
+426,Department Stores,Victoria,2026-02-01,21496,22099
+426,Department Stores,Western Australia,2026-02-01,9575,10556
+427,Pharmaceutical and Other Store-Based Retailing,Australian Capital Territory,2026-02-01,3313,3010
+427,Pharmaceutical and Other Store-Based Retailing,New South Wales,2026-02-01,71678,66755
+427,Pharmaceutical and Other Store-Based Retailing,Northern Territory,2026-02-01,985,1419
+427,Pharmaceutical and Other Store-Based Retailing,Queensland,2026-02-01,36381,33523
+427,Pharmaceutical and Other Store-Based Retailing,South Australia,2026-02-01,9261,10895
+427,Pharmaceutical and Other Store-Based Retailing,Tasmania,2026-02-01,3720,4152
+427,Pharmaceutical and Other Store-Based Retailing,Victoria,2026-02-01,66327,68226
+427,Pharmaceutical and Other Store-Based Retailing,Western Australia,2026-02-01,25214,18875
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Australian Capital Territory,2026-02-01,0,59
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,New South Wales,2026-02-01,0,375
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Northern Territory,2026-02-01,0,0
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Queensland,2026-02-01,2327,830
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,South Australia,2026-02-01,0,68
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Tasmania,2026-02-01,0,0
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Victoria,2026-02-01,675,346
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Western Australia,2026-02-01,732,502
+431,Non-Store Retailing,Australian Capital Territory,2026-02-01,1,114
+431,Non-Store Retailing,New South Wales,2026-02-01,7559,8209
+431,Non-Store Retailing,Northern Territory,2026-02-01,135,102
+431,Non-Store Retailing,Queensland,2026-02-01,4425,3175
+431,Non-Store Retailing,South Australia,2026-02-01,548,888
+431,Non-Store Retailing,Tasmania,2026-02-01,240,261
+431,Non-Store Retailing,Victoria,2026-02-01,8624,6541
+431,Non-Store Retailing,Western Australia,2026-02-01,1884,2019
+432,Retail Commission-Based Buying and/or Selling,Australian Capital Territory,2026-02-01,0,0
+432,Retail Commission-Based Buying and/or Selling,New South Wales,2026-02-01,0,169
+432,Retail Commission-Based Buying and/or Selling,Northern Territory,2026-02-01,0,0
+432,Retail Commission-Based Buying and/or Selling,Queensland,2026-02-01,1,159
+432,Retail Commission-Based Buying and/or Selling,South Australia,2026-02-01,0,0
+432,Retail Commission-Based Buying and/or Selling,Tasmania,2026-02-01,0,28
+432,Retail Commission-Based Buying and/or Selling,Victoria,2026-02-01,0,0
+432,Retail Commission-Based Buying and/or Selling,Western Australia,2026-02-01,516,392
+440,Accommodation,Australian Capital Territory,2026-02-01,1744,1619
+440,Accommodation,New South Wales,2026-02-01,29457,31520
+440,Accommodation,Northern Territory,2026-02-01,3030,2692
+440,Accommodation,Queensland,2026-02-01,25394,26374
+440,Accommodation,South Australia,2026-02-01,8226,6950
+440,Accommodation,Tasmania,2026-02-01,3592,3841
+440,Accommodation,Victoria,2026-02-01,20108,19498
+440,Accommodation,Western Australia,2026-02-01,6377,8668
+450,Food and Beverage Services nfd,Australian Capital Territory,2026-02-01,27,88
+450,Food and Beverage Services nfd,New South Wales,2026-02-01,758,1572
+450,Food and Beverage Services nfd,Northern Territory,2026-02-01,17,55
+450,Food and Beverage Services nfd,Queensland,2026-02-01,130,522
+450,Food and Beverage Services nfd,South Australia,2026-02-01,22,269
+450,Food and Beverage Services nfd,Tasmania,2026-02-01,14,48
+450,Food and Beverage Services nfd,Victoria,2026-02-01,86,1164
+450,Food and Beverage Services nfd,Western Australia,2026-02-01,84,315
+451,"Cafes, Restaurants and Takeaway Food Services",Australian Capital Territory,2026-02-01,10011,11030
+451,"Cafes, Restaurants and Takeaway Food Services",New South Wales,2026-02-01,192587,189474
+451,"Cafes, Restaurants and Takeaway Food Services",Northern Territory,2026-02-01,5868,5150
+451,"Cafes, Restaurants and Takeaway Food Services",Queensland,2026-02-01,154451,151606
+451,"Cafes, Restaurants and Takeaway Food Services",South Australia,2026-02-01,47003,44149
+451,"Cafes, Restaurants and Takeaway Food Services",Tasmania,2026-02-01,12316,12632
+451,"Cafes, Restaurants and Takeaway Food Services",Victoria,2026-02-01,180170,191078
+451,"Cafes, Restaurants and Takeaway Food Services",Western Australia,2026-02-01,80899,83153
+452,"Pubs, Taverns and Bars",Australian Capital Territory,2026-02-01,1669,1287
+452,"Pubs, Taverns and Bars",New South Wales,2026-02-01,37477,34627
+452,"Pubs, Taverns and Bars",Northern Territory,2026-02-01,837,856
+452,"Pubs, Taverns and Bars",Queensland,2026-02-01,18881,23267
+452,"Pubs, Taverns and Bars",South Australia,2026-02-01,10262,10307
+452,"Pubs, Taverns and Bars",Tasmania,2026-02-01,2718,2581
+452,"Pubs, Taverns and Bars",Victoria,2026-02-01,28001,27099
+452,"Pubs, Taverns and Bars",Western Australia,2026-02-01,9075,9252
+453,Clubs (Hospitality),Australian Capital Territory,2026-02-01,1988,1666
+453,Clubs (Hospitality),New South Wales,2026-02-01,32846,27262
+453,Clubs (Hospitality),Northern Territory,2026-02-01,303,418
+453,Clubs (Hospitality),Queensland,2026-02-01,19155,14000
+453,Clubs (Hospitality),South Australia,2026-02-01,1824,1560
+453,Clubs (Hospitality),Tasmania,2026-02-01,741,457
+453,Clubs (Hospitality),Victoria,2026-02-01,8605,9141
+453,Clubs (Hospitality),Western Australia,2026-02-01,2955,2618
+460,Road Transport nfd,Australian Capital Territory,2026-02-01,0,99
+460,Road Transport nfd,New South Wales,2026-02-01,1,799
+460,Road Transport nfd,Northern Territory,2026-02-01,2,2
+460,Road Transport nfd,Queensland,2026-02-01,4415,2805
+460,Road Transport nfd,South Australia,2026-02-01,197,259
+460,Road Transport nfd,Tasmania,2026-02-01,0,38
+460,Road Transport nfd,Victoria,2026-02-01,1200,1691
+460,Road Transport nfd,Western Australia,2026-02-01,7,116
+461,Road Freight Transport,Australian Capital Territory,2026-02-01,1164,1121
+461,Road Freight Transport,New South Wales,2026-02-01,74866,59144
+461,Road Freight Transport,Northern Territory,2026-02-01,1777,1382
+461,Road Freight Transport,Queensland,2026-02-01,41007,42928
+461,Road Freight Transport,South Australia,2026-02-01,16555,15098
+461,Road Freight Transport,Tasmania,2026-02-01,3633,3591
+461,Road Freight Transport,Victoria,2026-02-01,60264,56777
+461,Road Freight Transport,Western Australia,2026-02-01,24724,22131
+462,Road Passenger Transport,Australian Capital Territory,2026-02-01,1241,1500
+462,Road Passenger Transport,New South Wales,2026-02-01,33742,27196
+462,Road Passenger Transport,Northern Territory,2026-02-01,1201,900
+462,Road Passenger Transport,Queensland,2026-02-01,20671,20065
+462,Road Passenger Transport,South Australia,2026-02-01,6628,6015
+462,Road Passenger Transport,Tasmania,2026-02-01,1457,1593
+462,Road Passenger Transport,Victoria,2026-02-01,21671,25464
+462,Road Passenger Transport,Western Australia,2026-02-01,9742,8225
+470,Rail Transport nfd,Australian Capital Territory,2026-02-01,0,61
+470,Rail Transport nfd,New South Wales,2026-02-01,15393,10851
+470,Rail Transport nfd,Northern Territory,2026-02-01,2,61
+470,Rail Transport nfd,Queensland,2026-02-01,6048,7417
+470,Rail Transport nfd,South Australia,2026-02-01,1927,1373
+470,Rail Transport nfd,Tasmania,2026-02-01,297,340
+470,Rail Transport nfd,Victoria,2026-02-01,7581,8061
+470,Rail Transport nfd,Western Australia,2026-02-01,1185,1854
+471,Rail Freight Transport,Australian Capital Territory,2026-02-01,1,1
+471,Rail Freight Transport,New South Wales,2026-02-01,1174,1816
+471,Rail Freight Transport,Northern Territory,2026-02-01,1,18
+471,Rail Freight Transport,Queensland,2026-02-01,1985,3384
+471,Rail Freight Transport,South Australia,2026-02-01,362,532
+471,Rail Freight Transport,Tasmania,2026-02-01,0,29
+471,Rail Freight Transport,Victoria,2026-02-01,8,240
+471,Rail Freight Transport,Western Australia,2026-02-01,908,636
+472,Rail Passenger Transport,Australian Capital Territory,2026-02-01,1,1
+472,Rail Passenger Transport,New South Wales,2026-02-01,5484,5503
+472,Rail Passenger Transport,Northern Territory,2026-02-01,1,1
+472,Rail Passenger Transport,Queensland,2026-02-01,2925,2096
+472,Rail Passenger Transport,South Australia,2026-02-01,401,269
+472,Rail Passenger Transport,Tasmania,2026-02-01,4,89
+472,Rail Passenger Transport,Victoria,2026-02-01,3952,4390
+472,Rail Passenger Transport,Western Australia,2026-02-01,1151,497
+480,Water Transport nfd,Australian Capital Territory,2026-02-01,0,47
+480,Water Transport nfd,New South Wales,2026-02-01,757,938
+480,Water Transport nfd,Northern Territory,2026-02-01,1,1
+480,Water Transport nfd,Queensland,2026-02-01,34,168
+480,Water Transport nfd,South Australia,2026-02-01,5,5
+480,Water Transport nfd,Tasmania,2026-02-01,126,127
+480,Water Transport nfd,Victoria,2026-02-01,6,633
+480,Water Transport nfd,Western Australia,2026-02-01,30,422
+481,Water Freight Transport,Australian Capital Territory,2026-02-01,1,67
+481,Water Freight Transport,New South Wales,2026-02-01,667,1218
+481,Water Freight Transport,Northern Territory,2026-02-01,6,25
+481,Water Freight Transport,Queensland,2026-02-01,1486,749
+481,Water Freight Transport,South Australia,2026-02-01,2,173
+481,Water Freight Transport,Tasmania,2026-02-01,108,188
+481,Water Freight Transport,Victoria,2026-02-01,369,801
+481,Water Freight Transport,Western Australia,2026-02-01,848,309
+482,Water Passenger Transport,Australian Capital Territory,2026-02-01,0,0
+482,Water Passenger Transport,New South Wales,2026-02-01,4501,3521
+482,Water Passenger Transport,Northern Territory,2026-02-01,0,0
+482,Water Passenger Transport,Queensland,2026-02-01,1225,318
+482,Water Passenger Transport,South Australia,2026-02-01,262,155
+482,Water Passenger Transport,Tasmania,2026-02-01,1183,426
+482,Water Passenger Transport,Victoria,2026-02-01,2,746
+482,Water Passenger Transport,Western Australia,2026-02-01,0,111
+490,Air and Space Transport,Australian Capital Territory,2026-02-01,486,890
+490,Air and Space Transport,New South Wales,2026-02-01,18491,19952
+490,Air and Space Transport,Northern Territory,2026-02-01,418,1011
+490,Air and Space Transport,Queensland,2026-02-01,11059,11434
+490,Air and Space Transport,South Australia,2026-02-01,3911,2367
+490,Air and Space Transport,Tasmania,2026-02-01,241,497
+490,Air and Space Transport,Victoria,2026-02-01,13749,11873
+490,Air and Space Transport,Western Australia,2026-02-01,4927,5329
+501,Scenic and Sightseeing Transport,Australian Capital Territory,2026-02-01,232,58
+501,Scenic and Sightseeing Transport,New South Wales,2026-02-01,2513,1933
+501,Scenic and Sightseeing Transport,Northern Territory,2026-02-01,259,230
+501,Scenic and Sightseeing Transport,Queensland,2026-02-01,2906,2136
+501,Scenic and Sightseeing Transport,South Australia,2026-02-01,15,15
+501,Scenic and Sightseeing Transport,Tasmania,2026-02-01,7,264
+501,Scenic and Sightseeing Transport,Victoria,2026-02-01,2396,1358
+501,Scenic and Sightseeing Transport,Western Australia,2026-02-01,543,529
+502,Pipeline and Other Transport,Australian Capital Territory,2026-02-01,0,0
+502,Pipeline and Other Transport,New South Wales,2026-02-01,34,353
+502,Pipeline and Other Transport,Northern Territory,2026-02-01,7,52
+502,Pipeline and Other Transport,Queensland,2026-02-01,561,275
+502,Pipeline and Other Transport,South Australia,2026-02-01,41,41
+502,Pipeline and Other Transport,Tasmania,2026-02-01,118,33
+502,Pipeline and Other Transport,Victoria,2026-02-01,150,492
+502,Pipeline and Other Transport,Western Australia,2026-02-01,17,17
+510,Postal and Courier Pick-up and Delivery Services,Australian Capital Territory,2026-02-01,1917,1297
+510,Postal and Courier Pick-up and Delivery Services,New South Wales,2026-02-01,23448,29132
+510,Postal and Courier Pick-up and Delivery Services,Northern Territory,2026-02-01,294,595
+510,Postal and Courier Pick-up and Delivery Services,Queensland,2026-02-01,19761,18641
+510,Postal and Courier Pick-up and Delivery Services,South Australia,2026-02-01,6301,6477
+510,Postal and Courier Pick-up and Delivery Services,Tasmania,2026-02-01,1318,2346
+510,Postal and Courier Pick-up and Delivery Services,Victoria,2026-02-01,20071,24707
+510,Postal and Courier Pick-up and Delivery Services,Western Australia,2026-02-01,12674,11316
+520,Transport Support Services nfd,Australian Capital Territory,2026-02-01,0,72
+520,Transport Support Services nfd,New South Wales,2026-02-01,0,556
+520,Transport Support Services nfd,Northern Territory,2026-02-01,0,0
+520,Transport Support Services nfd,Queensland,2026-02-01,2,309
+520,Transport Support Services nfd,South Australia,2026-02-01,0,51
+520,Transport Support Services nfd,Tasmania,2026-02-01,129,32
+520,Transport Support Services nfd,Victoria,2026-02-01,1,515
+520,Transport Support Services nfd,Western Australia,2026-02-01,1,299
+521,Water Transport Support Services,Australian Capital Territory,2026-02-01,156,136
+521,Water Transport Support Services,New South Wales,2026-02-01,6524,5666
+521,Water Transport Support Services,Northern Territory,2026-02-01,108,313
+521,Water Transport Support Services,Queensland,2026-02-01,6330,6541
+521,Water Transport Support Services,South Australia,2026-02-01,665,1098
+521,Water Transport Support Services,Tasmania,2026-02-01,494,649
+521,Water Transport Support Services,Victoria,2026-02-01,7512,4091
+521,Water Transport Support Services,Western Australia,2026-02-01,5977,4105
+522,Airport Operations and Other Air Transport Support Services,Australian Capital Territory,2026-02-01,401,353
+522,Airport Operations and Other Air Transport Support Services,New South Wales,2026-02-01,4215,3373
+522,Airport Operations and Other Air Transport Support Services,Northern Territory,2026-02-01,322,441
+522,Airport Operations and Other Air Transport Support Services,Queensland,2026-02-01,5053,5159
+522,Airport Operations and Other Air Transport Support Services,South Australia,2026-02-01,1185,884
+522,Airport Operations and Other Air Transport Support Services,Tasmania,2026-02-01,554,399
+522,Airport Operations and Other Air Transport Support Services,Victoria,2026-02-01,2607,4436
+522,Airport Operations and Other Air Transport Support Services,Western Australia,2026-02-01,2844,3064
+529,Other Transport Support Services,Australian Capital Territory,2026-02-01,197,543
+529,Other Transport Support Services,New South Wales,2026-02-01,24580,27165
+529,Other Transport Support Services,Northern Territory,2026-02-01,78,160
+529,Other Transport Support Services,Queensland,2026-02-01,11564,15041
+529,Other Transport Support Services,South Australia,2026-02-01,2865,3053
+529,Other Transport Support Services,Tasmania,2026-02-01,427,544
+529,Other Transport Support Services,Victoria,2026-02-01,18272,18683
+529,Other Transport Support Services,Western Australia,2026-02-01,5098,5905
+530,Warehousing and Storage Services,Australian Capital Territory,2026-02-01,261,625
+530,Warehousing and Storage Services,New South Wales,2026-02-01,46257,37963
+530,Warehousing and Storage Services,Northern Territory,2026-02-01,532,487
+530,Warehousing and Storage Services,Queensland,2026-02-01,22427,19838
+530,Warehousing and Storage Services,South Australia,2026-02-01,8851,7492
+530,Warehousing and Storage Services,Tasmania,2026-02-01,1584,1187
+530,Warehousing and Storage Services,Victoria,2026-02-01,44141,41030
+530,Warehousing and Storage Services,Western Australia,2026-02-01,9446,8362
+540,Publishing (except Internet and Music Publishing) nfd,Australian Capital Territory,2026-02-01,1,1
+540,Publishing (except Internet and Music Publishing) nfd,New South Wales,2026-02-01,599,1072
+540,Publishing (except Internet and Music Publishing) nfd,Northern Territory,2026-02-01,0,0
+540,Publishing (except Internet and Music Publishing) nfd,Queensland,2026-02-01,0,239
+540,Publishing (except Internet and Music Publishing) nfd,South Australia,2026-02-01,1,175
+540,Publishing (except Internet and Music Publishing) nfd,Tasmania,2026-02-01,0,26
+540,Publishing (except Internet and Music Publishing) nfd,Victoria,2026-02-01,943,2199
+540,Publishing (except Internet and Music Publishing) nfd,Western Australia,2026-02-01,475,314
+541,"Newspaper, Periodical, Book and Directory Publishing",Australian Capital Territory,2026-02-01,484,274
+541,"Newspaper, Periodical, Book and Directory Publishing",New South Wales,2026-02-01,5737,4119
+541,"Newspaper, Periodical, Book and Directory Publishing",Northern Territory,2026-02-01,69,40
+541,"Newspaper, Periodical, Book and Directory Publishing",Queensland,2026-02-01,4139,3050
+541,"Newspaper, Periodical, Book and Directory Publishing",South Australia,2026-02-01,902,851
+541,"Newspaper, Periodical, Book and Directory Publishing",Tasmania,2026-02-01,404,311
+541,"Newspaper, Periodical, Book and Directory Publishing",Victoria,2026-02-01,3580,5159
+541,"Newspaper, Periodical, Book and Directory Publishing",Western Australia,2026-02-01,15,1038
+542,Software Publishing,Australian Capital Territory,2026-02-01,2,2
+542,Software Publishing,New South Wales,2026-02-01,7,7
+542,Software Publishing,Northern Territory,2026-02-01,0,0
+542,Software Publishing,Queensland,2026-02-01,4,4
+542,Software Publishing,South Australia,2026-02-01,0,70
+542,Software Publishing,Tasmania,2026-02-01,1,1
+542,Software Publishing,Victoria,2026-02-01,2,2
+542,Software Publishing,Western Australia,2026-02-01,1,1
+550,Motion Picture and Sound Recording Activities nfd,Australian Capital Territory,2026-02-01,0,0
+550,Motion Picture and Sound Recording Activities nfd,New South Wales,2026-02-01,4,4
+550,Motion Picture and Sound Recording Activities nfd,Northern Territory,2026-02-01,1,1
+550,Motion Picture and Sound Recording Activities nfd,Queensland,2026-02-01,0,0
+550,Motion Picture and Sound Recording Activities nfd,South Australia,2026-02-01,1,1
+550,Motion Picture and Sound Recording Activities nfd,Victoria,2026-02-01,0,0
+551,Motion Picture and Video Activities,Australian Capital Territory,2026-02-01,458,345
+551,Motion Picture and Video Activities,New South Wales,2026-02-01,10614,14784
+551,Motion Picture and Video Activities,Northern Territory,2026-02-01,16,218
+551,Motion Picture and Video Activities,Queensland,2026-02-01,5658,5618
+551,Motion Picture and Video Activities,South Australia,2026-02-01,1935,925
+551,Motion Picture and Video Activities,Tasmania,2026-02-01,487,623
+551,Motion Picture and Video Activities,Victoria,2026-02-01,9686,11115
+551,Motion Picture and Video Activities,Western Australia,2026-02-01,2561,1969
+552,Sound Recording and Music Publishing,Australian Capital Territory,2026-02-01,1,1
+552,Sound Recording and Music Publishing,New South Wales,2026-02-01,1371,1164
+552,Sound Recording and Music Publishing,Northern Territory,2026-02-01,3,26
+552,Sound Recording and Music Publishing,Queensland,2026-02-01,1,531
+552,Sound Recording and Music Publishing,South Australia,2026-02-01,224,57
+552,Sound Recording and Music Publishing,Tasmania,2026-02-01,0,34
+552,Sound Recording and Music Publishing,Victoria,2026-02-01,558,1358
+552,Sound Recording and Music Publishing,Western Australia,2026-02-01,1523,939
+560,Broadcasting (except Internet) nfd,Australian Capital Territory,2026-02-01,0,0
+560,Broadcasting (except Internet) nfd,New South Wales,2026-02-01,537,137
+560,Broadcasting (except Internet) nfd,Northern Territory,2026-02-01,2,2
+560,Broadcasting (except Internet) nfd,Queensland,2026-02-01,6,6
+560,Broadcasting (except Internet) nfd,South Australia,2026-02-01,0,0
+560,Broadcasting (except Internet) nfd,Tasmania,2026-02-01,0,0
+560,Broadcasting (except Internet) nfd,Victoria,2026-02-01,6,455
+560,Broadcasting (except Internet) nfd,Western Australia,2026-02-01,0,0
+561,Radio Broadcasting,Australian Capital Territory,2026-02-01,607,154
+561,Radio Broadcasting,New South Wales,2026-02-01,3459,2835
+561,Radio Broadcasting,Northern Territory,2026-02-01,120,141
+561,Radio Broadcasting,Queensland,2026-02-01,806,1291
+561,Radio Broadcasting,South Australia,2026-02-01,1,194
+561,Radio Broadcasting,Tasmania,2026-02-01,132,130
+561,Radio Broadcasting,Victoria,2026-02-01,1171,757
+561,Radio Broadcasting,Western Australia,2026-02-01,480,366
+562,Television Broadcasting,Australian Capital Territory,2026-02-01,463,346
+562,Television Broadcasting,New South Wales,2026-02-01,11737,12398
+562,Television Broadcasting,Northern Territory,2026-02-01,90,240
+562,Television Broadcasting,Queensland,2026-02-01,1804,1323
+562,Television Broadcasting,South Australia,2026-02-01,241,514
+562,Television Broadcasting,Tasmania,2026-02-01,438,187
+562,Television Broadcasting,Victoria,2026-02-01,5043,4313
+562,Television Broadcasting,Western Australia,2026-02-01,814,1176
+570,Internet Publishing and Broadcasting,Australian Capital Territory,2026-02-01,309,159
+570,Internet Publishing and Broadcasting,New South Wales,2026-02-01,4,484
+570,Internet Publishing and Broadcasting,Northern Territory,2026-02-01,0,0
+570,Internet Publishing and Broadcasting,Queensland,2026-02-01,506,311
+570,Internet Publishing and Broadcasting,South Australia,2026-02-01,1,1
+570,Internet Publishing and Broadcasting,Tasmania,2026-02-01,0,24
+570,Internet Publishing and Broadcasting,Victoria,2026-02-01,1358,1023
+570,Internet Publishing and Broadcasting,Western Australia,2026-02-01,4,194
+580,Telecommunications Services,Australian Capital Territory,2026-02-01,249,586
+580,Telecommunications Services,New South Wales,2026-02-01,32233,30219
+580,Telecommunications Services,Northern Territory,2026-02-01,171,447
+580,Telecommunications Services,Queensland,2026-02-01,9131,6281
+580,Telecommunications Services,South Australia,2026-02-01,3568,3075
+580,Telecommunications Services,Tasmania,2026-02-01,477,728
+580,Telecommunications Services,Victoria,2026-02-01,17616,21744
+580,Telecommunications Services,Western Australia,2026-02-01,5403,4055
+590,"Internet Service Providers, Web Search Portals and Data Processing Services nfd",New South Wales,2026-02-01,0,199
+590,"Internet Service Providers, Web Search Portals and Data Processing Services nfd",Queensland,2026-02-01,0,496
+590,"Internet Service Providers, Web Search Portals and Data Processing Services nfd",South Australia,2026-02-01,0,0
+590,"Internet Service Providers, Web Search Portals and Data Processing Services nfd",Victoria,2026-02-01,0,723
+591,Internet Service Providers and Web Search Portals,Australian Capital Territory,2026-02-01,0,57
+591,Internet Service Providers and Web Search Portals,New South Wales,2026-02-01,13,629
+591,Internet Service Providers and Web Search Portals,Northern Territory,2026-02-01,87,22
+591,Internet Service Providers and Web Search Portals,Queensland,2026-02-01,12,129
+591,Internet Service Providers and Web Search Portals,South Australia,2026-02-01,229,144
+591,Internet Service Providers and Web Search Portals,Tasmania,2026-02-01,115,64
+591,Internet Service Providers and Web Search Portals,Victoria,2026-02-01,11,785
+591,Internet Service Providers and Web Search Portals,Western Australia,2026-02-01,427,397
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Australian Capital Territory,2026-02-01,217,248
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",New South Wales,2026-02-01,1621,1386
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Northern Territory,2026-02-01,0,20
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Queensland,2026-02-01,1093,624
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",South Australia,2026-02-01,1,377
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Tasmania,2026-02-01,1,75
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Victoria,2026-02-01,13,447
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Western Australia,2026-02-01,420,737
+600,Library and Other Information Services nfd,New South Wales,2026-02-01,0,0
+600,Library and Other Information Services nfd,South Australia,2026-02-01,0,76
+600,Library and Other Information Services nfd,Victoria,2026-02-01,0,0
+600,Library and Other Information Services nfd,Western Australia,2026-02-01,0,0
+601,Libraries and Archives,Australian Capital Territory,2026-02-01,1542,1748
+601,Libraries and Archives,New South Wales,2026-02-01,4528,3112
+601,Libraries and Archives,Northern Territory,2026-02-01,9,56
+601,Libraries and Archives,Queensland,2026-02-01,1787,1844
+601,Libraries and Archives,South Australia,2026-02-01,1214,996
+601,Libraries and Archives,Tasmania,2026-02-01,242,546
+601,Libraries and Archives,Victoria,2026-02-01,8360,8104
+601,Libraries and Archives,Western Australia,2026-02-01,1439,2561
+602,Other Information Services,Australian Capital Territory,2026-02-01,0,0
+602,Other Information Services,New South Wales,2026-02-01,0,0
+602,Other Information Services,Northern Territory,2026-02-01,0,0
+602,Other Information Services,Queensland,2026-02-01,0,0
+602,Other Information Services,South Australia,2026-02-01,1,1
+602,Other Information Services,Tasmania,2026-02-01,0,0
+602,Other Information Services,Victoria,2026-02-01,0,0
+602,Other Information Services,Western Australia,2026-02-01,0,0
+620,Finance nfd,Australian Capital Territory,2026-02-01,201,123
+620,Finance nfd,New South Wales,2026-02-01,3367,7189
+620,Finance nfd,Northern Territory,2026-02-01,91,28
+620,Finance nfd,Queensland,2026-02-01,1450,1595
+620,Finance nfd,South Australia,2026-02-01,389,302
+620,Finance nfd,Tasmania,2026-02-01,1,206
+620,Finance nfd,Victoria,2026-02-01,5695,5140
+620,Finance nfd,Western Australia,2026-02-01,795,543
+621,Central Banking,Australian Capital Territory,2026-02-01,0,59
+621,Central Banking,New South Wales,2026-02-01,2090,2751
+621,Central Banking,Northern Territory,2026-02-01,0,0
+621,Central Banking,Queensland,2026-02-01,0,0
+621,Central Banking,South Australia,2026-02-01,0,299
+621,Central Banking,Tasmania,2026-02-01,0,0
+621,Central Banking,Victoria,2026-02-01,0,323
+621,Central Banking,Western Australia,2026-02-01,0,0
+622,Depository Financial Intermediation,Australian Capital Territory,2026-02-01,243,487
+622,Depository Financial Intermediation,New South Wales,2026-02-01,87685,84832
+622,Depository Financial Intermediation,Northern Territory,2026-02-01,327,365
+622,Depository Financial Intermediation,Queensland,2026-02-01,24046,22372
+622,Depository Financial Intermediation,South Australia,2026-02-01,10711,9312
+622,Depository Financial Intermediation,Tasmania,2026-02-01,1163,1196
+622,Depository Financial Intermediation,Victoria,2026-02-01,56129,63138
+622,Depository Financial Intermediation,Western Australia,2026-02-01,9127,6613
+623,Non-Depository Financing,Australian Capital Territory,2026-02-01,1,1
+623,Non-Depository Financing,New South Wales,2026-02-01,733,2511
+623,Non-Depository Financing,Northern Territory,2026-02-01,0,0
+623,Non-Depository Financing,Queensland,2026-02-01,949,598
+623,Non-Depository Financing,South Australia,2026-02-01,262,516
+623,Non-Depository Financing,Tasmania,2026-02-01,0,43
+623,Non-Depository Financing,Victoria,2026-02-01,1387,1933
+623,Non-Depository Financing,Western Australia,2026-02-01,1,1
+624,Financial Asset Investing,Australian Capital Territory,2026-02-01,0,366
+624,Financial Asset Investing,New South Wales,2026-02-01,6704,6851
+624,Financial Asset Investing,Northern Territory,2026-02-01,7,71
+624,Financial Asset Investing,Queensland,2026-02-01,10,1413
+624,Financial Asset Investing,South Australia,2026-02-01,629,1296
+624,Financial Asset Investing,Tasmania,2026-02-01,122,79
+624,Financial Asset Investing,Victoria,2026-02-01,3588,2678
+624,Financial Asset Investing,Western Australia,2026-02-01,1677,1867
+630,Insurance and Superannuation Funds nfd,Australian Capital Territory,2026-02-01,0,0
+630,Insurance and Superannuation Funds nfd,New South Wales,2026-02-01,0,880
+630,Insurance and Superannuation Funds nfd,Northern Territory,2026-02-01,0,0
+630,Insurance and Superannuation Funds nfd,Queensland,2026-02-01,0,298
+630,Insurance and Superannuation Funds nfd,South Australia,2026-02-01,1,134
+630,Insurance and Superannuation Funds nfd,Tasmania,2026-02-01,0,0
+630,Insurance and Superannuation Funds nfd,Victoria,2026-02-01,767,335
+630,Insurance and Superannuation Funds nfd,Western Australia,2026-02-01,0,154
+631,Life Insurance,Australian Capital Territory,2026-02-01,1,1
+631,Life Insurance,New South Wales,2026-02-01,2918,4823
+631,Life Insurance,Northern Territory,2026-02-01,2,2
+631,Life Insurance,Queensland,2026-02-01,613,538
+631,Life Insurance,South Australia,2026-02-01,0,180
+631,Life Insurance,Tasmania,2026-02-01,0,0
+631,Life Insurance,Victoria,2026-02-01,567,933
+631,Life Insurance,Western Australia,2026-02-01,758,381
+632,Health and General Insurance,Australian Capital Territory,2026-02-01,3,532
+632,Health and General Insurance,New South Wales,2026-02-01,47904,45441
+632,Health and General Insurance,Northern Territory,2026-02-01,309,371
+632,Health and General Insurance,Queensland,2026-02-01,18297,19218
+632,Health and General Insurance,South Australia,2026-02-01,5235,6580
+632,Health and General Insurance,Tasmania,2026-02-01,622,1216
+632,Health and General Insurance,Victoria,2026-02-01,31724,28207
+632,Health and General Insurance,Western Australia,2026-02-01,7492,6830
+633,Superannuation Funds,Australian Capital Territory,2026-02-01,914,340
+633,Superannuation Funds,New South Wales,2026-02-01,3349,3589
+633,Superannuation Funds,Northern Territory,2026-02-01,0,18
+633,Superannuation Funds,Queensland,2026-02-01,1959,4419
+633,Superannuation Funds,South Australia,2026-02-01,844,489
+633,Superannuation Funds,Tasmania,2026-02-01,479,243
+633,Superannuation Funds,Victoria,2026-02-01,8702,7869
+633,Superannuation Funds,Western Australia,2026-02-01,364,284
+640,Auxiliary Finance and Insurance Services nfd,Australian Capital Territory,2026-02-01,0,0
+640,Auxiliary Finance and Insurance Services nfd,New South Wales,2026-02-01,1,628
+640,Auxiliary Finance and Insurance Services nfd,Northern Territory,2026-02-01,0,0
+640,Auxiliary Finance and Insurance Services nfd,Queensland,2026-02-01,0,0
+640,Auxiliary Finance and Insurance Services nfd,South Australia,2026-02-01,0,275
+640,Auxiliary Finance and Insurance Services nfd,Tasmania,2026-02-01,0,82
+640,Auxiliary Finance and Insurance Services nfd,Victoria,2026-02-01,0,141
+640,Auxiliary Finance and Insurance Services nfd,Western Australia,2026-02-01,1,218
+641,Auxiliary Finance and Investment Services,Australian Capital Territory,2026-02-01,1610,1455
+641,Auxiliary Finance and Investment Services,New South Wales,2026-02-01,72935,75489
+641,Auxiliary Finance and Investment Services,Northern Territory,2026-02-01,184,234
+641,Auxiliary Finance and Investment Services,Queensland,2026-02-01,19288,20402
+641,Auxiliary Finance and Investment Services,South Australia,2026-02-01,6768,5612
+641,Auxiliary Finance and Investment Services,Tasmania,2026-02-01,962,1465
+641,Auxiliary Finance and Investment Services,Victoria,2026-02-01,46701,45479
+641,Auxiliary Finance and Investment Services,Western Australia,2026-02-01,10972,8851
+642,Auxiliary Insurance Services,Australian Capital Territory,2026-02-01,642,398
+642,Auxiliary Insurance Services,New South Wales,2026-02-01,9844,11224
+642,Auxiliary Insurance Services,Northern Territory,2026-02-01,104,195
+642,Auxiliary Insurance Services,Queensland,2026-02-01,6866,6485
+642,Auxiliary Insurance Services,South Australia,2026-02-01,1639,1405
+642,Auxiliary Insurance Services,Tasmania,2026-02-01,336,262
+642,Auxiliary Insurance Services,Victoria,2026-02-01,9142,5724
+642,Auxiliary Insurance Services,Western Australia,2026-02-01,1720,2134
+660,Rental and Hiring Services (except Real Estate) nfd,New South Wales,2026-02-01,1,236
+660,Rental and Hiring Services (except Real Estate) nfd,Northern Territory,2026-02-01,0,0
+660,Rental and Hiring Services (except Real Estate) nfd,Queensland,2026-02-01,9,236
+660,Rental and Hiring Services (except Real Estate) nfd,South Australia,2026-02-01,1,1
+660,Rental and Hiring Services (except Real Estate) nfd,Tasmania,2026-02-01,1,1
+660,Rental and Hiring Services (except Real Estate) nfd,Victoria,2026-02-01,0,0
+660,Rental and Hiring Services (except Real Estate) nfd,Western Australia,2026-02-01,7,337
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Australian Capital Territory,2026-02-01,3,114
+661,Motor Vehicle and Transport Equipment Rental and Hiring,New South Wales,2026-02-01,4552,3699
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Northern Territory,2026-02-01,462,294
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Queensland,2026-02-01,2289,1965
+661,Motor Vehicle and Transport Equipment Rental and Hiring,South Australia,2026-02-01,1347,718
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Tasmania,2026-02-01,648,809
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Victoria,2026-02-01,3034,2998
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Western Australia,2026-02-01,533,811
+662,Farm Animal and Bloodstock Leasing,New South Wales,2026-02-01,0,174
+662,Farm Animal and Bloodstock Leasing,Tasmania,2026-02-01,0,0
+662,Farm Animal and Bloodstock Leasing,Western Australia,2026-02-01,1,1
+663,Other Goods and Equipment Rental and Hiring,Australian Capital Territory,2026-02-01,473,118
+663,Other Goods and Equipment Rental and Hiring,New South Wales,2026-02-01,10338,6737
+663,Other Goods and Equipment Rental and Hiring,Northern Territory,2026-02-01,86,170
+663,Other Goods and Equipment Rental and Hiring,Queensland,2026-02-01,5356,6472
+663,Other Goods and Equipment Rental and Hiring,South Australia,2026-02-01,2243,1470
+663,Other Goods and Equipment Rental and Hiring,Tasmania,2026-02-01,375,538
+663,Other Goods and Equipment Rental and Hiring,Victoria,2026-02-01,4589,4813
+663,Other Goods and Equipment Rental and Hiring,Western Australia,2026-02-01,4986,5065
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Australian Capital Territory,2026-02-01,0,0
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,New South Wales,2026-02-01,0,0
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Northern Territory,2026-02-01,0,0
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Queensland,2026-02-01,1,1
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,South Australia,2026-02-01,0,0
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Tasmania,2026-02-01,0,0
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Victoria,2026-02-01,1,1
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Western Australia,2026-02-01,0,0
+670,Property Operators and Real Estate Services nfd,Australian Capital Territory,2026-02-01,1,1
+670,Property Operators and Real Estate Services nfd,New South Wales,2026-02-01,14,189
+670,Property Operators and Real Estate Services nfd,Northern Territory,2026-02-01,5,30
+670,Property Operators and Real Estate Services nfd,Queensland,2026-02-01,15,15
+670,Property Operators and Real Estate Services nfd,South Australia,2026-02-01,3,56
+670,Property Operators and Real Estate Services nfd,Tasmania,2026-02-01,1,1
+670,Property Operators and Real Estate Services nfd,Victoria,2026-02-01,623,609
+670,Property Operators and Real Estate Services nfd,Western Australia,2026-02-01,13,438
+671,Property Operators,Australian Capital Territory,2026-02-01,702,1094
+671,Property Operators,New South Wales,2026-02-01,12259,12500
+671,Property Operators,Northern Territory,2026-02-01,586,554
+671,Property Operators,Queensland,2026-02-01,9618,9879
+671,Property Operators,South Australia,2026-02-01,572,2237
+671,Property Operators,Tasmania,2026-02-01,120,193
+671,Property Operators,Victoria,2026-02-01,8986,9573
+671,Property Operators,Western Australia,2026-02-01,2020,3001
+672,Real Estate Services,Australian Capital Territory,2026-02-01,1187,2661
+672,Real Estate Services,New South Wales,2026-02-01,40573,50447
+672,Real Estate Services,Northern Territory,2026-02-01,1102,1169
+672,Real Estate Services,Queensland,2026-02-01,30924,32613
+672,Real Estate Services,South Australia,2026-02-01,10789,7432
+672,Real Estate Services,Tasmania,2026-02-01,1342,1863
+672,Real Estate Services,Victoria,2026-02-01,30694,32138
+672,Real Estate Services,Western Australia,2026-02-01,12024,17276
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Australian Capital Territory,2026-02-01,1,136
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",New South Wales,2026-02-01,6,589
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Northern Territory,2026-02-01,0,20
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Queensland,2026-02-01,9,450
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",South Australia,2026-02-01,1,434
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Tasmania,2026-02-01,1,33
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Victoria,2026-02-01,556,1614
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Western Australia,2026-02-01,10,362
+691,Scientific Research Services,Australian Capital Territory,2026-02-01,2303,2682
+691,Scientific Research Services,New South Wales,2026-02-01,16601,16509
+691,Scientific Research Services,Northern Territory,2026-02-01,417,621
+691,Scientific Research Services,Queensland,2026-02-01,5528,9790
+691,Scientific Research Services,South Australia,2026-02-01,3491,4372
+691,Scientific Research Services,Tasmania,2026-02-01,1526,1598
+691,Scientific Research Services,Victoria,2026-02-01,17741,22298
+691,Scientific Research Services,Western Australia,2026-02-01,6866,5524
+692,"Architectural, Engineering and Technical Services",Australian Capital Territory,2026-02-01,4610,4019
+692,"Architectural, Engineering and Technical Services",New South Wales,2026-02-01,106238,106962
+692,"Architectural, Engineering and Technical Services",Northern Territory,2026-02-01,1315,1465
+692,"Architectural, Engineering and Technical Services",Queensland,2026-02-01,76468,75984
+692,"Architectural, Engineering and Technical Services",South Australia,2026-02-01,22872,19521
+692,"Architectural, Engineering and Technical Services",Tasmania,2026-02-01,4078,4250
+692,"Architectural, Engineering and Technical Services",Victoria,2026-02-01,87728,83208
+692,"Architectural, Engineering and Technical Services",Western Australia,2026-02-01,47659,43125
+693,Legal and Accounting Services,Australian Capital Territory,2026-02-01,5437,7739
+693,Legal and Accounting Services,New South Wales,2026-02-01,135988,113781
+693,Legal and Accounting Services,Northern Territory,2026-02-01,1930,2329
+693,Legal and Accounting Services,Queensland,2026-02-01,66672,59507
+693,Legal and Accounting Services,South Australia,2026-02-01,16466,17712
+693,Legal and Accounting Services,Tasmania,2026-02-01,3054,4794
+693,Legal and Accounting Services,Victoria,2026-02-01,86522,92760
+693,Legal and Accounting Services,Western Australia,2026-02-01,33213,31307
+694,Advertising Services,Australian Capital Territory,2026-02-01,480,551
+694,Advertising Services,New South Wales,2026-02-01,13503,16307
+694,Advertising Services,Northern Territory,2026-02-01,246,144
+694,Advertising Services,Queensland,2026-02-01,6720,4339
+694,Advertising Services,South Australia,2026-02-01,1202,626
+694,Advertising Services,Tasmania,2026-02-01,3,65
+694,Advertising Services,Victoria,2026-02-01,8753,10979
+694,Advertising Services,Western Australia,2026-02-01,1774,2807
+695,Market Research and Statistical Services,Australian Capital Territory,2026-02-01,1175,1311
+695,Market Research and Statistical Services,New South Wales,2026-02-01,20745,17781
+695,Market Research and Statistical Services,Northern Territory,2026-02-01,194,247
+695,Market Research and Statistical Services,Queensland,2026-02-01,8206,7009
+695,Market Research and Statistical Services,South Australia,2026-02-01,2001,1910
+695,Market Research and Statistical Services,Tasmania,2026-02-01,126,339
+695,Market Research and Statistical Services,Victoria,2026-02-01,12694,13715
+695,Market Research and Statistical Services,Western Australia,2026-02-01,1804,1404
+696,Management and Related Consulting Services,Australian Capital Territory,2026-02-01,8858,6590
+696,Management and Related Consulting Services,New South Wales,2026-02-01,51626,46779
+696,Management and Related Consulting Services,Northern Territory,2026-02-01,1375,988
+696,Management and Related Consulting Services,Queensland,2026-02-01,19818,18506
+696,Management and Related Consulting Services,South Australia,2026-02-01,4576,6663
+696,Management and Related Consulting Services,Tasmania,2026-02-01,2101,1807
+696,Management and Related Consulting Services,Victoria,2026-02-01,33182,37799
+696,Management and Related Consulting Services,Western Australia,2026-02-01,13131,15060
+697,Veterinary Services,Australian Capital Territory,2026-02-01,671,527
+697,Veterinary Services,New South Wales,2026-02-01,12225,11136
+697,Veterinary Services,Northern Territory,2026-02-01,82,211
+697,Veterinary Services,Queensland,2026-02-01,4339,7998
+697,Veterinary Services,South Australia,2026-02-01,3572,2623
+697,Veterinary Services,Tasmania,2026-02-01,910,1269
+697,Veterinary Services,Victoria,2026-02-01,13981,13472
+697,Veterinary Services,Western Australia,2026-02-01,5536,4578
+699,"Other Professional, Scientific and Technical Services",Australian Capital Territory,2026-02-01,725,1151
+699,"Other Professional, Scientific and Technical Services",New South Wales,2026-02-01,9243,9590
+699,"Other Professional, Scientific and Technical Services",Northern Territory,2026-02-01,108,302
+699,"Other Professional, Scientific and Technical Services",Queensland,2026-02-01,7233,6173
+699,"Other Professional, Scientific and Technical Services",South Australia,2026-02-01,1785,2238
+699,"Other Professional, Scientific and Technical Services",Tasmania,2026-02-01,679,676
+699,"Other Professional, Scientific and Technical Services",Victoria,2026-02-01,14535,11182
+699,"Other Professional, Scientific and Technical Services",Western Australia,2026-02-01,5472,3411
+700,Computer System Design and Related Services,Australian Capital Territory,2026-02-01,16409,14188
+700,Computer System Design and Related Services,New South Wales,2026-02-01,152993,142800
+700,Computer System Design and Related Services,Northern Territory,2026-02-01,1597,1366
+700,Computer System Design and Related Services,Queensland,2026-02-01,52820,48215
+700,Computer System Design and Related Services,South Australia,2026-02-01,14686,13615
+700,Computer System Design and Related Services,Tasmania,2026-02-01,2551,3386
+700,Computer System Design and Related Services,Victoria,2026-02-01,119459,114520
+700,Computer System Design and Related Services,Western Australia,2026-02-01,20628,24373
+720,Administrative Services nfd,Australian Capital Territory,2026-02-01,0,0
+720,Administrative Services nfd,New South Wales,2026-02-01,0,0
+720,Administrative Services nfd,Northern Territory,2026-02-01,2,2
+720,Administrative Services nfd,Queensland,2026-02-01,8,8
+720,Administrative Services nfd,South Australia,2026-02-01,1,1
+720,Administrative Services nfd,Tasmania,2026-02-01,0,62
+720,Administrative Services nfd,Victoria,2026-02-01,1,1
+720,Administrative Services nfd,Western Australia,2026-02-01,3,3
+721,Employment Services,Australian Capital Territory,2026-02-01,1358,1926
+721,Employment Services,New South Wales,2026-02-01,24180,21960
+721,Employment Services,Northern Territory,2026-02-01,549,731
+721,Employment Services,Queensland,2026-02-01,17506,15057
+721,Employment Services,South Australia,2026-02-01,5612,5867
+721,Employment Services,Tasmania,2026-02-01,1728,1485
+721,Employment Services,Victoria,2026-02-01,23158,27490
+721,Employment Services,Western Australia,2026-02-01,10575,10168
+722,Travel Agency and Tour Arrangement Services,Australian Capital Territory,2026-02-01,637,571
+722,Travel Agency and Tour Arrangement Services,New South Wales,2026-02-01,14288,12717
+722,Travel Agency and Tour Arrangement Services,Northern Territory,2026-02-01,336,563
+722,Travel Agency and Tour Arrangement Services,Queensland,2026-02-01,8689,9330
+722,Travel Agency and Tour Arrangement Services,South Australia,2026-02-01,2852,2314
+722,Travel Agency and Tour Arrangement Services,Tasmania,2026-02-01,477,866
+722,Travel Agency and Tour Arrangement Services,Victoria,2026-02-01,5727,7401
+722,Travel Agency and Tour Arrangement Services,Western Australia,2026-02-01,3325,3842
+729,Other Administrative Services,Australian Capital Territory,2026-02-01,1264,1456
+729,Other Administrative Services,New South Wales,2026-02-01,27736,23115
+729,Other Administrative Services,Northern Territory,2026-02-01,532,726
+729,Other Administrative Services,Queensland,2026-02-01,22586,18034
+729,Other Administrative Services,South Australia,2026-02-01,6183,4570
+729,Other Administrative Services,Tasmania,2026-02-01,738,795
+729,Other Administrative Services,Victoria,2026-02-01,23128,21836
+729,Other Administrative Services,Western Australia,2026-02-01,5740,7203
+730,"Building Cleaning, Pest Control and Other Support Services nfd",New South Wales,2026-02-01,0,0
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Northern Territory,2026-02-01,0,0
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Queensland,2026-02-01,1,207
+730,"Building Cleaning, Pest Control and Other Support Services nfd",South Australia,2026-02-01,0,128
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Tasmania,2026-02-01,0,0
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Victoria,2026-02-01,1,1
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Western Australia,2026-02-01,0,84
+731,"Building Cleaning, Pest Control and Gardening Services",Australian Capital Territory,2026-02-01,3203,4023
+731,"Building Cleaning, Pest Control and Gardening Services",New South Wales,2026-02-01,72805,67246
+731,"Building Cleaning, Pest Control and Gardening Services",Northern Territory,2026-02-01,2311,2146
+731,"Building Cleaning, Pest Control and Gardening Services",Queensland,2026-02-01,49752,47196
+731,"Building Cleaning, Pest Control and Gardening Services",South Australia,2026-02-01,17012,18550
+731,"Building Cleaning, Pest Control and Gardening Services",Tasmania,2026-02-01,5312,5221
+731,"Building Cleaning, Pest Control and Gardening Services",Victoria,2026-02-01,52992,53165
+731,"Building Cleaning, Pest Control and Gardening Services",Western Australia,2026-02-01,22102,27422
+732,Packaging Services,Australian Capital Territory,2026-02-01,0,0
+732,Packaging Services,New South Wales,2026-02-01,3054,4325
+732,Packaging Services,Northern Territory,2026-02-01,3,3
+732,Packaging Services,Queensland,2026-02-01,506,773
+732,Packaging Services,South Australia,2026-02-01,658,942
+732,Packaging Services,Tasmania,2026-02-01,204,84
+732,Packaging Services,Victoria,2026-02-01,3560,2737
+732,Packaging Services,Western Australia,2026-02-01,2169,1070
+750,Public Administration nfd,Australian Capital Territory,2026-02-01,4750,4582
+750,Public Administration nfd,New South Wales,2026-02-01,4761,8129
+750,Public Administration nfd,Northern Territory,2026-02-01,475,216
+750,Public Administration nfd,Queensland,2026-02-01,1165,2000
+750,Public Administration nfd,South Australia,2026-02-01,1425,2757
+750,Public Administration nfd,Tasmania,2026-02-01,753,596
+750,Public Administration nfd,Victoria,2026-02-01,7118,6425
+750,Public Administration nfd,Western Australia,2026-02-01,3150,2463
+751,Central Government Administration,Australian Capital Territory,2026-02-01,41692,34860
+751,Central Government Administration,New South Wales,2026-02-01,43873,52337
+751,Central Government Administration,Northern Territory,2026-02-01,1533,2135
+751,Central Government Administration,Queensland,2026-02-01,30997,37279
+751,Central Government Administration,South Australia,2026-02-01,12925,12785
+751,Central Government Administration,Tasmania,2026-02-01,5943,5639
+751,Central Government Administration,Victoria,2026-02-01,40050,38719
+751,Central Government Administration,Western Australia,2026-02-01,14125,17445
+752,State Government Administration,Australian Capital Territory,2026-02-01,12834,10109
+752,State Government Administration,New South Wales,2026-02-01,76687,83694
+752,State Government Administration,Northern Territory,2026-02-01,7193,7040
+752,State Government Administration,Queensland,2026-02-01,49188,49674
+752,State Government Administration,South Australia,2026-02-01,11197,11652
+752,State Government Administration,Tasmania,2026-02-01,5288,6167
+752,State Government Administration,Victoria,2026-02-01,52112,46618
+752,State Government Administration,Western Australia,2026-02-01,28369,23629
+753,Local Government Administration,Australian Capital Territory,2026-02-01,468,1542
+753,Local Government Administration,New South Wales,2026-02-01,45604,39895
+753,Local Government Administration,Northern Territory,2026-02-01,4590,3996
+753,Local Government Administration,Queensland,2026-02-01,36162,43641
+753,Local Government Administration,South Australia,2026-02-01,9518,8560
+753,Local Government Administration,Tasmania,2026-02-01,2927,3528
+753,Local Government Administration,Victoria,2026-02-01,30571,36469
+753,Local Government Administration,Western Australia,2026-02-01,20933,17299
+754,Justice,Australian Capital Territory,2026-02-01,1146,1102
+754,Justice,New South Wales,2026-02-01,6992,10454
+754,Justice,Northern Territory,2026-02-01,339,431
+754,Justice,Queensland,2026-02-01,4452,6633
+754,Justice,South Australia,2026-02-01,2020,1485
+754,Justice,Tasmania,2026-02-01,1253,1013
+754,Justice,Victoria,2026-02-01,7381,7611
+754,Justice,Western Australia,2026-02-01,2874,3777
+755,Government Representation,Australian Capital Territory,2026-02-01,386,281
+755,Government Representation,New South Wales,2026-02-01,613,657
+755,Government Representation,Northern Territory,2026-02-01,0,50
+755,Government Representation,Queensland,2026-02-01,2,2
+755,Government Representation,South Australia,2026-02-01,0,225
+755,Government Representation,Tasmania,2026-02-01,145,36
+755,Government Representation,Victoria,2026-02-01,1,323
+755,Government Representation,Western Australia,2026-02-01,1,1
+760,Defence,Australian Capital Territory,2026-02-01,8923,10205
+760,Defence,New South Wales,2026-02-01,12858,10099
+760,Defence,Northern Territory,2026-02-01,1744,1510
+760,Defence,Queensland,2026-02-01,6532,8175
+760,Defence,South Australia,2026-02-01,6829,7326
+760,Defence,Tasmania,2026-02-01,295,232
+760,Defence,Victoria,2026-02-01,7673,9693
+760,Defence,Western Australia,2026-02-01,2374,2591
+770,"Public Order, Safety and Regulatory Services nfd",Australian Capital Territory,2026-02-01,0,139
+770,"Public Order, Safety and Regulatory Services nfd",New South Wales,2026-02-01,1,1
+770,"Public Order, Safety and Regulatory Services nfd",Northern Territory,2026-02-01,2,2
+770,"Public Order, Safety and Regulatory Services nfd",Queensland,2026-02-01,1,137
+770,"Public Order, Safety and Regulatory Services nfd",South Australia,2026-02-01,297,353
+770,"Public Order, Safety and Regulatory Services nfd",Tasmania,2026-02-01,1,1
+770,"Public Order, Safety and Regulatory Services nfd",Victoria,2026-02-01,0,261
+770,"Public Order, Safety and Regulatory Services nfd",Western Australia,2026-02-01,1,87
+771,Public Order and Safety Services,Australian Capital Territory,2026-02-01,7013,6677
+771,Public Order and Safety Services,New South Wales,2026-02-01,86075,76895
+771,Public Order and Safety Services,Northern Territory,2026-02-01,6154,6589
+771,Public Order and Safety Services,Queensland,2026-02-01,51782,56108
+771,Public Order and Safety Services,South Australia,2026-02-01,19907,18036
+771,Public Order and Safety Services,Tasmania,2026-02-01,4404,4409
+771,Public Order and Safety Services,Victoria,2026-02-01,57146,61635
+771,Public Order and Safety Services,Western Australia,2026-02-01,28568,29672
+772,Regulatory Services,Australian Capital Territory,2026-02-01,1265,796
+772,Regulatory Services,New South Wales,2026-02-01,5083,4552
+772,Regulatory Services,Northern Territory,2026-02-01,163,73
+772,Regulatory Services,Queensland,2026-02-01,2161,1935
+772,Regulatory Services,South Australia,2026-02-01,837,701
+772,Regulatory Services,Tasmania,2026-02-01,215,258
+772,Regulatory Services,Victoria,2026-02-01,2627,2918
+772,Regulatory Services,Western Australia,2026-02-01,880,1023
+800,Preschool and School Education nfd,New South Wales,2026-02-01,2,156
+800,Preschool and School Education nfd,Northern Territory,2026-02-01,284,98
+800,Preschool and School Education nfd,Queensland,2026-02-01,26,26
+800,Preschool and School Education nfd,South Australia,2026-02-01,18,176
+800,Preschool and School Education nfd,Tasmania,2026-02-01,0,30
+800,Preschool and School Education nfd,Victoria,2026-02-01,596,977
+800,Preschool and School Education nfd,Western Australia,2026-02-01,60,410
+801,Preschool Education,Australian Capital Territory,2026-02-01,1508,2378
+801,Preschool Education,New South Wales,2026-02-01,34029,38870
+801,Preschool Education,Northern Territory,2026-02-01,818,728
+801,Preschool Education,Queensland,2026-02-01,24859,22379
+801,Preschool Education,South Australia,2026-02-01,5606,6048
+801,Preschool Education,Tasmania,2026-02-01,1441,793
+801,Preschool Education,Victoria,2026-02-01,35435,35272
+801,Preschool Education,Western Australia,2026-02-01,7377,6923
+802,School Education,Australian Capital Territory,2026-02-01,12959,10977
+802,School Education,New South Wales,2026-02-01,185789,189932
+802,School Education,Northern Territory,2026-02-01,10150,10046
+802,School Education,Queensland,2026-02-01,149490,134310
+802,School Education,South Australia,2026-02-01,46607,45460
+802,School Education,Tasmania,2026-02-01,13144,14348
+802,School Education,Victoria,2026-02-01,178491,183534
+802,School Education,Western Australia,2026-02-01,75728,74516
+810,Tertiary Education,Australian Capital Territory,2026-02-01,8108,9330
+810,Tertiary Education,New South Wales,2026-02-01,89769,96058
+810,Tertiary Education,Northern Territory,2026-02-01,1905,2081
+810,Tertiary Education,Queensland,2026-02-01,39119,44896
+810,Tertiary Education,South Australia,2026-02-01,18921,19887
+810,Tertiary Education,Tasmania,2026-02-01,4253,5053
+810,Tertiary Education,Victoria,2026-02-01,84747,82361
+810,Tertiary Education,Western Australia,2026-02-01,33841,27420
+820,"Adult, Community and Other Education nfd",Australian Capital Territory,2026-02-01,354,197
+820,"Adult, Community and Other Education nfd",New South Wales,2026-02-01,0,0
+820,"Adult, Community and Other Education nfd",Northern Territory,2026-02-01,79,51
+820,"Adult, Community and Other Education nfd",Queensland,2026-02-01,447,419
+820,"Adult, Community and Other Education nfd",South Australia,2026-02-01,1,305
+820,"Adult, Community and Other Education nfd",Tasmania,2026-02-01,0,41
+820,"Adult, Community and Other Education nfd",Victoria,2026-02-01,591,372
+820,"Adult, Community and Other Education nfd",Western Australia,2026-02-01,3,301
+821,"Adult, Community and Other Education",Australian Capital Territory,2026-02-01,5174,4319
+821,"Adult, Community and Other Education",New South Wales,2026-02-01,79152,82873
+821,"Adult, Community and Other Education",Northern Territory,2026-02-01,1225,1594
+821,"Adult, Community and Other Education",Queensland,2026-02-01,46126,48108
+821,"Adult, Community and Other Education",South Australia,2026-02-01,11701,13392
+821,"Adult, Community and Other Education",Tasmania,2026-02-01,3960,4045
+821,"Adult, Community and Other Education",Victoria,2026-02-01,63274,52810
+821,"Adult, Community and Other Education",Western Australia,2026-02-01,22616,25367
+822,Educational Support Services,Australian Capital Territory,2026-02-01,270,209
+822,Educational Support Services,New South Wales,2026-02-01,662,1600
+822,Educational Support Services,Northern Territory,2026-02-01,12,68
+822,Educational Support Services,Queensland,2026-02-01,1134,1501
+822,Educational Support Services,South Australia,2026-02-01,731,618
+822,Educational Support Services,Tasmania,2026-02-01,0,211
+822,Educational Support Services,Victoria,2026-02-01,2421,3691
+822,Educational Support Services,Western Australia,2026-02-01,843,1014
+840,Hospitals,Australian Capital Territory,2026-02-01,6616,8805
+840,Hospitals,New South Wales,2026-02-01,170076,160067
+840,Hospitals,Northern Territory,2026-02-01,7730,7931
+840,Hospitals,Queensland,2026-02-01,151764,148003
+840,Hospitals,South Australia,2026-02-01,49779,45688
+840,Hospitals,Tasmania,2026-02-01,15167,13425
+840,Hospitals,Victoria,2026-02-01,182565,175236
+840,Hospitals,Western Australia,2026-02-01,72170,72425
+850,Medical and Other Health Care Services nfd,Australian Capital Territory,2026-02-01,5,160
+850,Medical and Other Health Care Services nfd,New South Wales,2026-02-01,1869,7283
+850,Medical and Other Health Care Services nfd,Northern Territory,2026-02-01,55,270
+850,Medical and Other Health Care Services nfd,Queensland,2026-02-01,1933,2504
+850,Medical and Other Health Care Services nfd,South Australia,2026-02-01,312,979
+850,Medical and Other Health Care Services nfd,Tasmania,2026-02-01,522,474
+850,Medical and Other Health Care Services nfd,Victoria,2026-02-01,1150,4215
+850,Medical and Other Health Care Services nfd,Western Australia,2026-02-01,1008,1314
+851,Medical Services,Australian Capital Territory,2026-02-01,4425,5045
+851,Medical Services,New South Wales,2026-02-01,70284,70253
+851,Medical Services,Northern Territory,2026-02-01,3056,3260
+851,Medical Services,Queensland,2026-02-01,49577,52869
+851,Medical Services,South Australia,2026-02-01,22349,20176
+851,Medical Services,Tasmania,2026-02-01,4991,4717
+851,Medical Services,Victoria,2026-02-01,57182,56652
+851,Medical Services,Western Australia,2026-02-01,20757,24496
+852,Pathology and Diagnostic Imaging Services,Australian Capital Territory,2026-02-01,369,1141
+852,Pathology and Diagnostic Imaging Services,New South Wales,2026-02-01,18688,24779
+852,Pathology and Diagnostic Imaging Services,Northern Territory,2026-02-01,654,400
+852,Pathology and Diagnostic Imaging Services,Queensland,2026-02-01,14793,14105
+852,Pathology and Diagnostic Imaging Services,South Australia,2026-02-01,7899,7511
+852,Pathology and Diagnostic Imaging Services,Tasmania,2026-02-01,343,991
+852,Pathology and Diagnostic Imaging Services,Victoria,2026-02-01,20371,18664
+852,Pathology and Diagnostic Imaging Services,Western Australia,2026-02-01,3572,5008
+853,Allied Health Services,Australian Capital Territory,2026-02-01,5923,4913
+853,Allied Health Services,New South Wales,2026-02-01,99484,97347
+853,Allied Health Services,Northern Territory,2026-02-01,2148,3050
+853,Allied Health Services,Queensland,2026-02-01,82509,72381
+853,Allied Health Services,South Australia,2026-02-01,22066,20852
+853,Allied Health Services,Tasmania,2026-02-01,3855,4658
+853,Allied Health Services,Victoria,2026-02-01,102847,91557
+853,Allied Health Services,Western Australia,2026-02-01,41133,35174
+859,Other Health Care Services,Australian Capital Territory,2026-02-01,751,1152
+859,Other Health Care Services,New South Wales,2026-02-01,18344,18388
+859,Other Health Care Services,Northern Territory,2026-02-01,1888,1169
+859,Other Health Care Services,Queensland,2026-02-01,8055,12575
+859,Other Health Care Services,South Australia,2026-02-01,4254,4851
+859,Other Health Care Services,Tasmania,2026-02-01,1209,1666
+859,Other Health Care Services,Victoria,2026-02-01,14046,17330
+859,Other Health Care Services,Western Australia,2026-02-01,7710,7738
+860,Residential Care Services,Australian Capital Territory,2026-02-01,4315,4147
+860,Residential Care Services,New South Wales,2026-02-01,90479,89753
+860,Residential Care Services,Northern Territory,2026-02-01,2180,1548
+860,Residential Care Services,Queensland,2026-02-01,67349,64443
+860,Residential Care Services,South Australia,2026-02-01,32849,29714
+860,Residential Care Services,Tasmania,2026-02-01,8769,7414
+860,Residential Care Services,Victoria,2026-02-01,74754,72835
+860,Residential Care Services,Western Australia,2026-02-01,24667,29002
+870,Social Assistance Services nfd,Australian Capital Territory,2026-02-01,6,161
+870,Social Assistance Services nfd,New South Wales,2026-02-01,5391,3609
+870,Social Assistance Services nfd,Northern Territory,2026-02-01,278,303
+870,Social Assistance Services nfd,Queensland,2026-02-01,2988,3542
+870,Social Assistance Services nfd,South Australia,2026-02-01,1024,1196
+870,Social Assistance Services nfd,Tasmania,2026-02-01,229,241
+870,Social Assistance Services nfd,Victoria,2026-02-01,4321,4712
+870,Social Assistance Services nfd,Western Australia,2026-02-01,3620,2481
+871,Child Care Services,Australian Capital Territory,2026-02-01,4457,3879
+871,Child Care Services,New South Wales,2026-02-01,67264,64973
+871,Child Care Services,Northern Territory,2026-02-01,1894,1802
+871,Child Care Services,Queensland,2026-02-01,36712,39563
+871,Child Care Services,South Australia,2026-02-01,9918,11628
+871,Child Care Services,Tasmania,2026-02-01,2794,2825
+871,Child Care Services,Victoria,2026-02-01,29197,33950
+871,Child Care Services,Western Australia,2026-02-01,12498,14326
+879,Other Social Assistance Services,Australian Capital Territory,2026-02-01,7375,7838
+879,Other Social Assistance Services,New South Wales,2026-02-01,144579,147963
+879,Other Social Assistance Services,Northern Territory,2026-02-01,8595,7311
+879,Other Social Assistance Services,Queensland,2026-02-01,121554,118118
+879,Other Social Assistance Services,South Australia,2026-02-01,51046,47506
+879,Other Social Assistance Services,Tasmania,2026-02-01,14782,13519
+879,Other Social Assistance Services,Victoria,2026-02-01,145531,146866
+879,Other Social Assistance Services,Western Australia,2026-02-01,46320,47762
+890,Heritage Activities nfd,Australian Capital Territory,2026-02-01,0,0
+890,Heritage Activities nfd,New South Wales,2026-02-01,0,0
+890,Heritage Activities nfd,Northern Territory,2026-02-01,2,2
+890,Heritage Activities nfd,Queensland,2026-02-01,0,0
+890,Heritage Activities nfd,South Australia,2026-02-01,0,0
+890,Heritage Activities nfd,Tasmania,2026-02-01,0,0
+890,Heritage Activities nfd,Victoria,2026-02-01,0,0
+890,Heritage Activities nfd,Western Australia,2026-02-01,0,0
+891,Museum Operation,Australian Capital Territory,2026-02-01,1216,1167
+891,Museum Operation,New South Wales,2026-02-01,4136,2654
+891,Museum Operation,Northern Territory,2026-02-01,183,248
+891,Museum Operation,Queensland,2026-02-01,790,988
+891,Museum Operation,South Australia,2026-02-01,226,400
+891,Museum Operation,Tasmania,2026-02-01,111,591
+891,Museum Operation,Victoria,2026-02-01,2063,3048
+891,Museum Operation,Western Australia,2026-02-01,1282,1268
+892,Parks and Gardens Operations,Australian Capital Territory,2026-02-01,230,180
+892,Parks and Gardens Operations,New South Wales,2026-02-01,7492,6816
+892,Parks and Gardens Operations,Northern Territory,2026-02-01,1809,1136
+892,Parks and Gardens Operations,Queensland,2026-02-01,3658,4896
+892,Parks and Gardens Operations,South Australia,2026-02-01,2266,2871
+892,Parks and Gardens Operations,Tasmania,2026-02-01,497,979
+892,Parks and Gardens Operations,Victoria,2026-02-01,6952,5454
+892,Parks and Gardens Operations,Western Australia,2026-02-01,2274,3631
+900,Creative and Performing Arts Activities,Australian Capital Territory,2026-02-01,1893,902
+900,Creative and Performing Arts Activities,New South Wales,2026-02-01,18820,16977
+900,Creative and Performing Arts Activities,Northern Territory,2026-02-01,502,563
+900,Creative and Performing Arts Activities,Queensland,2026-02-01,8182,8201
+900,Creative and Performing Arts Activities,South Australia,2026-02-01,3854,2479
+900,Creative and Performing Arts Activities,Tasmania,2026-02-01,1588,1600
+900,Creative and Performing Arts Activities,Victoria,2026-02-01,23090,19423
+900,Creative and Performing Arts Activities,Western Australia,2026-02-01,4309,3726
+910,Sports and Recreation Activities nfd,Australian Capital Territory,2026-02-01,3,258
+910,Sports and Recreation Activities nfd,New South Wales,2026-02-01,1197,732
+910,Sports and Recreation Activities nfd,Northern Territory,2026-02-01,85,34
+910,Sports and Recreation Activities nfd,Queensland,2026-02-01,8,198
+910,Sports and Recreation Activities nfd,South Australia,2026-02-01,620,547
+910,Sports and Recreation Activities nfd,Tasmania,2026-02-01,3,140
+910,Sports and Recreation Activities nfd,Victoria,2026-02-01,657,453
+910,Sports and Recreation Activities nfd,Western Australia,2026-02-01,8,403
+911,Sports and Physical Recreation Activities,Australian Capital Territory,2026-02-01,2003,2694
+911,Sports and Physical Recreation Activities,New South Wales,2026-02-01,34195,39294
+911,Sports and Physical Recreation Activities,Northern Territory,2026-02-01,1046,996
+911,Sports and Physical Recreation Activities,Queensland,2026-02-01,21030,20836
+911,Sports and Physical Recreation Activities,South Australia,2026-02-01,7587,7553
+911,Sports and Physical Recreation Activities,Tasmania,2026-02-01,2649,1973
+911,Sports and Physical Recreation Activities,Victoria,2026-02-01,32223,31608
+911,Sports and Physical Recreation Activities,Western Australia,2026-02-01,13884,11872
+912,Horse and Dog Racing Activities,Australian Capital Territory,2026-02-01,627,158
+912,Horse and Dog Racing Activities,New South Wales,2026-02-01,1075,2006
+912,Horse and Dog Racing Activities,Northern Territory,2026-02-01,4,87
+912,Horse and Dog Racing Activities,Queensland,2026-02-01,2663,2356
+912,Horse and Dog Racing Activities,South Australia,2026-02-01,785,736
+912,Horse and Dog Racing Activities,Tasmania,2026-02-01,155,96
+912,Horse and Dog Racing Activities,Victoria,2026-02-01,2374,2947
+912,Horse and Dog Racing Activities,Western Australia,2026-02-01,999,1049
+913,Amusement and Other Recreation Activities,Australian Capital Territory,2026-02-01,241,784
+913,Amusement and Other Recreation Activities,New South Wales,2026-02-01,4950,4670
+913,Amusement and Other Recreation Activities,Northern Territory,2026-02-01,31,58
+913,Amusement and Other Recreation Activities,Queensland,2026-02-01,8607,5098
+913,Amusement and Other Recreation Activities,South Australia,2026-02-01,862,573
+913,Amusement and Other Recreation Activities,Tasmania,2026-02-01,4,41
+913,Amusement and Other Recreation Activities,Victoria,2026-02-01,6320,4180
+913,Amusement and Other Recreation Activities,Western Australia,2026-02-01,2527,2103
+920,Gambling Activities,Australian Capital Territory,2026-02-01,2,57
+920,Gambling Activities,New South Wales,2026-02-01,5126,6189
+920,Gambling Activities,Northern Territory,2026-02-01,1658,1268
+920,Gambling Activities,Queensland,2026-02-01,3506,5945
+920,Gambling Activities,South Australia,2026-02-01,1294,1361
+920,Gambling Activities,Tasmania,2026-02-01,166,229
+920,Gambling Activities,Victoria,2026-02-01,7587,6903
+920,Gambling Activities,Western Australia,2026-02-01,754,2416
+940,Repair and Maintenance nfd,Australian Capital Territory,2026-02-01,0,0
+940,Repair and Maintenance nfd,New South Wales,2026-02-01,17,202
+940,Repair and Maintenance nfd,Northern Territory,2026-02-01,11,11
+940,Repair and Maintenance nfd,Queensland,2026-02-01,991,762
+940,Repair and Maintenance nfd,South Australia,2026-02-01,4,4
+940,Repair and Maintenance nfd,Tasmania,2026-02-01,2,2
+940,Repair and Maintenance nfd,Victoria,2026-02-01,504,255
+940,Repair and Maintenance nfd,Western Australia,2026-02-01,55,55
+941,Automotive Repair and Maintenance,Australian Capital Territory,2026-02-01,1724,1586
+941,Automotive Repair and Maintenance,New South Wales,2026-02-01,51141,44645
+941,Automotive Repair and Maintenance,Northern Territory,2026-02-01,2965,2268
+941,Automotive Repair and Maintenance,Queensland,2026-02-01,35828,41365
+941,Automotive Repair and Maintenance,South Australia,2026-02-01,11136,10211
+941,Automotive Repair and Maintenance,Tasmania,2026-02-01,3861,4004
+941,Automotive Repair and Maintenance,Victoria,2026-02-01,51977,41321
+941,Automotive Repair and Maintenance,Western Australia,2026-02-01,23869,19597
+942,Machinery and Equipment Repair and Maintenance,Australian Capital Territory,2026-02-01,238,186
+942,Machinery and Equipment Repair and Maintenance,New South Wales,2026-02-01,27510,22463
+942,Machinery and Equipment Repair and Maintenance,Northern Territory,2026-02-01,1159,1198
+942,Machinery and Equipment Repair and Maintenance,Queensland,2026-02-01,18677,18751
+942,Machinery and Equipment Repair and Maintenance,South Australia,2026-02-01,3453,5992
+942,Machinery and Equipment Repair and Maintenance,Tasmania,2026-02-01,2027,1619
+942,Machinery and Equipment Repair and Maintenance,Victoria,2026-02-01,18255,16881
+942,Machinery and Equipment Repair and Maintenance,Western Australia,2026-02-01,11230,12275
+949,Other Repair and Maintenance,Australian Capital Territory,2026-02-01,1,30
+949,Other Repair and Maintenance,New South Wales,2026-02-01,5475,3282
+949,Other Repair and Maintenance,Northern Territory,2026-02-01,2,2
+949,Other Repair and Maintenance,Queensland,2026-02-01,2621,1539
+949,Other Repair and Maintenance,South Australia,2026-02-01,839,1005
+949,Other Repair and Maintenance,Tasmania,2026-02-01,154,125
+949,Other Repair and Maintenance,Victoria,2026-02-01,3315,2952
+949,Other Repair and Maintenance,Western Australia,2026-02-01,372,615
+950,Personal and Other Services nfd,New South Wales,2026-02-01,0,0
+950,Personal and Other Services nfd,Queensland,2026-02-01,0,0
+950,Personal and Other Services nfd,South Australia,2026-02-01,1,1
+950,Personal and Other Services nfd,Tasmania,2026-02-01,0,0
+950,Personal and Other Services nfd,Victoria,2026-02-01,1,1
+950,Personal and Other Services nfd,Western Australia,2026-02-01,0,0
+951,Personal Care Services,Australian Capital Territory,2026-02-01,1837,1015
+951,Personal Care Services,New South Wales,2026-02-01,36898,41599
+951,Personal Care Services,Northern Territory,2026-02-01,901,633
+951,Personal Care Services,Queensland,2026-02-01,31474,30188
+951,Personal Care Services,South Australia,2026-02-01,9285,9004
+951,Personal Care Services,Tasmania,2026-02-01,2149,1940
+951,Personal Care Services,Victoria,2026-02-01,26655,31145
+951,Personal Care Services,Western Australia,2026-02-01,15068,12683
+952,"Funeral, Crematorium and Cemetery Services",Australian Capital Territory,2026-02-01,1,1
+952,"Funeral, Crematorium and Cemetery Services",New South Wales,2026-02-01,1333,3046
+952,"Funeral, Crematorium and Cemetery Services",Northern Territory,2026-02-01,0,0
+952,"Funeral, Crematorium and Cemetery Services",Queensland,2026-02-01,3156,1968
+952,"Funeral, Crematorium and Cemetery Services",South Australia,2026-02-01,1311,646
+952,"Funeral, Crematorium and Cemetery Services",Tasmania,2026-02-01,244,62
+952,"Funeral, Crematorium and Cemetery Services",Victoria,2026-02-01,2002,2746
+952,"Funeral, Crematorium and Cemetery Services",Western Australia,2026-02-01,2001,1441
+953,Other Personal Services,Australian Capital Territory,2026-02-01,915,1359
+953,Other Personal Services,New South Wales,2026-02-01,27802,30470
+953,Other Personal Services,Northern Territory,2026-02-01,383,399
+953,Other Personal Services,Queensland,2026-02-01,19157,18811
+953,Other Personal Services,South Australia,2026-02-01,4638,5274
+953,Other Personal Services,Tasmania,2026-02-01,1161,1432
+953,Other Personal Services,Victoria,2026-02-01,23025,19587
+953,Other Personal Services,Western Australia,2026-02-01,12021,10599
+954,Religious Services,Australian Capital Territory,2026-02-01,1090,1174
+954,Religious Services,New South Wales,2026-02-01,12498,12108
+954,Religious Services,Northern Territory,2026-02-01,424,329
+954,Religious Services,Queensland,2026-02-01,7321,6820
+954,Religious Services,South Australia,2026-02-01,3006,2672
+954,Religious Services,Tasmania,2026-02-01,694,637
+954,Religious Services,Victoria,2026-02-01,7377,8180
+954,Religious Services,Western Australia,2026-02-01,4177,2592
+955,"Civic, Professional and Other Interest Group Services",Australian Capital Territory,2026-02-01,1636,1671
+955,"Civic, Professional and Other Interest Group Services",New South Wales,2026-02-01,13647,11363
+955,"Civic, Professional and Other Interest Group Services",Northern Territory,2026-02-01,1202,1323
+955,"Civic, Professional and Other Interest Group Services",Queensland,2026-02-01,6855,12276
+955,"Civic, Professional and Other Interest Group Services",South Australia,2026-02-01,2790,2573
+955,"Civic, Professional and Other Interest Group Services",Tasmania,2026-02-01,734,1184
+955,"Civic, Professional and Other Interest Group Services",Victoria,2026-02-01,8613,11643
+955,"Civic, Professional and Other Interest Group Services",Western Australia,2026-02-01,9857,6906
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Australian Capital Territory,2026-02-01,9,9
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,New South Wales,2026-02-01,2060,1633
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Northern Territory,2026-02-01,86,23
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Queensland,2026-02-01,640,510
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,South Australia,2026-02-01,4,4
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Tasmania,2026-02-01,1,1
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Victoria,2026-02-01,10,405
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Western Australia,2026-02-01,8,8
+,"A00 Agriculture, Forestry and Fishing nfd",Australian Capital Territory,2026-02-01,1,1
+,"A00 Agriculture, Forestry and Fishing nfd",New South Wales,2026-02-01,27,27
+,"A00 Agriculture, Forestry and Fishing nfd",Northern Territory,2026-02-01,15,15
+,"A00 Agriculture, Forestry and Fishing nfd",Queensland,2026-02-01,44,43
+,"A00 Agriculture, Forestry and Fishing nfd",South Australia,2026-02-01,14,14
+,"A00 Agriculture, Forestry and Fishing nfd",Tasmania,2026-02-01,1,1
+,"A00 Agriculture, Forestry and Fishing nfd",Victoria,2026-02-01,7,7
+,"A00 Agriculture, Forestry and Fishing nfd",Western Australia,2026-02-01,35,35
+,B00 Mining nfd,Australian Capital Territory,2026-02-01,0,0
+,B00 Mining nfd,New South Wales,2026-02-01,799,259
+,B00 Mining nfd,Northern Territory,2026-02-01,75,207
+,B00 Mining nfd,Queensland,2026-02-01,1504,1314
+,B00 Mining nfd,South Australia,2026-02-01,447,678
+,B00 Mining nfd,Tasmania,2026-02-01,13,13
+,B00 Mining nfd,Victoria,2026-02-01,30,30
+,B00 Mining nfd,Western Australia,2026-02-01,4807,3099
+,C00 Manufacturing nfd,Australian Capital Territory,2026-02-01,4,4
+,C00 Manufacturing nfd,New South Wales,2026-02-01,1325,1127
+,C00 Manufacturing nfd,Northern Territory,2026-02-01,15,38
+,C00 Manufacturing nfd,Queensland,2026-02-01,1518,1802
+,C00 Manufacturing nfd,South Australia,2026-02-01,497,1771
+,C00 Manufacturing nfd,Tasmania,2026-02-01,5,51
+,C00 Manufacturing nfd,Victoria,2026-02-01,76,1282
+,C00 Manufacturing nfd,Western Australia,2026-02-01,1314,2305
+,"D00 Electricity, Gas, Water and Waste Services nfd",Australian Capital Territory,2026-02-01,1,1
+,"D00 Electricity, Gas, Water and Waste Services nfd",New South Wales,2026-02-01,7,7
+,"D00 Electricity, Gas, Water and Waste Services nfd",Northern Territory,2026-02-01,10,29
+,"D00 Electricity, Gas, Water and Waste Services nfd",Queensland,2026-02-01,26,257
+,"D00 Electricity, Gas, Water and Waste Services nfd",South Australia,2026-02-01,8,8
+,"D00 Electricity, Gas, Water and Waste Services nfd",Tasmania,2026-02-01,1,51
+,"D00 Electricity, Gas, Water and Waste Services nfd",Victoria,2026-02-01,2,324
+,"D00 Electricity, Gas, Water and Waste Services nfd",Western Australia,2026-02-01,1323,350
+,E00 Construction nfd,Australian Capital Territory,2026-02-01,11,93
+,E00 Construction nfd,New South Wales,2026-02-01,985,730
+,E00 Construction nfd,Northern Territory,2026-02-01,100,167
+,E00 Construction nfd,Queensland,2026-02-01,462,845
+,E00 Construction nfd,South Australia,2026-02-01,115,606
+,E00 Construction nfd,Tasmania,2026-02-01,22,22
+,E00 Construction nfd,Victoria,2026-02-01,111,796
+,E00 Construction nfd,Western Australia,2026-02-01,615,722
+,F00 Wholesale Trade nfd,Australian Capital Territory,2026-02-01,1,62
+,F00 Wholesale Trade nfd,New South Wales,2026-02-01,22,298
+,F00 Wholesale Trade nfd,Northern Territory,2026-02-01,74,19
+,F00 Wholesale Trade nfd,Queensland,2026-02-01,24,1023
+,F00 Wholesale Trade nfd,South Australia,2026-02-01,5,470
+,F00 Wholesale Trade nfd,Tasmania,2026-02-01,1,57
+,F00 Wholesale Trade nfd,Victoria,2026-02-01,13,139
+,F00 Wholesale Trade nfd,Western Australia,2026-02-01,1262,329
+,G00 Retail Trade nfd,Australian Capital Territory,2026-02-01,4,50
+,G00 Retail Trade nfd,New South Wales,2026-02-01,57,445
+,G00 Retail Trade nfd,Northern Territory,2026-02-01,83,266
+,G00 Retail Trade nfd,Queensland,2026-02-01,182,404
+,G00 Retail Trade nfd,South Australia,2026-02-01,658,1179
+,G00 Retail Trade nfd,Tasmania,2026-02-01,7,38
+,G00 Retail Trade nfd,Victoria,2026-02-01,56,520
+,G00 Retail Trade nfd,Western Australia,2026-02-01,1857,1553
+,H00 Accommodation and Food Services nfd,Australian Capital Territory,2026-02-01,1,1
+,H00 Accommodation and Food Services nfd,New South Wales,2026-02-01,15,15
+,H00 Accommodation and Food Services nfd,Northern Territory,2026-02-01,5,5
+,H00 Accommodation and Food Services nfd,Queensland,2026-02-01,21,21
+,H00 Accommodation and Food Services nfd,South Australia,2026-02-01,2,2
+,H00 Accommodation and Food Services nfd,Tasmania,2026-02-01,4,4
+,H00 Accommodation and Food Services nfd,Victoria,2026-02-01,9,9
+,H00 Accommodation and Food Services nfd,Western Australia,2026-02-01,23,23
+,"I00 Transport, Postal and Warehousing nfd",Australian Capital Territory,2026-02-01,2,2
+,"I00 Transport, Postal and Warehousing nfd",New South Wales,2026-02-01,2070,1167
+,"I00 Transport, Postal and Warehousing nfd",Northern Territory,2026-02-01,38,38
+,"I00 Transport, Postal and Warehousing nfd",Queensland,2026-02-01,136,715
+,"I00 Transport, Postal and Warehousing nfd",South Australia,2026-02-01,31,171
+,"I00 Transport, Postal and Warehousing nfd",Tasmania,2026-02-01,5,73
+,"I00 Transport, Postal and Warehousing nfd",Victoria,2026-02-01,2336,1202
+,"I00 Transport, Postal and Warehousing nfd",Western Australia,2026-02-01,867,1018
+,J00 Information Media and Telecommunications nfd,Australian Capital Territory,2026-02-01,2,2
+,J00 Information Media and Telecommunications nfd,New South Wales,2026-02-01,590,157
+,J00 Information Media and Telecommunications nfd,Northern Territory,2026-02-01,4,4
+,J00 Information Media and Telecommunications nfd,Queensland,2026-02-01,6,6
+,J00 Information Media and Telecommunications nfd,South Australia,2026-02-01,2,2
+,J00 Information Media and Telecommunications nfd,Tasmania,2026-02-01,1,1
+,J00 Information Media and Telecommunications nfd,Victoria,2026-02-01,6,6
+,J00 Information Media and Telecommunications nfd,Western Australia,2026-02-01,8,8
+,K00 Financial and Insurance Services nfd,Australian Capital Territory,2026-02-01,1,1
+,K00 Financial and Insurance Services nfd,New South Wales,2026-02-01,19,19
+,K00 Financial and Insurance Services nfd,Northern Territory,2026-02-01,0,0
+,K00 Financial and Insurance Services nfd,Queensland,2026-02-01,13,188
+,K00 Financial and Insurance Services nfd,South Australia,2026-02-01,1,1
+,K00 Financial and Insurance Services nfd,Tasmania,2026-02-01,0,0
+,K00 Financial and Insurance Services nfd,Victoria,2026-02-01,12,264
+,K00 Financial and Insurance Services nfd,Western Australia,2026-02-01,378,102
+,"L00 Rental, Hiring and Real Estate Services nfd",New South Wales,2026-02-01,4,4
+,"L00 Rental, Hiring and Real Estate Services nfd",Northern Territory,2026-02-01,0,0
+,"L00 Rental, Hiring and Real Estate Services nfd",Queensland,2026-02-01,2,2
+,"L00 Rental, Hiring and Real Estate Services nfd",South Australia,2026-02-01,0,78
+,"L00 Rental, Hiring and Real Estate Services nfd",Victoria,2026-02-01,1,193
+,"L00 Rental, Hiring and Real Estate Services nfd",Western Australia,2026-02-01,1,1
+,"M00 Professional, Scientific and Technical Services nfd",Australian Capital Territory,2026-02-01,1,1
+,"M00 Professional, Scientific and Technical Services nfd",New South Wales,2026-02-01,809,211
+,"M00 Professional, Scientific and Technical Services nfd",Northern Territory,2026-02-01,1,1
+,"M00 Professional, Scientific and Technical Services nfd",Queensland,2026-02-01,13,13
+,"M00 Professional, Scientific and Technical Services nfd",South Australia,2026-02-01,3,3
+,"M00 Professional, Scientific and Technical Services nfd",Tasmania,2026-02-01,1,1
+,"M00 Professional, Scientific and Technical Services nfd",Victoria,2026-02-01,10,10
+,"M00 Professional, Scientific and Technical Services nfd",Western Australia,2026-02-01,11,11
+,N00 Administrative and Support Services nfd,Australian Capital Territory,2026-02-01,1,1
+,N00 Administrative and Support Services nfd,New South Wales,2026-02-01,0,160
+,N00 Administrative and Support Services nfd,Northern Territory,2026-02-01,8,8
+,N00 Administrative and Support Services nfd,Queensland,2026-02-01,2,2
+,N00 Administrative and Support Services nfd,South Australia,2026-02-01,1,1
+,N00 Administrative and Support Services nfd,Victoria,2026-02-01,0,0
+,N00 Administrative and Support Services nfd,Western Australia,2026-02-01,4,4
+,O00 Public Administration and Safety nfd,Australian Capital Territory,2026-02-01,3,48
+,O00 Public Administration and Safety nfd,New South Wales,2026-02-01,5,188
+,O00 Public Administration and Safety nfd,Northern Territory,2026-02-01,4,4
+,O00 Public Administration and Safety nfd,Queensland,2026-02-01,13,299
+,O00 Public Administration and Safety nfd,South Australia,2026-02-01,0,63
+,O00 Public Administration and Safety nfd,Tasmania,2026-02-01,0,35
+,O00 Public Administration and Safety nfd,Victoria,2026-02-01,3,3
+,O00 Public Administration and Safety nfd,Western Australia,2026-02-01,386,195
+,P00 Education and Training nfd,Australian Capital Territory,2026-02-01,9,261
+,P00 Education and Training nfd,New South Wales,2026-02-01,636,369
+,P00 Education and Training nfd,Northern Territory,2026-02-01,258,170
+,P00 Education and Training nfd,Queensland,2026-02-01,132,261
+,P00 Education and Training nfd,South Australia,2026-02-01,314,487
+,P00 Education and Training nfd,Tasmania,2026-02-01,11,11
+,P00 Education and Training nfd,Victoria,2026-02-01,46,209
+,P00 Education and Training nfd,Western Australia,2026-02-01,938,677
+,Q00 Health Care and Social Assistance nfd,Australian Capital Territory,2026-02-01,4,4
+,Q00 Health Care and Social Assistance nfd,New South Wales,2026-02-01,54,515
+,Q00 Health Care and Social Assistance nfd,Northern Territory,2026-02-01,282,227
+,Q00 Health Care and Social Assistance nfd,Queensland,2026-02-01,109,372
+,Q00 Health Care and Social Assistance nfd,South Australia,2026-02-01,51,168
+,Q00 Health Care and Social Assistance nfd,Tasmania,2026-02-01,10,69
+,Q00 Health Care and Social Assistance nfd,Victoria,2026-02-01,34,299
+,Q00 Health Care and Social Assistance nfd,Western Australia,2026-02-01,164,247
+,R00 Arts and Recreation Services nfd,Australian Capital Territory,2026-02-01,5,5
+,R00 Arts and Recreation Services nfd,New South Wales,2026-02-01,24,24
+,R00 Arts and Recreation Services nfd,Northern Territory,2026-02-01,22,22
+,R00 Arts and Recreation Services nfd,Queensland,2026-02-01,21,21
+,R00 Arts and Recreation Services nfd,South Australia,2026-02-01,262,67
+,R00 Arts and Recreation Services nfd,Tasmania,2026-02-01,3,3
+,R00 Arts and Recreation Services nfd,Victoria,2026-02-01,17,17
+,R00 Arts and Recreation Services nfd,Western Australia,2026-02-01,23,23
+,S00 Other Services nfd,New South Wales,2026-02-01,1,1
+,S00 Other Services nfd,Northern Territory,2026-02-01,2,2
+,S00 Other Services nfd,Queensland,2026-02-01,1,1
+,S00 Other Services nfd,South Australia,2026-02-01,0,56
+,S00 Other Services nfd,Victoria,2026-02-01,0,0
+,S00 Other Services nfd,Western Australia,2026-02-01,0,0
+010,Agriculture nfd,Australia,2026-02-01,30420,34602
+011,Nursery and Floriculture Production,Australia,2026-02-01,13781,12567
+012,Mushroom and Vegetable Growing,Australia,2026-02-01,17829,17207
+013,Fruit and Tree Nut Growing,Australia,2026-02-01,22992,26072
+014,"Sheep, Beef Cattle and Grain Farming",Australia,2026-02-01,132388,123504
+015,Other Crop Growing,Australia,2026-02-01,5799,6998
+016,Dairy Cattle Farming,Australia,2026-02-01,9884,9988
+017,Poultry Farming,Australia,2026-02-01,6524,5641
+018,Deer Farming,Australia,2026-02-01,0,0
+019,Other Livestock Farming,Australia,2026-02-01,6262,10063
+020,Aquaculture,Australia,2026-02-01,8442,5708
+030,Forestry and Logging,Australia,2026-02-01,6283,6751
+040,"Fishing, Hunting and Trapping nfd",Australia,2026-02-01,1862,490
+041,Fishing,Australia,2026-02-01,4333,4303
+042,Hunting and Trapping,Australia,2026-02-01,633,957
+050,"Agriculture, Forestry and Fishing Support Services nfd",Australia,2026-02-01,2,197
+051,Forestry Support Services,Australia,2026-02-01,5898,4964
+052,Agriculture and Fishing Support Services,Australia,2026-02-01,26261,22451
+060,Coal Mining,Australia,2026-02-01,40137,46700
+070,Oil and Gas Extraction,Australia,2026-02-01,24949,24392
+080,Metal Ore Mining,Australia,2026-02-01,137378,130643
+090,Non-Metallic Mineral Mining and Quarrying nfd,Australia,2026-02-01,5099,2932
+091,Construction Material Mining,Australia,2026-02-01,8110,6237
+099,Other Non-Metallic Mineral Mining and Quarrying,Australia,2026-02-01,6024,9856
+100,Exploration and Other Mining Support Services nfd,Australia,2026-02-01,2180,1921
+101,Exploration,Australia,2026-02-01,31222,23478
+109,Other Mining Support Services,Australia,2026-02-01,48762,47558
+110,Food Product Manufacturing nfd,Australia,2026-02-01,20788,20703
+111,Meat and Meat Product Manufacturing,Australia,2026-02-01,45683,46188
+112,Seafood Processing,Australia,2026-02-01,1466,873
+113,Dairy Product Manufacturing,Australia,2026-02-01,15088,18582
+114,Fruit and Vegetable Processing,Australia,2026-02-01,4438,5252
+115,Oil and Fat Manufacturing,Australia,2026-02-01,1502,1624
+116,Grain Mill and Cereal Product Manufacturing,Australia,2026-02-01,7249,5587
+117,Bakery Product Manufacturing,Australia,2026-02-01,56528,65403
+118,Sugar and Confectionery Manufacturing,Australia,2026-02-01,11317,9271
+119,Other Food Product Manufacturing,Australia,2026-02-01,25707,23254
+120,Beverage and Tobacco Product Manufacturing nfd,Australia,2026-02-01,324,487
+121,Beverage Manufacturing,Australia,2026-02-01,22138,29252
+122,Cigarette and Tobacco Product Manufacturing,Australia,2026-02-01,0,0
+130,"Textile, Leather, Clothing and Footwear Manufacturing nfd",Australia,2026-02-01,1036,992
+131,Textile Manufacturing,Australia,2026-02-01,1557,1548
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",Australia,2026-02-01,2444,2240
+133,Textile Product Manufacturing,Australia,2026-02-01,15006,12686
+134,Knitted Product Manufacturing,Australia,2026-02-01,1,1
+135,Clothing and Footwear Manufacturing,Australia,2026-02-01,16371,15326
+140,Wood Product Manufacturing nfd,Australia,2026-02-01,2,30
+141,Log Sawmilling and Timber Dressing,Australia,2026-02-01,12019,7414
+149,Other Wood Product Manufacturing,Australia,2026-02-01,24743,25344
+150,"Pulp, Paper and Converted Paper Product Manufacturing nfd",Australia,2026-02-01,3847,3409
+151,"Pulp, Paper and Paperboard Manufacturing",Australia,2026-02-01,6583,5471
+152,Converted Paper Product Manufacturing,Australia,2026-02-01,7400,7412
+160,Printing (including the Reproduction of Recorded Media) nfd,Australia,2026-02-01,0,127
+161,Printing and Printing Support Services,Australia,2026-02-01,18969,24394
+162,Reproduction of Recorded Media,Australia,2026-02-01,906,679
+170,Petroleum and Coal Product Manufacturing,Australia,2026-02-01,8314,5355
+180,Basic Chemical and Chemical Product Manufacturing nfd,Australia,2026-02-01,3293,5201
+181,Basic Chemical Manufacturing,Australia,2026-02-01,6571,5230
+182,Basic Polymer Manufacturing,Australia,2026-02-01,1231,1652
+183,Fertiliser and Pesticide Manufacturing,Australia,2026-02-01,3977,4114
+184,Pharmaceutical and Medicinal Product Manufacturing,Australia,2026-02-01,25797,26478
+185,Cleaning Compound and Toiletry Preparation Manufacturing,Australia,2026-02-01,6823,6927
+189,Other Basic Chemical Product Manufacturing,Australia,2026-02-01,2855,4351
+190,Polymer Product and Rubber Product Manufacturing nfd,Australia,2026-02-01,1282,857
+191,Polymer Product Manufacturing,Australia,2026-02-01,22511,25147
+192,Natural Rubber Product Manufacturing,Australia,2026-02-01,323,1321
+200,Non-Metallic Mineral Product Manufacturing nfd,Australia,2026-02-01,3799,1389
+201,Glass and Glass Product Manufacturing,Australia,2026-02-01,6198,8424
+202,Ceramic Product Manufacturing,Australia,2026-02-01,3372,5364
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",Australia,2026-02-01,11983,11834
+209,Other Non-Metallic Mineral Product Manufacturing,Australia,2026-02-01,7085,8632
+210,Primary Metal and Metal Product Manufacturing nfd,Australia,2026-02-01,4542,6166
+211,Basic Ferrous Metal Manufacturing,Australia,2026-02-01,22060,21820
+212,Basic Ferrous Metal Product Manufacturing,Australia,2026-02-01,4754,2957
+213,Basic Non-Ferrous Metal Manufacturing,Australia,2026-02-01,18394,18906
+214,Basic Non-Ferrous Metal Product Manufacturing,Australia,2026-02-01,8085,7208
+220,Fabricated Metal Product Manufacturing nfd,Australia,2026-02-01,5814,3482
+221,Iron and Steel Forging,Australia,2026-02-01,1832,939
+222,Structural Metal Product Manufacturing,Australia,2026-02-01,26906,28976
+223,Metal Container Manufacturing,Australia,2026-02-01,8197,8835
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),Australia,2026-02-01,3884,4120
+229,Other Fabricated Metal Product Manufacturing,Australia,2026-02-01,31730,29219
+230,Transport Equipment Manufacturing nfd,Australia,2026-02-01,4,29
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,Australia,2026-02-01,38636,34109
+239,Other Transport Equipment Manufacturing,Australia,2026-02-01,38004,31561
+240,Machinery and Equipment Manufacturing nfd,Australia,2026-02-01,6752,7087
+241,Professional and Scientific Equipment Manufacturing,Australia,2026-02-01,25402,24699
+242,Computer and Electronic Equipment Manufacturing,Australia,2026-02-01,20466,17897
+243,Electrical Equipment Manufacturing,Australia,2026-02-01,25169,18589
+244,Domestic Appliance Manufacturing,Australia,2026-02-01,4271,4865
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",Australia,2026-02-01,4289,3770
+246,Specialised Machinery and Equipment Manufacturing,Australia,2026-02-01,25835,23110
+249,Other Machinery and Equipment Manufacturing,Australia,2026-02-01,30296,23426
+250,Furniture and Other Manufacturing nfd,Australia,2026-02-01,712,1435
+251,Furniture Manufacturing,Australia,2026-02-01,36134,38270
+259,Other Manufacturing,Australia,2026-02-01,32092,35501
+260,Electricity Supply nfd,Australia,2026-02-01,30649,30004
+261,Electricity Generation,Australia,2026-02-01,29562,37864
+262,Electricity Transmission,Australia,2026-02-01,6316,6799
+263,Electricity Distribution,Australia,2026-02-01,33245,31483
+264,On Selling Electricity and Electricity Market Operation,Australia,2026-02-01,9727,8471
+270,Gas Supply,Australia,2026-02-01,9949,11752
+281,"Water Supply, Sewerage and Drainage Services",Australia,2026-02-01,46611,41488
+290,"Waste Collection, Treatment and Disposal Services nfd",Australia,2026-02-01,5057,5621
+291,Waste Collection Services,Australia,2026-02-01,24035,28057
+292,"Waste Treatment, Disposal and Remediation Services",Australia,2026-02-01,17461,13892
+300,Building Construction nfd,Australia,2026-02-01,133566,126250
+301,Residential Building Construction,Australia,2026-02-01,168742,160889
+302,Non-Residential Building Construction,Australia,2026-02-01,85184,75675
+310,Heavy and Civil Engineering Construction,Australia,2026-02-01,133684,121258
+320,Construction Services nfd,Australia,2026-02-01,5722,16650
+321,Land Development and Site Preparation Services,Australia,2026-02-01,62316,56177
+322,Building Structure Services,Australia,2026-02-01,106803,114233
+323,Building Installation Services,Australia,2026-02-01,325734,325163
+324,Building Completion Services,Australia,2026-02-01,215262,210535
+329,Other Construction Services,Australia,2026-02-01,135895,133478
+330,Basic Material Wholesaling nfd,Australia,2026-02-01,115,1062
+331,Agricultural Product Wholesaling,Australia,2026-02-01,20404,17151
+332,"Mineral, Metal and Chemical Wholesaling",Australia,2026-02-01,27402,27730
+333,Timber and Hardware Goods Wholesaling,Australia,2026-02-01,28810,31659
+340,Machinery and Equipment Wholesaling nfd,Australia,2026-02-01,2180,2918
+341,Specialised Industrial Machinery and Equipment Wholesaling,Australia,2026-02-01,31810,26142
+349,Other Machinery and Equipment Wholesaling,Australia,2026-02-01,51184,55962
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,Australia,2026-02-01,17167,20335
+360,"Grocery, Liquor and Tobacco Product Wholesaling",Australia,2026-02-01,51579,57071
+370,Other Goods Wholesaling nfd,Australia,2026-02-01,6585,4818
+371,"Textile, Clothing and Footwear Wholesaling",Australia,2026-02-01,8774,10719
+372,Pharmaceutical and Toiletry Goods Wholesaling,Australia,2026-02-01,16884,23165
+373,"Furniture, Floor Covering and Other Goods Wholesaling",Australia,2026-02-01,36584,39958
+380,Commission-Based Wholesaling,Australia,2026-02-01,4345,6688
+390,Motor Vehicle and Motor Vehicle Parts Retailing nfd,Australia,2026-02-01,491,1164
+391,Motor Vehicle Retailing,Australia,2026-02-01,62115,72993
+392,Motor Vehicle Parts and Tyre Retailing,Australia,2026-02-01,31080,29045
+400,Fuel Retailing,Australia,2026-02-01,34062,38987
+410,Food Retailing nfd,Australia,2026-02-01,3091,3096
+411,Supermarket and Grocery Stores,Australia,2026-02-01,337372,326087
+412,Specialised Food Retailing,Australia,2026-02-01,119655,105281
+420,Other Store-Based Retailing nfd,Australia,2026-02-01,36121,31331
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",Australia,2026-02-01,55268,55533
+422,Electrical and Electronic Goods Retailing,Australia,2026-02-01,51195,60090
+423,"Hardware, Building and Garden Supplies Retailing",Australia,2026-02-01,108817,102713
+424,Recreational Goods Retailing,Australia,2026-02-01,57780,47852
+425,"Clothing, Footwear and Personal Accessory Retailing",Australia,2026-02-01,138790,144855
+426,Department Stores,Australia,2026-02-01,75585,86209
+427,Pharmaceutical and Other Store-Based Retailing,Australia,2026-02-01,216879,206855
+430,Non-Store Retailing and Retail Commission-Based Buying and/or Selling nfd,Australia,2026-02-01,3734,2180
+431,Non-Store Retailing,Australia,2026-02-01,23416,21309
+432,Retail Commission-Based Buying and/or Selling,Australia,2026-02-01,517,748
+440,Accommodation,Australia,2026-02-01,97928,101162
+450,Food and Beverage Services nfd,Australia,2026-02-01,1138,4033
+451,"Cafes, Restaurants and Takeaway Food Services",Australia,2026-02-01,683305,688272
+452,"Pubs, Taverns and Bars",Australia,2026-02-01,108920,109276
+453,Clubs (Hospitality),Australia,2026-02-01,68417,57122
+460,Road Transport nfd,Australia,2026-02-01,5822,5809
+461,Road Freight Transport,Australia,2026-02-01,223990,202172
+462,Road Passenger Transport,Australia,2026-02-01,96353,90958
+470,Rail Transport nfd,Australia,2026-02-01,32433,30018
+471,Rail Freight Transport,Australia,2026-02-01,4439,6656
+472,Rail Passenger Transport,Australia,2026-02-01,13919,12846
+480,Water Transport nfd,Australia,2026-02-01,959,2341
+481,Water Freight Transport,Australia,2026-02-01,3487,3530
+482,Water Passenger Transport,Australia,2026-02-01,7173,5277
+490,Air and Space Transport,Australia,2026-02-01,53282,53353
+501,Scenic and Sightseeing Transport,Australia,2026-02-01,8871,6523
+502,Pipeline and Other Transport,Australia,2026-02-01,928,1263
+510,Postal and Courier Pick-up and Delivery Services,Australia,2026-02-01,85784,94511
+520,Transport Support Services nfd,Australia,2026-02-01,133,1834
+521,Water Transport Support Services,Australia,2026-02-01,27766,22599
+522,Airport Operations and Other Air Transport Support Services,Australia,2026-02-01,17181,18109
+529,Other Transport Support Services,Australia,2026-02-01,63081,71094
+530,Warehousing and Storage Services,Australia,2026-02-01,133499,116984
+540,Publishing (except Internet and Music Publishing) nfd,Australia,2026-02-01,2019,4026
+541,"Newspaper, Periodical, Book and Directory Publishing",Australia,2026-02-01,15330,14842
+542,Software Publishing,Australia,2026-02-01,17,87
+550,Motion Picture and Sound Recording Activities nfd,Australia,2026-02-01,6,6
+551,Motion Picture and Video Activities,Australia,2026-02-01,31415,35597
+552,Sound Recording and Music Publishing,Australia,2026-02-01,3681,4110
+560,Broadcasting (except Internet) nfd,Australia,2026-02-01,551,600
+561,Radio Broadcasting,Australia,2026-02-01,6776,5868
+562,Television Broadcasting,Australia,2026-02-01,20630,20497
+570,Internet Publishing and Broadcasting,Australia,2026-02-01,2182,2196
+580,Telecommunications Services,Australia,2026-02-01,68848,67135
+590,"Internet Service Providers, Web Search Portals and Data Processing Services nfd",Australia,2026-02-01,0,1418
+591,Internet Service Providers and Web Search Portals,Australia,2026-02-01,894,2227
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",Australia,2026-02-01,3366,3914
+600,Library and Other Information Services nfd,Australia,2026-02-01,0,76
+601,Libraries and Archives,Australia,2026-02-01,19121,18967
+602,Other Information Services,Australia,2026-02-01,1,1
+620,Finance nfd,Australia,2026-02-01,11989,15126
+621,Central Banking,Australia,2026-02-01,2090,3432
+622,Depository Financial Intermediation,Australia,2026-02-01,189431,188315
+623,Non-Depository Financing,Australia,2026-02-01,3333,5603
+624,Financial Asset Investing,Australia,2026-02-01,12737,14621
+630,Insurance and Superannuation Funds nfd,Australia,2026-02-01,768,1801
+631,Life Insurance,Australia,2026-02-01,4859,6858
+632,Health and General Insurance,Australia,2026-02-01,111586,108395
+633,Superannuation Funds,Australia,2026-02-01,16611,17251
+640,Auxiliary Finance and Insurance Services nfd,Australia,2026-02-01,2,1344
+641,Auxiliary Finance and Investment Services,Australia,2026-02-01,159420,158987
+642,Auxiliary Insurance Services,Australia,2026-02-01,30293,27827
+660,Rental and Hiring Services (except Real Estate) nfd,Australia,2026-02-01,19,811
+661,Motor Vehicle and Transport Equipment Rental and Hiring,Australia,2026-02-01,12868,11408
+662,Farm Animal and Bloodstock Leasing,Australia,2026-02-01,1,175
+663,Other Goods and Equipment Rental and Hiring,Australia,2026-02-01,28446,25383
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,Australia,2026-02-01,2,2
+670,Property Operators and Real Estate Services nfd,Australia,2026-02-01,675,1339
+671,Property Operators,Australia,2026-02-01,34863,39031
+672,Real Estate Services,Australia,2026-02-01,128635,145599
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services) nfd",Australia,2026-02-01,584,3638
+691,Scientific Research Services,Australia,2026-02-01,54473,63394
+692,"Architectural, Engineering and Technical Services",Australia,2026-02-01,350968,338534
+693,Legal and Accounting Services,Australia,2026-02-01,349282,329929
+694,Advertising Services,Australia,2026-02-01,32681,35818
+695,Market Research and Statistical Services,Australia,2026-02-01,46945,43716
+696,Management and Related Consulting Services,Australia,2026-02-01,134667,134192
+697,Veterinary Services,Australia,2026-02-01,41316,41814
+699,"Other Professional, Scientific and Technical Services",Australia,2026-02-01,39780,34723
+700,Computer System Design and Related Services,Australia,2026-02-01,381143,362463
+720,Administrative Services nfd,Australia,2026-02-01,15,77
+721,Employment Services,Australia,2026-02-01,84666,84684
+722,Travel Agency and Tour Arrangement Services,Australia,2026-02-01,36331,37604
+729,Other Administrative Services,Australia,2026-02-01,87907,77735
+730,"Building Cleaning, Pest Control and Other Support Services nfd",Australia,2026-02-01,2,420
+731,"Building Cleaning, Pest Control and Gardening Services",Australia,2026-02-01,225489,224969
+732,Packaging Services,Australia,2026-02-01,10154,9934
+750,Public Administration nfd,Australia,2026-02-01,23597,27168
+751,Central Government Administration,Australia,2026-02-01,191138,201199
+752,State Government Administration,Australia,2026-02-01,242868,238583
+753,Local Government Administration,Australia,2026-02-01,150773,154930
+754,Justice,Australia,2026-02-01,26457,32506
+755,Government Representation,Australia,2026-02-01,1148,1575
+760,Defence,Australia,2026-02-01,47228,49831
+770,"Public Order, Safety and Regulatory Services nfd",Australia,2026-02-01,303,981
+771,Public Order and Safety Services,Australia,2026-02-01,261049,260021
+772,Regulatory Services,Australia,2026-02-01,13231,12256
+800,Preschool and School Education nfd,Australia,2026-02-01,986,1873
+801,Preschool Education,Australia,2026-02-01,111073,113391
+802,School Education,Australia,2026-02-01,672358,663123
+810,Tertiary Education,Australia,2026-02-01,280663,287086
+820,"Adult, Community and Other Education nfd",Australia,2026-02-01,1475,1686
+821,"Adult, Community and Other Education",Australia,2026-02-01,233228,232508
+822,Educational Support Services,Australia,2026-02-01,6073,8912
+840,Hospitals,Australia,2026-02-01,655867,631580
+850,Medical and Other Health Care Services nfd,Australia,2026-02-01,6854,17199
+851,Medical Services,Australia,2026-02-01,232621,237468
+852,Pathology and Diagnostic Imaging Services,Australia,2026-02-01,66689,72599
+853,Allied Health Services,Australia,2026-02-01,359965,329932
+859,Other Health Care Services,Australia,2026-02-01,56257,64869
+860,Residential Care Services,Australia,2026-02-01,305362,298856
+870,Social Assistance Services nfd,Australia,2026-02-01,17857,16245
+871,Child Care Services,Australia,2026-02-01,164734,172946
+879,Other Social Assistance Services,Australia,2026-02-01,539782,536883
+890,Heritage Activities nfd,Australia,2026-02-01,2,2
+891,Museum Operation,Australia,2026-02-01,10007,10364
+892,Parks and Gardens Operations,Australia,2026-02-01,25178,25963
+900,Creative and Performing Arts Activities,Australia,2026-02-01,62238,53871
+910,Sports and Recreation Activities nfd,Australia,2026-02-01,2581,2765
+911,Sports and Physical Recreation Activities,Australia,2026-02-01,114617,116826
+912,Horse and Dog Racing Activities,Australia,2026-02-01,8682,9435
+913,Amusement and Other Recreation Activities,Australia,2026-02-01,23542,17507
+920,Gambling Activities,Australia,2026-02-01,20093,24368
+940,Repair and Maintenance nfd,Australia,2026-02-01,1584,1291
+941,Automotive Repair and Maintenance,Australia,2026-02-01,182501,164997
+942,Machinery and Equipment Repair and Maintenance,Australia,2026-02-01,82549,79365
+949,Other Repair and Maintenance,Australia,2026-02-01,12779,9550
+950,Personal and Other Services nfd,Australia,2026-02-01,2,2
+951,Personal Care Services,Australia,2026-02-01,124267,128207
+952,"Funeral, Crematorium and Cemetery Services",Australia,2026-02-01,10048,9910
+953,Other Personal Services,Australia,2026-02-01,89102,87931
+954,Religious Services,Australia,2026-02-01,36587,34512
+955,"Civic, Professional and Other Interest Group Services",Australia,2026-02-01,45334,48939
+960,Private Households Employing Staff and Undifferentiated Goods- and Service-Producing Activities of Households for Own Use,Australia,2026-02-01,2818,2593
+,"A00 Agriculture, Forestry and Fishing nfd",Australia,2026-02-01,144,143
+,B00 Mining nfd,Australia,2026-02-01,7675,5600
+,C00 Manufacturing nfd,Australia,2026-02-01,4754,8380
+,"D00 Electricity, Gas, Water and Waste Services nfd",Australia,2026-02-01,1378,1027
+,E00 Construction nfd,Australia,2026-02-01,2421,3981
+,F00 Wholesale Trade nfd,Australia,2026-02-01,1402,2397
+,G00 Retail Trade nfd,Australia,2026-02-01,2904,4455
+,H00 Accommodation and Food Services nfd,Australia,2026-02-01,80,80
+,"I00 Transport, Postal and Warehousing nfd",Australia,2026-02-01,5485,4386
+,J00 Information Media and Telecommunications nfd,Australia,2026-02-01,619,186
+,K00 Financial and Insurance Services nfd,Australia,2026-02-01,424,575
+,"L00 Rental, Hiring and Real Estate Services nfd",Australia,2026-02-01,8,278
+,"M00 Professional, Scientific and Technical Services nfd",Australia,2026-02-01,849,251
+,N00 Administrative and Support Services nfd,Australia,2026-02-01,16,176
+,O00 Public Administration and Safety nfd,Australia,2026-02-01,414,835
+,P00 Education and Training nfd,Australia,2026-02-01,2344,2445
+,Q00 Health Care and Social Assistance nfd,Australia,2026-02-01,708,1901
+,R00 Arts and Recreation Services nfd,Australia,2026-02-01,377,182
+,S00 Other Services nfd,Australia,2026-02-01,4,60

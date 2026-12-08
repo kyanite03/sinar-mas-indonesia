@@ -1,0 +1,751 @@
+osca_code,occupation,anzsco_code_title_match,new_energy_apprenticeship,housing_construction_apprenticeship,tga_code,qualification
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,CUA51320,Diploma of Arts and Health
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT30121,Certificate III in Aboriginal and/or Torres Strait Islander Primary Health Care
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT36015,Certificate III in Population Health
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT36115,Certificate III in Indigenous Environmental Health
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT40121,Certificate IV in Aboriginal and/or Torres Strait Islander Primary Health Care
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT50121,Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Practice
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT50221,Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Management
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,HLT60121,Advanced Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Management
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,CUA51320,Diploma of Arts and Health
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT30121,Certificate III in Aboriginal and/or Torres Strait Islander Primary Health Care
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT36015,Certificate III in Population Health
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT36115,Certificate III in Indigenous Environmental Health
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT40121,Certificate IV in Aboriginal and/or Torres Strait Islander Primary Health Care
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT40221,Certificate IV in Aboriginal and/or Torres Strait Islander Primary Health Care Practice
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT46015,Certificate IV in Population Health
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT46115,Certificate IV in Indigenous Environmental Health
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT50121,Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Practice
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT50221,Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Management
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,HLT60121,Advanced Diploma of Aboriginal and/or Torres Strait Islander Primary Health Care Management
+421132,Aged Care Team Leader,,False,False,BSB40520,Certificate IV in Leadership and Management
+421132,Aged Care Team Leader,,False,False,CHC33021,Certificate III in Individual Support
+421132,Aged Care Team Leader,,False,False,CHC43015,Certificate IV in Ageing Support
+311131,Agricultural and Agritech Technician,311112,True,False,AHC30122,Certificate III in Agriculture
+311131,Agricultural and Agritech Technician,311112,True,False,AHC40122,Certificate IV in Agriculture
+311131,Agricultural and Agritech Technician,311112,True,False,AHC50122,Diploma of Agriculture
+311131,Agricultural and Agritech Technician,311112,True,False,AHC51920,Diploma of Applied Agronomy
+311131,Agricultural and Agritech Technician,311112,True,False,MSL30122,Certificate III in Laboratory Skills
+311131,Agricultural and Agritech Technician,311112,True,False,MSL40122,Certificate IV in Laboratory Techniques
+311131,Agricultural and Agritech Technician,311112,True,False,MSL50122,Diploma of Laboratory Technology
+382131,Air Conditioning and Refrigeration Technician,,True,True,MEM31322,Certificate III in Refrigeration and Air Conditioning
+382131,Air Conditioning and Refrigeration Technician,,True,True,MEM40119,Certificate IV in Engineering
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE32120,Certificate III in Appliance Service
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE32125,Certificate III in Appliance Service
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE32225,Certificate III in Air Conditioning and Refrigeration
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE40520,Certificate IV in Electrical - Air Conditioning Split Systems
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE42725,Certificate IV in Air Conditioning and Refrigeration Servicing
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE42825,Certificate IV in Air-conditioning Systems Energy Management and Control
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE42925,Certificate IV in Refrigeration and Air Conditioning Systems
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE50325,Diploma of Electrical and Refrigeration and Air Conditioning
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE51120,Diploma of Engineering Technology - Refrigeration and Air Conditioning
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE51225,Diploma of Air Conditioning and Refrigeration Engineering
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE62420,Advanced Diploma of Engineering Technology - Air Conditioning and Refrigeration
+382131,Air Conditioning and Refrigeration Technician,,True,True,UEE62525,Advanced Diploma of Air Conditioning and Refrigeration Engineering
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA30222,Certificate III in Aeroskills (Mechatronics)
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA40618,Certificate IV in Aeroskills (Avionics)
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA41222,Certificate IV in Aeroskills (Armament)
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA50118,Diploma of Aeroskills (Avionics)
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA50422,Diploma of Aviation Maintenance Management
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA50522,Diploma of Aeroskills (Non-Destructive Testing)
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA60222,Advanced Diploma of Aviation Maintenance Management
+332131,Aircraft Maintenance Technician (Avionics),,False,False,MEA60322,Advanced Diploma of Aviation Non-Destructive Testing
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA30222,Certificate III in Aeroskills (Mechatronics)
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA40718,Certificate IV in Aeroskills (Mechanical)
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA41322,Certificate IV in Aeroskills (Structures)
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA50219,Diploma of Aeroskills (Mechanical)
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA50422,Diploma of Aviation Maintenance Management
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA50522,Diploma of Aeroskills (Non-Destructive Testing)
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA60222,Advanced Diploma of Aviation Maintenance Management
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,MEA60322,Advanced Diploma of Aviation Non-Destructive Testing
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA30222,Certificate III in Aeroskills (Mechatronics)
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA40718,Certificate IV in Aeroskills (Mechanical)
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA41322,Certificate IV in Aeroskills (Structures)
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA50422,Diploma of Aviation Maintenance Management
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA50522,Diploma of Aeroskills (Non-Destructive Testing)
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA60222,Advanced Diploma of Aviation Maintenance Management
+332133,Aircraft Maintenance Technician (Structures),,False,False,MEA60322,Advanced Diploma of Aviation Non-Destructive Testing
+342231,Arborist,362511,False,False,AHC30824,Certificate III in Arboriculture
+342231,Arborist,362511,False,False,AHC50524,Diploma of Arboriculture
+342231,Arborist,362511,False,False,AHC60524,Advanced Diploma of Arboriculture
+391231,Audio Engineer,,False,False,CUA30420,Certificate III in Live Production and Technical Services
+391231,Audio Engineer,,False,False,CUA30920,Certificate III in Music
+391231,Audio Engineer,,False,False,CUA31020,Certificate III in Screen and Media
+391231,Audio Engineer,,False,False,CUA40420,Certificate IV in Live Production and Technical Services
+391231,Audio Engineer,,False,False,CUA40920,Certificate IV in Music
+391231,Audio Engineer,,False,False,CUA41220,Certificate IV in Screen and Media
+391231,Audio Engineer,,False,False,CUA50820,Diploma of Music
+391231,Audio Engineer,,False,False,CUA51020,Diploma of Screen and Media
+391231,Audio Engineer,,False,False,CUA60220,Advanced Diploma of Live Production and Management Services
+391231,Audio Engineer,,False,False,CUA60225,Advanced Diploma of Live Production and Management Services
+391231,Audio Engineer,,False,False,CUA60520,Advanced Diploma of Music
+391231,Audio Engineer,,False,False,UEE41520,Certificate IV in Video and Audio Systems
+351231,Automotive Electrician,321111,True,False,AUR30320,Certificate III in Automotive Electrical Technology
+351231,Automotive Electrician,321111,True,False,AUR32721,Certificate III in Automotive Electric Vehicle Technology
+351231,Automotive Electrician,321111,True,False,AUR40620,Certificate IV in Automotive Electrical Technology
+351231,Automotive Electrician,321111,True,False,AUR40626,Certificate IV in Automotive Electrical Technology
+351231,Automotive Electrician,321111,True,False,AUR50216,Diploma of Automotive Technology
+351231,Automotive Electrician,321111,True,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+351131,Automotive Technician (General),,True,False,AUR30320,Certificate III in Automotive Electrical Technology
+351131,Automotive Technician (General),,True,False,AUR30420,Certificate III in Agricultural Mechanical Technology
+351131,Automotive Technician (General),,True,False,AUR30620,Certificate III in Light Vehicle Mechanical Technology
+351131,Automotive Technician (General),,True,False,AUR30820,Certificate III in Motorcycle Mechanical Technology
+351131,Automotive Technician (General),,True,False,AUR30920,Certificate III in Motor Sport Technology
+351131,Automotive Technician (General),,True,False,AUR31120,Certificate III in Heavy Commercial Vehicle Mechanical Technology
+351131,Automotive Technician (General),,True,False,AUR31220,Certificate III in Mobile Plant Technology
+351131,Automotive Technician (General),,True,False,AUR31316,Certificate III in Automotive Engine Reconditioning
+351131,Automotive Technician (General),,True,False,AUR31326,Certificate III in Automotive Engine Reconditioning
+351131,Automotive Technician (General),,True,False,AUR31420,Certificate III in Automotive Diesel Fuel Technology
+351131,Automotive Technician (General),,True,False,AUR31520,Certificate III in Automotive Diesel Engine Technology
+351131,Automotive Technician (General),,True,False,AUR31820,Certificate III in Heavy Commercial Trailer Technology
+351131,Automotive Technician (General),,True,False,AUR32120,Certificate III in Automotive Body Repair Technology
+351131,Automotive Technician (General),,True,False,AUR32518,Certificate III in Automotive Underbody Technology
+351131,Automotive Technician (General),,True,False,AUR32526,Certificate III in Automotive Underbody Technology
+351131,Automotive Technician (General),,True,False,AUR32721,Certificate III in Automotive Electric Vehicle Technology
+351131,Automotive Technician (General),,True,False,AUR40216,Certificate IV in Automotive Mechanical Diagnosis
+351131,Automotive Technician (General),,True,False,AUR40226,Certificate IV in Automotive Mechanical Diagnosis
+351131,Automotive Technician (General),,True,False,AUR40320,Certificate IV in Motor Sport Technology
+351131,Automotive Technician (General),,True,False,AUR40620,Certificate IV in Automotive Electrical Technology
+351131,Automotive Technician (General),,True,False,AUR40626,Certificate IV in Automotive Electrical Technology
+351131,Automotive Technician (General),,True,False,AUR40720,Certificate IV in Automotive Body Repair Technology
+351131,Automotive Technician (General),,True,False,AUR40820,Certificate IV in Automotive Mechanical Overhauling
+351131,Automotive Technician (General),,True,False,AUR50216,Diploma of Automotive Technology
+351131,Automotive Technician (General),,True,False,MEM31419,Certificate III in Engineering - Fixed and Mobile Plant Mechanic
+351131,Automotive Technician (General),,True,False,MEM50222,Diploma of Engineering - Technical
+351131,Automotive Technician (General),,True,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+351131,Automotive Technician (General),,True,False,MSM31122,Certificate III in Recreational Vehicle Manufacturing
+351131,Automotive Technician (General),,True,False,MSM41122,Certificate IV in Recreational Vehicles
+322131,Baker,351111,False,False,FBP30421,Certificate III in Bread Baking
+322131,Baker,351111,False,False,FBP30521,Certificate III in Baking
+322131,Baker,351111,False,False,FBP31121,Certificate III in High Volume Baking
+322131,Baker,351111,False,False,FBP40221,Certificate IV in Baking
+322131,Baker,351111,False,False,SIT30921,Certificate III in Catering
+322131,Baker,351111,False,False,SIT31021,Certificate III in Patisserie
+392131,Barber,,False,False,SHB30516,Certificate III in Barbering
+392131,Barber,,False,False,SHB50216,Diploma of Salon Management
+461131,Beauty Therapist,451111,False,False,HLT42021,Certificate IV in Massage Therapy
+461131,Beauty Therapist,451111,False,False,SHB30121,Certificate III in Beauty Services
+461131,Beauty Therapist,451111,False,False,SHB30221,Certificate III in Make-Up
+461131,Beauty Therapist,451111,False,False,SHB30321,Certificate III in Nail Technology
+461131,Beauty Therapist,451111,False,False,SHB40121,Certificate IV in Beauty Therapy
+461131,Beauty Therapist,451111,False,False,SHB50121,Diploma of Beauty Therapy
+461131,Beauty Therapist,451111,False,False,SHB50321,Diploma of Cosmetic Tattooing
+461131,Beauty Therapist,451111,False,False,SHB60118,Advanced Diploma of Intense Pulsed Light and Laser for Hair Reduction
+461131,Beauty Therapist,451111,False,False,SHB60221,Advanced Diploma of Skin Therapy
+399931,Boat Builder and Repairer,399111,False,False,AUR30520,Certificate III in Marine Mechanical Technology
+399931,Boat Builder and Repairer,399111,False,False,AUR32320,Certificate III in Automotive and Marine Trimming Technology
+399931,Boat Builder and Repairer,399111,False,False,MEM30719,Certificate III in Marine Craft Construction
+399931,Boat Builder and Repairer,399111,False,False,MEM30919,Certificate III in Boating Services
+399931,Boat Builder and Repairer,399111,False,False,MEM40222,Certificate IV in Boating Services
+371131,Bricklayer,331111,False,True,CPC32320,Certificate III in Stonemasonry
+371131,Bricklayer,331111,False,True,CPC33020,Certificate III in Bricklaying and Blocklaying
+312231,Building Inspector,312113,False,True,CPC40120,Certificate IV in Building and Construction
+312231,Building Inspector,312113,False,True,CPC50220,Diploma of Building and Construction (Building)
+312231,Building Inspector,312113,False,True,CPC50722,Diploma of Construction Waterproofing Design and Survey
+312231,Building Inspector,312113,False,True,CPC60121,Advanced Diploma of Building Surveying
+312231,Building Inspector,312113,False,True,CPC60220,Advanced Diploma of Building and Construction (Management)
+312231,Building Inspector,312113,False,True,CPP50721,Diploma of Access Consulting
+322231,Butcher or Smallgoods Maker,351211,False,False,AMP30216,Certificate III in Meat Processing (Food Services)
+322231,Butcher or Smallgoods Maker,351211,False,False,AMP30815,Certificate III in Meat Processing (Retail Butcher)
+322231,Butcher or Smallgoods Maker,351211,False,False,AMP30916,Certificate III in Meat Processing (Smallgoods - General)
+322231,Butcher or Smallgoods Maker,351211,False,False,AMP31016,Certificate III in Meat Processing (Smallgoods - Manufacture)
+369131,Cabinet Maker,394112,False,True,CPC31920,Certificate III in Joinery
+369131,Cabinet Maker,394112,False,True,MSF30322,Certificate III in Cabinet Making and Timber Technology
+382331,Cabler (Data and Telecommunications),342411,True,True,UEE30420,Certificate III in Data and Voice Communications
+382331,Cabler (Data and Telecommunications),342411,True,True,UEE30425,Certificate III in Data and Voice Communications
+382331,Cabler (Data and Telecommunications),342411,True,True,UEE40220,Certificate IV in Electrical - Data and Voice Communications
+372132,Carpenter,331212,False,True,CPC30120,Certificate III in Shopfitting
+372132,Carpenter,331212,False,True,CPC30220,Certificate III in Carpentry
+372132,Carpenter,331212,False,True,CPC31920,Certificate III in Joinery
+372132,Carpenter,331212,False,True,FWP30920,Certificate III in Timber Frame or Truss Manufacture
+372132,Carpenter,331212,False,True,FWP31220,Certificate III in Timber Systems Design
+372132,Carpenter,331212,False,True,FWP40420,Certificate IV in Timber Systems Design
+372132,Carpenter,331212,False,True,MSF30322,Certificate III in Cabinet Making and Timber Technology
+372131,Carpenter and Joiner,331211,False,True,CPC30120,Certificate III in Shopfitting
+372131,Carpenter and Joiner,331211,False,True,CPC30220,Certificate III in Carpentry
+372131,Carpenter and Joiner,331211,False,True,CPC31920,Certificate III in Joinery
+372131,Carpenter and Joiner,331211,False,True,MSF30322,Certificate III in Cabinet Making and Timber Technology
+372131,Carpenter and Joiner,331211,False,True,MSM30418,Certificate III in Fenestration
+313131,Civil Engineering Draftsperson,312211,True,True,CPC40920,Certificate IV in Plumbing and Services
+313131,Civil Engineering Draftsperson,312211,True,True,MEM40422,Certificate IV in Engineering Drafting
+313131,Civil Engineering Draftsperson,312211,True,True,RII31220,Certificate III in Civil Foundations
+313131,Civil Engineering Draftsperson,312211,True,True,RII40720,Certificate IV in Civil Construction
+313131,Civil Engineering Draftsperson,312211,True,True,RII40820,Certificate IV in Civil Construction Design
+313131,Civil Engineering Draftsperson,312211,True,True,RII50520,Diploma of Civil Construction Design
+313131,Civil Engineering Draftsperson,312211,True,True,RII60520,Advanced Diploma of Civil Construction Design
+313132,Civil Engineering Technician,312212,True,True,MSL30122,Certificate III in Laboratory Skills
+313132,Civil Engineering Technician,312212,True,True,MSL40122,Certificate IV in Laboratory Techniques
+313132,Civil Engineering Technician,312212,True,True,MSL50122,Diploma of Laboratory Technology
+313132,Civil Engineering Technician,312212,True,True,MSL60122,Advanced Diploma of Laboratory Management
+313132,Civil Engineering Technician,312212,True,True,RII30820,Certificate III in Civil Construction Plant Operations
+313132,Civil Engineering Technician,312212,True,True,RII30920,Certificate III in Civil Construction
+313132,Civil Engineering Technician,312212,True,True,RII31220,Certificate III in Civil Foundations
+313132,Civil Engineering Technician,312212,True,True,RII31619,Certificate III in Trenchless Technology
+313132,Civil Engineering Technician,312212,True,True,RII40720,Certificate IV in Civil Construction
+313132,Civil Engineering Technician,312212,True,True,RII40820,Certificate IV in Civil Construction Design
+313132,Civil Engineering Technician,312212,True,True,RII50420,Diploma of Civil Construction Management
+313132,Civil Engineering Technician,312212,True,True,RII50520,Diploma of Civil Construction Design
+313132,Civil Engineering Technician,312212,True,True,RII60520,Advanced Diploma of Civil Construction Design
+313132,Civil Engineering Technician,312212,True,True,RII60620,Advanced Diploma of Civil Construction
+421231,Community Aged Care Support Worker,,False,False,CHC32015,Certificate III in Community Services
+421231,Community Aged Care Support Worker,,False,False,CHC33021,Certificate III in Individual Support
+421231,Community Aged Care Support Worker,,False,False,CHC42021,Certificate IV in Community Services
+421231,Community Aged Care Support Worker,,False,False,CHC43015,Certificate IV in Ageing Support
+421231,Community Aged Care Support Worker,,False,False,CHC43315,Certificate IV in Mental Health
+421231,Community Aged Care Support Worker,,False,False,CHC52021,Diploma of Community Services
+421231,Community Aged Care Support Worker,,False,False,CHC52025,Diploma of Community Services
+421231,Community Aged Care Support Worker,,False,False,HLT33021,Certificate III in Allied Health Assistance
+322331,Cook,351411,False,False,MAR30324,Certificate III in Maritime Operations (Marine Cookery)
+322331,Cook,351411,False,False,SIT30821,Certificate III in Commercial Cookery
+322331,Cook,351411,False,False,SIT30921,Certificate III in Catering
+322331,Cook,351411,False,False,SIT31021,Certificate III in Patisserie
+322331,Cook,351411,False,False,SIT31121,Certificate III in Asian Cookery
+322331,Cook,351411,False,False,SIT40521,Certificate IV in Kitchen Management
+322331,Cook,351411,False,False,SIT40721,Certificate IV in Patisserie
+322331,Cook,351411,False,False,SIT40821,Certificate IV in Asian Cookery
+311232,Dental Technician,411213,False,False,HLT35115,Certificate III in Dental Laboratory Assisting
+311232,Dental Technician,411213,False,False,HLT55118,Diploma of Dental Technology
+311232,Dental Technician,411213,False,False,HLT65015,Advanced Diploma of Dental Prosthetics
+461132,Dermal Therapist,,False,False,SHB40121,Certificate IV in Beauty Therapy
+461132,Dermal Therapist,,False,False,SHB50121,Diploma of Beauty Therapy
+461132,Dermal Therapist,,False,False,SHB50321,Diploma of Cosmetic Tattooing
+461132,Dermal Therapist,,False,False,SHB60221,Advanced Diploma of Skin Therapy
+351433,Diesel Technician,,False,False,AUR31120,Certificate III in Heavy Commercial Vehicle Mechanical Technology
+351433,Diesel Technician,,False,False,AUR31220,Certificate III in Mobile Plant Technology
+351433,Diesel Technician,,False,False,AUR31420,Certificate III in Automotive Diesel Fuel Technology
+351433,Diesel Technician,,False,False,AUR31520,Certificate III in Automotive Diesel Engine Technology
+351433,Diesel Technician,,False,False,AUR31820,Certificate III in Heavy Commercial Trailer Technology
+351433,Diesel Technician,,False,False,AUR40216,Certificate IV in Automotive Mechanical Diagnosis
+351433,Diesel Technician,,False,False,AUR40226,Certificate IV in Automotive Mechanical Diagnosis
+351433,Diesel Technician,,False,False,AUR40820,Certificate IV in Automotive Mechanical Overhauling
+351433,Diesel Technician,,False,False,AUR50216,Diploma of Automotive Technology
+351433,Diesel Technician,,False,False,MEM31419,Certificate III in Engineering - Fixed and Mobile Plant Mechanic
+351433,Diesel Technician,,False,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+422231,Disability Support Worker,,False,False,CHC33021,Certificate III in Individual Support
+422231,Disability Support Worker,,False,False,CHC42021,Certificate IV in Community Services
+422231,Disability Support Worker,,False,False,CHC43015,Certificate IV in Ageing Support
+422231,Disability Support Worker,,False,False,CHC43121,Certificate IV in Disability Support
+422231,Disability Support Worker,,False,False,CHC43315,Certificate IV in Mental Health
+422231,Disability Support Worker,,False,False,CHC43515,Certificate IV in Mental Health Peer Work
+422231,Disability Support Worker,,False,False,HLT33115,Certificate III in Health Services Assistance
+422232,Disability Team Leader,,False,False,CHC33021,Certificate III in Individual Support
+422232,Disability Team Leader,,False,False,CHC43121,Certificate IV in Disability Support
+363931,Drainer,334113,False,True,CPC32420,Certificate III in Plumbing
+363931,Drainer,334113,False,True,CPC32620,Certificate III in Roof Plumbing
+363931,Drainer,334113,False,True,CPC40920,Certificate IV in Plumbing and Services
+363931,Drainer,334113,False,True,NWP30222,Certificate III in Water Industry Operations
+399231,Driller,712211,False,False,RII30120,Certificate III in Surface Extraction Operations
+399231,Driller,712211,False,False,RII30220,Certificate III in Underground Coal Operations
+399231,Driller,712211,False,False,RII30320,Certificate III in Underground Metalliferous Mining
+399231,Driller,712211,False,False,RII30520,Certificate III in Mining Exploration
+399231,Driller,712211,False,False,RII31820,Certificate III in Drilling Operations
+399231,Driller,712211,False,False,RII32020,Certificate III in Drilling Oil & Gas (Onshore)
+399231,Driller,712211,False,False,RII32026,Certificate III in Drilling Oil and Gas (Onshore)
+399231,Driller,712211,False,False,RII32220,Certificate III in Well Servicing Operations
+399231,Driller,712211,False,False,RII32226,Certificate III in Well Servicing Operations
+399231,Driller,712211,False,False,RII40920,Certificate IV in Drilling Operations
+399231,Driller,712211,False,False,RII41120,Certificate IV in Drilling Oil & Gas (Onshore)
+399231,Driller,712211,False,False,RII41126,Certificate IV in Drilling Oil & Gas (Onshore)
+399231,Driller,712211,False,False,RII41220,Certificate IV in Well Servicing Operations
+399231,Driller,712211,False,False,RII41226,Certificate IV in Well Servicing Operations
+399231,Driller,712211,False,False,RII50620,Diploma of Drilling Operations
+399231,Driller,712211,False,False,RII50820,Diploma of Drilling Oil & Gas (Onshore)
+399231,Driller,712211,False,False,RII51020,Diploma of Well Servicing Operations
+431131,Early Childhood Education Room Leader,,False,False,CHC30121,Certificate III in Early Childhood Education and Care
+431131,Early Childhood Education Room Leader,,False,False,CHC30125,Certificate III in Early Childhood Education and Care
+431131,Early Childhood Education Room Leader,,False,False,CHC50121,Diploma of Early Childhood Education and Care
+431131,Early Childhood Education Room Leader,,False,False,CHC50125,Diploma of Early Childhood Education and Care
+431132,Early Childhood Educator,,False,False,CHC30121,Certificate III in Early Childhood Education and Care
+431132,Early Childhood Educator,,False,False,CHC30125,Certificate III in Early Childhood Education and Care
+431132,Early Childhood Educator,,False,False,CHC30221,Certificate III in School Based Education Support
+431132,Early Childhood Educator,,False,False,CHC50121,Diploma of Early Childhood Education and Care
+431132,Early Childhood Educator,,False,False,CHC50125,Diploma of Early Childhood Education and Care
+351434,Electric Vehicle Technician,,True,False,AUR30320,Certificate III in Automotive Electrical Technology
+351434,Electric Vehicle Technician,,True,False,AUR30620,Certificate III in Light Vehicle Mechanical Technology
+351434,Electric Vehicle Technician,,True,False,AUR32721,Certificate III in Automotive Electric Vehicle Technology
+351434,Electric Vehicle Technician,,True,False,AUR40620,Certificate IV in Automotive Electrical Technology
+351434,Electric Vehicle Technician,,True,False,AUR40626,Certificate IV in Automotive Electrical Technology
+351434,Electric Vehicle Technician,,True,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+351434,Electric Vehicle Technician,,True,False,MSM31122,Certificate III in Recreational Vehicle Manufacturing
+381131,Electrical Distribution Trades Worker,,True,True,UEE30820,Certificate III in Electrotechnology Electrician
+381131,Electrical Distribution Trades Worker,,True,True,UET30521,Certificate III in ESI - Transmission Overhead
+381131,Electrical Distribution Trades Worker,,True,True,UET30621,Certificate III in ESI - Distribution Overhead
+381131,Electrical Distribution Trades Worker,,True,True,UET30721,Certificate III in ESI - Rail Traction
+381131,Electrical Distribution Trades Worker,,True,True,UET30821,Certificate III in ESI - Distribution Underground
+381131,Electrical Distribution Trades Worker,,True,True,UET30921,Certificate III in ESI - Very Remote Community Utilities
+381131,Electrical Distribution Trades Worker,,True,True,UET40422,Certificate IV in ESI - Network Systems
+381131,Electrical Distribution Trades Worker,,True,True,UET40522,Certificate IV in ESI - Substations
+381131,Electrical Distribution Trades Worker,,True,True,UET60222,Advanced Diploma of ESI - Power Systems
+381232,Electrical Fitter,,True,True,UEE30620,Certificate III in Electrical Machine Repair
+381232,Electrical Fitter,,True,True,UEE30625,Certificate III in Electrical Machine Repair
+381232,Electrical Fitter,,True,True,UEE30820,Certificate III in Electrotechnology Electrician
+381232,Electrical Fitter,,True,True,UEE33020,Certificate III in Electrical Fitting
+381232,Electrical Fitter,,True,True,UEE40520,Certificate IV in Electrical - Air Conditioning Split Systems
+381232,Electrical Fitter,,True,True,UEE40620,Certificate IV in Electrotechnology - Systems Electrician
+381232,Electrical Fitter,,True,True,UEE41120,Certificate IV in Electrical - Lift Systems
+381232,Electrical Fitter,,True,True,UEE41223,Certificate IV in Rail Signalling
+381232,Electrical Fitter,,True,True,UEE42120,Certificate IV in Electrotechnology - Electrical Contracting
+381232,Electrical Fitter,,True,True,UEE43020,Certificate IV in Electrical Equipment and Systems
+381232,Electrical Fitter,,True,True,UEE43322,Certificate IV in Electrical - Renewable Energy
+381232,Electrical Fitter,,True,True,UEE50420,Diploma of Electrical Engineering
+381232,Electrical Fitter,,True,True,UEE53020,Diploma of Electrical Systems Engineering
+381232,Electrical Fitter,,True,True,UEE62122,Advanced Diploma of Engineering Technology - Electrical
+381232,Electrical Fitter,,True,True,UEE62220,Advanced Diploma of Electrical - Engineering
+381232,Electrical Fitter,,True,True,UEE62320,Advanced Diploma of Electrical Engineering - Coal Mining
+381232,Electrical Fitter,,True,True,UEE62325,Advanced Diploma of Electrical Engineering - Coal Mining
+381232,Electrical Fitter,,True,True,UEE63020,Advanced Diploma of Electrical Systems Engineering
+381232,Electrical Fitter,,True,True,UET30621,Certificate III in ESI - Distribution Overhead
+381232,Electrical Fitter,,True,True,UET30821,Certificate III in ESI - Distribution Underground
+381232,Electrical Fitter,,True,True,UET40522,Certificate IV in ESI - Substations
+381231,Electrician (General),341111,True,True,UEE30620,Certificate III in Electrical Machine Repair
+381231,Electrician (General),341111,True,True,UEE30625,Certificate III in Electrical Machine Repair
+381231,Electrician (General),341111,True,True,UEE30820,Certificate III in Electrotechnology Electrician
+381231,Electrician (General),341111,True,True,UEE40220,Certificate IV in Electrical - Data and Voice Communications
+381231,Electrician (General),341111,True,True,UEE40420,Certificate IV in Electrical - Instrumentation
+381231,Electrician (General),341111,True,True,UEE40520,Certificate IV in Electrical - Air Conditioning Split Systems
+381231,Electrician (General),341111,True,True,UEE40620,Certificate IV in Electrotechnology - Systems Electrician
+381231,Electrician (General),341111,True,True,UEE40820,Certificate IV in Electrical - Fire Protection Control Systems
+381231,Electrician (General),341111,True,True,UEE41120,Certificate IV in Electrical - Lift Systems
+381231,Electrician (General),341111,True,True,UEE42120,Certificate IV in Electrotechnology - Electrical Contracting
+381231,Electrician (General),341111,True,True,UEE42622,Certificate IV in Hazardous areas - Electrical
+381231,Electrician (General),341111,True,True,UEE43020,Certificate IV in Electrical Equipment and Systems
+381231,Electrician (General),341111,True,True,UEE43322,Certificate IV in Electrical - Renewable Energy
+381231,Electrician (General),341111,True,True,UEE50220,Diploma of Electrical and Instrumentation
+381231,Electrician (General),341111,True,True,UEE50325,Diploma of Electrical and Refrigeration and Air Conditioning
+381231,Electrician (General),341111,True,True,UEE50420,Diploma of Electrical Engineering
+381231,Electrician (General),341111,True,True,UEE50722,Diploma of Renewable Energy Engineering
+381231,Electrician (General),341111,True,True,UEE50920,Diploma of Industrial Electronics and Control Engineering
+381231,Electrician (General),341111,True,True,UEE53020,Diploma of Electrical Systems Engineering
+381231,Electrician (General),341111,True,True,UEE62122,Advanced Diploma of Engineering Technology - Electrical
+381231,Electrician (General),341111,True,True,UEE62220,Advanced Diploma of Electrical - Engineering
+381231,Electrician (General),341111,True,True,UEE63020,Advanced Diploma of Electrical Systems Engineering
+381231,Electrician (General),341111,True,True,UEP30322,Certificate III in ESI Generation
+381231,Electrician (General),341111,True,True,UET30621,Certificate III in ESI - Distribution Overhead
+381231,Electrician (General),341111,True,True,UET30821,Certificate III in ESI - Distribution Underground
+381231,Electrician (General),341111,True,True,UET30921,Certificate III in ESI - Very Remote Community Utilities
+381231,Electrician (General),341111,True,True,UET40522,Certificate IV in ESI - Substations
+313932,Electronic Engineering Technician,312412,False,False,AUR40620,Certificate IV in Automotive Electrical Technology
+313932,Electronic Engineering Technician,312412,False,False,AUR40626,Certificate IV in Automotive Electrical Technology
+313932,Electronic Engineering Technician,312412,False,False,MEM30422,Certificate III in Engineering - Electronic Trade
+313932,Electronic Engineering Technician,312412,False,False,MEM30522,Certificate III in Engineering - Technical
+313932,Electronic Engineering Technician,312412,False,False,MEM50222,Diploma of Engineering - Technical
+313932,Electronic Engineering Technician,312412,False,False,MEM60122,Advanced Diploma of Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE30920,Certificate III in Electronics and Communications
+313932,Electronic Engineering Technician,312412,False,False,UEE40620,Certificate IV in Electrotechnology - Systems Electrician
+313932,Electronic Engineering Technician,312412,False,False,UEE40720,Certificate IV in Electronics and Communications
+313932,Electronic Engineering Technician,312412,False,False,UEE40920,Certificate IV in Industrial Electronics and Control
+313932,Electronic Engineering Technician,312412,False,False,UEE50220,Diploma of Electrical and Instrumentation
+313932,Electronic Engineering Technician,312412,False,False,UEE50520,Diploma of Electronics and Communications Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE50920,Diploma of Industrial Electronics and Control Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE51020,Diploma of Instrumentation and Control Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE60220,Advanced Diploma of Electronics and Communications Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE60620,Advanced Diploma of Industrial Electronics and Control Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE61222,Advanced Diploma of Engineering - Explosion protection
+313932,Electronic Engineering Technician,312412,False,False,UEE61521,Advanced Diploma of Instrumentation and Control Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE61720,Advanced Diploma of Engineering Technology - Electronics
+313932,Electronic Engineering Technician,312412,False,False,UEE62122,Advanced Diploma of Engineering Technology - Electrical
+313932,Electronic Engineering Technician,312412,False,False,UEE62220,Advanced Diploma of Electrical - Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEE63020,Advanced Diploma of Electrical Systems Engineering
+313932,Electronic Engineering Technician,312412,False,False,UEP40322,Certificate IV in ESI Generation Maintenance - Electrical Electronics
+382233,Electronic Instrument Technician,,True,True,AUR50216,Diploma of Automotive Technology
+382233,Electronic Instrument Technician,,True,True,MEM30422,Certificate III in Engineering - Electronic Trade
+382233,Electronic Instrument Technician,,True,True,MEM31019,Certificate III in Watch and Clock Service and Repair
+382233,Electronic Instrument Technician,,True,True,UEE30120,Certificate III in Business Equipment
+382233,Electronic Instrument Technician,,True,True,UEE30125,Certificate III in Business Equipment
+382233,Electronic Instrument Technician,,True,True,UEE30220,Certificate III in Computer Systems Equipment
+382233,Electronic Instrument Technician,,True,True,UEE30225,Certificate III in Computer Systems Equipment
+382233,Electronic Instrument Technician,,True,True,UEE30320,Certificate III in Custom Electronics Installations
+382233,Electronic Instrument Technician,,True,True,UEE30620,Certificate III in Electrical Machine Repair
+382233,Electronic Instrument Technician,,True,True,UEE30625,Certificate III in Electrical Machine Repair
+382233,Electronic Instrument Technician,,True,True,UEE31220,Certificate III in Instrumentation and Control
+382233,Electronic Instrument Technician,,True,True,UEE31225,Certificate III in Instrumentation and Control
+382233,Electronic Instrument Technician,,True,True,UEE40420,Certificate IV in Electrical - Instrumentation
+382233,Electronic Instrument Technician,,True,True,UEE40820,Certificate IV in Electrical - Fire Protection Control Systems
+382233,Electronic Instrument Technician,,True,True,UEE40920,Certificate IV in Industrial Electronics and Control
+382233,Electronic Instrument Technician,,True,True,UEE41520,Certificate IV in Video and Audio Systems
+382233,Electronic Instrument Technician,,True,True,UEE41720,Certificate IV in Rail - Communications and Network Systems
+382233,Electronic Instrument Technician,,True,True,UEE42220,Certificate IV in Instrumentation and Control
+382233,Electronic Instrument Technician,,True,True,UEE43220,Certificate IV in Industrial Automation and Control
+382233,Electronic Instrument Technician,,True,True,UEE43225,Certificate IV in Industrial Automation and Control
+382233,Electronic Instrument Technician,,True,True,UEE50220,Diploma of Electrical and Instrumentation
+382233,Electronic Instrument Technician,,True,True,UEE50920,Diploma of Industrial Electronics and Control Engineering
+382233,Electronic Instrument Technician,,True,True,UEE51020,Diploma of Instrumentation and Control Engineering
+382233,Electronic Instrument Technician,,True,True,UEE60620,Advanced Diploma of Industrial Electronics and Control Engineering
+382233,Electronic Instrument Technician,,True,True,UEE61521,Advanced Diploma of Instrumentation and Control Engineering
+382233,Electronic Instrument Technician,,True,True,UEE61720,Advanced Diploma of Engineering Technology - Electronics
+382233,Electronic Instrument Technician,,True,True,UEP40322,Certificate IV in ESI Generation Maintenance - Electrical Electronics
+332331,Engineering Patternmaker,323411,True,True,MEM30119,Certificate III in Engineering - Production Systems
+332331,Engineering Patternmaker,323411,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+332331,Engineering Patternmaker,323411,True,True,MEM31622,Certificate III in Engineering - Patternmaking Trade
+332331,Engineering Patternmaker,323411,True,True,MEM31719,Certificate III in Engineering - Casting and Moulding Trade
+332331,Engineering Patternmaker,323411,True,True,MEM40119,Certificate IV in Engineering
+332331,Engineering Patternmaker,323411,True,True,MEM50622,Diploma of Engineering - Prototyping
+332331,Engineering Patternmaker,323411,True,True,MEM60322,Advanced Diploma of Engineering - Planning
+332331,Engineering Patternmaker,323411,True,True,MSA30208,Certificate III in Manufacturing Technology
+332331,Engineering Patternmaker,323411,True,True,MSA40108,Certificate IV in Manufacturing Technology
+331933,Farrier,322113,False,False,ACM30921,Certificate III in Equine Hoof Care
+331933,Farrier,322113,False,False,ACM40818,Certificate IV in Farriery
+363932,Fire Protection Plumber,334117,False,True,CPC32420,Certificate III in Plumbing
+363932,Fire Protection Plumber,334117,False,True,CPC32620,Certificate III in Roof Plumbing
+363932,Fire Protection Plumber,334117,False,True,CPC32720,Certificate III in Gas Fitting
+363932,Fire Protection Plumber,334117,False,True,CPC32820,Certificate III in Fire Protection
+363932,Fire Protection Plumber,334117,False,True,CPC40920,Certificate IV in Plumbing and Services
+363932,Fire Protection Plumber,334117,False,True,CPP30821,Certificate III in Fire Protection Inspection and Testing
+332231,Fitter (General),323211,True,True,MEM30219,Certificate III in Engineering - Mechanical Trade
+332231,Fitter (General),323211,True,True,MEM31419,Certificate III in Engineering - Fixed and Mobile Plant Mechanic
+332232,Fitter and Turner,323212,True,True,MEM30219,Certificate III in Engineering - Mechanical Trade
+332232,Fitter and Turner,323212,True,True,MEM40119,Certificate IV in Engineering
+332232,Fitter and Turner,323212,True,True,MEM60322,Advanced Diploma of Engineering - Planning
+332232,Fitter and Turner,323212,True,True,MSA60108,Advanced Diploma of Manufacturing Technology
+332233,Fitter-Welder,323213,True,True,MEM30219,Certificate III in Engineering - Mechanical Trade
+332233,Fitter-Welder,323213,True,True,MSA30208,Certificate III in Manufacturing Technology
+361131,Floor Finisher,332111,False,True,MSF30822,Certificate III in Flooring Technology
+399532,Furniture Maker,394113,False,False,MSF30322,Certificate III in Cabinet Making and Timber Technology
+399532,Furniture Maker,394113,False,False,MSF40222,Certificate IV in Furniture Design and Manufacturing
+399934,Gas Network Technician,,True,True,CPC32720,Certificate III in Gas Fitting
+399934,Gas Network Technician,,True,True,UEG30122,Certificate III in Gas Supply Industry Operations
+399934,Gas Network Technician,,True,True,UEG40222,Certificate IV in Gas Supply Industry Operations
+399934,Gas Network Technician,,True,True,UEG50122,Diploma of Gas Supply Industry Operations
+363231,Gasfitter,334114,True,True,CPC32420,Certificate III in Plumbing
+363231,Gasfitter,334114,True,True,CPC32720,Certificate III in Gas Fitting
+311533,Geospatial Technician,,False,False,CPP30221,Certificate III in Surveying and Spatial Information Services
+311533,Geospatial Technician,,False,False,CPP30226,Certificate III in Surveying and Spatial Information Services
+311533,Geospatial Technician,,False,False,CPP41721,Certificate IV in Surveying and Spatial Information Services
+311533,Geospatial Technician,,False,False,CPP50121,Diploma of Surveying
+311533,Geospatial Technician,,False,False,CPP50221,Diploma of Spatial Information Services
+362131,Glazier,333111,True,True,MSF30422,Certificate III in Glass and Glazing
+362131,Glazier,333111,True,True,MSF40422,Certificate IV in Glass and Glazing
+391431,Graphic Pre-press Operator,,False,False,CPC30216,Certificate III in Signs and Graphics
+391431,Graphic Pre-press Operator,,False,False,CUA50720,Diploma of Graphic Design
+391431,Graphic Pre-press Operator,,False,False,CUA50920,Diploma of Photography and Digital Imaging
+391431,Graphic Pre-press Operator,,False,False,CUA50925,Diploma of Photography and Digital Imaging
+391431,Graphic Pre-press Operator,,False,False,ICP31220,Certificate III in Printing
+391431,Graphic Pre-press Operator,,False,False,ICP31320,"Certificate III in Print Binding, Finishing and Packaging"
+391431,Graphic Pre-press Operator,,False,False,ICP31420,Certificate III in Prepress Graphic Design Production
+391431,Graphic Pre-press Operator,,False,False,ICP40120,Certificate IV in Printing and Graphic Arts Management
+391431,Graphic Pre-press Operator,,False,False,ICP50120,Diploma of Printing and Graphic Arts Business Management
+462434,Gymnastics Coach or Instructor,452312,False,False,SIS50321,Diploma of Sport
+392132,Hairdresser,391111,False,False,SHB30416,Certificate III in Hairdressing
+392132,Hairdresser,391111,False,False,SHB30516,Certificate III in Barbering
+392132,Hairdresser,391111,False,False,SHB40216,Certificate IV in Hairdressing
+392132,Hairdresser,391111,False,False,SHB50216,Diploma of Salon Management
+341132,Horse Trainer,361112,False,False,ACM30821,Certificate III in Horse Care
+341132,Horse Trainer,361112,False,False,ACM40921,Certificate IV in Equine Care
+341132,Horse Trainer,361112,False,False,ACM50421,Diploma of Equine Management
+341132,Horse Trainer,361112,False,False,RGR30518,Certificate III in Racing (Trackwork Rider)
+341132,Horse Trainer,361112,False,False,RGR40118,Certificate IV in Racing (Racehorse Trainer)
+341132,Horse Trainer,361112,False,False,RGR50118,Diploma of Racing (Racehorse Trainer)
+341132,Horse Trainer,361112,False,False,RGR50319,Diploma of Horse Stud Management
+381233,Industrial Electrician,,True,True,MEM30422,Certificate III in Engineering - Electronic Trade
+381233,Industrial Electrician,,True,True,MEM31219,Certificate III in Engineering - Industrial Electrician
+381233,Industrial Electrician,,True,True,UEE30620,Certificate III in Electrical Machine Repair
+381233,Industrial Electrician,,True,True,UEE30625,Certificate III in Electrical Machine Repair
+381233,Industrial Electrician,,True,True,UEE30820,Certificate III in Electrotechnology Electrician
+381233,Industrial Electrician,,True,True,UEE33020,Certificate III in Electrical Fitting
+381233,Industrial Electrician,,True,True,UEE40420,Certificate IV in Electrical - Instrumentation
+381233,Industrial Electrician,,True,True,UEE40620,Certificate IV in Electrotechnology - Systems Electrician
+381233,Industrial Electrician,,True,True,UEE40920,Certificate IV in Industrial Electronics and Control
+381233,Industrial Electrician,,True,True,UEE42120,Certificate IV in Electrotechnology - Electrical Contracting
+381233,Industrial Electrician,,True,True,UEE42622,Certificate IV in Hazardous areas - Electrical
+381233,Industrial Electrician,,True,True,UEE43020,Certificate IV in Electrical Equipment and Systems
+381233,Industrial Electrician,,True,True,UEE43220,Certificate IV in Industrial Automation and Control
+381233,Industrial Electrician,,True,True,UEE43225,Certificate IV in Industrial Automation and Control
+381233,Industrial Electrician,,True,True,UEE43322,Certificate IV in Electrical - Renewable Energy
+381233,Industrial Electrician,,True,True,UEE50220,Diploma of Electrical and Instrumentation
+381233,Industrial Electrician,,True,True,UEE50325,Diploma of Electrical and Refrigeration and Air Conditioning
+381233,Industrial Electrician,,True,True,UEE50420,Diploma of Electrical Engineering
+381233,Industrial Electrician,,True,True,UEE50920,Diploma of Industrial Electronics and Control Engineering
+381233,Industrial Electrician,,True,True,UEE53020,Diploma of Electrical Systems Engineering
+381233,Industrial Electrician,,True,True,UEE62122,Advanced Diploma of Engineering Technology - Electrical
+381233,Industrial Electrician,,True,True,UEE62320,Advanced Diploma of Electrical Engineering - Coal Mining
+381233,Industrial Electrician,,True,True,UEE62325,Advanced Diploma of Electrical Engineering - Coal Mining
+381233,Industrial Electrician,,True,True,UEP30322,Certificate III in ESI Generation
+381233,Industrial Electrician,,True,True,UEP40122,Certificate IV in ESI Generation
+381233,Industrial Electrician,,True,True,UET30521,Certificate III in ESI - Transmission Overhead
+381233,Industrial Electrician,,True,True,UET30621,Certificate III in ESI - Distribution Overhead
+381233,Industrial Electrician,,True,True,UET30821,Certificate III in ESI - Distribution Underground
+381233,Industrial Electrician,,True,True,UET40522,Certificate IV in ESI - Substations
+311136,Irrigation Designer,311115,False,True,AHC41124,Certificate IV in Irrigation Management
+311136,Irrigation Designer,311115,False,True,AHC51624,Diploma of Irrigation Design
+342431,Irrigation Technician,362712,False,False,AHC32424,Certificate III in Irrigation Technology
+342431,Irrigation Technician,362712,False,False,AHC41124,Certificate IV in Irrigation Management
+342431,Irrigation Technician,362712,False,False,AHC51624,Diploma of Irrigation Design
+391932,Jeweller,399411,False,False,MEM30619,Certificate III in Jewellery Manufacture
+391932,Jeweller,399411,False,False,MEM40322,Certificate IV in Advanced Jewellery Manufacture
+391932,Jeweller,399411,False,False,MEM50322,Diploma of Jewellery and Object Design
+391932,Jeweller,399411,False,False,MEM60222,Advanced Diploma of Jewellery and Object Design
+372133,Joiner,331213,True,True,CPC30120,Certificate III in Shopfitting
+372133,Joiner,331213,True,True,CPC30220,Certificate III in Carpentry
+372133,Joiner,331213,True,True,CPC31920,Certificate III in Joinery
+372133,Joiner,331213,True,True,FWP30920,Certificate III in Timber Frame or Truss Manufacture
+372133,Joiner,331213,True,True,FWP31220,Certificate III in Timber Systems Design
+372133,Joiner,331213,True,True,FWP40420,Certificate IV in Timber Systems Design
+372133,Joiner,331213,True,True,MSF30322,Certificate III in Cabinet Making and Timber Technology
+372133,Joiner,331213,True,True,MSM30418,Certificate III in Fenestration
+342432,Landscape Gardener,362711,False,True,AHC30921,Certificate III in Landscape Construction
+342432,Landscape Gardener,362711,False,True,AHC31024,Certificate III in Parks and Gardens
+342432,Landscape Gardener,362711,False,True,AHC42021,Certificate IV in Landscape Construction Management
+342432,Landscape Gardener,362711,False,True,AHC42421,Certificate IV in Landscape Design
+342432,Landscape Gardener,362711,False,True,AHC50621,Diploma of Landscape Design
+342432,Landscape Gardener,362711,False,True,AHC52021,Diploma of Landscape Construction Management
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA40618,Certificate IV in Aeroskills (Avionics)
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA40718,Certificate IV in Aeroskills (Mechanical)
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA50118,Diploma of Aeroskills (Avionics)
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA50219,Diploma of Aeroskills (Mechanical)
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA50422,Diploma of Aviation Maintenance Management
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA50522,Diploma of Aeroskills (Non-Destructive Testing)
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA60222,Advanced Diploma of Aviation Maintenance Management
+332134,Licensed Aircraft Maintenance Engineer,,False,False,MEA60322,Advanced Diploma of Aviation Non-Destructive Testing
+391234,Lighting Technician,,False,False,CUA30420,Certificate III in Live Production and Technical Services
+391234,Lighting Technician,,False,False,CUA31020,Certificate III in Screen and Media
+391234,Lighting Technician,,False,False,CUA40420,Certificate IV in Live Production and Technical Services
+391234,Lighting Technician,,False,False,CUA41220,Certificate IV in Screen and Media
+391234,Lighting Technician,,False,False,CUA50420,Diploma of Live Production and Technical Services
+391234,Lighting Technician,,False,False,CUA50425,Diploma of Live Production and Technical Services
+391234,Lighting Technician,,False,False,CUA51020,Diploma of Screen and Media
+391234,Lighting Technician,,False,False,CUA60220,Advanced Diploma of Live Production and Management Services
+391234,Lighting Technician,,False,False,CUA60225,Advanced Diploma of Live Production and Management Services
+391234,Lighting Technician,,False,False,UEE41520,Certificate IV in Video and Audio Systems
+332334,Locksmith,323313,False,True,MEM30819,Certificate III in Locksmithing
+313431,Marine Engineer,,False,False,MAR30824,Certificate III in Maritime Operations (Marine Engine Driver Grade 2 Near Coastal)
+313431,Marine Engineer,,False,False,MAR40224,Certificate IV in Maritime Operations (Marine Engine Driver Grade 1 Near Coastal)
+313431,Marine Engineer,,False,False,MAR50120,Diploma of Marine Engineering
+313431,Marine Engineer,,False,False,MAR60120,Advanced Diploma of Marine Engineering (Class 1)
+313432,Marine Pilot,,False,False,MAR50320,Diploma of Maritime Operations
+351435,Marine Technician,,True,False,AUR30520,Certificate III in Marine Mechanical Technology
+351435,Marine Technician,,True,False,MAR30824,Certificate III in Maritime Operations (Marine Engine Driver Grade 2 Near Coastal)
+351435,Marine Technician,,True,False,MAR50120,Diploma of Marine Engineering
+351435,Marine Technician,,True,False,MEM30919,Certificate III in Boating Services
+351435,Marine Technician,,True,False,MEM40222,Certificate IV in Boating Services
+313434,Master Fisher,231211,False,False,SFI30219,Certificate III in Fishing Operations
+311137,Meat Inspector,311312,False,False,AMP30322,Certificate III in Meat Safety Inspection
+311137,Meat Inspector,311312,False,False,AMP40522,Certificate IV in Meat Safety Inspection
+311137,Meat Inspector,311312,False,False,FBP50221,Diploma of Food Safety Auditing
+313933,Mechanical Engineering Draftsperson,312511,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+313933,Mechanical Engineering Draftsperson,312511,True,True,MEM40119,Certificate IV in Engineering
+313933,Mechanical Engineering Draftsperson,312511,True,True,MEM40422,Certificate IV in Engineering Drafting
+313933,Mechanical Engineering Draftsperson,312511,True,True,MEM50622,Diploma of Engineering - Prototyping
+313933,Mechanical Engineering Draftsperson,312511,True,True,RII40820,Certificate IV in Civil Construction Design
+313934,Mechanical Engineering Technician,312512,True,True,AUR40216,Certificate IV in Automotive Mechanical Diagnosis
+313934,Mechanical Engineering Technician,312512,True,True,AUR40226,Certificate IV in Automotive Mechanical Diagnosis
+313934,Mechanical Engineering Technician,312512,True,True,MEM30219,Certificate III in Engineering - Mechanical Trade
+313934,Mechanical Engineering Technician,312512,True,True,MEM30522,Certificate III in Engineering - Technical
+313934,Mechanical Engineering Technician,312512,True,True,MEM40119,Certificate IV in Engineering
+313934,Mechanical Engineering Technician,312512,True,True,MEM50222,Diploma of Engineering - Technical
+313934,Mechanical Engineering Technician,312512,True,True,MEM60122,Advanced Diploma of Engineering
+363933,Mechanical Services Plumber,,True,True,CPC32420,Certificate III in Plumbing
+363933,Mechanical Services Plumber,,True,True,CPC32620,Certificate III in Roof Plumbing
+363933,Mechanical Services Plumber,,True,True,CPC32720,Certificate III in Gas Fitting
+363933,Mechanical Services Plumber,,True,True,CPC40920,Certificate IV in Plumbing and Services
+331934,Metal Casting Trades Worker,322114,True,True,MEM30119,Certificate III in Engineering - Production Systems
+331934,Metal Casting Trades Worker,322114,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+331934,Metal Casting Trades Worker,322114,True,True,MEM31622,Certificate III in Engineering - Patternmaking Trade
+331934,Metal Casting Trades Worker,322114,True,True,MEM31719,Certificate III in Engineering - Casting and Moulding Trade
+331934,Metal Casting Trades Worker,322114,True,True,MEM50622,Diploma of Engineering - Prototyping
+331131,Metal Fabricator,322311,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+331131,Metal Fabricator,322311,True,True,MEM31922,Certificate III in Engineering - Fabrication Trade
+331131,Metal Fabricator,322311,True,True,MEM31925,Certificate III in Engineering - Fabrication Trade
+331131,Metal Fabricator,322311,True,True,MEM40119,Certificate IV in Engineering
+331131,Metal Fabricator,322311,True,True,MEM50119,Diploma of Engineering - Advanced Trade
+331131,Metal Fabricator,322311,True,True,MEM50622,Diploma of Engineering - Prototyping
+331131,Metal Fabricator,322311,True,True,MSA30208,Certificate III in Manufacturing Technology
+331131,Metal Fabricator,322311,True,True,UEP40422,Certificate IV in ESI Generation Maintenance (Fabrication)
+332234,Metal Machinist (First Class),323214,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+332234,Metal Machinist (First Class),323214,True,True,MEM40119,Certificate IV in Engineering
+332234,Metal Machinist (First Class),323214,True,True,MEM50522,Diploma of Engineering - Materials
+332234,Metal Machinist (First Class),323214,True,True,MEM60322,Advanced Diploma of Engineering - Planning
+332234,Metal Machinist (First Class),323214,True,True,MSA30208,Certificate III in Manufacturing Technology
+332234,Metal Machinist (First Class),323214,True,True,MSA40108,Certificate IV in Manufacturing Technology
+332234,Metal Machinist (First Class),323214,True,True,MSA60108,Advanced Diploma of Manufacturing Technology
+313935,Metallurgical or Materials Technician,312912,True,True,MEM30119,Certificate III in Engineering - Production Systems
+313935,Metallurgical or Materials Technician,312912,True,True,MEM30219,Certificate III in Engineering - Mechanical Trade
+313935,Metallurgical or Materials Technician,312912,True,True,MEM30522,Certificate III in Engineering - Technical
+313935,Metallurgical or Materials Technician,312912,True,True,MEM31119,Certificate III in Engineering - Composites Trade
+313935,Metallurgical or Materials Technician,312912,True,True,MEM31519,Certificate III in Engineering - Toolmaking Trade
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50119,Diploma of Engineering - Advanced Trade
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50222,Diploma of Engineering - Technical
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50322,Diploma of Jewellery and Object Design
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50522,Diploma of Engineering - Materials
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50622,Diploma of Engineering - Prototyping
+313935,Metallurgical or Materials Technician,312912,True,True,MEM50822,Diploma of Applied Technologies
+313935,Metallurgical or Materials Technician,312912,True,True,MEM60122,Advanced Diploma of Engineering
+313935,Metallurgical or Materials Technician,312912,True,True,MSA30208,Certificate III in Manufacturing Technology
+313935,Metallurgical or Materials Technician,312912,True,True,MSA40108,Certificate IV in Manufacturing Technology
+313935,Metallurgical or Materials Technician,312912,True,True,MSA50108,Diploma of Manufacturing Technology
+313935,Metallurgical or Materials Technician,312912,True,True,MSA60108,Advanced Diploma of Manufacturing Technology
+313935,Metallurgical or Materials Technician,312912,True,True,MSL30122,Certificate III in Laboratory Skills
+313935,Metallurgical or Materials Technician,312912,True,True,MSL40122,Certificate IV in Laboratory Techniques
+313935,Metallurgical or Materials Technician,312912,True,True,MSL50122,Diploma of Laboratory Technology
+313935,Metallurgical or Materials Technician,312912,True,True,RII30420,Certificate III in Resource Processing
+351436,Motorcycle Technician,,True,False,AUR30820,Certificate III in Motorcycle Mechanical Technology
+351436,Motorcycle Technician,,True,False,AUR30920,Certificate III in Motor Sport Technology
+351436,Motorcycle Technician,,True,False,AUR40320,Certificate IV in Motor Sport Technology
+351436,Motorcycle Technician,,True,False,AUR50216,Diploma of Automotive Technology
+313936,Non-destructive Testing Technician,,True,True,AUR30920,Certificate III in Motor Sport Technology
+313936,Non-destructive Testing Technician,,True,True,AUR32120,Certificate III in Automotive Body Repair Technology
+313936,Non-destructive Testing Technician,,True,True,AUR32518,Certificate III in Automotive Underbody Technology
+313936,Non-destructive Testing Technician,,True,True,AUR32526,Certificate III in Automotive Underbody Technology
+313936,Non-destructive Testing Technician,,True,True,AUR40320,Certificate IV in Motor Sport Technology
+313936,Non-destructive Testing Technician,,True,True,MEA50522,Diploma of Aeroskills (Non-Destructive Testing)
+313936,Non-destructive Testing Technician,,True,True,MEA60322,Advanced Diploma of Aviation Non-Destructive Testing
+313936,Non-destructive Testing Technician,,True,True,MEM30522,Certificate III in Engineering - Technical
+313936,Non-destructive Testing Technician,,True,True,MEM50222,Diploma of Engineering - Technical
+313936,Non-destructive Testing Technician,,True,True,MEM50422,Diploma of Engineering - Non-Destructive Testing
+313936,Non-destructive Testing Technician,,True,True,MEM50425,Diploma of Engineering - Non-Destructive Testing
+313936,Non-destructive Testing Technician,,True,True,UEE42220,Certificate IV in Instrumentation and Control
+462438,Outdoor Adventure Leader or Guide,,False,False,BSB40520,Certificate IV in Leadership and Management
+462438,Outdoor Adventure Leader or Guide,,False,False,SIS30122,"Certificate III in Sport, Aquatics and Recreation"
+462438,Outdoor Adventure Leader or Guide,,False,False,SIS30619,Certificate III in Outdoor Leadership
+462438,Outdoor Adventure Leader or Guide,,False,False,SIS40621,Certificate IV in Outdoor Leadership
+462438,Outdoor Adventure Leader or Guide,,False,False,SIS50421,Diploma of Outdoor Leadership
+462438,Outdoor Adventure Leader or Guide,,False,False,SIT30322,Certificate III in Guiding
+462438,Outdoor Adventure Leader or Guide,,False,False,SIT40222,Certificate IV in Guiding
+361231,Painter,332211,False,True,AUR32420,Certificate III in Automotive Refinishing Technology
+361231,Painter,332211,False,True,CPC30620,Certificate III in Painting and Decorating
+361231,Painter,332211,False,True,MSF40122,Certificate IV in Interior Decoration
+351331,Panelbeater,324111,False,False,AUR32120,Certificate III in Automotive Body Repair Technology
+351331,Panelbeater,324111,False,False,AUR32420,Certificate III in Automotive Refinishing Technology
+351331,Panelbeater,324111,False,False,AUR32518,Certificate III in Automotive Underbody Technology
+351331,Panelbeater,324111,False,False,AUR32526,Certificate III in Automotive Underbody Technology
+442931,Patient Transport Officer,,False,False,HLT31120,Certificate III in Non-Emergency Patient Transport
+442931,Patient Transport Officer,,False,False,HLT41120,Certificate IV in Health Care
+362231,Plasterer (Wall and Ceiling),333211,False,True,CPC31020,Certificate III in Solid Plastering
+362231,Plasterer (Wall and Ceiling),333211,False,True,CPC31220,Certificate III in Wall and Ceiling Lining
+363131,Plumber (General),334116,True,True,CPC32420,Certificate III in Plumbing
+363131,Plumber (General),334116,True,True,CPC32620,Certificate III in Roof Plumbing
+363131,Plumber (General),334116,True,True,CPC32720,Certificate III in Gas Fitting
+363131,Plumber (General),334116,True,True,CPC32820,Certificate III in Fire Protection
+363131,Plumber (General),334116,True,True,CPC40920,Certificate IV in Plumbing and Services
+363131,Plumber (General),334116,True,True,NWP30222,Certificate III in Water Industry Operations
+332335,Precision Instrument Maker and Repairer,323314,False,False,MEM30219,Certificate III in Engineering - Mechanical Trade
+332335,Precision Instrument Maker and Repairer,323314,False,False,MEM31019,Certificate III in Watch and Clock Service and Repair
+332335,Precision Instrument Maker and Repairer,323314,False,False,MEM40119,Certificate IV in Engineering
+332335,Precision Instrument Maker and Repairer,323314,False,False,MSF40522,Certificate IV in Piano Technology
+332335,Precision Instrument Maker and Repairer,323314,False,False,UEE42220,Certificate IV in Instrumentation and Control
+331132,Pressure Welder,322312,True,True,MEM31922,Certificate III in Engineering - Fabrication Trade
+331132,Pressure Welder,322312,True,True,MEM31925,Certificate III in Engineering - Fabrication Trade
+331132,Pressure Welder,322312,True,True,MEM40119,Certificate IV in Engineering
+331132,Pressure Welder,322312,True,True,UEP40422,Certificate IV in ESI Generation Maintenance (Fabrication)
+362232,Renderer (Solid Plaster),333212,False,True,CPC31020,Certificate III in Solid Plastering
+362232,Renderer (Solid Plaster),333212,False,True,CPC31220,Certificate III in Wall and Ceiling Lining
+363331,Roof Plumber,334115,True,True,CPC30820,Certificate III in Roof Tiling
+363331,Roof Plumber,334115,True,True,CPC32420,Certificate III in Plumbing
+363331,Roof Plumber,334115,True,True,CPC32620,Certificate III in Roof Plumbing
+363331,Roof Plumber,334115,True,True,CPC40920,Certificate IV in Plumbing and Services
+362331,Roof Tiler,333311,False,True,CPC30820,Certificate III in Roof Tiling
+362331,Roof Tiler,333311,False,True,CPC32620,Certificate III in Roof Plumbing
+362331,Roof Tiler,333311,False,True,CPC50722,Diploma of Construction Waterproofing Design and Survey
+332336,Saw Technician,,False,False,AUR30720,Certificate III in Outdoor Power Equipment Technology
+332336,Saw Technician,,False,False,FWP31021,Certificate III in Saw Technology
+331936,Sheetmetal Worker,322211,True,True,MEM31922,Certificate III in Engineering - Fabrication Trade
+331936,Sheetmetal Worker,322211,True,True,MEM31925,Certificate III in Engineering - Fabrication Trade
+331936,Sheetmetal Worker,322211,True,True,MEM40119,Certificate IV in Engineering
+313435,Ship's Master,231213,False,False,MAR30924,Certificate III in Maritime Operations
+313435,Ship's Master,231213,False,False,MAR40324,Certificate IV in Maritime Operations (Master up to 45 metres Near Coastal)
+313435,Ship's Master,231213,False,False,MAR50320,Diploma of Maritime Operations
+313435,Ship's Master,231213,False,False,MAR60220,Advanced Diploma of Maritime Operations (Master Unlimited)
+313436,Ship's Officer,231214,False,False,MAR50320,Diploma of Maritime Operations
+313436,Ship's Officer,231214,False,False,MAR60220,Advanced Diploma of Maritime Operations (Master Unlimited)
+399938,Shipwright,399112,False,False,MEM30719,Certificate III in Marine Craft Construction
+399938,Shipwright,399112,False,False,MEM30919,Certificate III in Boating Services
+399938,Shipwright,399112,False,False,MEM40222,Certificate IV in Boating Services
+369931,Shopfitter,,False,False,CPC30120,Certificate III in Shopfitting
+369931,Shopfitter,,False,False,CPC31920,Certificate III in Joinery
+369931,Shopfitter,,False,False,MSF30322,Certificate III in Cabinet Making and Timber Technology
+369931,Shopfitter,,False,False,MSF31018,Certificate III in Interior Decoration Retail Services
+351437,Small Engine Technician,,True,False,AUR30420,Certificate III in Agricultural Mechanical Technology
+351437,Small Engine Technician,,True,False,AUR30620,Certificate III in Light Vehicle Mechanical Technology
+351437,Small Engine Technician,,True,False,AUR30720,Certificate III in Outdoor Power Equipment Technology
+351437,Small Engine Technician,,True,False,AUR30820,Certificate III in Motorcycle Mechanical Technology
+351437,Small Engine Technician,,True,False,AUR31316,Certificate III in Automotive Engine Reconditioning
+351437,Small Engine Technician,,True,False,AUR31326,Certificate III in Automotive Engine Reconditioning
+351437,Small Engine Technician,,True,False,AUR31520,Certificate III in Automotive Diesel Engine Technology
+342531,Sports Turf Manager,362312,False,False,AHC31324,Certificate III in Sports Turf Management
+342531,Sports Turf Manager,362312,False,False,AHC51024,Diploma of Sports Turf Management
+371132,Stonemason,331112,False,True,CPC32320,Certificate III in Stonemasonry
+371132,Stonemason,331112,False,True,CPC33020,Certificate III in Bricklaying and Blocklaying
+312135,Surveying Technician,,False,True,CPC60121,Advanced Diploma of Building Surveying
+312135,Surveying Technician,,False,True,CPP30221,Certificate III in Surveying and Spatial Information Services
+312135,Surveying Technician,,False,True,CPP30226,Certificate III in Surveying and Spatial Information Services
+312135,Surveying Technician,,False,True,CPP41721,Certificate IV in Surveying and Spatial Information Services
+312135,Surveying Technician,,False,True,CPP50121,Diploma of Surveying
+312135,Surveying Technician,,False,True,CPP50221,Diploma of Spatial Information Services
+312135,Surveying Technician,,False,True,CPP60121,Advanced Diploma of Surveying
+462442,Swimming Instructor or Coach,,False,False,SIS30122,"Certificate III in Sport, Aquatics and Recreation"
+462442,Swimming Instructor or Coach,,False,False,SIS30321,Certificate III in Fitness
+462442,Swimming Instructor or Coach,,False,False,SIS40122,"Certificate IV in Sport, Aquatics and Recreation"
+462442,Swimming Instructor or Coach,,False,False,SIS40321,Certificate IV in Sport Coaching
+382332,Telecommunications Cable Technician,,True,True,ICT30419,Certificate III in Telecommunications Network Build and Operation
+382332,Telecommunications Cable Technician,,True,True,ICT30524,Certificate III in Telecommunications Technology
+382332,Telecommunications Cable Technician,,True,True,ICT41119,Certificate IV in Telecommunications Network Design
+382332,Telecommunications Cable Technician,,True,True,UEE30420,Certificate III in Data and Voice Communications
+382332,Telecommunications Cable Technician,,True,True,UEE30425,Certificate III in Data and Voice Communications
+382332,Telecommunications Cable Technician,,True,True,UEE40220,Certificate IV in Electrical - Data and Voice Communications
+382333,Telecommunications Linesworker,,True,True,ICT30419,Certificate III in Telecommunications Network Build and Operation
+382333,Telecommunications Linesworker,,True,True,ICT30524,Certificate III in Telecommunications Technology
+382334,Telecommunications Technician,342414,True,True,ICT30419,Certificate III in Telecommunications Network Build and Operation
+382334,Telecommunications Technician,342414,True,True,ICT30524,Certificate III in Telecommunications Technology
+382334,Telecommunications Technician,342414,True,True,ICT41119,Certificate IV in Telecommunications Network Design
+382334,Telecommunications Technician,342414,True,True,ICT41219,Certificate IV in Telecommunications Engineering Technology
+382334,Telecommunications Technician,342414,True,True,UEE30420,Certificate III in Data and Voice Communications
+382334,Telecommunications Technician,342414,True,True,UEE30425,Certificate III in Data and Voice Communications
+382334,Telecommunications Technician,342414,True,True,UEE30920,Certificate III in Electronics and Communications
+382334,Telecommunications Technician,342414,True,True,UEE40220,Certificate IV in Electrical - Data and Voice Communications
+382334,Telecommunications Technician,342414,True,True,UEE40720,Certificate IV in Electronics and Communications
+332337,Toolmaker,323412,False,False,FWP31121,Certificate III in Wood Machining
+332337,Toolmaker,323412,False,False,MEM31519,Certificate III in Engineering - Toolmaking Trade
+332337,Toolmaker,323412,False,False,MEM40119,Certificate IV in Engineering
+332337,Toolmaker,323412,False,False,MEM50622,Diploma of Engineering - Prototyping
+461632,Tour Guide,451412,False,False,SIT30122,Certificate III in Tourism
+461632,Tour Guide,451412,False,False,SIT30222,Certificate III in Travel
+461632,Tour Guide,451412,False,False,SIT30322,Certificate III in Guiding
+461632,Tour Guide,451412,False,False,SIT40122,Certificate IV in Travel and Tourism
+461632,Tour Guide,451412,False,False,SIT40125,Certificate IV in Travel and Tourism
+461632,Tour Guide,451412,False,False,SIT40222,Certificate IV in Guiding
+461632,Tour Guide,451412,False,False,SIT50122,Diploma of Travel and Tourism Management
+461831,Travel Consultant,451612,False,False,SIT30122,Certificate III in Tourism
+461831,Travel Consultant,451612,False,False,SIT30222,Certificate III in Travel
+461831,Travel Consultant,451612,False,False,SIT40122,Certificate IV in Travel and Tourism
+461831,Travel Consultant,451612,False,False,SIT40125,Certificate IV in Travel and Tourism
+461831,Travel Consultant,451612,False,False,SIT40222,Certificate IV in Guiding
+461831,Travel Consultant,451612,False,False,SIT50122,Diploma of Travel and Tourism Management
+461831,Travel Consultant,451612,False,False,SIT60122,Advanced Diploma of Travel and Tourism Management
+342232,Tree Worker,362512,False,False,AHC30824,Certificate III in Arboriculture
+342232,Tree Worker,362512,False,False,AHC50524,Diploma of Arboriculture
+399438,Upholsterer,393311,False,False,MSF30722,Certificate III in Upholstery
+351531,Vehicle Body Builder,324211,True,False,AUM30113,Certificate III in Automotive Manufacturing Technical Operations - Passenger Motor Vehicle
+351531,Vehicle Body Builder,324211,True,False,AUM30218,"Certificate III in Automotive Manufacturing Technical Operations - Bus, Truck and Trailer"
+351531,Vehicle Body Builder,324211,True,False,AUM30226,"Certificate III in Automotive Manufacturing Technical Operations - Bus, Truck and Trailer"
+351531,Vehicle Body Builder,324211,True,False,AUM40113,Certificate IV in Automotive Manufacturing
+351531,Vehicle Body Builder,324211,True,False,AUM50113,Diploma of Automotive Manufacturing
+351531,Vehicle Body Builder,324211,True,False,AUR32120,Certificate III in Automotive Body Repair Technology
+351531,Vehicle Body Builder,324211,True,False,AUR32518,Certificate III in Automotive Underbody Technology
+351531,Vehicle Body Builder,324211,True,False,AUR32526,Certificate III in Automotive Underbody Technology
+351531,Vehicle Body Builder,324211,True,False,AUR40720,Certificate IV in Automotive Body Repair Technology
+351531,Vehicle Body Builder,324211,True,False,AUR40820,Certificate IV in Automotive Mechanical Overhauling
+351531,Vehicle Body Builder,324211,True,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+351531,Vehicle Body Builder,324211,True,False,MSM31122,Certificate III in Recreational Vehicle Manufacturing
+351531,Vehicle Body Builder,324211,True,False,MSM41122,Certificate IV in Recreational Vehicles
+351631,Vehicle Painter,324311,False,False,AUR32420,Certificate III in Automotive Refinishing Technology
+351532,Vehicle Trimmer,324212,False,False,AUR32120,Certificate III in Automotive Body Repair Technology
+351532,Vehicle Trimmer,324212,False,False,AUR32320,Certificate III in Automotive and Marine Trimming Technology
+351532,Vehicle Trimmer,324212,False,False,AUR32420,Certificate III in Automotive Refinishing Technology
+351532,Vehicle Trimmer,324212,False,False,MSM31022,Certificate III in Recreational Vehicle Service and Repair
+341231,Veterinary Nurse,361311,False,False,ACM30122,Certificate III in Animal Care Services
+341231,Veterinary Nurse,361311,False,False,ACM40222,Certificate IV in Animal Facility Management
+341231,Veterinary Nurse,361311,False,False,ACM40418,Certificate IV in Veterinary Nursing
+341231,Veterinary Nurse,361311,False,False,ACM50119,Diploma of Animal Technology
+341231,Veterinary Nurse,361311,False,False,ACM50219,Diploma of Veterinary Nursing
+341231,Veterinary Nurse,361311,False,False,ACM50521,Diploma of Equine Allied Health
+362431,Wall and Floor Tiler,333411,False,True,CPC30820,Certificate III in Roof Tiling
+362431,Wall and Floor Tiler,333411,False,True,CPC31220,Certificate III in Wall and Ceiling Lining
+362431,Wall and Floor Tiler,333411,False,True,CPC31320,Certificate III in Wall and Floor Tiling
+331133,Welder (First Class),322313,True,True,MEM31922,Certificate III in Engineering - Fabrication Trade
+331133,Welder (First Class),322313,True,True,MEM31925,Certificate III in Engineering - Fabrication Trade
+331133,Welder (First Class),322313,True,True,MEM40119,Certificate IV in Engineering
+331133,Welder (First Class),322313,True,True,MEM50119,Diploma of Engineering - Advanced Trade
+331133,Welder (First Class),322313,True,True,MEM50622,Diploma of Engineering - Prototyping
+399534,Wood Machinist,394213,False,True,FWP30322,Certificate III in Timber and Wood Products Operations
+399534,Wood Machinist,394213,False,True,FWP31021,Certificate III in Saw Technology
+399534,Wood Machinist,394213,False,True,FWP31121,Certificate III in Wood Machining
+399534,Wood Machinist,394213,False,True,MSF30322,Certificate III in Cabinet Making and Timber Technology

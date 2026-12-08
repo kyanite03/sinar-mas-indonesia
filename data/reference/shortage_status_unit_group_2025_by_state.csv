@@ -1,0 +1,312 @@
+anzsco_code,occupation,national_2025,nsw_2025,vic_2025,qld_2025,sa_2025,wa_2025,tas_2025,nt_2025,act_2025,states_in_shortage_2025,states_in_regional_or_full_shortage_2025,skill_level,major_group,national_2026,rating_changed_2025_to_2026
+1111,Chief Executives and Managing Directors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1112,General Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1211,Aquaculture Farmers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1213,Livestock Farmers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,1,NS,False
+1215,Broadacre Crop Growers,NS,NS,NS,NS,NS,S,NS,NS,NS,WA,WA,1,1,NS,False
+1216,Horticultural Crop Growers,NS,NS,NS,NS,NS,S,NS,NS,NS,WA,WA,1,1,NS,False
+1217,Mixed Production Farmers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1311,"Advertising, Public Relations and Sales Managers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1321,Corporate Services Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1322,Finance Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1323,Human Resource Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1324,Policy and Planning Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1325,Research and Development Managers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,1,NS,False
+1331,Construction Managers,S,S,S,S,S,S,NS,S,S,NSW;VIC;QLD;SA;WA;NT;ACT,NSW;VIC;QLD;SA;WA;NT;ACT,1,1,R,True
+1332,Engineering Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1333,"Importers, Exporters and Wholesalers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1334,Manufacturers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1335,Production Managers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,1,NS,False
+1336,"Supply, Distribution and Procurement Managers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1341,Child Care Centre Managers,NS,NS,NS,NS,NS,S,NS,S,NS,WA;NT,WA;NT,1,1,NS,False
+1342,Health and Welfare Services Managers,NS,NS,R,NS,NS,NS,NS,S,NS,NT,VIC;NT,1,1,NS,False
+1343,School Principals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1344,Other Education Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1351,ICT Managers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,1,NS,False
+1399,Other Specialist Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,1,NS,False
+1411,Cafe and Restaurant Managers,NS,NS,NS,NS,R,NS,R,S,S,NT;ACT,SA;TAS;NT;ACT,2,1,NS,False
+1412,Caravan Park and Camping Ground Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1413,Hotel and Motel Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1414,Licensed Club Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1419,Other Accommodation and Hospitality Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1421,Retail Managers,NS,NS,NS,NS,NS,NS,R,R,NS,,TAS;NT,2,1,NS,False
+1491,"Amusement, Fitness and Sports Centre Managers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1492,Call or Contact Centre and Customer Service Managers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,2,1,NS,False
+1493,Conference and Event Organisers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+1494,Transport Services Managers,NS,NS,NS,NS,NS,S,NS,NS,NS,WA,WA,2,1,NS,False
+1499,"Other Hospitality, Retail and Service Managers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,1,NS,False
+2111,"Actors, Dancers and Other Entertainers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2112,Music Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2113,Photographers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,2,NS,False
+2114,Visual Arts and Crafts Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"1,2",2,NS,False
+2121,"Artistic Directors, and Media Producers and Presenters",NS,NS,NS,NS,NS,S,NS,NS,NS,WA,WA,1,2,NS,False
+2122,"Authors, and Book and Script Editors",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2123,"Film, Television, Radio and Stage Directors",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2124,Journalists and Other Writers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2211,Accountants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2212,"Auditors, Company Secretaries and Corporate Treasurers",S,NS,S,S,S,S,S,S,S,VIC;QLD;SA;WA;TAS;NT;ACT,VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2221,Financial Brokers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,2,NS,False
+2222,Financial Dealers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2223,Financial Investment Advisers and Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2231,Human Resource Professionals,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,2,NS,False
+2233,Training and Development Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2241,Mathematical Science Professionals,NS,S,NS,NS,NS,NS,NS,NS,NS,NSW,NSW,1,2,NS,False
+2242,"Archivists, Curators and Records Managers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2243,Economists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2244,Intelligence and Policy Analysts,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2245,Land Economists and Valuers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2246,Librarians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2247,Management and Organisation Analysts,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2249,Other Information and Organisation Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2251,Advertising and Marketing Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2252,ICT Sales Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2253,Public Relations Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2254,Technical Sales Representatives,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2311,Air Transport Professionals,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2312,Marine Transport Professionals,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,2,S,False
+2321,Architects and Landscape Architects,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2322,Surveyors and Spatial Scientists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2323,"Fashion, Industrial and Jewellery Designers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2324,"Graphic and Web Designers, and Illustrators",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2325,Interior Designers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,2,NS,False
+2326,Urban and Regional Planners,R,R,R,R,R,R,R,S,S,NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,NS,True
+2331,Chemical and Materials Engineers,NS,NS,NS,S,NS,NS,NS,S,NS,QLD;NT,QLD;NT,1,2,NS,False
+2332,Civil Engineering Professionals,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2333,Electrical Engineers,S,S,NS,NS,S,S,NS,S,NS,NSW;SA;WA;NT,NSW;SA;WA;NT,1,2,S,False
+2334,Electronics Engineers,NS,NS,NS,S,S,NS,NS,NS,S,QLD;SA;ACT,QLD;SA;ACT,1,2,S,True
+2335,"Industrial, Mechanical and Production Engineers",NS,NS,NS,NS,S,S,NS,S,NS,SA;WA;NT,SA;WA;NT,1,2,S,True
+2336,Mining Engineers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2339,Other Engineering Professionals,S,S,S,S,S,NS,S,S,S,NSW;VIC;QLD;SA;TAS;NT;ACT,NSW;VIC;QLD;SA;TAS;NT;ACT,1,2,NS,True
+2341,"Agricultural, Fisheries and Forestry Scientists",S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2342,"Chemists, and Food and Wine Scientists",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2343,Environmental Scientists,NS,NS,NS,NS,S,NS,NS,NS,NS,SA,SA,1,2,NS,False
+2344,"Geologists, Geophysicists and Hydrogeologists",S,NS,NS,NS,NS,S,NS,S,S,WA;NT;ACT,WA;NT;ACT,1,2,S,False
+2345,Life Scientists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2346,Medical Scientists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2347,Veterinarians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2349,Other Natural and Physical Science Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,R,True
+2411,Early Childhood (Pre-primary School) Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2412,Primary School Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,NS,True
+2413,Middle School Teachers / Intermediate School Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2414,Secondary School Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2415,Special Education Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2421,University Lecturers and Tutors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2422,Vocational Education Teachers / Polytechnic Teachers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2491,Education Advisers and Reviewers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2492,Private Tutors and Teachers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2493,Teachers of English to Speakers of Other Languages,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2511,Nutrition Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2512,Medical Imaging Professionals,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2513,Occupational and Environmental Health Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2514,Optometrists and Orthoptists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2515,Pharmacists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2519,Other Health Diagnostic and Promotion Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2521,Chiropractors and Osteopaths,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2522,Complementary Health Therapists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2523,Dental Practitioners,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2524,Occupational Therapists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2525,Physiotherapists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2526,Podiatrists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2527,Audiologists and Speech Pathologists / Therapists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2531,General Practitioners and Resident Medical Officers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2532,Anaesthetists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2533,Specialist Physicians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2534,Psychiatrists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2535,Surgeons,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2539,Other Medical Practitioners,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2541,Midwives,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2542,Nurse Educators and Researchers,NS,NS,S,NS,R,NS,NS,S,S,VIC;NT;ACT,VIC;SA;NT;ACT,1,2,NS,False
+2543,Nurse Managers,NS,NS,NS,NS,R,NS,NS,NS,NS,,SA,1,2,NS,False
+2544,Registered Nurses,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2611,ICT Business and Systems Analysts,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2612,Multimedia Specialists and Web Developers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2613,Software and Applications Programmers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2621,"Database and Systems Administrators, and ICT Security Specialists",NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,2,NS,False
+2631,Computer Network Professionals,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,1,2,NS,False
+2632,ICT Support and Test Engineers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2633,Telecommunications Engineering Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2711,Barristers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2712,Judicial and Other Legal Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2713,Solicitors,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2721,Counsellors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2722,Ministers of Religion,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2723,Psychologists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,1,2,S,False
+2724,Social Professionals,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,1,2,NS,False
+2725,Social Workers,NS,NS,R,NS,S,NS,NS,S,S,SA;NT;ACT,VIC;SA;NT;ACT,1,2,NS,False
+2726,"Welfare, Recreation and Community Arts Workers",NS,NS,R,NS,NS,NS,NS,S,NS,NT,VIC;NT,1,2,NS,False
+3111,"Agricultural, Agritech and Aquaculture Technicians",S,S,S,S,S,S,NS,NS,S,NSW;VIC;QLD;SA;WA;ACT,NSW;VIC;QLD;SA;WA;ACT,2,3,S,False
+3112,Medical Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3",3,NS,False
+3113,Primary Products Assurance and Inspection Officers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3114,Science Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3121,"Architectural, Building and Surveying Technicians",NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,2,3,NS,False
+3122,Civil Engineering Draftspersons and Technicians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,3,S,False
+3123,Electrical Engineering Draftspersons and Technicians,M,M,M,M,M,M,M,M,S,ACT,ACT,2,3,S,True
+3124,Electronic Engineering Draftspersons and Technicians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,3,S,False
+3125,Mechanical Engineering Draftspersons and Technicians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,3,S,False
+3126,Safety Inspectors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3129,Other Building and Engineering Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3131,ICT Support Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3132,Telecommunications Technical Specialists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3211,Automotive Electricians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3212,Motor Mechanics,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3221,"Metal Casting, Forging and Finishing Trades Workers",S,S,S,S,NS,NS,S,NS,S,NSW;VIC;QLD;TAS;ACT,NSW;VIC;QLD;TAS;ACT,3,3,S,False
+3222,Sheetmetal Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3223,Structural Steel and Welding Trades Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3231,Aircraft Maintenance Engineers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3232,Metal Fitters and Machinists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3233,Precision Metal Trades Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3234,Toolmakers and Engineering Patternmakers,S,S,S,S,S,S,S,NS,S,NSW;VIC;QLD;SA;WA;TAS;ACT,NSW;VIC;QLD;SA;WA;TAS;ACT,3,3,S,False
+3241,Panelbeaters,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3242,Vehicle Body Builders and Trimmers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3243,Vehicle Painters,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3311,Bricklayers and Stonemasons,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3312,Carpenters and Joiners,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3321,Floor Finishers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3322,Painters,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3331,Glaziers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3332,Plasterers and Renderers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3333,Roof Tilers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3334,Wall and Floor Tilers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3341,Plumbers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3411,Electricians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3421,Airconditioning and Refrigeration Mechanics,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3422,Electrical Distribution Trades Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3423,Electronics Trades Workers,R,R,R,R,R,R,R,R,S,ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,True
+3424,Telecommunications Trades Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3511,Bakers and Pastrycooks,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3512,Butchers and Smallgoods Makers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3513,Chefs,R,R,R,R,R,R,R,S,S,NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,3,S,True
+3514,Cooks,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3611,Animal Attendants and Trainers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",3,NS,False
+3613,Veterinary Nurses,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,NS,True
+3621,Florists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3623,Sports Turf Managers and Trades Workers,NS,NS,NS,NS,S,NS,NS,NS,NS,SA,SA,"2,3",3,NS,False
+3624,Nurserypersons,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3625,Arboriculture Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"2,3",3,S,False
+3626,Gardeners (General),NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3627,Landscape Gardeners and Irrigation Technicians,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3631,"Senior Aquaculture, Crop and Forestry Workers",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3632,Senior Livestock Farm Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3633,Shearers and Wool Classers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3",3,NS,False
+3911,Hairdressers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3921,Print Finishers and Screen Printers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3922,Graphic Pre-press Trades Workers,S,S,S,S,S,S,S,NS,S,NSW;VIC;QLD;SA;WA;TAS;ACT,NSW;VIC;QLD;SA;WA;TAS;ACT,3,3,NS,True
+3923,Printers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3931,Canvas and Leather Goods Makers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3932,Clothing Trades Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3933,Upholsterers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3941,Cabinet and Furniture Makers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3942,Wood Machinists and Other Wood Trades Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3991,Boat Builders and Shipwrights,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3992,"Chemical, Gas, Petroleum and Power Generation Plant Operators",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3993,"Gallery, Library and Museum Technicians",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,3,NS,False
+3994,Jewellers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,3,S,False
+3995,Performing Arts Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,NS,False
+3996,Signwriters,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,3,S,True
+3999,Other Miscellaneous Technicians and Trades Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3,4",3,NS,False
+4111,Ambulance Officers and Paramedics,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"1,2",4,S,False
+4112,"Dental Hygienists, Technicians and Therapists",S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"1,2",4,S,False
+4113,Diversional Therapists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,4,NS,False
+4114,Enrolled and Mothercraft Nurses,R,R,R,R,R,R,R,R,S,ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,4,R,False
+4115,Indigenous Health Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,2,4,S,False
+4116,Massage Therapists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,4,NS,False
+4117,Welfare Support Workers,NS,NS,NS,NS,NS,S,NS,S,NS,WA;NT,WA;NT,2,4,NS,False
+4211,Child Carers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"3,4",4,S,False
+4221,Education Aides,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",4,NS,False
+4231,Aged and Disabled Carers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,4,S,False
+4232,Dental Assistants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,4,NS,False
+4233,Nursing Support and Personal Care Workers,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,4,4,NS,False
+4234,Special Care Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",4,NS,False
+4311,Bar Attendants and Baristas,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,4,4,NS,False
+4313,Gaming Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,4,NS,False
+4314,Hotel Service Managers,NS,NS,NS,NS,NS,S,NS,S,NS,WA;NT,WA;NT,2,4,NS,False
+4315,Waiters,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,4,4,NS,False
+4412,Fire and Emergency Workers,NS,S,NS,NS,NS,NS,NS,NS,NS,NSW,NSW,3,4,NS,False
+4413,Police,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,4,NS,False
+4421,Prison Officers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,4,NS,False
+4422,Security Officers and Guards,NS,S,NS,NS,S,NS,NS,S,NS,NSW;SA;NT,NSW;SA;NT,"3,4,5",4,NS,False
+4511,Beauty Therapists,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,3,4,S,False
+4512,Driving Instructors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,4,NS,False
+4513,Funeral Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3",4,NS,False
+4514,"Gallery, Museum and Tour Guides",S,S,S,S,S,S,S,S,NS,NSW;VIC;QLD;SA;WA;TAS;NT,NSW;VIC;QLD;SA;WA;TAS;NT,"3,4",4,S,False
+4515,Personal Care Consultants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,4,NS,False
+4516,Tourism and Travel Advisers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"3,4",4,S,False
+4517,Travel Attendants,R,R,R,R,R,R,NS,R,S,ACT,NSW;VIC;QLD;SA;WA;NT;ACT,"3,4",4,R,False
+4518,Other Personal Service Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4,5",4,NS,False
+4521,Fitness Instructors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,4,NS,False
+4522,Outdoor Adventure Guides,S,S,S,S,S,S,S,NS,S,NSW;VIC;QLD;SA;WA;TAS;ACT,NSW;VIC;QLD;SA;WA;TAS;ACT,"2,3",4,S,False
+4523,"Sports Coaches, Instructors and Officials",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3,4",4,S,True
+4524,Sportspersons,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,4,NS,False
+5111,"Contract, Program and Project Administrators",NS,NS,NS,NS,NS,S,NS,S,NS,WA;NT,WA;NT,2,5,NS,False
+5121,Office Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,5,NS,False
+5122,Practice Managers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,5,NS,False
+5211,Personal Assistants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,5,NS,False
+5212,Secretaries,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,2,5,NS,False
+5311,General Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5321,Keyboard Operators,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5411,Call or Contact Centre Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",5,NS,False
+5412,Information Officers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5421,Receptionists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5511,Accounting Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5512,Bookkeepers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,5,NS,False
+5513,Payroll Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5521,Bank Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,5,NS,False
+5522,Credit and Loans Officers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,5,NS,False
+5523,"Insurance, Money Market and Statistical Clerks",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5911,Purchasing and Supply Logistics Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5912,Transport and Despatch Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5991,Conveyancers and Legal Executives,NS,NS,S,NS,S,S,S,S,NS,VIC;SA;WA;TAS;NT,VIC;SA;WA;TAS;NT,2,5,NS,False
+5992,Court and Legal Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,5,NS,False
+5993,Debt Collectors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5994,Human Resource Clerks,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5995,Inspectors and Regulatory Officers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5996,"Insurance Investigators, Loss Adjusters and Risk Surveyors",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"2,3",5,NS,False
+5997,Library Assistants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,5,NS,False
+5999,Other Miscellaneous Clerical and Administrative Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",5,NS,False
+6111,"Auctioneers, and Stock and Station Agents",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,6,NS,False
+6112,Insurance Agents,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,6,NS,False
+6113,Sales Representatives,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,6,NS,False
+6121,Real Estate Sales Agents,NS,NS,NS,NS,NS,NS,NS,S,NS,NT,NT,"2,3",6,NS,False
+6213,Motor Vehicle and Vehicle Parts Salespersons,NS,NS,NS,S,NS,NS,S,S,NS,QLD;TAS;NT,QLD;TAS;NT,4,6,NS,False
+6214,Pharmacy Sales Assistants,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,6,NS,False
+6215,Retail Supervisors,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,6,NS,False
+6392,Retail and Wool Buyers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,3,6,NS,False
+6395,Visual Merchandisers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,6,NS,False
+6399,Other Sales Support Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,6,NS,False
+7111,"Clay, Concrete, Glass and Stone Processing Machine Operators",NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7112,Industrial Spraypainters,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,S,False
+7113,Paper and Wood Processing Machine Operators,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,NS,True
+7114,Photographic Developers and Printers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7115,Plastics and Rubber Production Machine Operators,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7116,Sewing Machinists,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7117,Textile and Footwear Production Machine Operators,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7119,Other Machine Operators,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7121,"Crane, Hoist and Lift Operators",S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,NS,True
+7122,"Drillers, Miners and Shot Firers",R,R,R,R,R,R,R,NS,NS,,NSW;VIC;QLD;SA;WA;TAS,4,7,R,False
+7123,Engineering Production Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7129,Other Stationary Plant Operators,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"3,4",7,NS,False
+7211,"Agricultural, Forestry and Horticultural Plant Operators",R,R,R,R,R,R,R,R,S,ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,NS,True
+7212,Earthmoving Plant Operators,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,S,False
+7213,Forklift Drivers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7219,Other Mobile Plant Operators,NS,NS,NS,NS,NS,S,NS,S,NS,WA;NT,WA;NT,"3,4",7,NS,False
+7311,Automobile Drivers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7312,Bus and Coach Drivers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,S,False
+7313,Train and Tram Drivers,R,R,R,R,R,R,R,R,NS,,NSW;VIC;QLD;SA;WA;TAS;NT,"3,4",7,NS,True
+7321,Delivery Drivers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+7331,Truck Drivers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,7,S,False
+7411,Storepersons,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,7,NS,False
+8116,Other Cleaners,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"4,5",8,NS,False
+8213,Fencers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False
+8214,Insulation and Home Improvement Installers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False
+8216,Railway Track Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,4,8,NS,True
+8217,Structural Steel Construction Workers,S,S,S,S,S,S,S,S,S,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,"3,4",8,S,False
+8219,Other Construction and Mining Labourers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"4,5",8,NS,False
+8312,"Meat Boners and Slicers, and Slaughterers",NS,S,NS,NS,NS,S,NS,NS,NS,NSW;WA,NSW;WA,4,8,S,True
+8393,Product Quality Controllers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False
+8422,Crop Farm Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"4,5",8,NS,False
+8423,Livestock Farm Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,"4,5",8,NS,False
+8431,Forestry and Logging Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False
+8434,Pest Control Technicians,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False
+8992,Deck and Fishing Hands,NS,S,S,S,NS,S,NS,NS,S,NSW;VIC;QLD;WA;ACT,NSW;VIC;QLD;WA;ACT,4,8,NS,False
+8994,Motor Vehicle Parts and Accessories Fitters,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,S,True
+8995,Printing Assistants and Table Workers,NS,NS,NS,NS,NS,NS,NS,NS,NS,,,4,8,NS,False

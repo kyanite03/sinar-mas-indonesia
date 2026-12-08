@@ -1,0 +1,34 @@
+raw_file,output_paths,notes
+abs/anzsco_2022/anzsco 2022 correspondence tables.xlsx,(lookup only),"Only maps 2021 to 2022 codes and ISCO-08; has no 2013 to 2022 mapping, so not exported"
+"abs/anzsco_2022/anzsco 2022 index of principal titles, alternative titles and specialisations 062023.xlsx",reference/anzsco_2022_title_index.csv,
+abs/anzsco_2022/anzsco 2022 structure 062023.xlsx,australia/abs/anzsco_2022_structure.csv,
+abs/labour_force_detailed_mar2026/EQ06.xlsx,reference/employment_current_industry_state.csv,
+abs/labour_force_detailed_mar2026/EQ07a.xlsx,australia/abs/employment_age_by_occupation_submajor.csv,
+abs/labour_force_detailed_mar2026/EQ08.xlsx,reference/employment_current_occupation_state.csv,ANZSCO 2013 v1.2 codes
+abs/labour_force_detailed_mar2026/EQ09.xlsx,reference/employment_industry_by_occupation_major.csv,
+dewr/australian_apprenticeships_priority_list_1_april_2026.pdf,australia/dewr/apprenticeship_priority_occupations.csv; reference/apprenticeship_priority_qualifications.csv,Needs pdftotext -layout
+dewr/australian_apprenticeships_priority_list_factsheet.pdf,(not extracted),"Narrative factsheet, no tables"
+home_affairs/homeaffairs_skilled_occupation_list_combined_2026-11-25.json,australia/home-affairs/visa_occupation_lists.csv,
+jobs_skills_australia/employment_projections/employment_projections_-_may_2025_to_may_2035.xlsx,australia/jsa/employment_projections_occupation.csv; reference/employment_projections_industry.csv; reference/employment_projections_state.csv,"Tables 1-3 (division, major group, skill level) are roll-ups of the exported tables"
+jobs_skills_australia/employment_projections/employment_projection_-_summary.pdf,(not extracted),Narrative summary
+jobs_skills_australia/internet_vacancy_index_oct2026/internet_vacancies_anzsco4_occupations_states_and_territories_-_october_2026.xlsx,australia/jsa/ivi_occupation_state_latest.csv; reference/ivi_occupation_state_timeseries.csv,ANZSCO 2022 4-digit (all codes match 2022 unit groups); time series from Jan 2019
+jobs_skills_australia/internet_vacancy_index_oct2026/internet_vacancies_anzsco4_occupations_jsa_remoteness_and_northern_australia_classification_-_october_2026.xlsx,australia/jsa/ivi_occupation_remoteness_latest.csv; reference/ivi_occupation_remoteness_timeseries.csv; reference/ivi_sa4_remoteness_concordance.csv,
+jobs_skills_australia/internet_vacancy_index_oct2026/internet_vacancies_anzsco2_occupations_states_and_territories_-_october_2026.xlsx,reference/ivi_occupation2_state_latest.csv,Trend + seasonally adjusted; index sheets not exported (derivable)
+jobs_skills_australia/internet_vacancy_index_oct2026/internet_vacancies_anzsco_skill_level_states_and_territories_-_october_2026.xlsx,reference/ivi_skill_level_state_latest.csv,as above
+jobs_skills_australia/occupation_shortage_list_2025/2025 Occupation Shortage List - 6 digit ANZSCO and OSCA.xlsx,australia/jsa/shortage_status_occupation_2025_by_state.csv,ANZSCO sheet; OSCA sheet not exported
+jobs_skills_australia/occupation_shortage_list_2025/2025 Unit Group Shortage List - 4 digit ANZSCO.xlsx,reference/shortage_status_unit_group_2025_by_state.csv,
+jobs_skills_australia/occupation_shortage_list_2026/2026_occupation_shortage_list_-_6_digit_anzsco_and_osca.xlsx,australia/jsa/shortage_status_occupation.csv,OSCA sheet used only for the apprenticeship join
+jobs_skills_australia/occupation_shortage_list_2026/2026_unit_group_shortage_list_-_4_digit_anzsco.xlsx,australia/jsa/shortage_status_unit_group.csv,
+jobs_skills_australia/occupation_shortage_list_2026/2026 OSL Key Findings Report Downloadable Figures and Tables.xlsx,reference/osl_2026_key_findings_tables.csv,Boxplot figures 7 and 9 have no data table
+jobs_skills_australia/occupation_shortage_list_2026/2026_osd_report_downloadable_figures_and_tables.xlsx,reference/osd_2026_report_tables.csv,
+jobs_skills_australia/occupation_shortage_list_2026/2026_osd_report.pdf,(not extracted),Narrative; its tables come from the downloadable xlsx
+jobs_skills_australia/occupation_shortage_list_2026/2026_osl_key_findings_report.pdf,(not extracted),Narrative; its tables come from the downloadable xlsx
+jobs_skills_australia/occupation_shortage_list_2026/2026_osl_methodology.pdf,(not extracted),Methodology narrative
+seek/*.json (6 files),market/job_listings.csv; reference/keyword_vacancy_totals.csv; market/employers_from_listings.csv,
+workforce_australia/*.json (6 files),market/job_listings.csv; reference/keyword_vacancy_totals.csv; market/employers_from_listings.csv,
+your_career/profile_datasets/ANZSCO Occupation data - February 2026.xlsx,australia/jsa/occupation_profile.csv,"Tables 2/3/5/7 (descriptions, tasks, industries, age) not exported"
+your_career/profile_datasets/industry_data_-_february_2026.xlsx,reference/industry_overview.csv,Tables 2-4 not exported
+your_career/profile_pages/your_career_occupation_profiles_2026-11-25.json,australia/jsa/your_career_profiles.csv,36 occupations
+SOURCES.md,(reference),
+home_affairs/VISAtemp-res-skilled-report-31-dec-2025.pdf,australia/home-affairs/visa_482_grants_by_occupation.csv; reference/visa_482_grants_by_citizenship.csv,Needs pdftotext -layout
+"(not in raw-data) eligibility requirements by occupation, compiled from assessing authorities",australia/requirements/*.csv,Hand-compiled; sources in each row

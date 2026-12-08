@@ -1,0 +1,417 @@
+anzsic_code,industry,anzsic_level,level_name,nfd,employment_2025,employment_2030,employment_2035,change_2025_2030,projected_growth_2025_2030_pct,change_2025_2035,projected_growth_2025_2035_pct
+A,"Agriculture, Forestry and Fishing",1,division,False,305412,303809,320176,-1603,-0.52,14764,4.83
+A0,"Agriculture, Forestry and Fishing, nfd",2,subdivision,True,108,108,114,0,0.02,6,5.62
+A00,"Agriculture, Forestry and Fishing, nfd",3,group,True,108,108,114,0,0.02,6,5.62
+01,Agriculture,2,subdivision,False,260467,258104,272260,-2363,-0.91,11793,4.53
+010,"Agriculture, nfd",3,group,True,50613,50461,53223,-152,-0.3,2610,5.16
+011,Nursery and Floriculture Production,3,group,False,13211,13559,14595,348,2.64,1385,10.48
+012,Mushroom and Vegetable Growing,3,group,False,16139,16429,17631,291,1.8,1493,9.25
+013,Fruit and Tree Nut Growing,3,group,False,26764,27254,29262,490,1.83,2498,9.33
+014,"Sheep, Beef Cattle and Grain Farming",3,group,False,115136,112451,117354,-2685,-2.33,2218,1.93
+015,Other Crop Growing,3,group,False,5935,6017,6449,82,1.38,514,8.66
+016,Dairy Cattle Farming,3,group,False,12137,11928,12474,-209,-1.72,337,2.78
+017,Poultry Farming,3,group,False,7343,7167,7625,-176,-2.4,282,3.84
+018,Deer Farming,3,group,False,149,145,153,-5,-3.1,4,2.68
+019,Other Livestock Farming,3,group,False,13040,12693,13494,-347,-2.66,453,3.48
+02,Aquaculture,2,subdivision,False,4969,5594,6141,625,12.58,1172,23.59
+020,Aquaculture,3,group,False,4969,5594,6141,625,12.58,1172,23.59
+03,Forestry and Logging,2,subdivision,False,6400,6695,7404,295,4.62,1004,15.7
+030,Forestry and Logging,3,group,False,6400,6695,7404,295,4.62,1004,15.7
+04,"Fishing, Hunting and Trapping",2,subdivision,False,4144,4003,4167,-141,-3.4,23,0.57
+040,"Fishing, Hunting and Trapping, nfd",3,group,True,553,561,596,8,1.48,43,7.78
+041,Fishing,3,group,False,2776,2652,2750,-124,-4.47,-26,-0.94
+042,Hunting and Trapping,3,group,False,814,789,821,-25,-3.1,7,0.8
+05,"Agriculture, Forestry and Fishing Support Services",2,subdivision,False,29325,29305,30090,-19,-0.07,765,2.61
+050,"Agriculture, Forestry and Fishing Support Services, nfd",3,group,True,148,152,163,4,2.87,14,9.75
+051,Forestry Support Services,3,group,False,3470,3523,3644,53,1.52,174,5.01
+052,Agriculture and Fishing Support Services,3,group,False,25706,25630,26283,-76,-0.3,577,2.24
+B,Mining,1,division,False,322615,340718,350380,18103,5.61,27765,8.61
+B0,"Mining, nfd",2,subdivision,True,2240,2360,2426,120,5.36,187,8.34
+B00,"Mining, nfd",3,group,True,2240,2360,2426,120,5.36,187,8.34
+06,Coal Mining,2,subdivision,False,45501,45348,45985,-152,-0.33,484,1.06
+060,Coal Mining,3,group,False,45501,45348,45985,-152,-0.33,484,1.06
+07,Oil and Gas Extraction,2,subdivision,False,21447,19280,20157,-2167,-10.1,-1290,-6.01
+070,Oil and Gas Extraction,3,group,False,21447,19280,20157,-2167,-10.1,-1290,-6.01
+08,Metal Ore Mining,2,subdivision,False,146675,163452,169276,16777,11.44,22601,15.41
+080,Metal Ore Mining,3,group,False,146675,163452,169276,16777,11.44,22601,15.41
+09,Non-Metallic Mineral Mining and Quarrying,2,subdivision,False,17400,18926,20715,1527,8.77,3316,19.06
+090,"Non-Metallic Mineral Mining and Quarrying, nfd",3,group,True,2358,2474,2537,116,4.94,180,7.62
+091,Construction Material Mining,3,group,False,4890,5287,5797,397,8.12,908,18.56
+099,Other Non-Metallic Mineral Mining and Quarrying,3,group,False,10152,11166,12381,1013,9.98,2228,21.95
+10,Exploration and Other Mining Support Services,2,subdivision,False,89354,91352,91821,1998,2.24,2467,2.76
+100,"Exploration and Other Mining Support Services, nfd",3,group,True,3418,3593,3692,175,5.12,274,8.0
+101,Exploration,3,group,False,26677,27626,27924,949,3.56,1247,4.67
+109,Other Mining Support Services,3,group,False,59258,60132,60205,874,1.48,947,1.6
+C,Manufacturing,1,division,False,874265,917245,976254,42979,4.92,101989,11.67
+C0,"Manufacturing, nfd",2,subdivision,True,4232,4460,4755,228,5.4,523,12.36
+C00,"Manufacturing, nfd",3,group,True,4232,4460,4755,228,5.4,523,12.36
+11,Food Product Manufacturing,2,subdivision,False,198982,198718,206881,-265,-0.13,7898,3.97
+110,"Food Product Manufacturing, nfd",3,group,True,22754,23702,25163,948,4.17,2409,10.59
+111,Meat and Meat Product Manufacturing,3,group,False,45639,43090,44169,-2549,-5.59,-1470,-3.22
+112,Seafood Processing,3,group,False,1567,1513,1516,-54,-3.46,-51,-3.26
+113,Dairy Product Manufacturing,3,group,False,18833,19134,20049,302,1.6,1216,6.46
+114,Fruit and Vegetable Processing,3,group,False,5105,5138,5320,33,0.65,215,4.2
+115,Oil and Fat Manufacturing,3,group,False,1876,1939,2019,62,3.33,143,7.63
+116,Grain Mill and Cereal Product Manufacturing,3,group,False,6815,6848,7181,33,0.49,366,5.37
+117,Bakery Product Manufacturing,3,group,False,62706,62443,64987,-263,-0.42,2281,3.64
+118,Sugar and Confectionery Manufacturing,3,group,False,10268,10231,10697,-37,-0.36,429,4.18
+119,Other Food Product Manufacturing,3,group,False,23420,24680,25781,1260,5.38,2360,10.08
+12,Beverage and Tobacco Product Manufacturing,2,subdivision,False,33901,35327,37227,1426,4.21,3327,9.81
+120,"Beverage and Tobacco Product Manufacturing, nfd",3,group,True,452,490,530,38,8.41,78,17.19
+121,Beverage Manufacturing,3,group,False,32780,34108,35922,1328,4.05,3142,9.59
+122,Cigarette and Tobacco Product Manufacturing,3,group,False,669,729,775,60,9.0,107,15.98
+13,"Textile, Leather, Clothing and Footwear Manufacturing",2,subdivision,False,30443,32303,34925,1860,6.11,4482,14.72
+130,"Textile, Leather, Clothing and Footwear Manufacturing, nfd",3,group,True,384,406,433,22,5.71,49,12.71
+131,Textile Manufacturing,3,group,False,1457,1379,1444,-78,-5.33,-13,-0.86
+132,"Leather Tanning, Fur Dressing and Leather Product Manufacturing",3,group,False,2134,2183,2292,49,2.28,158,7.39
+133,Textile Product Manufacturing,3,group,False,11286,11461,12179,175,1.55,893,7.91
+134,Knitted Product Manufacturing,3,group,False,237,245,259,8,3.41,22,9.1
+135,Clothing and Footwear Manufacturing,3,group,False,14944,16628,18317,1684,11.27,3373,22.57
+14,Wood Product Manufacturing,2,subdivision,False,36432,36368,37535,-64,-0.18,1103,3.03
+140,"Wood Product Manufacturing, nfd",3,group,True,99,103,109,4,4.03,10,10.16
+141,Log Sawmilling and Timber Dressing,3,group,False,9228,8690,8505,-537,-5.82,-722,-7.83
+149,Other Wood Product Manufacturing,3,group,False,27105,27574,28921,469,1.73,1816,6.7
+15,"Pulp, Paper and Converted Paper Product Manufacturing",2,subdivision,False,16519,16869,17930,350,2.12,1411,8.54
+150,"Pulp, Paper and Converted Paper Product Manufacturing, nfd",3,group,True,3914,4128,4395,214,5.47,481,12.3
+151,"Pulp, Paper and Paperboard Manufacturing",3,group,False,3932,4022,4242,90,2.29,310,7.87
+152,Converted Paper Product Manufacturing,3,group,False,8673,8719,9293,45,0.52,620,7.15
+16,Printing (including the Reproduction of Recorded Media),2,subdivision,False,25807,25140,26641,-667,-2.58,834,3.23
+160,"Printing (including the Reproduction of Recorded Media), nfd",3,group,True,215,229,245,14,6.45,30,14.1
+161,Printing and Printing Support Services,3,group,False,25007,24328,25771,-679,-2.72,764,3.05
+162,Reproduction of Recorded Media,3,group,False,585,584,625,-1,-0.17,40,6.91
+17,Petroleum and Coal Product Manufacturing,2,subdivision,False,5866,7471,7929,1605,27.35,2063,35.16
+170,Petroleum and Coal Product Manufacturing,3,group,False,5866,7471,7929,1605,27.35,2063,35.16
+18,Basic Chemical and Chemical Product Manufacturing,2,subdivision,False,52648,60224,66715,7576,14.39,14067,26.72
+180,"Basic Chemical and Chemical Product Manufacturing, nfd",3,group,True,3638,3895,4181,256,7.04,542,14.91
+181,Basic Chemical Manufacturing,3,group,False,4650,5549,6047,900,19.35,1397,30.05
+182,Basic Polymer Manufacturing,3,group,False,1418,1653,1789,235,16.61,371,26.17
+183,Fertiliser and Pesticide Manufacturing,3,group,False,4611,5489,5980,878,19.05,1368,29.68
+184,Pharmaceutical and Medicinal Product Manufacturing,3,group,False,28651,32825,37062,4174,14.57,8410,29.35
+185,Cleaning Compound and Toiletry Preparation Manufacturing,3,group,False,6351,6884,7392,533,8.39,1041,16.39
+189,Other Basic Chemical Product Manufacturing,3,group,False,3328,3928,4266,600,18.03,937,28.16
+19,Polymer Product and Rubber Product Manufacturing,2,subdivision,False,23097,24083,25737,986,4.27,2640,11.43
+190,"Polymer Product and Rubber Product Manufacturing, nfd",3,group,True,413,437,465,23,5.65,52,12.63
+191,Polymer Product Manufacturing,3,group,False,22011,22954,24527,943,4.28,2516,11.43
+192,Natural Rubber Product Manufacturing,3,group,False,673,692,744,20,2.94,72,10.65
+20,Non-Metallic Mineral Product Manufacturing,2,subdivision,False,29678,30585,32329,907,3.05,2651,8.93
+200,"Non-Metallic Mineral Product Manufacturing, nfd",3,group,True,684,718,763,33,4.84,78,11.44
+201,Glass and Glass Product Manufacturing,3,group,False,6431,6610,7011,179,2.78,580,9.01
+202,Ceramic Product Manufacturing,3,group,False,2357,2548,2707,191,8.09,350,14.85
+203,"Cement, Lime, Plaster and Concrete Product Manufacturing",3,group,False,11028,11168,11758,141,1.27,730,6.62
+209,Other Non-Metallic Mineral Product Manufacturing,3,group,False,9177,9541,10090,364,3.96,912,9.94
+21,Primary Metal and Metal Product Manufacturing,2,subdivision,False,63196,71834,76449,8638,13.67,13254,20.97
+210,"Primary Metal and Metal Product Manufacturing, nfd",3,group,True,4158,4336,4600,178,4.29,442,10.64
+211,Basic Ferrous Metal Manufacturing,3,group,False,25696,29114,31110,3418,13.3,5413,21.07
+212,Basic Ferrous Metal Product Manufacturing,3,group,False,3502,3994,4276,491,14.03,773,22.09
+213,Basic Non-Ferrous Metal Manufacturing,3,group,False,19987,22998,24379,3011,15.07,4392,21.98
+214,Basic Non-Ferrous Metal Product Manufacturing,3,group,False,9853,11391,12085,1539,15.62,2232,22.65
+22,Fabricated Metal Product Manufacturing,2,subdivision,False,74978,77283,81510,2306,3.08,6532,8.71
+220,"Fabricated Metal Product Manufacturing, nfd",3,group,True,3273,3418,3627,144,4.41,354,10.82
+221,Iron and Steel Forging,3,group,False,629,638,676,9,1.49,48,7.58
+222,Structural Metal Product Manufacturing,3,group,False,33730,34492,36267,763,2.26,2537,7.52
+223,Metal Container Manufacturing,3,group,False,8846,9472,9875,627,7.08,1030,11.64
+224,Sheet Metal Product Manufacturing (except Metal Structural and Container Products),3,group,False,4756,5157,5402,401,8.43,646,13.59
+229,Other Fabricated Metal Product Manufacturing,3,group,False,23744,24106,25662,362,1.52,1918,8.08
+23,Transport Equipment Manufacturing,2,subdivision,False,71740,75989,82007,4249,5.92,10267,14.31
+230,"Transport Equipment Manufacturing, nfd",3,group,True,782,824,878,42,5.35,96,12.27
+231,Motor Vehicle and Motor Vehicle Part Manufacturing,3,group,False,39050,43465,47276,4415,11.31,8226,21.07
+239,Other Transport Equipment Manufacturing,3,group,False,31908,31700,33853,-208,-0.65,1944,6.09
+24,Machinery and Equipment Manufacturing,2,subdivision,False,120766,129187,140706,8422,6.97,19940,16.51
+240,"Machinery and Equipment Manufacturing, nfd",3,group,True,7979,8485,9086,506,6.35,1107,13.88
+241,Professional and Scientific Equipment Manufacturing,3,group,False,26179,28523,31617,2345,8.96,5439,20.78
+242,Computer and Electronic Equipment Manufacturing,3,group,False,15089,16522,18352,1433,9.5,3263,21.62
+243,Electrical Equipment Manufacturing,3,group,False,13994,15309,16657,1315,9.4,2663,19.03
+244,Domestic Appliance Manufacturing,3,group,False,4647,5267,5662,620,13.35,1015,21.85
+245,"Pump, Compressor, Heating and Ventilation Equipment Manufacturing",3,group,False,5069,5290,5701,221,4.36,632,12.47
+246,Specialised Machinery and Equipment Manufacturing,3,group,False,22507,23421,25224,914,4.06,2717,12.07
+249,Other Machinery and Equipment Manufacturing,3,group,False,25303,26370,28407,1067,4.22,3104,12.27
+25,Furniture and Other Manufacturing,2,subdivision,False,85981,91404,96978,5423,6.31,10997,12.79
+250,"Furniture and Other Manufacturing, nfd",3,group,True,4738,4974,5302,236,4.99,564,11.92
+251,Furniture Manufacturing,3,group,False,44854,45811,48674,957,2.13,3821,8.52
+259,Other Manufacturing,3,group,False,36390,40620,43002,4230,11.62,6612,18.17
+D,"Electricity, Gas, Water and Waste Services",1,division,False,198569,210397,222554,11827,5.96,23984,12.08
+D0,"Electricity, Gas, Water and Waste Services, nfd",2,subdivision,True,745,795,843,50,6.71,99,13.27
+D00,"Electricity, Gas, Water and Waste Services, nfd",3,group,True,745,795,843,50,6.71,99,13.27
+26,Electricity Supply,2,subdivision,False,95190,100952,107239,5762,6.05,12049,12.66
+260,"Electricity Supply, nfd",3,group,True,25468,26880,28431,1412,5.54,2962,11.63
+261,Electricity Generation,3,group,False,24141,25603,27191,1462,6.06,3050,12.63
+262,Electricity Transmission,3,group,False,6857,7437,7984,580,8.46,1127,16.44
+263,Electricity Distribution,3,group,False,29460,31104,33032,1644,5.58,3572,12.13
+264,On Selling Electricity and Electricity Market Operation,3,group,False,9263,9928,10602,664,7.17,1338,14.45
+27,Gas Supply,2,subdivision,False,13749,14980,15848,1231,8.96,2099,15.27
+270,Gas Supply,3,group,False,13749,14980,15848,1231,8.96,2099,15.27
+28,"Water Supply, Sewerage and Drainage Services",2,subdivision,False,39779,42276,44975,2497,6.28,5196,13.06
+281,"Water Supply, Sewerage and Drainage Services",3,group,False,39779,42276,44975,2497,6.28,5196,13.06
+29,"Waste Collection, Treatment and Disposal Services",2,subdivision,False,49107,51394,53648,2287,4.66,4541,9.25
+290,"Waste Collection, Treatment and Disposal Services, nfd",3,group,True,5324,5559,5830,235,4.41,506,9.5
+291,Waste Collection Services,3,group,False,27441,28725,29964,1284,4.68,2523,9.2
+292,"Waste Treatment, Disposal and Remediation Services",3,group,False,16343,17111,17854,769,4.7,1512,9.25
+E,Construction,1,division,False,1347968,1441499,1508869,93532,6.94,160901,11.94
+E0,"Construction, nfd",2,subdivision,True,2615,2830,2967,215,8.22,352,13.46
+E00,"Construction, nfd",3,group,True,2615,2830,2967,215,8.22,352,13.46
+30,Building Construction,2,subdivision,False,380584,430868,451669,50284,13.21,71085,18.68
+300,"Building Construction, nfd",3,group,True,147973,161283,169226,13310,9.0,21253,14.36
+301,Residential Building Construction,3,group,False,159017,195364,203872,36347,22.86,44855,28.21
+302,Non-Residential Building Construction,3,group,False,73594,74221,78572,627,0.85,4978,6.76
+31,Heavy and Civil Engineering Construction,2,subdivision,False,121847,122386,128984,539,0.44,7136,5.86
+310,Heavy and Civil Engineering Construction,3,group,False,121847,122386,128984,539,0.44,7136,5.86
+32,Construction Services,2,subdivision,False,842921,885415,925249,42494,5.04,82328,9.77
+320,"Construction Services, nfd",3,group,True,18026,19474,20381,1448,8.03,2355,13.06
+321,Land Development and Site Preparation Services,3,group,False,55169,57835,60276,2665,4.83,5107,9.26
+322,Building Structure Services,3,group,False,98930,102459,106615,3528,3.57,7685,7.77
+323,Building Installation Services,3,group,False,321611,343066,360202,21456,6.67,38592,12.0
+324,Building Completion Services,3,group,False,219421,226689,236189,7267,3.31,16767,7.64
+329,Other Construction Services,3,group,False,129764,135893,141586,6129,4.72,11822,9.11
+F,Wholesale Trade,1,division,False,359484,381315,406607,21831,6.07,47123,13.11
+F0,"Wholesale Trade, nfd",2,subdivision,True,613,652,695,38,6.24,82,13.37
+F00,"Wholesale Trade, nfd",3,group,True,613,652,695,38,6.24,82,13.37
+33,Basic Material Wholesaling,2,subdivision,False,86656,90990,96627,4334,5.0,9971,11.51
+330,"Basic Material Wholesaling, nfd",3,group,True,769,815,869,46,5.97,100,12.95
+331,Agricultural Product Wholesaling,3,group,False,20760,21632,22920,872,4.2,2160,10.4
+332,"Mineral, Metal and Chemical Wholesaling",3,group,False,26268,27760,29560,1492,5.68,3292,12.53
+333,Timber and Hardware Goods Wholesaling,3,group,False,38858,40782,43278,1923,4.95,4420,11.37
+34,Machinery and Equipment Wholesaling,2,subdivision,False,96612,103649,111106,7037,7.28,14494,15.0
+340,"Machinery and Equipment Wholesaling, nfd",3,group,True,1474,1570,1677,96,6.48,203,13.75
+341,Specialised Industrial Machinery and Equipment Wholesaling,3,group,False,31998,33943,36208,1945,6.08,4210,13.16
+349,Other Machinery and Equipment Wholesaling,3,group,False,63140,68136,73221,4996,7.91,10082,15.97
+35,Motor Vehicle and Motor Vehicle Parts Wholesaling,2,subdivision,False,24472,25843,27490,1372,5.61,3018,12.33
+350,Motor Vehicle and Motor Vehicle Parts Wholesaling,3,group,False,24472,25843,27490,1372,5.61,3018,12.33
+36,"Grocery, Liquor and Tobacco Product Wholesaling",2,subdivision,False,60756,64180,68232,3424,5.64,7476,12.3
+360,"Grocery, Liquor and Tobacco Product Wholesaling",3,group,False,60756,64180,68232,3424,5.64,7476,12.3
+37,Other Goods Wholesaling,2,subdivision,False,83260,88553,94538,5293,6.36,11279,13.55
+370,"Other Goods Wholesaling, nfd",3,group,True,8589,9126,9735,538,6.26,1147,13.35
+371,"Textile, Clothing and Footwear Wholesaling",3,group,False,14003,14797,15762,794,5.67,1759,12.56
+372,Pharmaceutical and Toiletry Goods Wholesaling,3,group,False,20985,22667,24343,1683,8.02,3359,16.01
+373,"Furniture, Floor Covering and Other Goods Wholesaling",3,group,False,39683,41962,44698,2279,5.74,5015,12.64
+38,Commission-Based Wholesaling,2,subdivision,False,7116,7449,7918,333,4.68,803,11.28
+380,Commission-Based Wholesaling,3,group,False,7116,7449,7918,333,4.68,803,11.28
+G,Retail Trade,1,division,False,1346992,1381330,1440124,34338,2.55,93132,6.91
+G0,"Retail Trade, nfd",2,subdivision,True,1432,1476,1542,44,3.06,110,7.7
+G00,"Retail Trade, nfd",3,group,True,1432,1476,1542,44,3.06,110,7.7
+39,Motor Vehicle and Motor Vehicle Parts Retailing,2,subdivision,False,96596,98986,103251,2390,2.47,6655,6.89
+390,"Motor Vehicle and Motor Vehicle Parts Retailing, nfd",3,group,True,713,737,772,25,3.46,59,8.3
+391,Motor Vehicle Retailing,3,group,False,66346,67909,70822,1564,2.36,4477,6.75
+392,Motor Vehicle Parts and Tyre Retailing,3,group,False,29538,30339,31656,802,2.71,2119,7.17
+40,Fuel Retailing,2,subdivision,False,38724,39640,41306,916,2.37,2582,6.67
+400,Fuel Retailing,3,group,False,38724,39640,41306,916,2.37,2582,6.67
+41,Food Retailing,2,subdivision,False,421427,429209,446065,7782,1.85,24638,5.85
+410,"Food Retailing, nfd",3,group,True,3793,3880,4041,87,2.29,248,6.53
+411,Supermarket and Grocery Stores,3,group,False,317234,322328,334703,5094,1.61,17469,5.51
+412,Specialised Food Retailing,3,group,False,100400,103002,107322,2602,2.59,6922,6.89
+42,Other Store-Based Retailing,2,subdivision,False,758917,780698,815010,21781,2.87,56092,7.39
+420,"Other Store-Based Retailing, nfd",3,group,True,25888,26604,27768,716,2.77,1880,7.26
+421,"Furniture, Floor Coverings, Houseware and Textile Goods Retailing",3,group,False,56804,58355,60892,1551,2.73,4088,7.2
+422,Electrical and Electronic Goods Retailing,3,group,False,59418,61624,64557,2206,3.71,5139,8.65
+423,"Hardware, Building and Garden Supplies Retailing",3,group,False,93301,95416,99360,2115,2.27,6059,6.49
+424,Recreational Goods Retailing,3,group,False,47983,49132,51204,1148,2.39,3221,6.71
+425,"Clothing, Footwear and Personal Accessory Retailing",3,group,False,158373,162564,169562,4191,2.65,11188,7.06
+426,Department Stores,3,group,False,86642,88340,91836,1698,1.96,5194,5.99
+427,Pharmaceutical and Other Store-Based Retailing,3,group,False,230507,238663,249831,8156,3.54,19324,8.38
+43,Non-Store Retailing and Retail Commission-Based Buying and/or Selling,2,subdivision,False,29895,31320,32950,1424,4.76,3055,10.22
+430,"Non-Store Retailing and Retail Commission-Based Buying and/or Selling, nfd",3,group,True,1722,1793,1881,71,4.12,159,9.24
+431,Non-Store Retailing,3,group,False,27217,28532,30026,1315,4.83,2808,10.32
+432,Retail Commission-Based Buying and/or Selling,3,group,False,956,995,1044,38,4.02,88,9.18
+H,Accommodation and Food Services,1,division,False,962089,995451,1054499,33362,3.47,92410,9.61
+H0,"Accommodation and Food Services, nfd",2,subdivision,True,141,147,156,6,3.91,14,10.25
+H00,"Accommodation and Food Services, nfd",3,group,True,141,147,156,6,3.91,14,10.25
+44,Accommodation,2,subdivision,False,104396,104533,113173,137,0.13,8777,8.41
+440,Accommodation,3,group,False,104396,104533,113173,137,0.13,8777,8.41
+45,Food and Beverage Services,2,subdivision,False,857552,890771,941171,33219,3.87,83619,9.75
+450,"Food and Beverage Services, nfd",3,group,True,4452,4623,4901,171,3.85,450,10.1
+451,"Cafes, Restaurants and Takeaway Food Services",3,group,False,701909,728704,769680,26795,3.82,67770,9.66
+452,"Pubs, Taverns and Bars",3,group,False,104635,109060,115402,4425,4.23,10767,10.29
+453,Clubs (Hospitality),3,group,False,46556,48384,51188,1829,3.93,4632,9.95
+I,"Transport, Postal and Warehousing",1,division,False,754127,780246,821003,26119,3.46,66876,8.87
+I0,"Transport, Postal and Warehousing, nfd",2,subdivision,True,3202,3318,3491,116,3.62,289,9.02
+I00,"Transport, Postal and Warehousing, nfd",3,group,True,3202,3318,3491,116,3.62,289,9.02
+46,Road Transport,2,subdivision,False,298855,307848,322141,8993,3.01,23285,7.79
+460,"Road Transport, nfd",3,group,True,8775,9069,9500,294,3.35,725,8.26
+461,Road Freight Transport,3,group,False,196344,200964,209700,4620,2.35,13356,6.8
+462,Road Passenger Transport,3,group,False,93736,97815,102941,4079,4.35,9205,9.82
+47,Rail Transport,2,subdivision,False,54347,56468,58712,2121,3.9,4365,8.03
+470,"Rail Transport, nfd",3,group,True,33284,34708,36643,1425,4.28,3359,10.09
+471,Rail Freight Transport,3,group,False,6495,6690,6772,195,3.0,276,4.25
+472,Rail Passenger Transport,3,group,False,14568,15070,15298,502,3.45,729,5.01
+48,Water Transport,2,subdivision,False,9947,10408,11132,460,4.63,1185,11.91
+480,"Water Transport, nfd",3,group,True,2572,2676,2826,104,4.04,254,9.88
+481,Water Freight Transport,3,group,False,4791,5024,5398,233,4.87,606,12.66
+482,Water Passenger Transport,3,group,False,2584,2708,2909,123,4.77,325,12.56
+49,Air and Space Transport,2,subdivision,False,51762,54168,58855,2406,4.65,7093,13.7
+490,Air and Space Transport,3,group,False,51762,54168,58855,2406,4.65,7093,13.7
+50,Other Transport,2,subdivision,False,9041,9530,10225,489,5.41,1184,13.09
+500,"Other Transport, nfd",3,group,True,103,107,114,5,4.48,11,10.61
+501,Scenic and Sightseeing Transport,3,group,False,7734,8117,8722,382,4.95,988,12.77
+502,Pipeline and Other Transport,3,group,False,1204,1306,1389,102,8.48,185,15.38
+51,Postal and Courier Pick-up and Delivery Services,2,subdivision,False,110559,113178,119309,2619,2.37,8749,7.91
+510,Postal and Courier Pick-up and Delivery Services,3,group,False,110559,113178,119309,2619,2.37,8749,7.91
+52,Transport Support Services,2,subdivision,False,111360,115683,121890,4323,3.88,10530,9.46
+520,"Transport Support Services, nfd",3,group,True,1989,2056,2163,67,3.39,174,8.75
+521,Water Transport Support Services,3,group,False,17307,17840,18757,533,3.08,1450,8.38
+522,Airport Operations and Other Air Transport Support Services,3,group,False,18797,19505,20562,708,3.77,1766,9.39
+529,Other Transport Support Services,3,group,False,73267,76282,80408,3015,4.11,7140,9.75
+53,Warehousing and Storage Services,2,subdivision,False,105052,109644,115249,4591,4.37,10197,9.71
+530,Warehousing and Storage Services,3,group,False,105052,109644,115249,4591,4.37,10197,9.71
+J,Information Media and Telecommunications,1,division,False,184729,193308,208415,8579,4.64,23686,12.82
+J0,"Information Media and Telecommunications, nfd",2,subdivision,True,165,174,188,9,5.37,23,13.98
+J00,"Information Media and Telecommunications, nfd",3,group,True,165,174,188,9,5.37,23,13.98
+54,Publishing (except Internet and Music Publishing),2,subdivision,False,17944,18115,19720,171,0.96,1776,9.9
+540,"Publishing (except Internet and Music Publishing), nfd",3,group,True,3145,3324,3601,179,5.7,456,14.51
+541,"Newspaper, Periodical, Book and Directory Publishing",3,group,False,14665,14652,15966,-14,-0.09,1301,8.87
+542,Software Publishing,3,group,False,134,140,153,6,4.3,19,14.01
+55,Motion Picture and Sound Recording Activities,2,subdivision,False,37025,38825,41616,1800,4.86,4591,12.4
+550,"Motion Picture and Sound Recording Activities, nfd",3,group,True,100,104,112,5,4.57,13,12.72
+551,Motion Picture and Video Activities,3,group,False,35151,36863,39510,1711,4.87,4359,12.4
+552,Sound Recording and Music Publishing,3,group,False,1774,1858,1993,84,4.75,219,12.36
+56,Broadcasting (except Internet),2,subdivision,False,29460,30990,33522,1530,5.19,4062,13.79
+560,"Broadcasting (except Internet), nfd",3,group,True,386,403,434,17,4.5,49,12.67
+561,Radio Broadcasting,3,group,False,7194,7553,8164,359,5.0,970,13.49
+562,Television Broadcasting,3,group,False,21881,23034,24924,1153,5.27,3043,13.91
+57,Internet Publishing and Broadcasting,2,subdivision,False,3083,3242,3511,159,5.16,428,13.88
+570,Internet Publishing and Broadcasting,3,group,False,3083,3242,3511,159,5.16,428,13.88
+58,Telecommunications Services,2,subdivision,False,71605,74553,80608,2948,4.12,9003,12.57
+580,Telecommunications Services,3,group,False,71605,74553,80608,2948,4.12,9003,12.57
+59,"Internet Service Providers, Web Search Portals and Data Processing Services",2,subdivision,False,8460,8927,9686,467,5.53,1226,14.49
+590,"Internet Service Providers, Web Search Portals and Data Processing Services, nfd",3,group,True,1165,1217,1312,52,4.48,147,12.62
+591,Internet Service Providers and Web Search Portals,3,group,False,4030,4235,4588,205,5.08,559,13.86
+592,"Data Processing, Web Hosting and Electronic Information Storage Services",3,group,False,3265,3475,3785,210,6.44,520,15.93
+60,Library and Other Information Services,2,subdivision,False,16987,18481,19564,1494,8.8,2578,15.17
+600,"Library and Other Information Services, nfd",3,group,True,107,110,118,3,2.87,11,10.09
+601,Libraries and Archives,3,group,False,16780,18263,19333,1483,8.84,2553,15.21
+602,Other Information Services,3,group,False,100,108,113,8,8.02,14,13.96
+K,Financial and Insurance Services,1,division,False,572078,608580,650482,36502,6.38,78405,13.71
+K0,"Financial and Insurance Services, nfd",2,subdivision,True,182,195,209,13,6.98,27,14.58
+K00,"Financial and Insurance Services, nfd",3,group,True,182,195,209,13,6.98,27,14.58
+62,Finance,2,subdivision,False,233335,247351,265931,14016,6.01,32596,13.97
+620,"Finance, nfd",3,group,True,15698,16753,17928,1055,6.72,2230,14.21
+621,Central Banking,3,group,False,1828,1990,2162,163,8.9,334,18.29
+622,Depository Financial Intermediation,3,group,False,197573,209343,225141,11770,5.96,27568,13.95
+623,Non-Depository Financing,3,group,False,2438,2594,2793,156,6.39,355,14.55
+624,Financial Asset Investing,3,group,False,15798,16671,17906,874,5.53,2109,13.35
+63,Insurance and Superannuation Funds,2,subdivision,False,141018,147317,157389,6299,4.47,16370,11.61
+630,"Insurance and Superannuation Funds, nfd",3,group,True,2257,2355,2501,98,4.33,243,10.78
+631,Life Insurance,3,group,False,7275,7676,8231,402,5.52,957,13.15
+632,Health and General Insurance,3,group,False,111970,116605,124436,4635,4.14,12466,11.13
+633,Superannuation Funds,3,group,False,19516,20681,22221,1165,5.97,2705,13.86
+64,Auxiliary Finance and Insurance Services,2,subdivision,False,197543,213716,226954,16174,8.19,29412,14.89
+640,"Auxiliary Finance and Insurance Services, nfd",3,group,True,1007,1076,1152,69,6.9,145,14.45
+641,Auxiliary Finance and Investment Services,3,group,False,172017,186345,197968,14328,8.33,25951,15.09
+642,Auxiliary Insurance Services,3,group,False,24518,26295,27833,1776,7.24,3315,13.52
+L,"Rental, Hiring and Real Estate Services",1,division,False,244536,262013,278399,17478,7.15,33863,13.85
+L0,"Rental, Hiring and Real Estate Services, nfd",2,subdivision,True,348,373,396,24,6.97,48,13.66
+L00,"Rental, Hiring and Real Estate Services, nfd",3,group,True,348,373,396,24,6.97,48,13.66
+66,Rental and Hiring Services (except Real Estate),2,subdivision,False,37380,38777,41011,1397,3.74,3631,9.71
+660,"Rental and Hiring Services (except Real Estate), nfd",3,group,True,577,610,646,33,5.7,69,11.94
+661,Motor Vehicle and Transport Equipment Rental and Hiring,3,group,False,11663,12064,12744,400,3.43,1081,9.27
+662,Farm Animal and Bloodstock Leasing,3,group,False,149,158,168,9,6.37,19,12.91
+663,Other Goods and Equipment Rental and Hiring,3,group,False,24889,25836,27336,947,3.81,2447,9.83
+664,Non-Financial Intangible Assets (Except Copyrights) Leasing,3,group,False,102,109,116,7,7.03,14,14.08
+67,Property Operators and Real Estate Services,2,subdivision,False,206807,222864,236992,16056,7.76,30185,14.6
+670,"Property Operators and Real Estate Services, nfd",3,group,True,1482,1589,1690,107,7.23,207,13.97
+671,Property Operators,3,group,False,42554,46146,49215,3592,8.44,6661,15.65
+672,Real Estate Services,3,group,False,162771,175129,186088,12357,7.59,23316,14.32
+M,"Professional, Scientific and Technical Services",1,division,False,1351632,1488272,1601743,136640,10.11,250112,18.5
+M0,"Professional, Scientific and Technical Services, nfd",2,subdivision,True,99,109,118,10,10.33,19,18.79
+M00,"Professional, Scientific and Technical Services, nfd",3,group,True,99,109,118,10,10.33,19,18.79
+69,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services)",2,subdivision,False,997789,1080193,1159298,82404,8.26,161508,16.19
+690,"Professional, Scientific and Technical Services (Except Computer System Design and Related Services), nfd",3,group,True,1492,1645,1771,153,10.26,279,18.69
+691,Scientific Research Services,3,group,False,64796,70788,76200,5992,9.25,11404,17.6
+692,"Architectural, Engineering and Technical Services",3,group,False,334469,362246,388959,27777,8.3,54490,16.29
+693,Legal and Accounting Services,3,group,False,308062,331098,354981,23036,7.48,46919,15.23
+694,Advertising Services,3,group,False,30829,33528,35947,2700,8.76,5119,16.6
+695,Market Research and Statistical Services,3,group,False,44858,48916,52530,4058,9.05,7672,17.1
+696,Management and Related Consulting Services,3,group,False,139343,152790,164495,13447,9.65,25152,18.05
+697,Veterinary Services,3,group,False,40170,42662,45276,2492,6.2,5106,12.71
+699,"Other Professional, Scientific and Technical Services",3,group,False,33771,36521,39139,2750,8.14,5369,15.9
+70,Computer System Design and Related Services,2,subdivision,False,353743,407969,442328,54226,15.33,88585,25.04
+700,Computer System Design and Related Services,3,group,False,353743,407969,442328,54226,15.33,88585,25.04
+N,Administrative and Support Services,1,division,False,429755,445156,469616,15401,3.58,39861,9.28
+N0,"Administrative and Support Services, nfd",2,subdivision,True,228,235,249,7,3.27,21,9.3
+N00,"Administrative and Support Services, nfd",3,group,True,228,235,249,7,3.27,21,9.3
+72,Administrative Services,2,subdivision,False,197193,205822,219081,8628,4.38,21888,11.1
+720,"Administrative Services, nfd",3,group,True,573,592,626,18,3.2,53,9.25
+721,Employment Services,3,group,False,84711,88754,94620,4043,4.77,9909,11.7
+722,Travel Agency and Tour Arrangement Services,3,group,False,39478,41086,43623,1608,4.07,4145,10.5
+729,Other Administrative Services,3,group,False,72431,75390,80212,2958,4.08,7780,10.74
+73,"Building Cleaning, Pest Control and Other Support Services",2,subdivision,False,232334,239099,250286,6766,2.91,17952,7.73
+730,"Building Cleaning, Pest Control and Other Support Services, nfd",3,group,True,515,537,569,22,4.26,53,10.32
+731,"Building Cleaning, Pest Control and Gardening Services",3,group,False,223583,229926,240622,6343,2.84,17039,7.62
+732,Packaging Services,3,group,False,8235,8636,9095,401,4.87,860,10.44
+O,Public Administration and Safety,1,division,False,988982,1062135,1111794,73153,7.4,122812,12.42
+O0,"Public Administration and Safety, nfd",2,subdivision,True,579,626,657,47,8.04,77,13.33
+O00,"Public Administration and Safety, nfd",3,group,True,579,626,657,47,8.04,77,13.33
+75,Public Administration,2,subdivision,False,691431,745061,780323,53629,7.76,88892,12.86
+750,"Public Administration, nfd",3,group,True,37135,40147,42123,3011,8.11,4987,13.43
+751,Central Government Administration,3,group,False,202203,219378,230297,17175,8.49,28094,13.89
+752,State Government Administration,3,group,False,265947,288168,302483,22221,8.36,36536,13.74
+753,Local Government Administration,3,group,False,154514,163471,169937,8957,5.8,15423,9.98
+754,Justice,3,group,False,30039,32175,33679,2136,7.11,3640,12.12
+755,Government Representation,3,group,False,1593,1722,1804,129,8.09,211,13.24
+76,Defence,2,subdivision,False,47933,51330,53614,3397,7.09,5681,11.85
+760,Defence,3,group,False,47933,51330,53614,3397,7.09,5681,11.85
+77,"Public Order, Safety and Regulatory Services",2,subdivision,False,249038,265118,277200,16080,6.46,28162,11.31
+770,"Public Order, Safety and Regulatory Services, nfd",3,group,True,438,466,486,28,6.46,48,11.03
+771,Public Order and Safety Services,3,group,False,235911,250874,262238,14963,6.34,26328,11.16
+772,Regulatory Services,3,group,False,12689,13778,14475,1089,8.58,1785,14.07
+P,Education and Training,1,division,False,1267618,1339695,1425339,72078,5.69,157721,12.44
+P0,"Education and Training, nfd",2,subdivision,True,972,1028,1095,56,5.74,123,12.62
+P00,"Education and Training, nfd",3,group,True,972,1028,1095,56,5.74,123,12.62
+80,Preschool and School Education,2,subdivision,False,761628,799198,840567,37570,4.93,78940,10.36
+800,"Preschool and School Education, nfd",3,group,True,1139,1198,1270,59,5.14,130,11.45
+801,Preschool Education,3,group,False,103036,106547,111327,3511,3.41,8291,8.05
+802,School Education,3,group,False,657453,691454,727971,34001,5.17,70518,10.73
+81,Tertiary Education,2,subdivision,False,258842,279068,305331,20227,7.81,46490,17.96
+810,Tertiary Education,3,group,False,258842,279068,305331,20227,7.81,46490,17.96
+82,"Adult, Community and Other Education",2,subdivision,False,246176,260401,278345,14225,5.78,32169,13.07
+820,"Adult, Community and Other Education, nfd",3,group,True,2877,3042,3240,165,5.74,363,12.62
+821,"Adult, Community and Other Education",3,group,False,234249,247723,264768,13474,5.75,30519,13.03
+822,Educational Support Services,3,group,False,9049,9636,10336,586,6.48,1287,14.22
+Q,Health Care and Social Assistance,1,division,False,2369312,2659637,2911197,290325,12.25,541885,22.87
+Q0,"Health Care and Social Assistance, nfd",2,subdivision,True,1183,1326,1450,143,12.09,267,22.54
+Q00,"Health Care and Social Assistance, nfd",3,group,True,1183,1326,1450,143,12.09,267,22.54
+84,Hospitals,2,subdivision,False,620749,711347,793692,90598,14.59,172943,27.86
+840,Hospitals,3,group,False,620749,711347,793692,90598,14.59,172943,27.86
+85,Medical and Other Health Care Services,2,subdivision,False,725357,828557,923306,103200,14.23,197949,27.29
+850,"Medical and Other Health Care Services, nfd",3,group,True,21403,23970,26261,2567,11.99,4858,22.7
+851,Medical Services,3,group,False,238554,270520,300917,31967,13.4,62363,26.14
+852,Pathology and Diagnostic Imaging Services,3,group,False,68970,77894,86598,8924,12.94,17629,25.56
+853,Allied Health Services,3,group,False,333613,385116,430572,51504,15.44,96959,29.06
+859,Other Health Care Services,3,group,False,62818,71056,78957,8239,13.12,16140,25.69
+86,Residential Care Services,2,subdivision,False,290954,330667,362183,39713,13.65,71229,24.48
+860,Residential Care Services,3,group,False,290954,330667,362183,39713,13.65,71229,24.48
+87,Social Assistance Services,2,subdivision,False,731069,787739,830567,56671,7.75,99498,13.61
+870,"Social Assistance Services, nfd",3,group,True,17321,19317,21029,1996,11.52,3708,21.41
+871,Child Care Services,3,group,False,182167,187243,194866,5076,2.79,12699,6.97
+879,Other Social Assistance Services,3,group,False,531581,581179,614672,49598,9.33,83091,15.63
+R,Arts and Recreation Services,1,division,False,274146,288481,305003,14335,5.23,30857,11.26
+R0,"Arts and Recreation Services, nfd",2,subdivision,True,162,170,180,9,5.34,19,11.47
+R00,"Arts and Recreation Services, nfd",3,group,True,162,170,180,9,5.34,19,11.47
+89,Heritage Activities,2,subdivision,False,37165,39020,41088,1855,4.99,3923,10.56
+890,"Heritage Activities, nfd",3,group,True,101,107,114,6,5.66,12,11.94
+891,Museum Operation,3,group,False,11992,12785,13541,793,6.61,1549,12.92
+892,Parks and Gardens Operations,3,group,False,25072,26128,27433,1056,4.21,2361,9.42
+90,Creative and Performing Arts Activities,2,subdivision,False,52802,56158,59461,3356,6.36,6659,12.61
+900,Creative and Performing Arts Activities,3,group,False,52802,56158,59461,3356,6.36,6659,12.61
+91,Sports and Recreation Activities,2,subdivision,False,155984,163870,173168,7886,5.06,17184,11.02
+910,"Sports and Recreation Activities, nfd",3,group,True,3500,3685,3899,186,5.3,399,11.4
+911,Sports and Physical Recreation Activities,3,group,False,122578,129043,136482,6465,5.27,13904,11.34
+912,Horse and Dog Racing Activities,3,group,False,11636,12052,12662,416,3.57,1026,8.82
+913,Amusement and Other Recreation Activities,3,group,False,18270,19090,20125,820,4.49,1855,10.15
+92,Gambling Activities,2,subdivision,False,28033,29263,31106,1230,4.39,3073,10.96
+920,Gambling Activities,3,group,False,28033,29263,31106,1230,4.39,3073,10.96
+S,Other Services,1,division,False,546681,562670,593067,15990,2.92,46386,8.49
+S0,"Other Services, nfd",2,subdivision,True,301,310,327,9,3.08,26,8.75
+S00,"Other Services, nfd",3,group,True,301,310,327,9,3.08,26,8.75
+94,Repair and Maintenance,2,subdivision,False,263725,270123,283092,6398,2.43,19367,7.34
+940,"Repair and Maintenance, nfd",3,group,True,898,916,961,18,2.04,64,7.09
+941,Automotive Repair and Maintenance,3,group,False,169013,172133,180173,3120,1.85,11160,6.6
+942,Machinery and Equipment Repair and Maintenance,3,group,False,83098,86097,90486,2999,3.61,7388,8.89
+949,Other Repair and Maintenance,3,group,False,10716,10978,11472,261,2.44,755,7.05
+95,Personal and Other Services,2,subdivision,False,280347,289880,307150,9533,3.4,26802,9.56
+950,"Personal and Other Services, nfd",3,group,True,105,110,116,5,4.37,11,10.77
+951,Personal Care Services,3,group,False,115037,117428,123685,2391,2.08,8648,7.52
+952,"Funeral, Crematorium and Cemetery Services",3,group,False,8325,8639,9152,314,3.77,827,9.94
+953,Other Personal Services,3,group,False,76317,79338,84009,3021,3.96,7692,10.08
+954,Religious Services,3,group,False,36190,38130,40902,1940,5.36,4712,13.02
+955,"Civic, Professional and Other Interest Group Services",3,group,False,44374,46236,49285,1862,4.2,4911,11.07
+96,Private Households Employing Staff and Undifferentiated Goods and Service-Producing Activities of Households for Own Use,2,subdivision,False,2307,2357,2498,50,2.16,191,8.27
+960,Private Households Employing Staff and Undifferentiated Goods and Service-Producing Activities of Households for Own Use,3,group,False,2307,2357,2498,50,2.16,191,8.27

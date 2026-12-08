@@ -1,0 +1,153 @@
+industry_division,occupation_major,latest_quarter,employed_full_time_4qtr_avg,employed_part_time_4qtr_avg,employed_total_4qtr_avg,part_time_share_pct
+Accommodation and Food Services,Clerical and Administrative Workers,2026-02-01,22252,15280,37532,40.7
+Accommodation and Food Services,Community and Personal Service Workers,2026-02-01,69209,214327,283537,75.6
+Accommodation and Food Services,Labourers,2026-02-01,38624,157723,196346,80.3
+Accommodation and Food Services,Machinery Operators and Drivers,2026-02-01,5883,8662,14545,59.6
+Accommodation and Food Services,Managers,2026-02-01,115991,35397,151388,23.4
+Accommodation and Food Services,Professionals,2026-02-01,10672,4546,15218,29.9
+Accommodation and Food Services,Sales Workers,2026-02-01,15723,107447,123170,87.2
+Accommodation and Food Services,Technicians and Trades Workers,2026-02-01,101421,36784,138205,26.6
+Administrative and Support Services,Clerical and Administrative Workers,2026-02-01,42348,20646,62994,32.8
+Administrative and Support Services,Community and Personal Service Workers,2026-02-01,18411,10557,28968,36.4
+Administrative and Support Services,Labourers,2026-02-01,76645,101746,178391,57.0
+Administrative and Support Services,Machinery Operators and Drivers,2026-02-01,6443,2295,8738,26.3
+Administrative and Support Services,Managers,2026-02-01,42291,9269,51560,18.0
+Administrative and Support Services,Professionals,2026-02-01,44271,8302,52573,15.8
+Administrative and Support Services,Sales Workers,2026-02-01,4659,1867,6527,28.6
+Administrative and Support Services,Technicians and Trades Workers,2026-02-01,29451,16393,45845,35.8
+"Agriculture, Forestry and Fishing",Clerical and Administrative Workers,2026-02-01,6349,9757,16106,60.6
+"Agriculture, Forestry and Fishing",Community and Personal Service Workers,2026-02-01,370,905,1275,71.0
+"Agriculture, Forestry and Fishing",Labourers,2026-02-01,49238,22678,71916,31.5
+"Agriculture, Forestry and Fishing",Machinery Operators and Drivers,2026-02-01,16462,3067,19529,15.7
+"Agriculture, Forestry and Fishing",Managers,2026-02-01,116560,35788,152348,23.5
+"Agriculture, Forestry and Fishing",Professionals,2026-02-01,9897,2319,12216,19.0
+"Agriculture, Forestry and Fishing",Sales Workers,2026-02-01,1600,409,2009,20.3
+"Agriculture, Forestry and Fishing",Technicians and Trades Workers,2026-02-01,11912,5293,17206,30.8
+Arts and Recreation Services,Clerical and Administrative Workers,2026-02-01,17143,17839,34982,51.0
+Arts and Recreation Services,Community and Personal Service Workers,2026-02-01,20751,52270,73021,71.6
+Arts and Recreation Services,Labourers,2026-02-01,5596,9537,15134,63.0
+Arts and Recreation Services,Machinery Operators and Drivers,2026-02-01,1586,2130,3716,57.3
+Arts and Recreation Services,Managers,2026-02-01,32912,9136,42049,21.7
+Arts and Recreation Services,Professionals,2026-02-01,36676,26095,62772,41.6
+Arts and Recreation Services,Sales Workers,2026-02-01,2032,6005,8037,74.7
+Arts and Recreation Services,Technicians and Trades Workers,2026-02-01,17624,3948,21573,18.3
+Construction,Clerical and Administrative Workers,2026-02-01,64510,47444,111954,42.4
+Construction,Community and Personal Service Workers,2026-02-01,1501,1275,2776,45.9
+Construction,Labourers,2026-02-01,165631,45412,211043,21.5
+Construction,Machinery Operators and Drivers,2026-02-01,81756,6556,88312,7.4
+Construction,Managers,2026-02-01,154848,12750,167598,7.6
+Construction,Professionals,2026-02-01,70717,10743,81459,13.2
+Construction,Sales Workers,2026-02-01,9287,1995,11282,17.7
+Construction,Technicians and Trades Workers,2026-02-01,595180,74688,669868,11.1
+Education and Training,Clerical and Administrative Workers,2026-02-01,68199,43687,111886,39.0
+Education and Training,Community and Personal Service Workers,2026-02-01,84317,159319,243636,65.4
+Education and Training,Labourers,2026-02-01,7789,11012,18801,58.6
+Education and Training,Machinery Operators and Drivers,2026-02-01,765,1971,2736,72.1
+Education and Training,Managers,2026-02-01,82318,12797,95115,13.5
+Education and Training,Professionals,2026-02-01,518222,287464,805686,35.7
+Education and Training,Sales Workers,2026-02-01,1162,675,1837,36.8
+Education and Training,Technicians and Trades Workers,2026-02-01,22197,9131,31328,29.1
+"Electricity, Gas, Water and Waste Services",Clerical and Administrative Workers,2026-02-01,29973,5784,35757,16.2
+"Electricity, Gas, Water and Waste Services",Community and Personal Service Workers,2026-02-01,737,180,917,19.6
+"Electricity, Gas, Water and Waste Services",Labourers,2026-02-01,12042,2728,14770,18.5
+"Electricity, Gas, Water and Waste Services",Machinery Operators and Drivers,2026-02-01,26953,2791,29744,9.4
+"Electricity, Gas, Water and Waste Services",Managers,2026-02-01,26535,1964,28499,6.9
+"Electricity, Gas, Water and Waste Services",Professionals,2026-02-01,49384,4188,53572,7.8
+"Electricity, Gas, Water and Waste Services",Sales Workers,2026-02-01,2317,1052,3369,31.2
+"Electricity, Gas, Water and Waste Services",Technicians and Trades Workers,2026-02-01,47687,2138,49826,4.3
+Financial and Insurance Services,Clerical and Administrative Workers,2026-02-01,136177,31046,167223,18.6
+Financial and Insurance Services,Community and Personal Service Workers,2026-02-01,1946,604,2550,23.7
+Financial and Insurance Services,Labourers,2026-02-01,654,315,969,32.5
+Financial and Insurance Services,Machinery Operators and Drivers,2026-02-01,193,154,347,44.4
+Financial and Insurance Services,Managers,2026-02-01,85246,9120,94366,9.7
+Financial and Insurance Services,Professionals,2026-02-01,229058,28331,257388,11.0
+Financial and Insurance Services,Sales Workers,2026-02-01,17577,2838,20415,13.9
+Financial and Insurance Services,Technicians and Trades Workers,2026-02-01,6874,2,6876,0.0
+Health Care and Social Assistance,Clerical and Administrative Workers,2026-02-01,154156,139441,293598,47.5
+Health Care and Social Assistance,Community and Personal Service Workers,2026-02-01,351451,417713,769164,54.3
+Health Care and Social Assistance,Labourers,2026-02-01,31939,42038,73977,56.8
+Health Care and Social Assistance,Machinery Operators and Drivers,2026-02-01,7234,5255,12488,42.1
+Health Care and Social Assistance,Managers,2026-02-01,108710,21394,130104,16.4
+Health Care and Social Assistance,Professionals,2026-02-01,641291,383788,1025079,37.4
+Health Care and Social Assistance,Sales Workers,2026-02-01,4207,3474,7680,45.2
+Health Care and Social Assistance,Technicians and Trades Workers,2026-02-01,44079,24310,68388,35.5
+Information Media and Telecommunications,Clerical and Administrative Workers,2026-02-01,14309,8396,22704,37.0
+Information Media and Telecommunications,Community and Personal Service Workers,2026-02-01,1067,660,1728,38.2
+Information Media and Telecommunications,Labourers,2026-02-01,1206,1389,2595,53.5
+Information Media and Telecommunications,Machinery Operators and Drivers,2026-02-01,1275,162,1437,11.3
+Information Media and Telecommunications,Managers,2026-02-01,22938,2598,25536,10.2
+Information Media and Telecommunications,Professionals,2026-02-01,76628,12333,88961,13.9
+Information Media and Telecommunications,Sales Workers,2026-02-01,4763,7970,12733,62.6
+Information Media and Telecommunications,Technicians and Trades Workers,2026-02-01,20500,5551,26051,21.3
+Manufacturing,Clerical and Administrative Workers,2026-02-01,63807,25640,89447,28.7
+Manufacturing,Community and Personal Service Workers,2026-02-01,5804,5828,11632,50.1
+Manufacturing,Labourers,2026-02-01,107837,28643,136480,21.0
+Manufacturing,Machinery Operators and Drivers,2026-02-01,83574,13063,96637,13.5
+Manufacturing,Managers,2026-02-01,137801,12595,150397,8.4
+Manufacturing,Professionals,2026-02-01,92711,12653,105365,12.0
+Manufacturing,Sales Workers,2026-02-01,20292,19282,39574,48.7
+Manufacturing,Technicians and Trades Workers,2026-02-01,204764,26880,231644,11.6
+Mining,Clerical and Administrative Workers,2026-02-01,15001,2268,17269,13.1
+Mining,Community and Personal Service Workers,2026-02-01,1980,32,2012,1.6
+Mining,Labourers,2026-02-01,15744,1226,16969,7.2
+Mining,Machinery Operators and Drivers,2026-02-01,89201,2563,91764,2.8
+Mining,Managers,2026-02-01,22774,808,23581,3.4
+Mining,Professionals,2026-02-01,53523,4967,58491,8.5
+Mining,Sales Workers,2026-02-01,1793,551,2345,23.5
+Mining,Technicians and Trades Workers,2026-02-01,83689,3195,86884,3.7
+Other Services,Clerical and Administrative Workers,2026-02-01,27508,21635,49143,44.0
+Other Services,Community and Personal Service Workers,2026-02-01,40925,52880,93805,56.4
+Other Services,Labourers,2026-02-01,29308,16585,45893,36.1
+Other Services,Machinery Operators and Drivers,2026-02-01,5347,3796,9143,41.5
+Other Services,Managers,2026-02-01,32553,7878,40431,19.5
+Other Services,Professionals,2026-02-01,37331,16101,53431,30.1
+Other Services,Sales Workers,2026-02-01,6396,2764,9160,30.2
+Other Services,Technicians and Trades Workers,2026-02-01,201089,65263,266352,24.5
+"Professional, Scientific and Technical Services",Clerical and Administrative Workers,2026-02-01,110445,77298,187743,41.2
+"Professional, Scientific and Technical Services",Community and Personal Service Workers,2026-02-01,5480,2080,7559,27.5
+"Professional, Scientific and Technical Services",Labourers,2026-02-01,4895,3902,8796,44.4
+"Professional, Scientific and Technical Services",Machinery Operators and Drivers,2026-02-01,4559,1562,6121,25.5
+"Professional, Scientific and Technical Services",Managers,2026-02-01,159008,20519,179527,11.4
+"Professional, Scientific and Technical Services",Professionals,2026-02-01,702431,141496,843928,16.8
+"Professional, Scientific and Technical Services",Sales Workers,2026-02-01,18460,5543,24003,23.1
+"Professional, Scientific and Technical Services",Technicians and Trades Workers,2026-02-01,103554,27245,130799,20.8
+Public Administration and Safety,Clerical and Administrative Workers,2026-02-01,213254,46201,259454,17.8
+Public Administration and Safety,Community and Personal Service Workers,2026-02-01,161444,26838,188282,14.3
+Public Administration and Safety,Labourers,2026-02-01,24032,14203,38236,37.1
+Public Administration and Safety,Machinery Operators and Drivers,2026-02-01,12407,496,12903,3.8
+Public Administration and Safety,Managers,2026-02-01,118565,12955,131521,9.9
+Public Administration and Safety,Professionals,2026-02-01,248196,44836,293033,15.3
+Public Administration and Safety,Sales Workers,2026-02-01,4590,994,5583,17.8
+Public Administration and Safety,Technicians and Trades Workers,2026-02-01,44997,5877,50874,11.6
+"Rental, Hiring and Real Estate Services",Clerical and Administrative Workers,2026-02-01,22063,16692,38755,43.1
+"Rental, Hiring and Real Estate Services",Community and Personal Service Workers,2026-02-01,1470,1156,2626,44.0
+"Rental, Hiring and Real Estate Services",Labourers,2026-02-01,5278,5418,10697,50.7
+"Rental, Hiring and Real Estate Services",Machinery Operators and Drivers,2026-02-01,6382,798,7180,11.1
+"Rental, Hiring and Real Estate Services",Managers,2026-02-01,28123,5043,33166,15.2
+"Rental, Hiring and Real Estate Services",Professionals,2026-02-01,25691,4377,30068,14.6
+"Rental, Hiring and Real Estate Services",Sales Workers,2026-02-01,73058,19122,92180,20.7
+"Rental, Hiring and Real Estate Services",Technicians and Trades Workers,2026-02-01,8001,1355,9355,14.5
+Retail Trade,Clerical and Administrative Workers,2026-02-01,60197,31796,91993,34.6
+Retail Trade,Community and Personal Service Workers,2026-02-01,2635,6641,9276,71.6
+Retail Trade,Labourers,2026-02-01,39739,83225,122964,67.7
+Retail Trade,Machinery Operators and Drivers,2026-02-01,32356,28902,61258,47.2
+Retail Trade,Managers,2026-02-01,189307,35252,224559,15.7
+Retail Trade,Professionals,2026-02-01,75697,20434,96131,21.3
+Retail Trade,Sales Workers,2026-02-01,221309,445137,666446,66.8
+Retail Trade,Technicians and Trades Workers,2026-02-01,49653,18499,68153,27.1
+"Transport, Postal and Warehousing",Clerical and Administrative Workers,2026-02-01,109706,30968,140674,22.0
+"Transport, Postal and Warehousing",Community and Personal Service Workers,2026-02-01,13351,8036,21386,37.6
+"Transport, Postal and Warehousing",Labourers,2026-02-01,20021,12107,32128,37.7
+"Transport, Postal and Warehousing",Machinery Operators and Drivers,2026-02-01,278535,97267,375802,25.9
+"Transport, Postal and Warehousing",Managers,2026-02-01,65541,4747,70288,6.8
+"Transport, Postal and Warehousing",Professionals,2026-02-01,50959,7607,58566,13.0
+"Transport, Postal and Warehousing",Sales Workers,2026-02-01,14424,8769,23193,37.8
+"Transport, Postal and Warehousing",Technicians and Trades Workers,2026-02-01,25926,2296,28221,8.1
+Wholesale Trade,Clerical and Administrative Workers,2026-02-01,42529,13001,55530,23.4
+Wholesale Trade,Community and Personal Service Workers,2026-02-01,967,410,1378,29.8
+Wholesale Trade,Labourers,2026-02-01,15534,7637,23172,33.0
+Wholesale Trade,Machinery Operators and Drivers,2026-02-01,44791,9340,54131,17.3
+Wholesale Trade,Managers,2026-02-01,64897,8439,73336,11.5
+Wholesale Trade,Professionals,2026-02-01,40487,4548,45035,10.1
+Wholesale Trade,Sales Workers,2026-02-01,38349,8906,47256,18.8
+Wholesale Trade,Technicians and Trades Workers,2026-02-01,26075,1865,27940,6.7

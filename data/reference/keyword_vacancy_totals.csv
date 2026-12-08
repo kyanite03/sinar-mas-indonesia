@@ -1,0 +1,53 @@
+occupation_keyword,sector,anzsco_code_modal,anzsco_title_modal,modal_code_share,current_vacancies,listings_captured,source,source_url,retrieved
+aged care worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.32,38222,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+personal care worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.3,38855,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+disability support worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.58,33091,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+assistant in nursing,aged_care_healthcare,5211,Personal Assistants,0.63,116203,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+farm hand,agriculture_horticulture,8412,Crop Farm Workers,0.33,8578,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+fruit picker,agriculture_horticulture,8412,Crop Farm Workers,0.3,541,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+horticulture worker,agriculture_horticulture,8412,Crop Farm Workers,0.45,7839,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+livestock farm worker,agriculture_horticulture,8415,Livestock Farm Workers,0.47,9019,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+carpenter,construction,331212,Carpenter,0.97,577,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+bricklayer,construction,331111,Bricklayer,0.72,50,50,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+construction labourer,construction,1331,Construction Managers,0.52,5085,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+concreter,construction,8212,Concreters,0.83,62,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+plumber,construction,334111,Plumber (General),0.78,382,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+electrician,construction,3211,Automotive Electricians,0.7,1375,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+kitchen hand,hospitality,8513,Kitchenhands,0.92,9595,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+chef,hospitality,3513,Chefs,1.0,4418,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+cook,hospitality,3514,Cooks,0.95,3404,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+housekeeper,hospitality,8114,Housekeepers,0.9,357,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+process worker,manufacturing,8399,Other Factory Process Workers,0.35,11794,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+factory hand,manufacturing,8399,Other Factory Process Workers,0.62,7737,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+welder,manufacturing,322313,Welder (First Class),0.92,644,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+machine operator,manufacturing,7115,Plastics and Rubber Production Machine Operators,0.45,6614,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+meat processing,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.43,5119,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+boner slicer,meat_processing,831211,Meat Boner and Slicer,0.52,50,50,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+abattoir,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.25,8,8,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+meat packer,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.42,905,60,workforce_australia,https://www.workforceaustralia.gov.au/api/v1/global/vacancies/,2026-11-25
+aged care worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.32,7868,32,seek,https://au.seek.com/aged-care-worker-jobs,2026-11-25
+personal care worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.3,6919,32,seek,https://au.seek.com/personal-care-worker-jobs,2026-11-25
+disability support worker,aged_care_healthcare,4231,Aged and Disabled Carers,0.58,9141,32,seek,https://au.seek.com/disability-support-worker-jobs,2026-11-25
+assistant in nursing,aged_care_healthcare,5211,Personal Assistants,0.63,3704,32,seek,https://au.seek.com/assistant-in-nursing-jobs,2026-11-25
+farm hand,agriculture_horticulture,8412,Crop Farm Workers,0.33,1303,32,seek,https://au.seek.com/farm-hand-jobs,2026-11-25
+fruit picker,agriculture_horticulture,8412,Crop Farm Workers,0.3,128,32,seek,https://au.seek.com/fruit-picker-jobs,2026-11-25
+horticulture worker,agriculture_horticulture,8412,Crop Farm Workers,0.45,1428,32,seek,https://au.seek.com/horticulture-worker-jobs,2026-11-25
+livestock farm worker,agriculture_horticulture,8415,Livestock Farm Workers,0.47,452,32,seek,https://au.seek.com/livestock-farm-worker-jobs,2026-11-25
+carpenter,construction,331212,Carpenter,0.97,5462,32,seek,https://au.seek.com/carpenter-jobs,2026-11-25
+bricklayer,construction,331111,Bricklayer,0.72,396,32,seek,https://au.seek.com/bricklayer-jobs,2026-11-25
+construction labourer,construction,1331,Construction Managers,0.52,6452,32,seek,https://au.seek.com/construction-labourer-jobs,2026-11-25
+concreter,construction,8212,Concreters,0.83,1264,32,seek,https://au.seek.com/concreter-jobs,2026-11-25
+plumber,construction,334111,Plumber (General),0.78,2725,32,seek,https://au.seek.com/plumber-jobs,2026-11-25
+electrician,construction,3211,Automotive Electricians,0.7,8621,32,seek,https://au.seek.com/electrician-jobs,2026-11-25
+kitchen hand,hospitality,8513,Kitchenhands,0.92,4681,32,seek,https://au.seek.com/kitchen-hand-jobs,2026-11-25
+chef,hospitality,3513,Chefs,1.0,7094,32,seek,https://au.seek.com/chef-jobs,2026-11-25
+cook,hospitality,3514,Cooks,0.95,5427,32,seek,https://au.seek.com/cook-jobs,2026-11-25
+housekeeper,hospitality,8114,Housekeepers,0.9,2640,32,seek,https://au.seek.com/housekeeper-jobs,2026-11-25
+process worker,manufacturing,8399,Other Factory Process Workers,0.35,6095,32,seek,https://au.seek.com/process-worker-jobs,2026-11-25
+factory hand,manufacturing,8399,Other Factory Process Workers,0.62,5507,32,seek,https://au.seek.com/factory-hand-jobs,2026-11-25
+welder,manufacturing,322313,Welder (First Class),0.92,3763,32,seek,https://au.seek.com/welder-jobs,2026-11-25
+machine operator,manufacturing,7115,Plastics and Rubber Production Machine Operators,0.45,7493,32,seek,https://au.seek.com/machine-operator-jobs,2026-11-25
+meat processing,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.43,999,32,seek,https://au.seek.com/meat-processing-jobs,2026-11-25
+boner slicer,meat_processing,831211,Meat Boner and Slicer,0.52,19,19,seek,https://au.seek.com/boner-slicer-jobs,2026-11-25
+abattoir,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.25,224,32,seek,https://au.seek.com/abattoir-jobs,2026-11-25
+meat packer,meat_processing,8313,"Meat, Poultry and Seafood Process Workers",0.42,424,32,seek,https://au.seek.com/meat-packer-jobs,2026-11-25

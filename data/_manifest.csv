@@ -1,0 +1,34 @@
+path,rows,source,raw_file,notes
+reference/employment_current_industry_state.csv,2578,ABS LFS Detailed EQ06,EQ06.xlsx,ANZSIC 3-digit groups; FT+PT persons; 4-qtr avg
+reference/employment_current_occupation_state.csv,4165,ABS LFS Detailed EQ08,EQ08.xlsx,ANZSCO 2013 v1.2 unit groups; persons; 4-qtr avg May25-Feb26 recommended over single quarter
+reference/employment_projections_industry.csv,416,"JSA Employment Projections, Table 5",employment_projections_-_may_2025_to_may_2035.xlsx,ANZSIC 2006; persons
+australia/jsa/employment_projections_occupation.csv,667,"JSA Employment Projections May 2025-May 2035, Table 6",employment_projections_-_may_2025_to_may_2035.xlsx,"ANZSCO 2022; persons (converted from 000s); all levels, filter anzsco_level=4 for unit groups"
+reference/employment_projections_state.csv,9,"JSA Employment Projections, Table 4",employment_projections_-_may_2025_to_may_2035.xlsx,persons
+reference/industry_overview.csv,19,"JSA Industry data Feb 2026, Table 1",industry_data_-_february_2026.xlsx,19 ANZSIC divisions
+australia/jsa/occupation_profile.csv,1236,"JSA Occupation data Feb 2026, Tables 1/4/6/8",ANZSCO Occupation data - February 2026.xlsx,mixed 4- and 6-digit (see anzsco_level); earnings often suppressed
+australia/jsa/shortage_status_occupation.csv,915,JSA 2026 Occupation Shortage List (6-digit),2026_occupation_shortage_list_-_6_digit_anzsco_and_osca.xlsx,"S=national (so also regional+metro), R=regional only, M=metro only"
+australia/jsa/shortage_status_unit_group.csv,311,JSA 2026 Unit Group Shortage List (4-digit),2026_unit_group_shortage_list_-_4_digit_anzsco.xlsx,includes OSD shortage driver where rated
+reference/visa_482_grants_by_citizenship.csv,16,"Home Affairs BR0008, table 1.05",VISAtemp-res-skilled-report-31-dec-2025.pdf,Jul-Dec 2025 grants
+australia/home-affairs/visa_482_grants_by_occupation.csv,144,"Home Affairs BR0008 Temporary resident (skilled) report 31 Dec 2025, tables 1.18 and x.03",VISAtemp-res-skilled-report-31-dec-2025.pdf,top 15 per state + Other; <5 recorded as 2 and flagged
+australia/home-affairs/visa_occupation_lists.csv,714,Home Affairs skilled occupation list (scraped JSON 25 Nov 2026),homeaffairs_skilled_occupation_list_combined_2026-11-25.json,"anzsco_code = 2022 code where given, else 2013; osl_2026_rating joined on that code"
+australia/jsa/shortage_status_occupation_2025_by_state.csv,916,"JSA 2025 Occupation Shortage List (6-digit), national + state/territory ratings",raw-data/australia/jobs_skills_australia/occupation_shortage_list_2025/2025 Occupation Shortage List - 6 digit ANZSCO and OSCA.xlsx,"2026 OSL has no state ratings, so 2025 is the latest state-level view; national_2026 joined for comparison"
+reference/shortage_status_unit_group_2025_by_state.csv,311,JSA 2025 Unit Group Shortage List (4-digit),raw-data/australia/jobs_skills_australia/occupation_shortage_list_2025/2025 Unit Group Shortage List - 4 digit ANZSCO.xlsx,as above
+market/job_listings.csv,2307,SEEK search results (page 1 per keyword) + Workforce Australia public vacancy API (pages 1-3 per keyword),raw-data/australia/seek/*.json; raw-data/australia/workforce_australia/*.json,"1,488 Workforce Australia + 819 SEEK rows, stacked with shared column names (source column says which); ad text columns dropped (contact details); one row per listing per keyword (same vacancy can appear under 2 keywords); has employer, ANZSCO code, state, regional/metro; sponsorship/agency flags are keyword regex, not verified"
+reference/keyword_vacancy_totals.csv,52,Keyword totals from SEEK and Workforce Australia searches,"raw-data/australia/seek, raw-data/australia/workforce_australia","current_vacancies = site search total for keyword (fuzzy match, can overcount); modal ANZSCO from captured WA listings; low modal_code_share = noisy keyword"
+market/employers_from_listings.csv,838,Employers aggregated from SEEK + Workforce Australia listings,vacancies_*_listings.csv,"name-normalised; listing counts are from captured pages only, not employer totals"
+reference/apprenticeship_priority_qualifications.csv,750,"DEWR Australian Apprenticeships Priority List, 1 Apr 2026 v5.2",raw-data/australia/dewr/australian_apprenticeships_priority_list_1_april_2026.pdf,OSCA codes; ANZSCO matched by exact title only
+australia/dewr/apprenticeship_priority_occupations.csv,118,"DEWR Australian Apprenticeships Priority List, 1 Apr 2026 v5.2",raw-data/australia/dewr/australian_apprenticeships_priority_list_1_april_2026.pdf,118 occupations; 2026 OSL rating joined on OSCA code
+australia/jsa/ivi_occupation_state_latest.csv,3231,"JSA Internet Vacancy Index Oct 2026, 4-digit x state",raw_data (see _coverage.csv),"3-month moving average; latest, 3m, 12m, 5y comparisons; ANZSCO 2022"
+reference/ivi_occupation_state_timeseries.csv,297792,"JSA IVI Oct 2026, 4-digit x state",raw_data (see _coverage.csv),"monthly, Jan 2019 to Oct 2026, long format"
+australia/jsa/ivi_occupation_remoteness_latest.csv,1224,"JSA IVI Oct 2026, 4-digit x remoteness / Northern Australia",raw_data (see _coverage.csv),Regional vs Major City
+reference/ivi_occupation_remoteness_timeseries.csv,115056,"JSA IVI Oct 2026, remoteness",raw_data (see _coverage.csv),monthly from Jan 2019
+reference/ivi_sa4_remoteness_concordance.csv,88,"JSA IVI Oct 2026, Concordance sheet",raw_data (see _coverage.csv),SA4 to Regional/Major City
+reference/ivi_occupation2_state_latest.csv,1026,"JSA IVI Oct 2026, 2-digit x state",raw_data (see _coverage.csv),trend and seasonally adjusted
+reference/ivi_skill_level_state_latest.csv,108,"JSA IVI Oct 2026, skill level x state",raw_data (see _coverage.csv),trend and seasonally adjusted
+australia/jsa/your_career_profiles.csv,36,Your Career profile pages (rendered text),raw_data (see _coverage.csv),"36 priority-sector occupations; salary, future demand, tasks, pathways"
+australia/abs/employment_age_by_occupation_submajor.csv,306,ABS LFS EQ07a,raw_data (see _coverage.csv),4-qtr avg to Feb 2026; persons
+reference/employment_industry_by_occupation_major.csv,152,ABS LFS EQ09,raw_data (see _coverage.csv),4-qtr avg to Feb 2026; persons
+australia/abs/anzsco_2022_structure.csv,1076,"ABS ANZSCO 2022 structure, Table 5",raw_data (see _coverage.csv),6-digit with full hierarchy and skill level
+reference/anzsco_2022_title_index.csv,3269,ABS ANZSCO 2022 title index,raw_data (see _coverage.csv),alternative titles and specialisations (use to map job-ad titles to codes)
+reference/osl_2026_key_findings_tables.csv,298,JSA 2026 OSL Key Findings figures/tables,raw_data (see _coverage.csv),"tidy long: sheet, row_label, column, value"
+reference/osd_2026_report_tables.csv,270,JSA 2026 OSD report figures/tables,raw_data (see _coverage.csv),tidy long; includes shortage-driver shares by unit group
