@@ -9,7 +9,8 @@ Outputs (data/outputs/rto/):      rto_partner_ranking.csv, stream_b_suitability.
 RTO coverage score: each final occupation is weighted by its rank (rank 1 = 9 ... rank 8 = 2; Chef = 1).
 Personal Care Workers and Aged Carers share one "care" qualification, so care carries 9 + 7 = 16.
 A provider gets the full weight where it is shown to deliver (Y) and half where it is likely (L). Maximum 45.
-Providers are ordered by tier first (1 = ongoing in Indonesia ... 4 = elsewhere), then by coverage.
+Providers are ordered by tier first (1 = ongoing in Indonesia ... 4 = elsewhere, 5 = no offshore delivery
+found — ranked last for completeness rather than ruled out), then by coverage.
 
 Stream B suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
   Supply: Verified = 100, Partial = 50 (Carpenters scored 50: Australian timber framing differs from Indonesian practice).
@@ -80,7 +81,8 @@ c.to_csv(os.path.join(OUT, "stream_c_time_to_visa.csv"), index=False)
 # ---- check against the published figures ----
 pub_cov = {"CQUniversity": 20.0, "Holmesglen Institute": 19.0, "University of New England (UNE)": 16.0, "Melbourne Polytechnic": 11.0,
            "CDU TAFE": 34.5, "TAFE Queensland": 25.5, "The Gordon Institute of TAFE": 4.0, "South Metropolitan TAFE": 22.5,
-           "Box Hill Institute": 19.5, "William Angliss Institute": 9.0, "North Metropolitan TAFE": 22.5, "Kangan Institute": 14.0}
+           "Box Hill Institute": 19.5, "William Angliss Institute": 9.0, "North Metropolitan TAFE": 22.5, "Kangan Institute": 14.0,
+           "South Regional TAFE": 24.0, "Central Regional TAFE": 0.0, "North Regional TAFE": 0.0}
 for p, v in pub_cov.items():
     assert rto.loc[rto.provider == p, "coverage_score"].item() == v, p
 pub_sb = {"Cooks": 83.0, "Motor Mechanics": 78.0, "Metal Fitters and Machinists": 62.7,

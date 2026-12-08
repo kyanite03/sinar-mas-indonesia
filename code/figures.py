@@ -126,15 +126,16 @@ save(fig, "4_worker_supply/18_ssw_supply.png", f"{ssw_total:,} Indonesians work 
 # 7 RTO
 RS = {"Holmesglen Institute": "Holmesglen", "University of New England (UNE)": "UNE", "The Gordon Institute of TAFE": "The Gordon",
       "South Metropolitan TAFE": "South Metro TAFE", "Box Hill Institute": "Box Hill", "William Angliss Institute": "William Angliss",
-      "North Metropolitan TAFE": "North Metro TAFE"}
+      "North Metropolitan TAFE": "North Metro TAFE", "Kangan Institute": "Kangan", "South Regional TAFE": "South Regional",
+      "Central Regional TAFE": "Central Regional", "North Regional TAFE": "North Regional"}
 rk = pd.read_csv(J("outputs", "rto", "rto_partner_ranking.csv"))
 rk = rk[rk["rank"] != "–"]
 rto = [(f"{r}. {RS.get(p, p)}", float(c), int(t)) for r, p, c, t in zip(rk["rank"], rk.provider, rk.coverage_score, rk.tier)]
-TC = {1: "#0b6e4f", 2: "#2f6fb5", 3: "#8a5cc2", 4: "#7a838c"}
+TC = {1: "#0b6e4f", 2: "#2f6fb5", 3: "#8a5cc2", 4: "#7a838c", 5: "#b9c2ca"}
 fig, ax = plt.subplots(figsize=(8, 4.6)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for _, _, t in rto], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=TC[1], label="Tier 1: ongoing in Indonesia"), Patch(color=TC[2], label="Tier 2: Indonesian projects"),
-    Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere")], frameon=False, loc="lower right", fontsize=8.5)
+    Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere"), Patch(color=TC[5], label="Tier 5: no offshore delivery found")], frameon=False, loc="lower right", fontsize=8.5)
 save(fig, "3_delivery_model/07_rto_ranking.png", "RTO ranking: presence in Indonesia first, then coverage", "Rank order is by tier; bars show coverage of our priority occupations within each tier")
 
 # 8 stream B
