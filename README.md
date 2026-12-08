@@ -45,8 +45,8 @@ Raw downloads are not published. Their sources are listed in `docs/SOURCES.md`, 
 
 ## Before using the data
 
-- **Every figure traces to a source.** Each data file names its source; tables entered by hand cite the publication in each row, except the course-duration and skills-assessment tables, whose exact source pages are still being traced. The Japan SSW, PALM, BP0019 and Indonesian files 04 and 13 were checked against the originals on 8 December 2026 (see `docs/DATA_MAP.md`).
-- **Labour agreements** come from a third-party copy of the Home Affairs register (to 30 September 2026). Check them against the official list before contacting an employer.
+- **Every figure traces to a source.** Each data file names its source; tables entered by hand cite the publication in each row; the course-duration and skills-assessment tables have per-row sources in their `_sourced` companions. The Japan SSW, PALM, BP0019 and Indonesian files 04 and 13 were checked against the originals on 8 December 2026 (see `docs/DATA_MAP.md`).
+- **Labour agreements** were checked against the official Home Affairs list (current at 30 September 2026) on 8 December 2026; the list is saved in `data/australia/home-affairs/`. Agreements change, so recheck before contacting an employer.
 - **Different time frames:** vacancies are 3-month averages to October 2026, Australian employment is a 4-quarter average to February 2026, state shortage ratings are from 2025, and Indonesian labour data runs to February 2026.
 - **Indonesian occupation detail is coarse.** Public BPS tables have 1-digit occupation groups only, so trade-level worker counts would need Sakernas microdata.
 - More caveats for each data folder are in `docs/DATA_MAP.md`.

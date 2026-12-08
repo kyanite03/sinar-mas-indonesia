@@ -51,11 +51,13 @@ Combined skilled occupation list (CSOL / MLTSSL / STSOL / ROL, visa subclasses, 
 |---|---|
 | `australia/home-affairs/bp0019_indonesia_and_peers.csv` | Home Affairs BP0019, temporary visa holders in Australia, quarterly to 30 Sep 2026 (data.gov.au): https://www.data.gov.au/data/dataset/temporary-entrants-visa-holders. Parsed from the workbook's pivot cache by `code/extract.py --bp0019`, keeping Indonesia, India, the Philippines, Vietnam and Nepal. Only the latest release stays online; all 17,792 rows match the 31 October 2026 release (checked 8 Dec 2026), which adds an October snapshot |
 | `australia/abs/census2021_occupation_by_birthplace.csv` | ABS Census 2021 TableBuilder: employed persons by occupation (OCCP) and country of birth (BPLP) |
-| `australia/requirements/*.csv` | Assessing authorities and regulators (Trades Recognition Australia, Home Affairs, ANMAC, Community Work Australia, ACECQA, VETASSESS). `english_requirements.csv` cites a URL in each row; the two skills-assessment tables have no per-row sources yet and are being traced |
+| `australia/requirements/*.csv` | Assessing authorities and regulators (Trades Recognition Australia, Home Affairs, ANMAC, Community Work Australia, ACECQA, VETASSESS). `english_requirements.csv` cites a URL in each row. `skills_assessment_requirements_sourced.csv` gives per-row sources for the skills-assessment table (references 75–80 below). |
 | `international/japan_ssw_indonesians_jun2025.csv` | Immigration Services Agency of Japan, SSW (i) holders by nationality and field, end of June 2025, table 1: https://www.jfa.maff.go.jp/j/kikaku/attach/pdf/tokuteikyogikai-42.pdf (checked 8 Dec 2026) |
 | `international/palm_workers_by_sector_mar2026.csv` | PALM scheme data report, March 2026 quarter, p. 4: https://www.palmscheme.gov.au/palm-scheme-data (checked 8 Dec 2026) |
 | `market/rto_provider_evidence.csv`, `market/rto_offshore_sites.csv` | The RTO report's references, cited by number and URL in each row's `source` column |
-| `market/stream_c_course_duration.csv` | Course pages named in each row's `source` column (URLs being traced) |
+| `market/stream_c_course_duration.csv` | Course pages named in each row's `source` column. URLs are in `stream_c_course_duration_sourced.csv` (references 81–90 below) |
+| `australia/abs/abs_census2021_income_work_data_summary.xlsx` | ABS, Census of Population and Housing: Income and work data summary, 2021, Table 11: https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/income-and-work-census/2021 (accessed 8 Dec 2026) |
+| `australia/home-affairs/labour_agreements_current_2026-09-30.json` | Department of Home Affairs, List of current labour agreements (current at 30 Sep 2026), the dataset behind the page: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements (accessed 8 Dec 2026) |
 
 ### Indonesia
 The Indonesian files (`data/indonesia/` 00–13) were cleaned from these downloads, pulled 2 December 2026. The cleaning was done in a workbook, not by a script; `docs/DATA_MAP.md` lists what was changed.
@@ -64,6 +66,7 @@ The Indonesian files (`data/indonesia/` 00–13) were cleaned from these downloa
 | BPS Statistics Indonesia, Sakernas tables (website) | files 01–10 | https://www.bps.go.id/id/statistics-table?subject=520 (each raw file header has its own table URL) |
 | BPS WebAPI, static tables 1904, 1907, 1909 and dynamic variables | files 01, 03, 04 (2008–2024 history) and trend series | https://webapi.bps.go.id (key required; `code/bps_api_check.py` lists what the API serves) |
 | Kemnaker Satudata: BNSP-certified workers, Q1–Q3 2026; BP2MI migrant worker placements 2024 | files 11, 13 | https://satudata.kemnaker.go.id/data/kumpulan-data/2409 |
+| Pusdatin KemenP2MI/BP2MI, Laporan Publikasi Data PMI Januari s.d. Desember 2024 (PDF, occupation table) | `placements_by_occupation_2024.csv` (accessed 8 Dec 2026) | https://jabar.bp2mi.go.id/statpenempatan/file/data_08-01-2025_Laporan_Publikasi_Data_PMI_Januari_s_d__Desember_2024.pdf |
 | Kementerian PU, Portal Data PU: registered construction workers (TKK) and certificates (SKK) | file 12 | https://data.pu.go.id |
 | Province boundaries (34 provinces, BIG/Dukcapil) | `indonesia-prov.geojson`, map | https://github.com/ans-4175/peta-indonesia-geojson |
 
@@ -173,6 +176,27 @@ Raw files were downloaded on 25 November 2026. Section 1 above lists each file a
 
 Note on #73–74: some early-2026 announcements gave AUD 79,499. The figure confirmed after 1 July 2026 is AUD 79,423, which is the one used.
 
+#### Added 8 December 2026 (accessed that day)
+Skills assessment (`skills_assessment_requirements.csv` and `_sourced`):
+75. Trades Recognition Australia — Migration Skills Assessment applicant guidelines (July 2026; fee AUD 795, about 120 days). https://www.tradesrecognitionaustralia.gov.au/download/169/migration-skills-assessment-program-guidelines/519/migration-skills-assessment-applicant-guidelines/pdf
+76. Trades Recognition Australia — Offshore Skills Assessment Program applicant guidelines (July 2026; Pathway 1 up to AUD 5,320, Pathway 2 AUD 2,020). https://www.tradesrecognitionaustralia.gov.au/download/170/offshore-skills-assessment-program-guidelines/647/offshore-skills-assessment-applicant-guidelines/pdf
+77. Community Work Australia — Skills assessment fees and charges (AUD 595). https://www.communitywork.org.au/skills-assessment/skills-assessment-fees-charges
+78. Community Work Australia — Processing times (ACILA stream 4–6 weeks; DAMA 6–8; general 10–12; updated 22 Nov 2025). https://www.communitywork.org.au/skills-assessment/processing-times
+79. ANMAC — Direct Care skills assessment. https://www.anmac.org.au/skilled-migrants/apply/direct-care-skills-assessment
+80. ACECQA — Apply for a migration skills assessment. https://www.acecqa.gov.au/qualifications-0/apply-migration-skills-assessment
+
+Stream C course durations (`stream_c_course_duration.csv` and `_sourced`):
+81. IA-CEPA Katalis — UNE, Binawan and Living Well aged care program, 120 hours practical placement (press release, 7 Aug 2024). https://iacepa-katalis.org/id/siaran-pers/mewujudkan-profesionalisasi-tenaga-kerja-perawat-lansia
+82. The Weekly SOURCE — training Indonesian nurses as aged care workers (six-month program). https://www.theweeklysource.com.au/new-initiative-seeks-to-train-indonesian-nurses-to-work-as-aged-care-workers-in-australia/
+83. TAFE SA — SIT30821 Certificate III in Commercial Cookery, international (2027; 52 weeks, 200 hours placement). https://www.tafesa.edu.au/xml/course/in/in_2027TP01392.aspx
+84. TAFE SA — Automotive pathways for international students (12 months; 4 weeks placement per qualification). https://www.tafesa.edu.au/docs/default-source/international-files/automotive-pathways-for-international-students.pdf?sfvrsn=b58d8914_5
+85. TAFE SA — CPC30220 Certificate III in Carpentry, international (2027; 104 weeks, 400 hours placement). https://www.tafesa.edu.au/xml/course/in/in_2027TP01284.aspx
+86. Lead College — MEM31922 Certificate III in Engineering – Fabrication Trade (CRICOS 112571M; 94 weeks). https://leadcollege.edu.au/wp-content/uploads/2023/05/MEM31922-Certificate-III-in-Engineering-Fabrication-Trade.pdf
+87. Superior Training Centre — Capability statement 2026 (MEM31922, 94 weeks). https://www.stc.nsw.edu.au/wp-content/uploads/Capability-Statement-2026.pdf
+88. training.gov.au — MEM31925 Certificate III in Engineering – Fabrication Trade (supersedes MEM31922, 4 Sep 2025). https://training.gov.au/Training/Details/MEM31925
+89. Baxter Institute — CPC30620 Certificate III in Painting and Decorating (CRICOS 119322E; 92 weeks). https://baxter.vic.edu.au/international/courses/construction-courses
+90. Charles Darwin University — MEM30219 Certificate III in Engineering – Mechanical Trade (apprenticeship or trade recognition only). https://www.cdu.edu.au/study/course/mem30219-certificate-iii-engineering-mechanical-trade-mem30219
+
 ### Supplementary data
 
 The tables in `data/australia/requirements/` draw on Trades Recognition Australia, Home Affairs, ANMAC, Community Work Australia, ACECQA, VETASSESS and the state work health and safety regulators. Source URLs are recorded in the CSVs where applicable.
@@ -181,7 +205,7 @@ The tables in `data/australia/requirements/` draw on Trades Recognition Australi
 
 Research date: 25–26 November 2026. Script: `code/analysis/04_employers.py`. Employer evidence is hand-coded inside the script from the sources below. Re-running it rebuilds the CSVs in `data/outputs/employers/`.
 
-**Caveat:** labour agreement details come from oneuedu.com, a third-party mirror of the Home Affairs "List of current labour agreements" (current to 30 Sep 2026). Verify each one at https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements before outreach.
+**Source of record:** Department of Home Affairs, "List of current labour agreements" (current at 30 Sep 2026), https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements. Every employer in table A was checked against it on 8 Dec 2026; the full dataset is saved as `data/australia/home-affairs/labour_agreements_current_2026-09-30.json`. Where agreement types or dates differ, the official list prevails. The oneuedu.com entries below are a third-party mirror and are kept only as the original research trail. Agreements change, so recheck the official list before outreach.
 
 ### A. Labour agreement register entries (oneuedu.com)
 Base URL: https://www.oneuedu.com/en-US/labour-agreements/

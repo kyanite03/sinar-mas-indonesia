@@ -48,7 +48,7 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 by `code/pathway
 | 18 Indonesian SSW workers in Japan by field | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | – |
 | 20 Migrant worker placements by destination, 2024 | `figures/4_worker_supply/20_pmi_destinations.png` | `data/indonesia/13_migrant_worker_placements_2024.csv` | – |
 
-Two earlier charts (17, senior-secondary graduate unemployment by province; 19, migrant worker placements by occupation) are withheld until their data can be taken from the original BPS and BP2MI tables.
+Two earlier charts are withheld. Chart 17 (senior-secondary graduate unemployment by province) waits for the original BPS table. Chart 19 (migrant worker placements by occupation) can now be rebuilt from `data/indonesia/placements_by_occupation_2024.csv`.
 
 ## Reports
 
@@ -81,7 +81,7 @@ Built from the raw downloads by `code/extract.py`, except `bp0019_…` (optional
 - **ANZSCO versions:** the vacancy index, projections and shortage lists use ANZSCO 2022 codes. ABS EQ08 and the JSA occupation profile data use ANZSCO 2013.
 - **Time frames:** vacancies are 3-month averages to October 2026, employment is a 4-quarter average to February 2026, and state shortage ratings are from 2025.
 - **Keyword data is rough:** the sponsorship and agency flags in the listings come from keyword matching. Use the vacancy index (`australia/jsa/ivi_occupation_state_latest.csv`) for vacancy counts.
-- **Labour agreements** come from a third-party copy of the Home Affairs register (oneuedu.com, to 30 September 2026). Check them against the official list before contacting employers.
+- **Labour agreements** were first collected from a third-party copy of the Home Affairs register (oneuedu.com). On 8 December 2026 every employer was checked against the official Home Affairs list, current at 30 September 2026 (saved as `australia/home-affairs/labour_agreements_current_2026-09-30.json`). All are on it, but some agreement types and dates differ from the copy: Fulton Hogan, ACCIONA, and Accor and Hungry Jack's, which each hold several DAMAs. The official list prevails.
 - **Census 2021 counts** under about 100 are indicative, because the ABS randomly adjusts small cells.
 
 ### `data/indonesia/`
@@ -121,6 +121,21 @@ Files 00–13 are cleaned from BPS, Kemnaker, Kementerian PU and BP2MI downloads
 
 ### `data/international/`
 Japan Specified Skilled Workers from Indonesia by field (June 2025) and PALM workers by sector (March 2026), transcribed from the sources named in each row. Both were checked against the source documents on 8 December 2026 and match: the Japan table against table 1 of the Immigration Services Agency release, PALM against page 4 of the March 2026 quarterly report.
+
+### Sourced tables (accessed 8 December 2026)
+Each row names its original source in its `source_title`, `publisher`, `url` and `table_or_page` columns. The `_sourced` tables add per-row sources to the hand-entered tables of the same name. The two errors they found have been corrected in the tables used by the analysis: Community Work Australia's processing time and the Stream C course durations (see below).
+
+| File | What it is | Source |
+|---|---|---|
+| `indonesia/placements_by_occupation_2024.csv` | Indonesian migrant worker placements by occupation, 2024 (26 published rows; total 297,434). Australia has no separate row in the destination table | Pusdatin KemenP2MI/BP2MI, *Laporan Publikasi Data PMI Januari s.d. Desember 2024* |
+| `australia/requirements/skills_assessment_requirements_sourced.csv` | Assessing authority, program, minimum qualification and experience, fees and processing times for the skills-assessment occupations | TRA MSA and OSAP applicant guidelines (July 2026); Community Work Australia fees and processing times; ANMAC; ACECQA |
+| `market/stream_c_course_duration_sourced.csv` | Course length and work placement for each Stream C qualification, with the range across providers | TAFE SA international course pages, CRICOS provider listings, training.gov.au, IA-CEPA Katalis |
+| `australia/abs/abs_census2021_income_work_data_summary.xlsx` | ABS published table of employed persons by 4-digit occupation and sex (Table 11). It confirms the occupation totals in `census2021_occupation_by_birthplace.csv` (official data, CC BY 4.0) | ABS, *Census of Population and Housing: Income and work data summary, 2021* (released 12 Oct 2022) |
+| `australia/home-affairs/labour_agreements_current_2026-09-30.json` | The full dataset behind the official list of current labour agreements, saved unchanged (official data, CC BY 4.0) | Department of Home Affairs, *List of current labour agreements*, current at 30 Sep 2026 |
+
+**Corrections made on 8 December 2026:**
+- `skills_assessment_requirements.csv`: Community Work Australia processes the aged care labour agreement (ACILA) stream in about 4–6 weeks. The table previously gave 10–12 weeks, which is the general skilled stream.
+- `stream_c_course_duration.csv`: Welders and Fabricators now use MEM31925, which superseded MEM31922 on 4 Sep 2025. MEM31922 listings give 94 weeks, not 92. Painters stay at 92 weeks, but that is two named providers' figure, not the median of listings (listings run 52–104 weeks). Figure 06 and `stream_c_time_to_visa.csv` were rebuilt; the years to visa-ready are unchanged.
 
 ### `data/outputs/`
 Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_skills_assessment_exemptions.csv`, which was compiled by hand from the Migration (IMMI 18/039) instrument (sources in each row).

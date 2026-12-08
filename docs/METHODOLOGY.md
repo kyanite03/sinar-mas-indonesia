@@ -220,7 +220,7 @@ Which Australian employers could take Indonesian graduates first, and which shou
 `combined_employer_database.csv` (16 employers), `high_potential_employer_shortlist.csv` (14), `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv` (top 10), `employer_occupation_demand.csv` and `academy_stream_crosswalk.csv`.
 
 ### Limitations
-Labour-agreement details come from a third-party copy of the Home Affairs register (oneuedu.com, current to 30 September 2026); check each one on the official list before contacting an employer. Scores are judgements from public evidence, not from conversations with the employers.
+Labour-agreement details were first collected from a third-party copy of the Home Affairs register (oneuedu.com). On 8 December 2026 every employer was checked against the official list, current at 30 September 2026 (`data/australia/home-affairs/labour_agreements_current_2026-09-30.json`); some agreement types and dates differ, and the official list prevails. Recheck before contacting an employer. Scores are judgements from public evidence, not from conversations with the employers.
 
 ---
 
