@@ -1,0 +1,307 @@
+age_group,occupation_submajor,latest_quarter,employed_full_time_4qtr_avg,employed_part_time_4qtr_avg,employed_total_4qtr_avg,part_time_share_pct
+15-24 years,Arts and Media Professionals,2026-02-01,4061,5346,9408,56.8
+15-24 years,Automotive and Engineering Trades Workers,2026-02-01,66660,4816,71476,6.7
+15-24 years,"Business, Human Resource and Marketing Professionals",2026-02-01,41790,10934,52725,20.7
+15-24 years,Carers and Aides,2026-02-01,53744,97864,151608,64.6
+15-24 years,"Chief Executives, General Managers and Legislators",2026-02-01,545,436,981,44.4
+15-24 years,Cleaners and Laundry Workers,2026-02-01,10723,35315,46038,76.7
+15-24 years,Clerical and Administrative Workers nfd,2026-02-01,10,10,20,49.2
+15-24 years,Clerical and Office Support Workers,2026-02-01,5047,5680,10727,52.9
+15-24 years,Community and Personal Service Workers nfd,2026-02-01,4,10,14,73.3
+15-24 years,Construction Trades Workers,2026-02-01,92541,8743,101284,8.6
+15-24 years,Construction and Mining Labourers,2026-02-01,29323,8942,38265,23.4
+15-24 years,"Design, Engineering, Science and Transport Professionals",2026-02-01,28621,12214,40835,29.9
+15-24 years,Education Professionals,2026-02-01,23901,42002,65904,63.7
+15-24 years,Electrotechnology and Telecommunications Trades Workers,2026-02-01,62413,5604,68016,8.2
+15-24 years,"Engineering, ICT and Science Technicians",2026-02-01,16742,8709,25452,34.2
+15-24 years,Factory Process Workers,2026-02-01,16540,14735,31275,47.1
+15-24 years,"Farm, Forestry and Garden Workers",2026-02-01,14832,10758,25590,42.0
+15-24 years,Farmers and Farm Managers,2026-02-01,3960,1319,5280,25.0
+15-24 years,Food Preparation Assistants,2026-02-01,8374,111256,119629,93.0
+15-24 years,Food Trades Workers,2026-02-01,16057,13544,29600,45.8
+15-24 years,General Clerical Workers,2026-02-01,18125,23795,41919,56.8
+15-24 years,Health Professionals,2026-02-01,38764,20813,59577,34.9
+15-24 years,Health and Welfare Support Workers,2026-02-01,8775,4722,13497,35.0
+15-24 years,Hospitality Workers,2026-02-01,24784,168381,193165,87.2
+15-24 years,"Hospitality, Retail and Service Managers",2026-02-01,31626,13744,45370,30.3
+15-24 years,ICT Professionals,2026-02-01,16065,3358,19423,17.3
+15-24 years,Inquiry Clerks and Receptionists,2026-02-01,24734,37612,62346,60.3
+15-24 years,Labourers nfd,2026-02-01,797,383,1180,32.4
+15-24 years,"Legal, Social and Welfare Professionals",2026-02-01,13371,6135,19506,31.5
+15-24 years,Machine and Stationary Plant Operators,2026-02-01,15139,3889,19028,20.4
+15-24 years,Machinery Operators and Drivers nfd,2026-02-01,526,2,528,0.4
+15-24 years,Managers nfd,2026-02-01,270,145,415,34.9
+15-24 years,Mobile Plant Operators,2026-02-01,13377,2878,16255,17.7
+15-24 years,Numerical Clerks,2026-02-01,11379,7401,18780,39.4
+15-24 years,Office Managers and Program Administrators,2026-02-01,8562,4110,12671,32.4
+15-24 years,Other Clerical and Administrative Workers,2026-02-01,21160,17986,39146,45.9
+15-24 years,Other Labourers,2026-02-01,21541,54603,76144,71.7
+15-24 years,Other Technicians and Trades Workers,2026-02-01,20953,8779,29731,29.5
+15-24 years,Personal Assistants and Secretaries,2026-02-01,4731,1260,5991,21.0
+15-24 years,Professionals nfd,2026-02-01,769,995,1765,56.4
+15-24 years,Protective Service Workers,2026-02-01,11421,3636,15056,24.1
+15-24 years,Road and Rail Drivers,2026-02-01,13341,15895,29236,54.4
+15-24 years,Sales Assistants and Salespersons,2026-02-01,50446,311665,362112,86.1
+15-24 years,Sales Representatives and Agents,2026-02-01,15476,4405,19881,22.2
+15-24 years,Sales Support Workers,2026-02-01,8396,72786,81182,89.7
+15-24 years,Sales Workers nfd,2026-02-01,5,518,523,99.0
+15-24 years,Skilled Animal and Horticultural Workers,2026-02-01,13631,12625,26255,48.1
+15-24 years,Specialist Managers,2026-02-01,15119,4153,19272,21.5
+15-24 years,Sports and Personal Service Workers,2026-02-01,16231,64757,80988,80.0
+15-24 years,Storepersons,2026-02-01,18258,26478,44735,59.2
+15-24 years,Technicians and Trades Workers nfd,2026-02-01,552,240,792,30.3
+25-34 years,Arts and Media Professionals,2026-02-01,21235,8908,30143,29.6
+25-34 years,Automotive and Engineering Trades Workers,2026-02-01,86343,5444,91787,5.9
+25-34 years,"Business, Human Resource and Marketing Professionals",2026-02-01,222880,21536,244416,8.8
+25-34 years,Carers and Aides,2026-02-01,84564,103761,188325,55.1
+25-34 years,"Chief Executives, General Managers and Legislators",2026-02-01,11590,566,12156,4.7
+25-34 years,Cleaners and Laundry Workers,2026-02-01,26787,37234,64021,58.2
+25-34 years,Clerical and Administrative Workers nfd,2026-02-01,13,4,17,21.5
+25-34 years,Clerical and Office Support Workers,2026-02-01,9620,5175,14795,35.0
+25-34 years,Community and Personal Service Workers nfd,2026-02-01,7,5,13,43.4
+25-34 years,Construction Trades Workers,2026-02-01,101294,10791,112085,9.6
+25-34 years,Construction and Mining Labourers,2026-02-01,50752,7697,58449,13.2
+25-34 years,"Design, Engineering, Science and Transport Professionals",2026-02-01,169408,13794,183201,7.5
+25-34 years,Education Professionals,2026-02-01,128360,51384,179744,28.6
+25-34 years,Electrotechnology and Telecommunications Trades Workers,2026-02-01,81497,2548,84045,3.0
+25-34 years,"Engineering, ICT and Science Technicians",2026-02-01,77147,8305,85452,9.7
+25-34 years,Factory Process Workers,2026-02-01,34478,8009,42488,18.9
+25-34 years,"Farm, Forestry and Garden Workers",2026-02-01,18187,4282,22469,19.1
+25-34 years,Farmers and Farm Managers,2026-02-01,10852,606,11458,5.3
+25-34 years,Food Preparation Assistants,2026-02-01,9556,16484,26039,63.3
+25-34 years,Food Trades Workers,2026-02-01,56134,16429,72562,22.6
+25-34 years,General Clerical Workers,2026-02-01,51421,24463,75884,32.2
+25-34 years,Health Professionals,2026-02-01,193959,80564,274523,29.3
+25-34 years,Health and Welfare Support Workers,2026-02-01,38012,16148,54160,29.8
+25-34 years,Hospitality Workers,2026-02-01,28075,36335,64409,56.4
+25-34 years,"Hospitality, Retail and Service Managers",2026-02-01,100731,16216,116947,13.9
+25-34 years,ICT Professionals,2026-02-01,106332,5367,111699,4.8
+25-34 years,Inquiry Clerks and Receptionists,2026-02-01,52428,22427,74854,30.0
+25-34 years,Labourers nfd,2026-02-01,1110,456,1566,29.1
+25-34 years,"Legal, Social and Welfare Professionals",2026-02-01,73988,23347,97335,24.0
+25-34 years,Machine and Stationary Plant Operators,2026-02-01,38344,3377,41721,8.1
+25-34 years,Machinery Operators and Drivers nfd,2026-02-01,271,415,686,60.5
+25-34 years,Managers nfd,2026-02-01,787,261,1048,24.9
+25-34 years,Mobile Plant Operators,2026-02-01,30116,3593,33710,10.7
+25-34 years,Numerical Clerks,2026-02-01,59272,15767,75039,21.0
+25-34 years,Office Managers and Program Administrators,2026-02-01,55553,9286,64839,14.3
+25-34 years,Other Clerical and Administrative Workers,2026-02-01,66011,8568,74579,11.5
+25-34 years,Other Labourers,2026-02-01,28756,19962,48718,41.0
+25-34 years,Other Technicians and Trades Workers,2026-02-01,28300,12390,40690,30.4
+25-34 years,Personal Assistants and Secretaries,2026-02-01,11390,2901,14291,20.3
+25-34 years,Professionals nfd,2026-02-01,6265,1670,7934,21.0
+25-34 years,Protective Service Workers,2026-02-01,41995,6537,48531,13.5
+25-34 years,Road and Rail Drivers,2026-02-01,59897,21248,81145,26.2
+25-34 years,Sales Assistants and Salespersons,2026-02-01,66037,56977,123014,46.3
+25-34 years,Sales Representatives and Agents,2026-02-01,31918,5319,37237,14.3
+25-34 years,Sales Support Workers,2026-02-01,13839,14023,27862,50.3
+25-34 years,Sales Workers nfd,2026-02-01,7,174,181,96.2
+25-34 years,Skilled Animal and Horticultural Workers,2026-02-01,30929,9506,40435,23.5
+25-34 years,Specialist Managers,2026-02-01,152583,14573,167156,8.7
+25-34 years,Sports and Personal Service Workers,2026-02-01,29054,22085,51139,43.2
+25-34 years,Storepersons,2026-02-01,26813,11119,37933,29.3
+25-34 years,Technicians and Trades Workers nfd,2026-02-01,1014,325,1339,24.2
+35-44 years,Arts and Media Professionals,2026-02-01,17170,6674,23845,28.0
+35-44 years,Automotive and Engineering Trades Workers,2026-02-01,73249,3288,76537,4.3
+35-44 years,"Business, Human Resource and Marketing Professionals",2026-02-01,236531,46023,282553,16.3
+35-44 years,Carers and Aides,2026-02-01,72873,97586,170460,57.2
+35-44 years,"Chief Executives, General Managers and Legislators",2026-02-01,34178,2251,36430,6.2
+35-44 years,Cleaners and Laundry Workers,2026-02-01,22569,23180,45749,50.7
+35-44 years,Clerical and Administrative Workers nfd,2026-02-01,11,261,273,95.8
+35-44 years,Clerical and Office Support Workers,2026-02-01,9937,3741,13677,27.3
+35-44 years,Community and Personal Service Workers nfd,2026-02-01,10,1,11,10.8
+35-44 years,Construction Trades Workers,2026-02-01,81044,9447,90491,10.4
+35-44 years,Construction and Mining Labourers,2026-02-01,38678,4208,42886,9.8
+35-44 years,"Design, Engineering, Science and Transport Professionals",2026-02-01,136218,25530,161748,15.8
+35-44 years,Education Professionals,2026-02-01,124398,69715,194112,35.9
+35-44 years,Electrotechnology and Telecommunications Trades Workers,2026-02-01,57051,4461,61512,7.3
+35-44 years,"Engineering, ICT and Science Technicians",2026-02-01,71362,9126,80488,11.3
+35-44 years,Factory Process Workers,2026-02-01,23168,6848,30016,22.8
+35-44 years,"Farm, Forestry and Garden Workers",2026-02-01,12918,5783,18701,30.9
+35-44 years,Farmers and Farm Managers,2026-02-01,15935,1838,17774,10.3
+35-44 years,Food Preparation Assistants,2026-02-01,6125,9549,15674,60.9
+35-44 years,Food Trades Workers,2026-02-01,39985,9333,49318,18.9
+35-44 years,General Clerical Workers,2026-02-01,46419,27545,73964,37.2
+35-44 years,Health Professionals,2026-02-01,149486,91229,240715,37.9
+35-44 years,Health and Welfare Support Workers,2026-02-01,23433,13264,36697,36.1
+35-44 years,Hospitality Workers,2026-02-01,13926,13575,27502,49.4
+35-44 years,"Hospitality, Retail and Service Managers",2026-02-01,122188,20186,142374,14.2
+35-44 years,ICT Professionals,2026-02-01,147494,8263,155757,5.3
+35-44 years,Inquiry Clerks and Receptionists,2026-02-01,30776,22536,53312,42.3
+35-44 years,Labourers nfd,2026-02-01,1084,36,1121,3.2
+35-44 years,"Legal, Social and Welfare Professionals",2026-02-01,58708,30217,88925,34.0
+35-44 years,Machine and Stationary Plant Operators,2026-02-01,43630,3661,47291,7.7
+35-44 years,Machinery Operators and Drivers nfd,2026-02-01,1002,44,1046,4.2
+35-44 years,Managers nfd,2026-02-01,1023,28,1051,2.7
+35-44 years,Mobile Plant Operators,2026-02-01,28821,1788,30608,5.8
+35-44 years,Numerical Clerks,2026-02-01,71097,31972,103069,31.0
+35-44 years,Office Managers and Program Administrators,2026-02-01,64575,19315,83890,23.0
+35-44 years,Other Clerical and Administrative Workers,2026-02-01,65895,14815,80710,18.4
+35-44 years,Other Labourers,2026-02-01,24264,10194,34458,29.6
+35-44 years,Other Technicians and Trades Workers,2026-02-01,32243,13699,45942,29.8
+35-44 years,Personal Assistants and Secretaries,2026-02-01,11183,8369,19553,42.8
+35-44 years,Professionals nfd,2026-02-01,3301,723,4024,18.0
+35-44 years,Protective Service Workers,2026-02-01,43344,3419,46763,7.3
+35-44 years,Road and Rail Drivers,2026-02-01,66397,14511,80908,17.9
+35-44 years,Sales Assistants and Salespersons,2026-02-01,50696,31627,82323,38.4
+35-44 years,Sales Representatives and Agents,2026-02-01,35235,7294,42528,17.1
+35-44 years,Sales Support Workers,2026-02-01,10666,10451,21117,49.5
+35-44 years,Sales Workers nfd,2026-02-01,4,4,8,50.9
+35-44 years,Skilled Animal and Horticultural Workers,2026-02-01,20914,10509,31423,33.4
+35-44 years,Specialist Managers,2026-02-01,280163,30130,310294,9.7
+35-44 years,Sports and Personal Service Workers,2026-02-01,23565,23473,47038,49.9
+35-44 years,Storepersons,2026-02-01,20739,6890,27630,24.9
+35-44 years,Technicians and Trades Workers nfd,2026-02-01,1685,153,1837,8.3
+45-54 years,Arts and Media Professionals,2026-02-01,12178,6481,18660,34.7
+45-54 years,Automotive and Engineering Trades Workers,2026-02-01,67220,3504,70723,5.0
+45-54 years,"Business, Human Resource and Marketing Professionals",2026-02-01,171266,31334,202600,15.5
+45-54 years,Carers and Aides,2026-02-01,62250,84828,147078,57.7
+45-54 years,"Chief Executives, General Managers and Legislators",2026-02-01,42577,3237,45814,7.1
+45-54 years,Cleaners and Laundry Workers,2026-02-01,29812,32175,61987,51.9
+45-54 years,Clerical and Administrative Workers nfd,2026-02-01,8,3,11,23.8
+45-54 years,Clerical and Office Support Workers,2026-02-01,13088,3953,17041,23.2
+45-54 years,Community and Personal Service Workers nfd,2026-02-01,6,3,8,31.8
+45-54 years,Construction Trades Workers,2026-02-01,49996,8209,58205,14.1
+45-54 years,Construction and Mining Labourers,2026-02-01,25741,3282,29023,11.3
+45-54 years,"Design, Engineering, Science and Transport Professionals",2026-02-01,87689,15938,103627,15.4
+45-54 years,Education Professionals,2026-02-01,117651,42004,159655,26.3
+45-54 years,Electrotechnology and Telecommunications Trades Workers,2026-02-01,36075,1552,37627,4.1
+45-54 years,"Engineering, ICT and Science Technicians",2026-02-01,62920,8381,71300,11.8
+45-54 years,Factory Process Workers,2026-02-01,29249,4053,33302,12.2
+45-54 years,"Farm, Forestry and Garden Workers",2026-02-01,14353,5746,20099,28.6
+45-54 years,Farmers and Farm Managers,2026-02-01,25309,2654,27963,9.5
+45-54 years,Food Preparation Assistants,2026-02-01,6254,9029,15283,59.1
+45-54 years,Food Trades Workers,2026-02-01,26096,7859,33954,23.1
+45-54 years,General Clerical Workers,2026-02-01,49306,20508,69815,29.4
+45-54 years,Health Professionals,2026-02-01,104662,51393,156055,32.9
+45-54 years,Health and Welfare Support Workers,2026-02-01,22862,10282,33143,31.0
+45-54 years,Hospitality Workers,2026-02-01,5858,6144,12002,51.2
+45-54 years,"Hospitality, Retail and Service Managers",2026-02-01,101459,15149,116609,13.0
+45-54 years,ICT Professionals,2026-02-01,90260,5301,95561,5.5
+45-54 years,Inquiry Clerks and Receptionists,2026-02-01,24794,18573,43367,42.8
+45-54 years,Labourers nfd,2026-02-01,591,42,633,6.6
+45-54 years,"Legal, Social and Welfare Professionals",2026-02-01,51055,20865,71920,29.0
+45-54 years,Machine and Stationary Plant Operators,2026-02-01,38605,3132,41737,7.5
+45-54 years,Machinery Operators and Drivers nfd,2026-02-01,776,11,787,1.3
+45-54 years,Managers nfd,2026-02-01,1080,30,1110,2.7
+45-54 years,Mobile Plant Operators,2026-02-01,26664,2906,29571,9.8
+45-54 years,Numerical Clerks,2026-02-01,56558,24996,81553,30.6
+45-54 years,Office Managers and Program Administrators,2026-02-01,70120,15662,85782,18.3
+45-54 years,Other Clerical and Administrative Workers,2026-02-01,55506,9588,65094,14.7
+45-54 years,Other Labourers,2026-02-01,22960,8369,31330,26.7
+45-54 years,Other Technicians and Trades Workers,2026-02-01,23475,10220,33694,30.3
+45-54 years,Personal Assistants and Secretaries,2026-02-01,11352,4202,15554,27.0
+45-54 years,Professionals nfd,2026-02-01,2297,12,2310,0.5
+45-54 years,Protective Service Workers,2026-02-01,36893,2595,39488,6.6
+45-54 years,Road and Rail Drivers,2026-02-01,68312,13649,81960,16.7
+45-54 years,Sales Assistants and Salespersons,2026-02-01,46729,29220,75950,38.5
+45-54 years,Sales Representatives and Agents,2026-02-01,36190,4444,40634,10.9
+45-54 years,Sales Support Workers,2026-02-01,7561,9082,16643,54.6
+45-54 years,Sales Workers nfd,2026-02-01,1,3,3,78.1
+45-54 years,Skilled Animal and Horticultural Workers,2026-02-01,16263,8486,24748,34.3
+45-54 years,Specialist Managers,2026-02-01,279429,20663,300093,6.9
+45-54 years,Sports and Personal Service Workers,2026-02-01,16147,17617,33764,52.2
+45-54 years,Storepersons,2026-02-01,22356,3170,25526,12.4
+45-54 years,Technicians and Trades Workers nfd,2026-02-01,821,318,1139,27.9
+55-64 years,Arts and Media Professionals,2026-02-01,10163,6798,16962,40.1
+55-64 years,Automotive and Engineering Trades Workers,2026-02-01,47311,7449,54760,13.6
+55-64 years,"Business, Human Resource and Marketing Professionals",2026-02-01,86427,28934,115361,25.1
+55-64 years,Carers and Aides,2026-02-01,49956,80778,130734,61.8
+55-64 years,"Chief Executives, General Managers and Legislators",2026-02-01,24913,4565,29479,15.5
+55-64 years,Cleaners and Laundry Workers,2026-02-01,18705,31203,49908,62.5
+55-64 years,Clerical and Administrative Workers nfd,2026-02-01,12,2,14,14.4
+55-64 years,Clerical and Office Support Workers,2026-02-01,12037,5057,17093,29.6
+55-64 years,Community and Personal Service Workers nfd,2026-02-01,5,1,5,14.1
+55-64 years,Construction Trades Workers,2026-02-01,32366,8552,40918,20.9
+55-64 years,Construction and Mining Labourers,2026-02-01,18253,3249,21502,15.1
+55-64 years,"Design, Engineering, Science and Transport Professionals",2026-02-01,45371,10088,55459,18.2
+55-64 years,Education Professionals,2026-02-01,55749,39150,94899,41.3
+55-64 years,Electrotechnology and Telecommunications Trades Workers,2026-02-01,27114,3877,30992,12.5
+55-64 years,"Engineering, ICT and Science Technicians",2026-02-01,38585,8755,47340,18.5
+55-64 years,Factory Process Workers,2026-02-01,21397,5352,26748,20.0
+55-64 years,"Farm, Forestry and Garden Workers",2026-02-01,9786,4135,13921,29.7
+55-64 years,Farmers and Farm Managers,2026-02-01,27923,7263,35185,20.6
+55-64 years,Food Preparation Assistants,2026-02-01,6670,7070,13740,51.5
+55-64 years,Food Trades Workers,2026-02-01,13234,6154,19388,31.7
+55-64 years,General Clerical Workers,2026-02-01,31570,28813,60383,47.7
+55-64 years,Health Professionals,2026-02-01,64271,46077,110347,41.8
+55-64 years,Health and Welfare Support Workers,2026-02-01,17234,10626,27860,38.1
+55-64 years,Hospitality Workers,2026-02-01,5051,7453,12504,59.6
+55-64 years,"Hospitality, Retail and Service Managers",2026-02-01,75090,16716,91806,18.2
+55-64 years,ICT Professionals,2026-02-01,35568,4762,40330,11.8
+55-64 years,Inquiry Clerks and Receptionists,2026-02-01,21188,20417,41605,49.1
+55-64 years,Labourers nfd,2026-02-01,934,294,1228,23.9
+55-64 years,"Legal, Social and Welfare Professionals",2026-02-01,31780,16358,48138,34.0
+55-64 years,Machine and Stationary Plant Operators,2026-02-01,27953,3784,31737,11.9
+55-64 years,Machinery Operators and Drivers nfd,2026-02-01,737,184,921,20.0
+55-64 years,Managers nfd,2026-02-01,1252,33,1285,2.6
+55-64 years,Mobile Plant Operators,2026-02-01,29118,2379,31497,7.6
+55-64 years,Numerical Clerks,2026-02-01,44284,31380,75664,41.5
+55-64 years,Office Managers and Program Administrators,2026-02-01,41042,19364,60406,32.1
+55-64 years,Other Clerical and Administrative Workers,2026-02-01,38688,9482,48170,19.7
+55-64 years,Other Labourers,2026-02-01,21059,18691,39751,47.0
+55-64 years,Other Technicians and Trades Workers,2026-02-01,18795,12169,30964,39.3
+55-64 years,Personal Assistants and Secretaries,2026-02-01,8406,6437,14843,43.4
+55-64 years,Professionals nfd,2026-02-01,891,572,1463,39.1
+55-64 years,Protective Service Workers,2026-02-01,24903,2417,27320,8.8
+55-64 years,Road and Rail Drivers,2026-02-01,62225,17863,80088,22.3
+55-64 years,Sales Assistants and Salespersons,2026-02-01,36143,40730,76873,53.0
+55-64 years,Sales Representatives and Agents,2026-02-01,26877,5851,32727,17.9
+55-64 years,Sales Support Workers,2026-02-01,6979,10267,17247,59.5
+55-64 years,Sales Workers nfd,2026-02-01,4,3,7,38.4
+55-64 years,Skilled Animal and Horticultural Workers,2026-02-01,14735,10179,24914,40.9
+55-64 years,Specialist Managers,2026-02-01,162495,22697,185191,12.3
+55-64 years,Sports and Personal Service Workers,2026-02-01,9896,12663,22559,56.1
+55-64 years,Storepersons,2026-02-01,18906,5334,24240,22.0
+55-64 years,Technicians and Trades Workers nfd,2026-02-01,1192,156,1348,11.6
+65 years and over,Arts and Media Professionals,2026-02-01,4834,6700,11534,58.1
+65 years and over,Automotive and Engineering Trades Workers,2026-02-01,10399,4460,14860,30.0
+65 years and over,"Business, Human Resource and Marketing Professionals",2026-02-01,18911,21328,40239,53.0
+65 years and over,Carers and Aides,2026-02-01,8523,28160,36683,76.8
+65 years and over,"Chief Executives, General Managers and Legislators",2026-02-01,5088,4935,10023,49.2
+65 years and over,Cleaners and Laundry Workers,2026-02-01,6799,16549,23348,70.9
+65 years and over,Clerical and Administrative Workers nfd,2026-02-01,5,3,8,38.9
+65 years and over,Clerical and Office Support Workers,2026-02-01,3847,5495,9342,58.8
+65 years and over,Community and Personal Service Workers nfd,2026-02-01,1,1,1,50.0
+65 years and over,Construction Trades Workers,2026-02-01,6585,5352,11937,44.8
+65 years and over,Construction and Mining Labourers,2026-02-01,4709,2180,6890,31.6
+65 years and over,"Design, Engineering, Science and Transport Professionals",2026-02-01,15143,12588,27731,45.4
+65 years and over,Education Professionals,2026-02-01,14685,29843,44528,67.0
+65 years and over,Electrotechnology and Telecommunications Trades Workers,2026-02-01,5467,4191,9658,43.4
+65 years and over,"Engineering, ICT and Science Technicians",2026-02-01,6504,3716,10220,36.4
+65 years and over,Factory Process Workers,2026-02-01,4718,3126,7844,39.9
+65 years and over,"Farm, Forestry and Garden Workers",2026-02-01,3890,6455,10345,62.4
+65 years and over,Farmers and Farm Managers,2026-02-01,28065,22159,50224,44.1
+65 years and over,Food Preparation Assistants,2026-02-01,1427,3804,5230,72.7
+65 years and over,Food Trades Workers,2026-02-01,1720,3177,4897,64.9
+65 years and over,General Clerical Workers,2026-02-01,6141,15387,21528,71.5
+65 years and over,Health Professionals,2026-02-01,15357,24563,39920,61.5
+65 years and over,Health and Welfare Support Workers,2026-02-01,3301,4412,7713,57.2
+65 years and over,Hospitality Workers,2026-02-01,925,4081,5006,81.5
+65 years and over,"Hospitality, Retail and Service Managers",2026-02-01,22251,15566,37817,41.2
+65 years and over,ICT Professionals,2026-02-01,5297,3060,8357,36.6
+65 years and over,Inquiry Clerks and Receptionists,2026-02-01,4432,13291,17723,75.0
+65 years and over,Labourers nfd,2026-02-01,25,123,147,83.3
+65 years and over,"Legal, Social and Welfare Professionals",2026-02-01,9167,14021,23188,60.5
+65 years and over,Machine and Stationary Plant Operators,2026-02-01,4977,1840,6817,27.0
+65 years and over,Machinery Operators and Drivers nfd,2026-02-01,195,2,197,1.1
+65 years and over,Managers nfd,2026-02-01,58,39,98,40.4
+65 years and over,Mobile Plant Operators,2026-02-01,6481,1719,8200,21.0
+65 years and over,Numerical Clerks,2026-02-01,10379,18652,29031,64.2
+65 years and over,Office Managers and Program Administrators,2026-02-01,7354,7657,15011,51.0
+65 years and over,Other Clerical and Administrative Workers,2026-02-01,8480,6597,15077,43.8
+65 years and over,Other Labourers,2026-02-01,3858,12682,16540,76.7
+65 years and over,Other Technicians and Trades Workers,2026-02-01,4328,8187,12516,65.4
+65 years and over,Personal Assistants and Secretaries,2026-02-01,1980,4303,6283,68.5
+65 years and over,Professionals nfd,2026-02-01,95,214,309,69.2
+65 years and over,Protective Service Workers,2026-02-01,4324,2755,7080,38.9
+65 years and over,Road and Rail Drivers,2026-02-01,17130,17705,34834,50.8
+65 years and over,Sales Assistants and Salespersons,2026-02-01,8307,17456,25763,67.8
+65 years and over,Sales Representatives and Agents,2026-02-01,8292,8353,16645,50.2
+65 years and over,Sales Support Workers,2026-02-01,2191,4147,6338,65.4
+65 years and over,Sales Workers nfd,2026-02-01,0,0,0,
+65 years and over,Skilled Animal and Horticultural Workers,2026-02-01,3537,6996,10533,66.4
+65 years and over,Specialist Managers,2026-02-01,28375,16293,44668,36.5
+65 years and over,Sports and Personal Service Workers,2026-02-01,1866,11336,13202,85.9
+65 years and over,Storepersons,2026-02-01,4597,1361,5958,22.8
+65 years and over,Technicians and Trades Workers nfd,2026-02-01,196,6,202,3.2

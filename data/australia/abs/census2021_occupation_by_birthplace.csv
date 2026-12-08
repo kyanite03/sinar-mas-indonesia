@@ -1,0 +1,24 @@
+table,occupation,Indonesia,Philippines,Vietnam,India,Total,All_birthplaces
+occupations,Motor Mechanics,125,2377,511,3038,6056,90793
+occupations,Metal Fitters and Machinists,82,1708,207,1742,3738,86520
+occupations,Carpenters and Joiners,62,311,420,753,1549,113362
+occupations,Structural Steel and Welding Trades Workers,65,2989,686,912,4651,62776
+occupations,Painting Trades Workers,60,248,202,1567,2074,41191
+occupations,Chefs,1798,3222,2381,8679,16080,90453
+occupations,Cooks,716,1371,940,2473,5508,36937
+occupations,Aged and Disabled Carers,911,8038,1840,11622,22414,227535
+occupations,Nursing Support and Personal Care Workers,626,8731,737,8264,18356,105403
+occupations,Total,4443,28983,7936,39057,80418,854972
+major_groups,Managers,4933,12599,13876,52033,83442,1645769
+major_groups,Professionals,13269,46573,23671,149182,232702,2886921
+major_groups,Technicians and Trades Workers,5350,25637,16331,39197,86523,1554313
+major_groups,Community and Personal Service Workers,6649,30669,18183,49756,105253,1382205
+major_groups,Clerical and Administrative Workers,7440,21555,12582,48136,89716,1525311
+major_groups,Sales Workers,4378,11514,9151,30144,55181,986433
+major_groups,Machinery Operators and Drivers,3022,11148,13216,52678,80057,755863
+major_groups,Labourers,7418,31991,22013,35512,96933,1086120
+major_groups,Inadequately described,436,1477,1960,5311,9183,133815
+major_groups,Not stated,427,1139,1857,5016,8438,92659
+major_groups,Not applicable,30099,81290,117039,156661,385086,8735379
+major_groups,Total,83422,275585,249880,623623,1232514,20784787
+major_groups,"Employed total (sum of codes 1-8, derived)",52459,191686,129023,456638,829807,11822935

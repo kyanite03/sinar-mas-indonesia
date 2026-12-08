@@ -1,0 +1,119 @@
+osca_code,occupation,anzsco_code_title_match,new_energy_apprenticeship,housing_construction_apprenticeship,n_qualifications,qualification_levels,tga_codes,osl_2026_rating,osl_2026_confidence
+441931,Aboriginal and Torres Strait Islander Health Practitioner,,False,False,8,Advanced Diploma;Certificate III;Certificate IV;Diploma,CUA51320;HLT30121;HLT36015;HLT36115;HLT40121;HLT50121;HLT50221;HLT60121,S,Clear
+441932,Aboriginal and Torres Strait Islander Health Worker,411511,False,False,11,Advanced Diploma;Certificate III;Certificate IV;Diploma,CUA51320;HLT30121;HLT36015;HLT36115;HLT40121;HLT40221;HLT46015;HLT46115;HLT50121;HLT50221;HLT60121,S,Clear
+421132,Aged Care Team Leader,,False,False,3,Certificate III;Certificate IV,BSB40520;CHC33021;CHC43015,S,On-balance
+311131,Agricultural and Agritech Technician,311112,True,False,7,Certificate III;Certificate IV;Diploma,AHC30122;AHC40122;AHC50122;AHC51920;MSL30122;MSL40122;MSL50122,S,On-balance
+382131,Air Conditioning and Refrigeration Technician,,True,True,14,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM31322;MEM40119;UEE32120;UEE32125;UEE32225;UEE40520;UEE42725;UEE42825;UEE42925;UEE50325;UEE51120;UEE51225;UEE62420;UEE62525,S,Clear
+332131,Aircraft Maintenance Technician (Avionics),,False,False,8,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEA30222;MEA40618;MEA41222;MEA50118;MEA50422;MEA50522;MEA60222;MEA60322,S,Clear
+332132,Aircraft Maintenance Technician (Mechanical),,False,False,8,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEA30222;MEA40718;MEA41322;MEA50219;MEA50422;MEA50522;MEA60222;MEA60322,S,Clear
+332133,Aircraft Maintenance Technician (Structures),,False,False,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEA30222;MEA40718;MEA41322;MEA50422;MEA50522;MEA60222;MEA60322,S,Clear
+342231,Arborist,362511,False,False,3,Advanced Diploma;Certificate III;Diploma,AHC30824;AHC50524;AHC60524,S,Clear
+391231,Audio Engineer,,False,False,12,Advanced Diploma;Certificate III;Certificate IV;Diploma,CUA30420;CUA30920;CUA31020;CUA40420;CUA40920;CUA41220;CUA50820;CUA51020;CUA60220;CUA60225;CUA60520;UEE41520,NS,On-balance
+351231,Automotive Electrician,321111,True,False,6,Certificate III;Certificate IV;Diploma,AUR30320;AUR32721;AUR40620;AUR40626;AUR50216;MSM31022,S,Clear
+351131,Automotive Technician (General),,True,False,29,Certificate III;Certificate IV;Diploma,AUR30320;AUR30420;AUR30620;AUR30820;AUR30920;AUR31120;AUR31220;AUR31316;AUR31326;AUR31420;AUR31520;AUR31820;AUR32120;AUR32518;AUR32526;AUR32721;AUR40216;AUR40226;AUR40320;AUR40620;AUR40626;AUR40720;AUR40820;AUR50216;MEM31419;MEM50222;MSM31022;MSM31122;MSM41122,S,Clear
+322131,Baker,351111,False,False,6,Certificate III;Certificate IV,FBP30421;FBP30521;FBP31121;FBP40221;SIT30921;SIT31021,S,Clear
+392131,Barber,,False,False,2,Certificate III;Diploma,SHB30516;SHB50216,S,Clear
+461131,Beauty Therapist,451111,False,False,9,Advanced Diploma;Certificate III;Certificate IV;Diploma,HLT42021;SHB30121;SHB30221;SHB30321;SHB40121;SHB50121;SHB50321;SHB60118;SHB60221,S,Clear
+399931,Boat Builder and Repairer,399111,False,False,5,Certificate III;Certificate IV,AUR30520;AUR32320;MEM30719;MEM30919;MEM40222,S,Clear
+371131,Bricklayer,331111,False,True,2,Certificate III,CPC32320;CPC33020,S,Clear
+312231,Building Inspector,312113,False,True,6,Advanced Diploma;Certificate IV;Diploma,CPC40120;CPC50220;CPC50722;CPC60121;CPC60220;CPP50721,S,On-balance
+322231,Butcher or Smallgoods Maker,351211,False,False,4,Certificate III,AMP30216;AMP30815;AMP30916;AMP31016,S,Clear
+369131,Cabinet Maker,394112,False,True,2,Certificate III,CPC31920;MSF30322,S,On-balance
+382331,Cabler (Data and Telecommunications),342411,True,True,3,Certificate III;Certificate IV,UEE30420;UEE30425;UEE40220,S,Clear
+372132,Carpenter,331212,False,True,7,Certificate III;Certificate IV,CPC30120;CPC30220;CPC31920;FWP30920;FWP31220;FWP40420;MSF30322,S,Clear
+372131,Carpenter and Joiner,331211,False,True,5,Certificate III,CPC30120;CPC30220;CPC31920;MSF30322;MSM30418,S,Clear
+313131,Civil Engineering Draftsperson,312211,True,True,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,CPC40920;MEM40422;RII31220;RII40720;RII40820;RII50520;RII60520,S,Clear
+313132,Civil Engineering Technician,312212,True,True,14,Advanced Diploma;Certificate III;Certificate IV;Diploma,MSL30122;MSL40122;MSL50122;MSL60122;RII30820;RII30920;RII31220;RII31619;RII40720;RII40820;RII50420;RII50520;RII60520;RII60620,NS,Clear
+421231,Community Aged Care Support Worker,,False,False,8,Certificate III;Certificate IV;Diploma,CHC32015;CHC33021;CHC42021;CHC43015;CHC43315;CHC52021;CHC52025;HLT33021,S,On-balance
+322331,Cook,351411,False,False,8,Certificate III;Certificate IV,MAR30324;SIT30821;SIT30921;SIT31021;SIT31121;SIT40521;SIT40721;SIT40821,S,Clear
+311232,Dental Technician,411213,False,False,3,Advanced Diploma;Certificate III;Diploma,HLT35115;HLT55118;HLT65015,S,Clear
+461132,Dermal Therapist,,False,False,4,Advanced Diploma;Certificate IV;Diploma,SHB40121;SHB50121;SHB50321;SHB60221,S,Clear
+351433,Diesel Technician,,False,False,11,Certificate III;Certificate IV;Diploma,AUR31120;AUR31220;AUR31420;AUR31520;AUR31820;AUR40216;AUR40226;AUR40820;AUR50216;MEM31419;MSM31022,S,Clear
+422231,Disability Support Worker,,False,False,7,Certificate III;Certificate IV,CHC33021;CHC42021;CHC43015;CHC43121;CHC43315;CHC43515;HLT33115,S,On-balance
+422232,Disability Team Leader,,False,False,2,Certificate III;Certificate IV,CHC33021;CHC43121,NS,On-balance
+363931,Drainer,334113,False,True,4,Certificate III;Certificate IV,CPC32420;CPC32620;CPC40920;NWP30222,S,Clear
+399231,Driller,712211,False,False,17,Certificate III;Certificate IV;Diploma,RII30120;RII30220;RII30320;RII30520;RII31820;RII32020;RII32026;RII32220;RII32226;RII40920;RII41120;RII41126;RII41220;RII41226;RII50620;RII50820;RII51020,S,Clear
+431131,Early Childhood Education Room Leader,,False,False,4,Certificate III;Diploma,CHC30121;CHC30125;CHC50121;CHC50125,S,Clear
+431132,Early Childhood Educator,,False,False,5,Certificate III;Diploma,CHC30121;CHC30125;CHC30221;CHC50121;CHC50125,S,Clear
+351434,Electric Vehicle Technician,,True,False,7,Certificate III;Certificate IV,AUR30320;AUR30620;AUR32721;AUR40620;AUR40626;MSM31022;MSM31122,S,Clear
+381131,Electrical Distribution Trades Worker,,True,True,9,Advanced Diploma;Certificate III;Certificate IV,UEE30820;UET30521;UET30621;UET30721;UET30821;UET30921;UET40422;UET40522;UET60222,S,Clear
+381232,Electrical Fitter,,True,True,21,Advanced Diploma;Certificate III;Certificate IV;Diploma,UEE30620;UEE30625;UEE30820;UEE33020;UEE40520;UEE40620;UEE41120;UEE41223;UEE42120;UEE43020;UEE43322;UEE50420;UEE53020;UEE62122;UEE62220;UEE62320;UEE62325;UEE63020;UET30621;UET30821;UET40522,S,Clear
+381231,Electrician (General),341111,True,True,27,Advanced Diploma;Certificate III;Certificate IV;Diploma,UEE30620;UEE30625;UEE30820;UEE40220;UEE40420;UEE40520;UEE40620;UEE40820;UEE41120;UEE42120;UEE42622;UEE43020;UEE43322;UEE50220;UEE50325;UEE50420;UEE50722;UEE50920;UEE53020;UEE62122;UEE62220;UEE63020;UEP30322;UET30621;UET30821;UET30921;UET40522,S,Clear
+313932,Electronic Engineering Technician,312412,False,False,23,Advanced Diploma;Certificate III;Certificate IV;Diploma,AUR40620;AUR40626;MEM30422;MEM30522;MEM50222;MEM60122;UEE30920;UEE40620;UEE40720;UEE40920;UEE50220;UEE50520;UEE50920;UEE51020;UEE60220;UEE60620;UEE61222;UEE61521;UEE61720;UEE62122;UEE62220;UEE63020;UEP40322,S,Clear
+382233,Electronic Instrument Technician,,True,True,27,Advanced Diploma;Certificate III;Certificate IV;Diploma,AUR50216;MEM30422;MEM31019;UEE30120;UEE30125;UEE30220;UEE30225;UEE30320;UEE30620;UEE30625;UEE31220;UEE31225;UEE40420;UEE40820;UEE40920;UEE41520;UEE41720;UEE42220;UEE43220;UEE43225;UEE50220;UEE50920;UEE51020;UEE60620;UEE61521;UEE61720;UEP40322,S,Clear
+332331,Engineering Patternmaker,323411,True,True,9,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM30119;MEM31519;MEM31622;MEM31719;MEM40119;MEM50622;MEM60322;MSA30208;MSA40108,NS,On-balance
+331933,Farrier,322113,False,False,2,Certificate III;Certificate IV,ACM30921;ACM40818,S,Clear
+363932,Fire Protection Plumber,334117,False,True,6,Certificate III;Certificate IV,CPC32420;CPC32620;CPC32720;CPC32820;CPC40920;CPP30821,S,On-balance
+332231,Fitter (General),323211,True,True,2,Certificate III,MEM30219;MEM31419,S,Clear
+332232,Fitter and Turner,323212,True,True,4,Advanced Diploma;Certificate III;Certificate IV,MEM30219;MEM40119;MEM60322;MSA60108,S,Clear
+332233,Fitter-Welder,323213,True,True,2,Certificate III,MEM30219;MSA30208,S,Clear
+361131,Floor Finisher,332111,False,True,1,Certificate III,MSF30822,S,Clear
+399532,Furniture Maker,394113,False,False,2,Certificate III;Certificate IV,MSF30322;MSF40222,S,Clear
+399934,Gas Network Technician,,True,True,4,Certificate III;Certificate IV;Diploma,CPC32720;UEG30122;UEG40222;UEG50122,S,Clear
+363231,Gasfitter,334114,True,True,2,Certificate III,CPC32420;CPC32720,S,Clear
+311533,Geospatial Technician,,False,False,5,Certificate III;Certificate IV;Diploma,CPP30221;CPP30226;CPP41721;CPP50121;CPP50221,S,On-balance
+362131,Glazier,333111,True,True,2,Certificate III;Certificate IV,MSF30422;MSF40422,S,Clear
+391431,Graphic Pre-press Operator,,False,False,9,Certificate III;Certificate IV;Diploma,CPC30216;CUA50720;CUA50920;CUA50925;ICP31220;ICP31320;ICP31420;ICP40120;ICP50120,NS,On-balance
+462434,Gymnastics Coach or Instructor,452312,False,False,1,Diploma,SIS50321,S,Clear
+392132,Hairdresser,391111,False,False,4,Certificate III;Certificate IV;Diploma,SHB30416;SHB30516;SHB40216;SHB50216,S,Clear
+341132,Horse Trainer,361112,False,False,7,Certificate III;Certificate IV;Diploma,ACM30821;ACM40921;ACM50421;RGR30518;RGR40118;RGR50118;RGR50319,NS,On-balance
+381233,Industrial Electrician,,True,True,29,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM30422;MEM31219;UEE30620;UEE30625;UEE30820;UEE33020;UEE40420;UEE40620;UEE40920;UEE42120;UEE42622;UEE43020;UEE43220;UEE43225;UEE43322;UEE50220;UEE50325;UEE50420;UEE50920;UEE53020;UEE62122;UEE62320;UEE62325;UEP30322;UEP40122;UET30521;UET30621;UET30821;UET40522,S,Clear
+311136,Irrigation Designer,311115,False,True,2,Certificate IV;Diploma,AHC41124;AHC51624,S,On-balance
+342431,Irrigation Technician,362712,False,False,3,Certificate III;Certificate IV;Diploma,AHC32424;AHC41124;AHC51624,S,Clear
+391932,Jeweller,399411,False,False,4,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM30619;MEM40322;MEM50322;MEM60222,S,On-balance
+372133,Joiner,331213,True,True,8,Certificate III;Certificate IV,CPC30120;CPC30220;CPC31920;FWP30920;FWP31220;FWP40420;MSF30322;MSM30418,S,Clear
+342432,Landscape Gardener,362711,False,True,6,Certificate III;Certificate IV;Diploma,AHC30921;AHC31024;AHC42021;AHC42421;AHC50621;AHC52021,S,Clear
+332134,Licensed Aircraft Maintenance Engineer,,False,False,8,Advanced Diploma;Certificate IV;Diploma,MEA40618;MEA40718;MEA50118;MEA50219;MEA50422;MEA50522;MEA60222;MEA60322,S,Clear
+391234,Lighting Technician,,False,False,10,Advanced Diploma;Certificate III;Certificate IV;Diploma,CUA30420;CUA31020;CUA40420;CUA41220;CUA50420;CUA50425;CUA51020;CUA60220;CUA60225;UEE41520,S,On-balance
+332334,Locksmith,323313,False,True,1,Certificate III,MEM30819,S,Clear
+313431,Marine Engineer,,False,False,4,Advanced Diploma;Certificate III;Certificate IV;Diploma,MAR30824;MAR40224;MAR50120;MAR60120,S,Clear
+313432,Marine Pilot,,False,False,1,Diploma,MAR50320,S,Clear
+351435,Marine Technician,,True,False,5,Certificate III;Certificate IV;Diploma,AUR30520;MAR30824;MAR50120;MEM30919;MEM40222,S,Clear
+313434,Master Fisher,231211,False,False,1,Certificate III,SFI30219,S,Clear
+311137,Meat Inspector,311312,False,False,3,Certificate III;Certificate IV;Diploma,AMP30322;AMP40522;FBP50221,S,Clear
+313933,Mechanical Engineering Draftsperson,312511,True,True,5,Certificate III;Certificate IV;Diploma,MEM31519;MEM40119;MEM40422;MEM50622;RII40820,S,Clear
+313934,Mechanical Engineering Technician,312512,True,True,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,AUR40216;AUR40226;MEM30219;MEM30522;MEM40119;MEM50222;MEM60122,S,Clear
+363933,Mechanical Services Plumber,,True,True,4,Certificate III;Certificate IV,CPC32420;CPC32620;CPC32720;CPC40920,S,Clear
+331934,Metal Casting Trades Worker,322114,True,True,5,Certificate III;Diploma,MEM30119;MEM31519;MEM31622;MEM31719;MEM50622,S,On-balance
+331131,Metal Fabricator,322311,True,True,8,Certificate III;Certificate IV;Diploma,MEM31519;MEM31922;MEM31925;MEM40119;MEM50119;MEM50622;MSA30208;UEP40422,S,Clear
+332234,Metal Machinist (First Class),323214,True,True,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM31519;MEM40119;MEM50522;MEM60322;MSA30208;MSA40108;MSA60108,S,Clear
+313935,Metallurgical or Materials Technician,312912,True,True,20,Advanced Diploma;Certificate III;Certificate IV;Diploma,MEM30119;MEM30219;MEM30522;MEM31119;MEM31519;MEM50119;MEM50222;MEM50322;MEM50522;MEM50622;MEM50822;MEM60122;MSA30208;MSA40108;MSA50108;MSA60108;MSL30122;MSL40122;MSL50122;RII30420,S,Clear
+351436,Motorcycle Technician,,True,False,4,Certificate III;Certificate IV;Diploma,AUR30820;AUR30920;AUR40320;AUR50216,S,Clear
+313936,Non-destructive Testing Technician,,True,True,12,Advanced Diploma;Certificate III;Certificate IV;Diploma,AUR30920;AUR32120;AUR32518;AUR32526;AUR40320;MEA50522;MEA60322;MEM30522;MEM50222;MEM50422;MEM50425;UEE42220,S,Clear
+462438,Outdoor Adventure Leader or Guide,,False,False,7,Certificate III;Certificate IV;Diploma,BSB40520;SIS30122;SIS30619;SIS40621;SIS50421;SIT30322;SIT40222,S,On-balance
+361231,Painter,332211,False,True,3,Certificate III;Certificate IV,AUR32420;CPC30620;MSF40122,S,Clear
+351331,Panelbeater,324111,False,False,4,Certificate III,AUR32120;AUR32420;AUR32518;AUR32526,S,Clear
+442931,Patient Transport Officer,,False,False,2,Certificate III;Certificate IV,HLT31120;HLT41120,S,On-balance
+362231,Plasterer (Wall and Ceiling),333211,False,True,2,Certificate III,CPC31020;CPC31220,S,Clear
+363131,Plumber (General),334116,True,True,6,Certificate III;Certificate IV,CPC32420;CPC32620;CPC32720;CPC32820;CPC40920;NWP30222,S,Clear
+332335,Precision Instrument Maker and Repairer,323314,False,False,5,Certificate III;Certificate IV,MEM30219;MEM31019;MEM40119;MSF40522;UEE42220,S,Clear
+331132,Pressure Welder,322312,True,True,4,Certificate III;Certificate IV,MEM31922;MEM31925;MEM40119;UEP40422,NS,On-balance
+362232,Renderer (Solid Plaster),333212,False,True,2,Certificate III,CPC31020;CPC31220,S,Clear
+363331,Roof Plumber,334115,True,True,4,Certificate III;Certificate IV,CPC30820;CPC32420;CPC32620;CPC40920,S,Clear
+362331,Roof Tiler,333311,False,True,3,Certificate III;Diploma,CPC30820;CPC32620;CPC50722,S,On-balance
+332336,Saw Technician,,False,False,2,Certificate III,AUR30720;FWP31021,R,On-balance
+331936,Sheetmetal Worker,322211,True,True,3,Certificate III;Certificate IV,MEM31922;MEM31925;MEM40119,S,Clear
+313435,Ship's Master,231213,False,False,4,Advanced Diploma;Certificate III;Certificate IV;Diploma,MAR30924;MAR40324;MAR50320;MAR60220,S,Clear
+313436,Ship's Officer,231214,False,False,2,Advanced Diploma;Diploma,MAR50320;MAR60220,S,Clear
+399938,Shipwright,399112,False,False,3,Certificate III;Certificate IV,MEM30719;MEM30919;MEM40222,NS,On-balance
+369931,Shopfitter,,False,False,4,Certificate III,CPC30120;CPC31920;MSF30322;MSF31018,S,Clear
+351437,Small Engine Technician,,True,False,7,Certificate III,AUR30420;AUR30620;AUR30720;AUR30820;AUR31316;AUR31326;AUR31520,S,Clear
+342531,Sports Turf Manager,362312,False,False,2,Certificate III;Diploma,AHC31324;AHC51024,S,On-balance
+371132,Stonemason,331112,False,True,2,Certificate III,CPC32320;CPC33020,S,Clear
+312135,Surveying Technician,,False,True,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,CPC60121;CPP30221;CPP30226;CPP41721;CPP50121;CPP50221;CPP60121,S,On-balance
+462442,Swimming Instructor or Coach,,False,False,4,Certificate III;Certificate IV,SIS30122;SIS30321;SIS40122;SIS40321,S,Clear
+382332,Telecommunications Cable Technician,,True,True,6,Certificate III;Certificate IV,ICT30419;ICT30524;ICT41119;UEE30420;UEE30425;UEE40220,S,Clear
+382333,Telecommunications Linesworker,,True,True,2,Certificate III,ICT30419;ICT30524,S,Clear
+382334,Telecommunications Technician,342414,True,True,9,Certificate III;Certificate IV,ICT30419;ICT30524;ICT41119;ICT41219;UEE30420;UEE30425;UEE30920;UEE40220;UEE40720,S,Clear
+332337,Toolmaker,323412,False,False,4,Certificate III;Certificate IV;Diploma,FWP31121;MEM31519;MEM40119;MEM50622,S,On-balance
+461632,Tour Guide,451412,False,False,7,Certificate III;Certificate IV;Diploma,SIT30122;SIT30222;SIT30322;SIT40122;SIT40125;SIT40222;SIT50122,S,On-balance
+461831,Travel Consultant,451612,False,False,7,Advanced Diploma;Certificate III;Certificate IV;Diploma,SIT30122;SIT30222;SIT40122;SIT40125;SIT40222;SIT50122;SIT60122,S,Clear
+342232,Tree Worker,362512,False,False,2,Certificate III;Diploma,AHC30824;AHC50524,S,Clear
+399438,Upholsterer,393311,False,False,1,Certificate III,MSF30722,S,On-balance
+351531,Vehicle Body Builder,324211,True,False,13,Certificate III;Certificate IV;Diploma,AUM30113;AUM30218;AUM30226;AUM40113;AUM50113;AUR32120;AUR32518;AUR32526;AUR40720;AUR40820;MSM31022;MSM31122;MSM41122,S,Clear
+351631,Vehicle Painter,324311,False,False,1,Certificate III,AUR32420,S,On-balance
+351532,Vehicle Trimmer,324212,False,False,4,Certificate III,AUR32120;AUR32320;AUR32420;MSM31022,S,Clear
+341231,Veterinary Nurse,361311,False,False,6,Certificate III;Certificate IV;Diploma,ACM30122;ACM40222;ACM40418;ACM50119;ACM50219;ACM50521,NS,On-balance
+362431,Wall and Floor Tiler,333411,False,True,3,Certificate III,CPC30820;CPC31220;CPC31320,S,Clear
+331133,Welder (First Class),322313,True,True,5,Certificate III;Certificate IV;Diploma,MEM31922;MEM31925;MEM40119;MEM50119;MEM50622,S,Clear
+399534,Wood Machinist,394213,False,True,4,Certificate III,FWP30322;FWP31021;FWP31121;MSF30322,S,On-balance
