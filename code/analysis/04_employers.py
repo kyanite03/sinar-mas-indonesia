@@ -236,7 +236,7 @@ SCREENED = [
  ("ALH Hotels (Endeavour Group)","Hospitality","Many chef vacancies; aggregator listings flag no sponsorship; no LA found"),
  ("Redcape Hospitality","Hospitality","No evidence found"),
  ("Hungry Jack's","QSR","Holds 5 DAMA agreements, but its store workforce is mostly under 18; the academy only takes students 18+, so graduates would not fit its roles"),
- ("Nando's Australia","QSR","No LA found; only historic FWO franchise underpayment cases"),
+ ("Nando's Australia","QSR","No sponsorship or labour agreement evidence found"),
  ("Domino's Australia","QSR","No sponsorship/LA evidence found; youth-heavy QSR workforce (academy is 18+ only)"),
  ("CPB Contractors","Construction","No sponsorship/LA evidence found (EA has standard foreign-labour clauses)"),
  ("John Holland","Construction","Listed as accredited sponsor (third-party site only); no trades recruitment evidence"),
@@ -268,8 +268,7 @@ def rows(data, group):
 
 import re
 def fix_urls(s):
-    s = re.sub(r"oneuedu\.com/\.\.\./", "https://www.oneuedu.com/en-US/labour-agreements/", s)
-    return re.sub(r" and -(\S+)", r" and https://www.oneuedu.com/en-US/labour-agreements/<same-slug>-\1", s) if False else s
+    return re.sub(r"oneuedu\.com/\.\.\./", "https://www.oneuedu.com/en-US/labour-agreements/", s)
 
 def write(name, rs, cols):
     for r in rs:
