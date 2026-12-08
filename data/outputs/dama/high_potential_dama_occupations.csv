@@ -1,0 +1,14 @@
+occupation,anzsco,vacancies_demand_proxy,number_of_damas,growth,migration_type,academy_feasibility,G1_pathway,G2_proof_of_use,G3_employer_pull,G4_academy_feasibility,gate_verdict,dama_opportunity_score_indicative,notes
+Aged or Disabled Carer,423111,High,12,High,C - Labour Agreement (ILA) + DAMA,Medium,Pass,Pass,Pass,Partial,CONDITIONAL,86.1,"Strongest pathway overall, but labour agreement visas mostly go to people already in Australia; WA English concession excludes client-facing roles"
+Earthmoving Plant Operator (General),721211,High,9,Medium,B - DAMA,High,Pass,Partial,Partial,Pass,CONDITIONAL,77.3,"Best heavy-equipment candidate; NT Type H needs Cert III + 1 yr post-qual experience, or 2 yrs overseas experience"
+Excavator Operator,721214,High,6,Medium,B - DAMA,High,Pass,Partial,Partial,Pass,CONDITIONAL,71.5,"Not on FNQ, TNQ, Goldfields or SA lists; WA DAMA regional only"
+Truck Driver (General),733111,High,12,Low,B - DAMA,Low,Pass,Pass,Partial,Partial/Fail,CONDITIONAL,66.6,"On 12 DAMAs, but Australian heavy-vehicle licences generally can't be converted from Indonesian ones; MC licence requires holding HR/HC first"
+Loader Operator,721216,Medium,6,Medium,B - DAMA,High,Pass,Unverified,Unverified,Pass,UNPROVEN,61.0,"Mostly WA DAMAs; WA regional DAMAs (South West, Goldfields) expire Dec 2026"
+Backhoe Operator,721212,Medium,5,Medium,B - DAMA,High,Pass,Unverified,Unverified,Pass,UNPROVEN,59.1,Mainly civil construction / councils
+Steel Fixer,821713,Medium,4,Medium,B - DAMA,High,Pass,Unverified,Unverified,Pass,UNPROVEN,57.2,"South West, Pilbara, SA Regional, WA DAMA"
+Driller,712211,Medium,6,Medium,B - DAMA,Medium,Pass,Unverified,Unverified,Partial,UNPROVEN,56.5,Mining/exploration; needs drilling experience
+Scaffolder,821712,Medium,3,Medium,B - DAMA (WA only),Medium,Pass,Unverified,Unverified,Partial,UNPROVEN,50.8,High Risk Work Licence must be gained in Australia; all 3 DAMAs are in WA
+Bulldozer Operator,721213,Medium,2,Medium,D - No scalable pathway,High,Fail,Unverified,Unverified,Pass,FAIL,53.3,Only Orana + WA DAMA (regional)
+Grader Operator,721215,Medium,1,Medium,D - No scalable pathway,Medium,Fail,Unverified,Unverified,Partial,FAIL,46.9,WA DAMA only
+Road Traffic Controller,899923,Low,2,Medium,D - No scalable pathway,Medium,Fail,Unverified,Unverified,Partial,FAIL,38.3,"Skill level 5, low wage; state traffic-control tickets"
+Bus Driver,731211,Low,3,Low,D - No scalable pathway,Low,Pass (3),Unverified,Unverified,Fail,FAIL,28.3,Needs Australian licence + passenger accreditation
