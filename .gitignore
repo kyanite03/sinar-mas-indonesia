@@ -1,0 +1,11 @@
+# Internal material - never commit
+zz_ignore/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS junk
+.DS_Store
+*:Zone.Identifier
