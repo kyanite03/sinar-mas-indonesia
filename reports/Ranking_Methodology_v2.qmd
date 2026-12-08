@@ -208,6 +208,8 @@ Every realistic occupation needs 1–3 years of experience (Step 4), so we have 
 
 ![Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025](../figures/4_worker_supply/18_ssw_supply.png){fig-alt="Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025" width="100%"}
 
+![Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)](../figures/4_worker_supply/19_pmi_occupations.png){fig-alt="Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)" width="100%"}
+
 ![Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)](../figures/4_worker_supply/20_pmi_destinations.png){fig-alt="Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)" width="100%"}
 
 ![Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)](../figures/4_worker_supply/16_unemployment_map.png){fig-alt="Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)" width="100%"}

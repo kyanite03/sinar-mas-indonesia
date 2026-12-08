@@ -46,9 +46,10 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 by `code/pathway
 | 10–15 Pathway diagrams (care, metal trades, construction, hospitality; ARRCS and Programmed case studies) | `figures/3_delivery_model/10_…` to `15_…` (PNG and SVG) | Visa, assessment and English rules and employer evidence cited in `docs/SOURCES.md` | `code/pathways.py` |
 | 16 Unemployment by province, Feb 2026 | `figures/4_worker_supply/16_unemployment_map.png` / `.svg` | `data/indonesia/04_activity_by_province_2008-2026.csv`; `data/indonesia/indonesia-prov.geojson` | – (needs geopandas) |
 | 18 Indonesian SSW workers in Japan by field | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | – |
+| 19 Migrant worker placements by occupation, 2024 | `figures/4_worker_supply/19_pmi_occupations.png` | `data/indonesia/placements_by_occupation_2024.csv` | – |
 | 20 Migrant worker placements by destination, 2024 | `figures/4_worker_supply/20_pmi_destinations.png` | `data/indonesia/13_migrant_worker_placements_2024.csv` | – |
 
-Two earlier charts are withheld. Chart 17 (senior-secondary graduate unemployment by province) waits for the original BPS table. Chart 19 (migrant worker placements by occupation) can now be rebuilt from `data/indonesia/placements_by_occupation_2024.csv`.
+Chart 17 (senior-secondary graduate unemployment by province) is withheld until the original BPS table is available.
 
 ## Reports
 

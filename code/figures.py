@@ -159,6 +159,20 @@ ax.set_yticks(y); ax.set_yticklabels([a for a, _, _ in sc]); ax.tick_params(axis
 ax.set_xlabel("Weeks from enrolment to visa-ready"); ax.set_xlim(0, 185); ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5,-0.22), ncol=2, fontsize=8.5)
 save(fig, "3_delivery_model/06_streamC.png", "Stream C (trainees): Cooks and Mechanics fastest at 2 years", "Care shown for comparison only. Metal Fitters and Chef excluded (apprenticeship-only; Cert IV)")
 
+# 19 migrant worker placements by occupation (BP2MI, Laporan Publikasi Data PMI Januari s.d. Desember 2024, occupation table)
+po = pd.read_csv(J("indonesia", "placements_by_occupation_2024.csv"))
+po_total = int(po.loc[po.occupation_en.str.startswith("TOTAL"), "value"].item())
+assert pd.to_numeric(po.value, errors="coerce")[~po.occupation_en.str.startswith("TOTAL")].sum() == po_total   # rows (incl. Other) sum to the published total
+po = po[pd.to_numeric(po.value, errors="coerce").notna() & ~po.occupation_en.str.startswith(("TOTAL", "Lainnya"))]
+po["value"] = po.value.astype(int)
+care_total = int(po.loc[po.care_related == "yes", "value"].sum())
+pb = po.sort_values("value", ascending=False).head(10)
+care_rank = pb.occupation_en.tolist().index("Caregiver") + 1
+fig, ax = plt.subplots(figsize=(8, 4))
+hbar(ax, pb.occupation_en.tolist(), pb.value.tolist(), [ORANGE if c == "yes" else BLUE for c in pb.care_related], xlabel="Indonesian migrant worker placements, 2024")
+save(fig, "4_worker_supply/19_pmi_occupations.png", f"Caregiver is the {['', 'largest', 'second-largest', 'third-largest'][care_rank]} job Indonesians are placed abroad in",
+     f"Top 10 of {po_total:,} placements, 2024. Orange: care jobs ({care_total:,} incl. babysitting). Source: BP2MI")
+
 # 20 migrant worker destinations (Kemnaker/BP2MI 2024; file 13 rows halved for formal+informal+total duplication)
 pm = pd.read_csv(J("indonesia", "13_migrant_worker_placements_2024.csv"))
 pm = pm[(pm.dimension == "destination_country") & (pm.sex == "total")]
