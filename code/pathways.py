@@ -90,7 +90,7 @@ def care(ax, y):
     la = box(ax, 40, y["Visa route"], 28, 0.55, "482 under the Aged Care Industry Labour Agreement", color=ROUTE["labour"], wrap=30)
     dama = box(ax, 80, y["Visa route"], 26, 0.55, "DAMA (regional areas)", color=ROUTE["dama"])
     e1 = employers(ax, 40, y["Employers"], 28, ["BaptistCare", "Calvary", "ARRCS"])
-    e2 = employers(ax, 80, y["Employers"], 26, ["ARRCS (NT and SA DAMAs)"])
+    e2 = employers(ax, 80, y["Employers"], 26, ["ARRCS (NT DAMA)"])
     for a, b in [(occ, cert), (occ, exp), (cert, au), (cert, idn), (idn, ass), (exp, ass), (au, eng), (ass, eng),
                  (eng, la), (eng, dama), (la, e1), (dama, e2)]:
         arrow(ax, a, b)

@@ -210,25 +210,29 @@ Research date: 25–26 November 2026. Script: `code/analysis/04_employers.py`. E
 ### A. Labour agreement register entries (oneuedu.com)
 Base URL: https://www.oneuedu.com/en-US/labour-agreements/
 
-| # | Employer | Slug(s) | Agreement |
+The last column gives each employer's agreements on the official list (current at 30 Sep 2026).
+
+| # | Employer | Slug(s) on the mirror | Official list (30 Sep 2026) |
 |---|---|---|---|
 | A1 | Accor ANZ | accor-australia-and-new-zealand-hospitality-pty-limited-96; accor-australia-and-new-zealand-hospitality-pty-ltd-97 | FNQ DAMA 2024–29; South West DAMA 2024–29 |
-| A2 | Minor Hotels / Oaks | oaks-hotels-and-resorts-limited-3515; minor-hotels-australasia-limited-3208 | NT DAMA III 2024–29; Kimberley DAMA 2026–31 |
-| A3 | Voyages | voyages-indigenous-tourism-australia-pty-ltd-5220 | NT DAMA III 2024–29 |
+| A2 | Minor Hotels / Oaks | oaks-hotels-and-resorts-limited-3515; minor-hotels-australasia-limited-3208 | Oaks: NT DAMA 2024–29; Minor Hotels: East Kimberley DAMA 2026–31 |
+| A3 | Voyages | voyages-indigenous-tourism-australia-pty-ltd-5220 | NT DAMA 2024–29 (Voyages Indigenous Tourism Australia); NT DAMA 2026–31 (Voyages Tourism Australia) |
 | A4 | Queensland Venue Co (AVC) | queensland-venue-co.-pty-ltd-3903 | FNQ DAMA 2022–27 |
-| A5 | Hungry Jack's (screened out) | hungry-jacks-pty-ltd-2258 to -2262 | 5 DAMA agreements |
-| A6 | Programmed Skilled Workforce | programmed-skilled-workforce-pty-ltd-3837 | On-hire LA 2025–30 |
+| A5 | Hungry Jack's (screened out) | hungry-jacks-pty-ltd-2258 to -2262 | 5 DAMAs: FNQ, Pilbara, South West, NT, Goldfields |
+| A6 | Programmed Skilled Workforce | programmed-skilled-workforce-pty-ltd-3837 | Industry – On-Hire 2025–30 |
 | A7 | Corps Earthmoving | corps-earthmoving-pty-ltd-1172 | Pilbara DAMA 2023–28 |
-| A8 | Dolan Civil | dolan-civil-pty-ltd-1431; -1432 | NT DAMA 2023–28; NT DAMA III 2026–31 |
-| A9 | BMD Urban | bmd-urban-702 | NT DAMA III 2024–29 |
+| A8 | Dolan Civil | dolan-civil-pty-ltd-1431; -1432 | NT DAMA 2023–28; NT DAMA 2026–31 |
+| A9 | BMD Urban | bmd-urban-702 | NT DAMA 2024–29 |
 | A10 | Burgess Earthmoving | burgess-earthmoving-pty-ltd-835 | Orana DAMA 2025–30 |
-| A11 | ACCIONA Construction | acciona-construction-australia-pty-ltd-8039 | Company-specific LA 2026–31 |
-| A12 | Fulton Hogan | fulton-hogan-australia-management-pty-ltd-1800 | Skilled Refugee Pilot LA 2024–29 |
-| A13 | ARRCS | australian-regional-and-remote-community-services-limited-455; -454; -5495; -6503 | Aged Care ILA 2026–31; NT DAMA III; SA Regional DAMA 2026–31 |
-| A14 | Curtin Heritage Living | curtin-heritage-living-inc-1223 | Aged Care ILA from May 2023 |
-| A15 | Alice Springs Casino Ops (not shortlisted) | alice-springs-casino-operations-pty-ltd-202 | NT DAMA III |
-| A16 | BaptistCare NSW and ACT | baptistcare-nsw-and-act-544 | Labour agreement |
-| A17 | Little Company of Mary Health Care (Calvary) | little-company-of-mary-health-care-limited-2877 | Labour agreement |
+| A11 | ACCIONA Construction | acciona-construction-australia-pty-ltd-8039 | Company Specific 2026–31; GTS – Established business 2023–28 |
+| A12 | Fulton Hogan | fulton-hogan-australia-management-pty-ltd-1800 | Skilled Refugee Pilot 2024–29 |
+| A13 | ARRCS | australian-regional-and-remote-community-services-limited-455; -454; -5495; -6503 | Industry – Aged Care 2026–31; NT DAMA 2022–27 (no SA Regional DAMA on the official list) |
+| A14 | Curtin Heritage Living | curtin-heritage-living-inc-1223 | Industry – Aged Care 2023–28 |
+| A15 | Alice Springs Casino Ops (not shortlisted) | alice-springs-casino-operations-pty-ltd-202 | NT DAMA to Feb 2027 |
+| A16 | BaptistCare NSW and ACT | baptistcare-nsw-and-act-544 | Industry – Aged Care 2024–29 |
+| A17 | Little Company of Mary Health Care (Calvary) | little-company-of-mary-health-care-limited-2877 | Industry – Aged Care 2024–29; Skilled Refugee Pilot 2026–31 |
+| A18 | Civmec Construction & Engineering | – (not on the mirror at the time) | Company Specific 2026–31; Pilbara DAMA 2026–31 |
+| A19 | General Excavators (NT) | – | NT DAMA 2024–29 |
 
 ### B. Employer recruitment evidence
 1. Programmed – Meeting Wollongong's Workforce Needs (27 Nov 2025). https://programmed.com.au/meeting-wollongongs-workforce-needs

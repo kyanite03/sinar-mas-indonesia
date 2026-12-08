@@ -2617,8 +2617,8 @@ z
     </g>
    </g>
    <g id="text_19">
-    <!-- ARRCS (NT and SA DAMAs) -->
-    <g style="fill: #1f1f1f" transform="translate(566.146094 590.663653) scale(0.1 -0.1)">
+    <!-- ARRCS (NT DAMA) -->
+    <g style="fill: #1f1f1f" transform="translate(588.023438 590.658185) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-31" d="M 628 4666 
 L 1478 4666 
@@ -2644,19 +2644,11 @@ z
      <use xlink:href="#DejaVuSans-31" transform="translate(406.5 0)"/>
      <use xlink:href="#DejaVuSans-37" transform="translate(481.3125 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(542.390625 0)"/>
-     <use xlink:href="#DejaVuSans-44" transform="translate(574.171875 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(635.453125 0)"/>
-     <use xlink:href="#DejaVuSans-47" transform="translate(698.828125 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(762.3125 0)"/>
-     <use xlink:href="#DejaVuSans-36" transform="translate(794.09375 0)"/>
-     <use xlink:href="#DejaVuSans-24" transform="translate(859.4375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(927.84375 0)"/>
-     <use xlink:href="#DejaVuSans-27" transform="translate(959.625 0)"/>
-     <use xlink:href="#DejaVuSans-24" transform="translate(1034.875 0)"/>
-     <use xlink:href="#DejaVuSans-30" transform="translate(1103.28125 0)"/>
-     <use xlink:href="#DejaVuSans-24" transform="translate(1189.5625 0)"/>
-     <use xlink:href="#DejaVuSans-56" transform="translate(1257.96875 0)"/>
-     <use xlink:href="#DejaVuSans-c" transform="translate(1310.0625 0)"/>
+     <use xlink:href="#DejaVuSans-27" transform="translate(574.171875 0)"/>
+     <use xlink:href="#DejaVuSans-24" transform="translate(649.421875 0)"/>
+     <use xlink:href="#DejaVuSans-30" transform="translate(717.828125 0)"/>
+     <use xlink:href="#DejaVuSans-24" transform="translate(804.109375 0)"/>
+     <use xlink:href="#DejaVuSans-c" transform="translate(872.515625 0)"/>
     </g>
    </g>
    <g id="patch_13">

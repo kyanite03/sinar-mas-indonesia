@@ -220,7 +220,7 @@ Which Australian employers could take Indonesian graduates first, and which shou
 `combined_employer_database.csv` (16 employers), `high_potential_employer_shortlist.csv` (14), `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv` (top 10), `employer_occupation_demand.csv` and `academy_stream_crosswalk.csv`.
 
 ### Limitations
-Labour-agreement details were first collected from a third-party copy of the Home Affairs register (oneuedu.com). On 8 December 2026 every employer was checked against the official list, current at 30 September 2026 (`data/australia/home-affairs/labour_agreements_current_2026-09-30.json`); some agreement types and dates differ, and the official list prevails. Recheck before contacting an employer. Scores are judgements from public evidence, not from conversations with the employers.
+Labour-agreement details were first collected from a third-party copy of the Home Affairs register (oneuedu.com). On 8 December 2026 every employer was checked against the official list, current at 30 September 2026 (`data/australia/home-affairs/labour_agreements_current_2026-09-30.json`); the script now follows the official list. That check corrected four employers: Civmec holds a company-specific agreement and a Pilbara DAMA (both from September 2026; previously recorded as none, which lifts its partnership score from 87 to 92), ACCIONA also holds a GTS agreement, Voyages holds NT DAMAs under two entities, and ARRCS holds no SA Regional DAMA. Recheck before contacting an employer. Scores are judgements from public evidence, not from conversations with the employers.
 
 ---
 
