@@ -44,6 +44,8 @@ Note: DEWR's Skills Priority List no longer exists under that name; it moved to 
 ### home_affairs/
 Temporary resident (skilled) report, 31 Dec 2025 (BR0008; PDF): https://www.homeaffairs.gov.au/research-and-stats/files/temp-res-skilled-report-31-dec-2025.PDF. Its 482 grant tables (1.03, 1.05, x.18) feed `visa_482_grants_by_occupation.csv` and `visa_482_grants_by_citizenship.csv`.
 
+BP0014 Temporary Resident (Skilled) visas granted, pivot table to 30 Sep 2026 (data.gov.au, dataset "Temporary Work (skilled) visa program"): https://data.gov.au/data/dataset/visa-temporary-work-skilled. Used only for the check on rule U8 in `reports/Ranking_Methodology_v2.qmd` §3.2: primary 482 grants for July–December 2025 were read from the workbook's pivot cache for every nominated occupation. It is not yet an input to the funnel.
+
 Combined skilled occupation list (CSOL / MLTSSL / STSOL / ROL, visa subclasses, caveats, assessing authority) — 714 records, captured verbatim from the JSON embedded in https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list (fields still contain HTML markup).
 
 Country profile – Indonesia (page last updated 12 Oct 2026; saved 9 Dec 2026 as `country_profile_indonesia.html`): https://www.homeaffairs.gov.au/research-and-statistics/statistics/country-profiles/profiles/indonesia. Its four tables (permanent places, temporary visa grants, top occupations, state shares) feed `australia/home-affairs/country_profile_indonesia.csv` and figures 00a–00c.
