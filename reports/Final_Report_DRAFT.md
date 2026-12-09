@@ -4,7 +4,7 @@
 
 *Draft report · December 2026*
 
-> **DRAFT: unfinished, not for citation.** Part 2 (Indonesian workforce, delivery model and employers) is drafted. Part 1 (Australian labour market and demand) is in preparation, and the executive summary, risk ratings and recommendations are provisional until it is added. Numbers and figures may still change. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)). Last updated 9 December 2026.
+> **DRAFT: unfinished, not for citation.** It covers Indonesian workforce opportunities, the training and placement model, worker supply and employers. The risk ratings and recommendations are provisional and under review, and numbers and figures may still change. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)). Last updated 9 December 2026.
 
 ## Contents
 
@@ -14,23 +14,15 @@
   - [Question](#question)
   - [Answer](#answer)
 - [Glossary](#glossary)
-- [1. Australian labour market and workforce demand](#1-australian-labour-market-and-workforce-demand)
-  - [1.1 Background, research questions and method](#11-background-research-questions-and-method)
-  - [1.2 Australian labour market overview](#12-australian-labour-market-overview)
-  - [1.3 Priority industries](#13-priority-industries)
-  - [1.4 Sector deep-dives](#14-sector-deep-dives)
-  - [1.5 States and regions in shortage](#15-states-and-regions-in-shortage)
-  - [1.6 Top 10 in-demand blue-collar occupations](#16-top-10-in-demand-blue-collar-occupations)
-  - [1.7 Qualifications, skills and certifications required](#17-qualifications-skills-and-certifications-required)
-- [2. Indonesian workforce opportunities and employer mapping](#2-indonesian-workforce-opportunities-and-employer-mapping)
-  - [2.1 The opportunity: the Indonesian corridor and competition](#21-the-opportunity-the-indonesian-corridor-and-competition)
-  - [2.2 Access: which occupations Indonesians can reach](#22-access-which-occupations-indonesians-can-reach)
-  - [2.3 The delivery model: producing eligible, placeable workers](#23-the-delivery-model-producing-eligible-placeable-workers)
-  - [2.4 Indonesian worker supply](#24-indonesian-worker-supply)
-  - [2.5 Employer mapping, database and shortlist](#25-employer-mapping-database-and-shortlist)
-  - [2.6 Go-to-market: lead stream, engagement and 2027 pilot](#26-go-to-market-lead-stream-engagement-and-2027-pilot)
-- [3. Risks](#3-risks)
-- [4. Recommendations](#4-recommendations)
+- [1. Indonesian workforce opportunities and employer mapping](#1-indonesian-workforce-opportunities-and-employer-mapping)
+  - [1.1 The opportunity: the Indonesian corridor and competition](#11-the-opportunity-the-indonesian-corridor-and-competition)
+  - [1.2 Access: which occupations Indonesians can reach](#12-access-which-occupations-indonesians-can-reach)
+  - [1.3 The delivery model: producing eligible, placeable workers](#13-the-delivery-model-producing-eligible-placeable-workers)
+  - [1.4 Indonesian worker supply](#14-indonesian-worker-supply)
+  - [1.5 Employer mapping, database and shortlist](#15-employer-mapping-database-and-shortlist)
+  - [1.6 Go-to-market: lead stream, engagement and 2027 pilot](#16-go-to-market-lead-stream-engagement-and-2027-pilot)
+- [2. Risks](#2-risks)
+- [3. Recommendations](#3-recommendations)
 - [Appendices](#appendices)
   - [Appendix A: Data and methodology](#appendix-a-data-and-methodology)
   - [Appendix B: Visa and skills assessment reference](#appendix-b-visa-and-skills-assessment-reference)
@@ -38,8 +30,7 @@
   - [Appendix D: Delivering training in Indonesia and legal detail](#appendix-d-delivering-training-in-indonesia-and-legal-detail)
   - [Appendix E: Employer database and evidence](#appendix-e-employer-database-and-evidence)
   - [Appendix F: Benchmark case studies](#appendix-f-benchmark-case-studies)
-  - [Appendix G: Australian labour market figures](#appendix-g-australian-labour-market-figures)
-  - [Appendix H: Indonesian labour data tables](#appendix-h-indonesian-labour-data-tables)
+  - [Appendix G: Indonesian labour data tables](#appendix-g-indonesian-labour-data-tables)
   - [References](#references)
 
 ---
@@ -48,11 +39,11 @@
 
 ### Situation
 
-Australia is short of workers in a group of blue-collar occupations that employers already sponsor from overseas. For the eight occupation groups this report recommends, there were 16,127 job ads in October 2026, and they received at least 3,880 subclass 482 visas in July–December 2025 (§2.2)<sup>[[176]](#ref-176)[[3]](#ref-3)</sup>. Indonesia has a large, young labour force close to Australia: 5.03 million Indonesians aged 15–29 were unemployed in August 2025, and 2.53 million people of all ages were unemployed in the three provinces around BSD City in February 2026 (§2.4)<sup>[[279]](#ref-279)</sup>. *Part 1 will set out the scale and outlook of Australian demand.*
+Australia is short of workers in a group of blue-collar occupations that employers already sponsor from overseas. For the eight occupation groups this report recommends, there were 16,127 job ads in October 2026, and they received at least 3,880 subclass 482 visas in July–December 2025 (§1.2)<sup>[[176]](#ref-176)[[3]](#ref-3)</sup>. Indonesia has a large, young labour force close to Australia: 5.03 million Indonesians aged 15–29 were unemployed in August 2025, and 2.53 million people of all ages were unemployed in the three provinces around BSD City in February 2026 (§1.4)<sup>[[279]](#ref-279)</sup>.
 
 ### Complication
 
-Few Indonesians reach these jobs. Indonesians are 2.2% of Australia's temporary visa holders and almost absent from the trades (penetration index 0.1–0.3; §2.1.2). The binding filters sit before the visa application: few employers hire offshore (583 of 2,649 aged care labour agreement visas went to applicants outside Australia; §2.1.4), the trades need a year of documented paid work before a 482 can be lodged (§2.2.3), only half of high-school-educated workers are employees with pay records (§2.4.2), and Indonesia scores lowest on English among its competitors (§2.1.3). Once an employer nominates a worker, almost every 482 visa is granted.
+Few Indonesians reach these jobs. Indonesians are 2.2% of Australia's temporary visa holders and almost absent from the trades (penetration index 0.1–0.3; §1.1.2). The binding filters sit before the visa application: few employers hire offshore (583 of 2,649 aged care labour agreement visas went to applicants outside Australia; §1.1.4), the trades need a year of documented paid work before a 482 can be lodged (§1.2.3), only half of high-school-educated workers are employees with pay records (§1.4.2), and Indonesia scores lowest on English among its competitors (§1.1.3). Once an employer nominates a worker, almost every 482 visa is granted.
 
 ### Question
 
@@ -60,7 +51,7 @@ What would it take for a Talent Hub in BSD City to place Indonesian workers into
 
 ### Answer
 
-Draft recommendations, set out in full in Section 4:
+Draft recommendations, set out in full in Section 3:
 
 1. **Lead a 2027 pilot of about 50 workers with care** (20 places), followed by hospitality and welding (15 each).
 2. **Deliver Australian qualifications through an Indonesia-experienced RTO partner**, with a WA partner considered for the metal trades.
@@ -132,63 +123,15 @@ Draft recommendations, set out in full in Section 4:
 | VRQA | Victorian Registration and Qualifications Authority |
 | White Card | Mandatory Australian construction safety induction<sup><a id="cite-33"></a>[[33]](#ref-33)</sup> |
 
-## 1. Australian labour market and workforce demand
+## 1. Indonesian workforce opportunities and employer mapping
 
-*In preparation. Part 1 will cover the Australian labour market, four priority industries (healthcare and aged care, construction, manufacturing, hospitality), regional demand and the top in-demand blue-collar occupations.*
+This section tests whether Indonesian workers can realistically fill Australian labour shortages. It moves from the size of the existing Indonesian corridor, to which of the nine occupations Indonesians can access, to how a BSD City Talent Hub could produce visa-ready workers, whether enough candidates exist, which employers would hire them, and how a first pilot could run. Three constraints recur throughout: **employer appetite for offshore hires, documented paid experience and English.**
 
-### 1.1 Background, research questions and method
-
-*In preparation.*
-
-### 1.2 Australian labour market overview
-
-*In preparation.*
-
-### 1.3 Priority industries
-
-*In preparation.*
-
-### 1.4 Sector deep-dives
-
-*In preparation.*
-
-#### 1.4.1 Healthcare and aged care
-
-*In preparation.*
-
-#### 1.4.2 Construction
-
-*In preparation.*
-
-#### 1.4.3 Manufacturing
-
-*In preparation.*
-
-#### 1.4.4 Hospitality
-
-*In preparation.*
-
-### 1.5 States and regions in shortage
-
-*In preparation.*
-
-### 1.6 Top 10 in-demand blue-collar occupations
-
-*In preparation.*
-
-### 1.7 Qualifications, skills and certifications required
-
-*In preparation.*
-
-## 2. Indonesian workforce opportunities and employer mapping
-
-This section tests whether Indonesian workers can realistically fill the shortages identified in Section 1. It moves from the size of the existing Indonesian corridor, to which of the nine occupations Indonesians can access, to how a BSD City Talent Hub could produce visa-ready workers, whether enough candidates exist, which employers would hire them, and how a first pilot could run. Three constraints recur throughout: **employer appetite for offshore hires, documented paid experience and English.**
-
-### 2.1 The opportunity: the Indonesian corridor and competition
+### 1.1 The opportunity: the Indonesian corridor and competition
 
 Indonesia already sends workers to Australia, but in small numbers and mostly into kitchens. This subsection sizes that corridor, shows where Indonesians already work, compares Indonesia with rival source countries, tests whether low numbers reflect visa refusals, and asks what the Indonesia–Japan model at BSD City suggests could transfer.
 
-#### 2.1.1 The existing Indonesian corridor
+#### 1.1.1 The existing Indonesian corridor
 
 Australia already hosts a small but growing Indonesian migration and workforce pipeline. Temporary skilled visa grants to Indonesian nationals increased from 779 in 2021-22 to 1,939 in 2024-25, an increase of 149% between 2021–22 and 2024–25.<sup><a id="cite-2"></a>[[2]](#ref-2)</sup>
 
@@ -207,7 +150,7 @@ Large supporting talent pools are also present through Australia's Indonesian st
 | Regional | 109 | 138 | 161 | 155 |
 | Skilled independent | 25 | 163 | 213 | 169 |
 
-![Figure 2.1: Temporary visa grants to Indonesians by category, 2021–22 to 2024–25](../figures/1_opportunity/00a_visa_grants.png)
+![Figure 1.1: Temporary visa grants to Indonesians by category, 2021–22 to 2024–25](../figures/1_opportunity/00a_visa_grants.png)
 
 **Top Indonesian occupations:** The largest occupation groups already align closely with sectors assessed in this report, particularly hospitality, food services and selected trades. This suggests Australian employers are already willing to sponsor Indonesian workers where skills, qualifications and English requirements can be met.<sup>[[2]](#ref-2)</sup>
 
@@ -217,26 +160,26 @@ Large supporting talent pools are also present through Australia's Indonesian st
 
 *Share of Indonesian primary temporary skilled grants by state, 2024–25:* NSW 46%, WA 20%, VIC 15%, QLD 12%, SA 3%, NT 3%, TAS 1%, ACT 0%<sup>[[2]](#ref-2)</sup>.
 
-![Figure 2.2: Top 10 occupations for temporary skilled visas to Indonesians, 2024–25 (orange = in the final nine)](../figures/1_opportunity/00b_top_occupations.png)
+![Figure 1.2: Top 10 occupations for temporary skilled visas to Indonesians, 2024–25 (orange = in the final nine)](../figures/1_opportunity/00b_top_occupations.png)
 
-![Figure 2.3: Share of temporary skilled (primary) grants to Indonesians by state, 2024–25](../figures/1_opportunity/00c_state_shares.png)
+![Figure 1.3: Share of temporary skilled (primary) grants to Indonesians by state, 2024–25](../figures/1_opportunity/00c_state_shares.png)
 
-#### 2.1.2 Indonesians already in Australia
+#### 1.1.2 Indonesians already in Australia
 
 Visa grants show the flow of new workers; the stock already in Australia shows where Indonesians end up working.
 
 Indonesians are a small share of Australia's temporary workforce, and the few who work are concentrated in kitchens and care.
 
-- **Temporary visa holders (30 September 2026):** 63,620 Indonesian citizens, 2.2% of all holders (compared with 1.7% of primary temporary skilled visa holders, §2.1.1). Most are students (21,488), on bridging visas (12,920) or on Work and Holiday visas (11,914). Only 4,334 hold an employer-sponsored 482 visa (2,696 of them primary holders on 30 September 2026), 6.8% of all Indonesian temporary visa holders<sup><a id="cite-253"></a>[[253]](#ref-253)</sup>.
+- **Temporary visa holders (30 September 2026):** 63,620 Indonesian citizens, 2.2% of all holders (compared with 1.7% of primary temporary skilled visa holders, §1.1.1). Most are students (21,488), on bridging visas (12,920) or on Work and Holiday visas (11,914). Only 4,334 hold an employer-sponsored 482 visa (2,696 of them primary holders on 30 September 2026), 6.8% of all Indonesian temporary visa holders<sup><a id="cite-253"></a>[[253]](#ref-253)</sup>.
 - **Penetration index:** the Indonesia-born share of an occupation divided by the Indonesia-born share of all employed workers (0.44%); 1.0 is average. Indonesians are 4.4–4.5 times over-represented among chefs and cooks, about average in care (0.9–1.3), and almost absent from the trades (0.1–0.3)<sup><a id="cite-254"></a>[[254]](#ref-254)</sup>.
 
-![Figure 2.4: Indonesian temporary visa holders by visa, 30 September 2026](../figures/1_opportunity/01_temp_visas.png)
+![Figure 1.4: Indonesian temporary visa holders by visa, 30 September 2026](../figures/1_opportunity/01_temp_visas.png)
 
-![Figure 2.5: Indonesian penetration index by occupation, compared with the Philippines](../figures/1_opportunity/02_penetration_index.png)
+![Figure 1.5: Indonesian penetration index by occupation, compared with the Philippines](../figures/1_opportunity/02_penetration_index.png)
 
 *Source: ABS Census 2021 (occupation by birthplace); Department of Home Affairs BP0019. Census counts under about 100 are indicative because the ABS randomly adjusts small cells.*
 
-#### 2.1.3 Competition from other source countries
+#### 1.1.3 Competition from other source countries
 
 The corridor is growing, but rival source countries are far larger and, in two cases, stronger in English.
 
@@ -249,7 +192,7 @@ Competition is strong, since three rival countries already supply a large share 
 | Nepal | 514 (58th, moderate) | 3,660 | 6,667 |
 | Indonesia | 471 (80th, low) | 1,180 | 1,939 |
 
-#### 2.1.4 Visa conversion: grants versus applications
+#### 1.1.4 Visa conversion: grants versus applications
 
 Low grant numbers could mean that Indonesians apply and are refused. The public evidence points elsewhere.
 
@@ -264,11 +207,11 @@ Home Affairs publishes 482 grants and visa holders by citizenship, but not appli
 
 The survivorship bias is therefore real, but it sits before the visa application: in candidate selection, employer willingness, English and documented experience. Grant counts are a fair measure of sponsored outcomes, and the Talent Hub's pipeline is better tracked through program conversion rates (applicants → trainees → hires). *Limits:* the 482 refusal rate covers all nationalities and one 13-month window, and was released under FOI<sup>[[257]](#ref-257)</sup>; the Indonesian rates are not specific to work visas<sup>[[258]](#ref-258)</sup>.
 
-#### 2.1.5 Japan benchmark (indicative)
+#### 1.1.5 Japan benchmark (indicative)
 
 Japan is the closest benchmark: the same source workforce, similar occupations, and a model a Japanese caregiver school already runs from BSD City.
 
-The Japan model's recruitment, training, language and employer-matching components could transfer to Australia, but qualifications, English, licensing and sponsor obligations would need adapting (§2.2, §2.3).
+The Japan model's recruitment, training, language and employer-matching components could transfer to Australia, but qualifications, English, licensing and sponsor obligations would need adapting (§1.2, §1.3).
 
 | Indicator | Aged care and caregiving | Hospitality and food service | Construction |
 | --- | --- | --- | --- |
@@ -293,19 +236,19 @@ The Japan model's recruitment, training, language and employer-matching componen
 - **Visa routes:** Technical Intern Training (*Ginou Jisshusei*) and Specified Skilled Worker (*Tokutei Ginou*), with up to 10 years' work in Japanese aged care facilities<sup>[[303]](#ref-303)</sup>.
 - **Throughput:** more than 600 trainees sent to Japan by October 2025, with 264 awaiting departure<sup>[[303]](#ref-303)</sup>.
 
-Fuji Academy is the nearest working proof of the model this report proposes: an offshore training-to-work pipeline for care workers, already operating in BSD City. It is marked on Figure 2.12, and an Australian care stream (§2.2.4) could be benchmarked against it on intake, training length, completion and placement rates.
+Fuji Academy is the nearest working proof of the model this report proposes: an offshore training-to-work pipeline for care workers, already operating in BSD City. It is marked on Figure 1.12, and an Australian care stream (§1.2.4) could be benchmarked against it on intake, training length, completion and placement rates.
 
-*Relevance for Australia:* the bundled program (language, care training, job matching and the visa route in one pipeline) transfers directly. Who pays may not: Australian sponsors may not recover costs from workers, and Indonesian rules put placement costs on the employer by default (§2.3.6; Appendix D.3), so an Australian stream would need employers to fund training, board, flights and placement, or another arrangement that does not burden the worker.
+*Relevance for Australia:* the bundled program (language, care training, job matching and the visa route in one pipeline) transfers directly. Who pays may not: Australian sponsors may not recover costs from workers, and Indonesian rules put placement costs on the employer by default (§1.3.6; Appendix D.3), so an Australian stream would need employers to fund training, board, flights and placement, or another arrangement that does not burden the worker.
 
 *Takeaway:* the corridor exists but is small and concentrated in hospitality. Candidates are filtered out by employer willingness, English and documented experience, not by visa refusals. The next question is which occupations give Indonesians a realistic visa route.
 
-### 2.2 Access: which occupations Indonesians can reach
+### 1.2 Access: which occupations Indonesians can reach
 
 Of the nine occupations, care is the easiest to qualify for, but access depends on the small number of employers that hold aged care labour agreements. Cooks, chefs and the five trades (motor mechanics, metal fitters, welders, carpenters and painters) use the standard 482 route, where Indonesians need no mandatory skills assessment but must show a year of documented paid work. Licensed trades, plant operators and meat processing were assessed and are not recommended for 2027.
 
-**How the nine occupations were chosen.** We screened 379 blue-collar occupations (122 unit groups) through a seven-step funnel: demand in job openings; a visa pathway and actual 482 grants; a combined visa × demand score; time needed to become qualified; eight rules that remove unrealistic occupations; an Indonesian supply check; and a final re-rank that gives Indonesian penetration in Australia a 20% weight<sup><a id="cite-259"></a>[[259]](#ref-259)</sup>. Eight occupations remain, plus Chef as a named exception (skill level 2). These nine are the occupations used throughout §2. The full method is in Appendix A.
+**How the nine occupations were chosen.** We screened 379 blue-collar occupations (122 unit groups) through a seven-step funnel: demand in job openings; a visa pathway and actual 482 grants; a combined visa × demand score; time needed to become qualified; eight rules that remove unrealistic occupations; an Indonesian supply check; and a final re-rank that gives Indonesian penetration in Australia a 20% weight<sup><a id="cite-259"></a>[[259]](#ref-259)</sup>. Eight occupations remain, plus Chef as a named exception (skill level 2). These nine are the occupations used throughout §1. The full method is in Appendix A.
 
-![Figure 2.6: From 379 occupations to the final nine](../figures/2_occupation_access/03_funnel.png)
+![Figure 1.6: From 379 occupations to the final nine](../figures/2_occupation_access/03_funnel.png)
 
 | # | Occupation | 482 visas granted (Jul–Dec 2025)<sup>[[3]](#ref-3)</sup> | Job ads (Oct 2026)<sup><a id="cite-176"></a>[[176]](#ref-176)</sup> | Indonesia-born workers (2021)<sup>[[254]](#ref-254)</sup> | Employed (JSA, 2025)<sup><a id="cite-16"></a>[[16]](#ref-16)</sup> |
 | --- | --- | --- | --- | --- | --- |
@@ -319,15 +262,15 @@ Of the nine occupations, care is the easiest to qualify for, but access depends 
 | 8 | Painters | 170† | 581 | 60 | 50,000 |
 | 9* | Chef (named exception) | 3,280 | Not in dataset | 1,798 | Census 2021: 90,453 |
 
-*482 grants cover all nationalities. † Lower bound: Home Affairs publishes national figures only for its top 15 occupations, so these are sums of the state top-15 tables. For example, Welder First Class received about 850 primary grants in 2024–25 (§2.2.7). Totals for the eight groups: 3,880 grants, 16,127 job ads and 2,647 Indonesia-born workers, about 85% of them in kitchens and care. Totals may not add due to rounding.*
+*482 grants cover all nationalities. † Lower bound: Home Affairs publishes national figures only for its top 15 occupations, so these are sums of the state top-15 tables. For example, Welder First Class received about 850 primary grants in 2024–25 (§1.2.7). Totals for the eight groups: 3,880 grants, 16,127 job ads and 2,647 Indonesia-born workers, about 85% of them in kitchens and care. Totals may not add due to rounding.*
 
 The penetration re-rank moves Cooks from sixth to second. Bricklayers and tilers, which earlier drafts included, were removed by the realism rules; bricklayers, for example, have no published sponsorship evidence (rule U8)<sup>[[259]](#ref-259)</sup>.
 
-![Figure 2.7: Effect of the Indonesian penetration re-rank](../figures/2_occupation_access/04_rerank.png)
+![Figure 1.7: Effect of the Indonesian penetration re-rank](../figures/2_occupation_access/04_rerank.png)
 
-#### 2.2.1 Overview by occupation
+#### 1.2.1 Overview by occupation
 
-The table summarises the visa route, English bar, qualification and trainability for each of the nine. Two rules then shape everything that follows: one in Indonesia's favour, one against (§2.2.2, §2.2.3).
+The table summarises the visa route, English bar, qualification and trainability for each of the nine. Two rules then shape everything that follows: one in Indonesia's favour, one against (§1.2.2, §1.2.3).
 
 | Occupation | Main visa route | On CSOL? | English (temp / PR) | Qualification & experience | Assessment for Indonesians | Trainable in Indonesia? | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,9 +284,9 @@ The table summarises the visa route, English bar, qualification and trainability
 | Metal fitter & machinist | Standard 482 → 186 | Yes | As above | Cert III Engineering – Mechanical Trade (MEM30219) equivalent; 1 yr / 3 yrs | None for 482; MSA for PR | Only for experienced fitters (RPL); the full course is apprenticeship-only | Experienced workers only |
 | Painter | Standard 482 / 494 | Yes | As above | Cert III Painting and Decorating (CPC30620) | None for 482; MSA for PR | Mostly; White Card in Australia | Viable; no employers mapped yet |
 
-*Electricians, plumbers, bricklayers, tilers, plant operators and meat workers were assessed and are not recommended (§2.2.9).*
+*Electricians, plumbers, bricklayers, tilers, plant operators and meat workers were assessed and are not recommended (§1.2.9).*
 
-#### 2.2.2 Indonesia's skills-assessment advantage
+#### 1.2.2 Indonesia's skills-assessment advantage
 
 The rule in Indonesia's favour: Indonesian passport holders need no mandatory skills assessment for a 482 in any occupation.
 
@@ -360,7 +303,7 @@ Indonesia is not listed for Metal Fitter or Painter either. Caveats: Home Affair
 
 *Assessment authorities, fees and processing times: Appendix B.2.*
 
-#### 2.2.3 Experience rules and processing priority
+#### 1.2.3 Experience rules and processing priority
 
 The rule against: every trade and cook needs a year of documented paid work before a 482 can be lodged, and only care and construction-trade occupations get first-priority processing.
 
@@ -374,10 +317,10 @@ The rule against: every trade and cook needs a year of documented paid work befo
 
 **Implications for the Talent Hub:**
 - A Cert III gained at a Talent Hub in Indonesia is treated as completed overseas, so care graduates need a Community Work Australia or ANMAC assessment. This should be confirmed with both assessors.
-- A Cert III alone is not enough for the trades: graduates also need 1 year of documented paid work before a 482 can be lodged. This is what the three training streams in §2.3.2 are designed around.
+- A Cert III alone is not enough for the trades: graduates also need 1 year of documented paid work before a 482 can be lodged. This is what the three training streams in §1.3.2 are designed around.
 - **Care demand caveat.** The Occupation Shortage List does not rate Personal Care Assistant or Nursing Support Worker as in shortage. Care's place in the final nine rests on job openings, actual 482 grants and labour-agreement access, not on the shortage list<sup>[[259]](#ref-259)<a id="cite-18"></a>[[18]](#ref-18)</sup>.
 
-#### 2.2.4 Care
+#### 1.2.4 Care
 
 The subsections below give the route and constraints for each occupation group, in order of rank.
 
@@ -386,7 +329,7 @@ The subsections below give the route and constraints for each occupation group, 
 * **Indonesian fit.** Carers can substitute experience for a qualification, and Indonesian nursing graduates are a good match for the Nursing Support Worker occupation. Child Care Worker is a weaker fit: many Indonesian PG-PAUD (early childhood teacher education) qualifications do not cover the full birth-to-5 age range or include the required 160 placement hours.
 * **Constraint.** Only 583 of 2,649 visas granted under the ACILA had gone to applicants outside Australia (as at early 2025, the latest publicly available figure). The Australian Government has said the agreements could bring in up to 22,000 workers over 5 years, so agreement ceilings are not what holds numbers back; employer appetite for offshore hires is.
 
-#### 2.2.5 Hospitality: cooks and chefs
+#### 1.2.5 Hospitality: cooks and chefs
 
 * **Chef (351311)** and venue managers are on the CSOL, so both can take the standard route: a subclass 482 visa to a subclass 186 permanent visa. Chef is already the most common occupation among Indonesian 482 visa holders.
 * **Cook (351411)** is also on the CSOL, but with some caveats. Regional DAMAs (FNQ, NT, SA, WA, regional VIC/NSW) lower the salary and English requirements, and they also cover bakers and supervisors. The Restaurant (Premium Dining) Industry Labour Agreement is much narrower: it applies only to non-franchised fine-dining venues turning over A$2 million or more a year.
@@ -394,14 +337,14 @@ The subsections below give the route and constraints for each occupation group, 
 * **Processing risk.** Hospitality is not a first-priority sector under Ministerial Directions 121 and 122, and offshore applicants sit lower in the queue than onshore ones. Hospitality workers applying from Indonesia should therefore expect longer waits.
 * **Bridges.** The Training visa (subclass 407) suits trainees, but since 12 November 2026, applicants must be outside Australia both when they apply and when the visa is granted. Hospitality work in northern and remote Australia counts as specified work, which helps Work and Holiday (subclass 462) visa holders qualify for a second or third year.
 
-#### 2.2.6 Motor mechanics
+#### 1.2.6 Motor mechanics
 
 * **Route.** Motor Mechanic (General) (321211) and Diesel Motor Mechanic (321212) are on the CSOL: standard 482 → 186. It is the largest trade by visa use, with 1,720 482 grants in Jul–Dec 2025 (1,510 general plus a lower bound of 210 diesel) and 3,427 job ads in October 2026<sup>[[3]](#ref-3)[[176]](#ref-176)</sup>.
 * **Requirements.** A qualification equivalent to Cert III in Light Vehicle Mechanical Technology (AUR30620)<sup><a id="cite-261"></a>[[261]](#ref-261)</sup> and at least 1 year of paid experience; no mandatory 482 assessment for Indonesians<sup>[[8]](#ref-8)</sup>. Electric-vehicle units such as AURETH101 (depower and reinitialise battery electric vehicles) can be added for EV service work<sup><a id="cite-262"></a>[[262]](#ref-262)</sup>.
-* **Indonesian fit.** Penetration is low (125 Indonesia-born mechanics in 2021), but Indonesia has a large domestic automotive service sector and 479 Indonesians work in automobile maintenance under Japan's SSW scheme<sup>[[254]](#ref-254)[[251]](#ref-251)</sup>. Experienced mechanics from brand service centres suit Stream B; trainees would need about 2 years in Stream C (§2.3.2).
-* **Gaps.** Mechanics are not a first-priority occupation for processing<sup>[[42]](#ref-42)</sup>, and employers were missing from the original database; §2.5.1 maps employers with evidence of recruiting mechanics from overseas.
+* **Indonesian fit.** Penetration is low (125 Indonesia-born mechanics in 2021), but Indonesia has a large domestic automotive service sector and 479 Indonesians work in automobile maintenance under Japan's SSW scheme<sup>[[254]](#ref-254)[[251]](#ref-251)</sup>. Experienced mechanics from brand service centres suit Stream B; trainees would need about 2 years in Stream C (§1.3.2).
+* **Gaps.** Mechanics are not a first-priority occupation for processing<sup>[[42]](#ref-42)</sup>, and employers were missing from the original database; §1.5.1 maps employers with evidence of recruiting mechanics from overseas.
 
-#### 2.2.7 Metal trades: fitters, machinists, welders and fabricators
+#### 1.2.7 Metal trades: fitters, machinists, welders and fabricators
 
 **Metal fitters and machinists**
 
@@ -417,15 +360,15 @@ The subsections below give the route and constraints for each occupation group, 
 - On-hire labour agreements (e.g. Programmed's) let one sponsor place workers with many host employers.<sup><a id="cite-30"></a>[[30]](#ref-30)<a id="cite-59"></a>[[59]](#ref-59)</sup>
 - **No Indonesian track record yet.** The only comparable pipeline, Programmed, placed 10 Filipino welders after about two years of building partners.<sup>[[21]](#ref-21)</sup>
 
-#### 2.2.8 Construction: carpenters and painters
+#### 1.2.8 Construction: carpenters and painters
 
-Carpenters and Painters are kept. Both are on the CSOL with no mandatory 482 assessment for Indonesians. As construction-trade occupations they are likely to get first-priority processing under Ministerial Directions 121 and 122; this should be confirmed against the occupation list in Direction 121<sup>[[42]](#ref-42)</sup>. Carpentry evidence is weaker than the 482 numbers suggest, because Australian timber framing differs from Indonesia's concrete and masonry building. Neither occupation has a mapped employer yet (§2.5).
+Carpenters and Painters are kept. Both are on the CSOL with no mandatory 482 assessment for Indonesians. As construction-trade occupations they are likely to get first-priority processing under Ministerial Directions 121 and 122; this should be confirmed against the occupation list in Direction 121<sup>[[42]](#ref-42)</sup>. Carpentry evidence is weaker than the 482 numbers suggest, because Australian timber framing differs from Indonesia's concrete and masonry building. Neither occupation has a mapped employer yet (§1.5).
 
 - **There is no general construction labour agreement.** Qualified trades use the CSOL; semi-skilled roles need DAMAs or project agreements.<sup>[[30]](#ref-30)<a id="cite-5"></a>[[5]](#ref-5)</sup>
 - **Apprenticeships:** overseas workers cannot enter as apprentices; states limit them to citizens and permanent residents.<sup><a id="cite-73"></a>[[73]](#ref-73)</sup>
 - **Construction trades generally** (carpenter and painter; also bricklayer, tiler and plasterer): Cert III equivalent required; no 482 assessment for Indonesians; White Card obtained in Australia; few licensing barriers.<sup>[[29]](#ref-29)[[8]](#ref-8)<a id="cite-60"></a>[[60]](#ref-60)<a id="cite-61"></a>[[61]](#ref-61)<a id="cite-62"></a>[[62]](#ref-62)</sup>
 
-#### 2.2.9 Assessed and not recommended
+#### 1.2.9 Assessed and not recommended
 
 Several occupations and sectors were assessed and are not recommended for 2027. They are recorded here so the exclusions are traceable.
 
@@ -435,15 +378,15 @@ Several occupations and sectors were assessed and are not recommended for 2027. 
 
 - **Meat processing:** reachable through the Meat Industry Labour Agreement (IELTS 5.0 overall), but it needs 2 years' paid work at an approved meat plant.<sup><a id="cite-41"></a>[[41]](#ref-41)<a id="cite-74"></a>[[74]](#ref-74)</sup> PALM already supplies a third of the workforce,<sup><a id="cite-75"></a>[[75]](#ref-75)</sup> and JSA projects employment to fall about 5% to 2030.<sup>[[16]](#ref-16)</sup> At most, a small employer-led pilot later on, focused on halal export plants.<sup><a id="cite-76"></a>[[76]](#ref-76)</sup> Details are in Appendix C.
 - **Agriculture and horticulture:** Horticulture Industry Labour Agreement (31 roles, 10% salary concession); otherwise mostly seasonal 462 work.<sup>[[5]](#ref-5)<a id="cite-54"></a>[[54]](#ref-54)</sup>
-- **Manufacturing (beyond the metal trades):** Metal Fitters, Welders and Fabricators are in the final nine (§2.2.7); assembly and process workers can only come through regional DAMAs.<sup><a id="cite-6"></a>[[6]](#ref-6)</sup>
+- **Manufacturing (beyond the metal trades):** Metal Fitters, Welders and Fabricators are in the final nine (§1.2.7); assembly and process workers can only come through regional DAMAs.<sup><a id="cite-6"></a>[[6]](#ref-6)</sup>
 
-*Takeaway:* for most of the nine, the visa route itself is not the binding constraint. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at IELTS 5.0. Barriers to recruitment are consolidated in the risk register (Section 3).
+*Takeaway:* for most of the nine, the visa route itself is not the binding constraint. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at IELTS 5.0. Barriers to recruitment are consolidated in the risk register (Section 2).
 
-### 2.3 The delivery model: producing eligible, placeable workers
+### 1.3 The delivery model: producing eligible, placeable workers
 
 This subsection sets out what a graduate must hold to be placeable, how training could be structured to deliver it, and the Australian and Indonesian rules on delivery, ownership, placement and cost. It is a feasibility assessment, not an operating plan.
 
-#### 2.3.1 What a placeable graduate must hold
+#### 1.3.1 What a placeable graduate must hold
 
 A Talent Hub graduate is only placeable if their paperwork matches the visa requirements. Specifically:
 
@@ -454,11 +397,11 @@ A Talent Hub graduate is only placeable if their paperwork matches the visa requ
 
 Cash-paid work does not count as evidence of work, so many people in Indonesia's informal construction and kitchen jobs would not qualify. 
 
-#### 2.3.2 A vocational school with three training streams
+#### 1.3.2 A vocational school with three training streams
 
 Care graduates need no prior work experience, but trade and cook graduates do, so one training model cannot serve all nine occupations. Three streams follow from the visa rules.
 
-The streams would run at a BSD City school, with an intake of 18+ in every stream (visa rules in §2.2.3).
+The streams would run at a BSD City school, with an intake of 18+ in every stream (visa rules in §1.2.3).
 
 | | Stream A: care trainees | Stream B: experienced workers | Stream C: trainees plus work placement |
 | --- | --- | --- | --- |
@@ -469,13 +412,13 @@ The streams would run at a BSD City school, with an intake of 18+ in every strea
 
 **Stream B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence): Cooks 83.0, Motor Mechanics 78.0, Metal Fitters 62.7, Welders 61.9, Carpenters 61.1, Painters 61.0. Chef fits Stream B only. If only verified offshore RTO delivery counted, Cooks would score about 76.8, Motor Mechanics 71.8 and Carpenters 48.6; the top two would not change.
 
-![Figure 2.8: Stream B suitability by occupation](../figures/3_delivery_model/05_streamB.png)
+![Figure 1.8: Stream B suitability by occupation](../figures/3_delivery_model/05_streamB.png)
 
 **Stream C ranking** (time to visa-ready): Cooks 2.0 years; Motor Mechanics 2.0; Welders 2.8; Painters 2.8; Carpenters 3.0. Metal Fitters are not suitable, because MEM30219 is apprenticeship or trade-recognition only, and Chef needs a Cert IV.
 
-![Figure 2.9: Stream C time to visa-ready](../figures/3_delivery_model/06_streamC.png)
+![Figure 1.9: Stream C time to visa-ready](../figures/3_delivery_model/06_streamC.png)
 
-#### 2.3.3 Delivering Australian qualifications in Indonesia
+#### 1.3.3 Delivering Australian qualifications in Indonesia
 
 Every stream depends on Australian qualifications delivered in Indonesia, which only an Australian RTO can issue.
 
@@ -498,7 +441,7 @@ Every stream depends on Australian qualifications delivered in Indonesia, which 
 
 *Qualifications for occupations outside the final nine (bricklaying, scaffolding, plumbing, electrical, building) are in Appendix D.1.*
 
-#### 2.3.4 Australian RTO partners
+#### 1.3.4 Australian RTO partners
 
 The choice of RTO partner therefore sets which occupations the school can offer, and how quickly.
 
@@ -507,7 +450,7 @@ The Talent Hub needs an Australian RTO to deliver and certify the qualifications
 2. other offshore experience, in the Pacific or Southeast Asia (Tier 3) or elsewhere (Tier 4); providers with none found are listed last (Tier 5), not ruled out;
 3. within each tier, coverage of the final nine, weighted by rank.
 
-![Figure 2.10: RTO partner ranking](../figures/3_delivery_model/07_rto_ranking.png)
+![Figure 1.10: RTO partner ranking](../figures/3_delivery_model/07_rto_ranking.png)
 
 | Rank | RTO | Tier | Care | Cook | Chef | Motor mech. | Fitter | Welder | Carpenter | Painter |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,17 +470,17 @@ The Talent Hub needs an Australian RTO to deliver and certify the qualifications
 
 *✔ = shown to deliver the qualification, offshore or on the provider's Australian scope; ○ = related scope only.* Verified offshore delivery is narrower: care (UNE in Jakarta, CDU in Timor-Leste), cookery (Melbourne Polytechnic in Bali), and heavy diesel and metal fabrication (CQU in Balikpapan). CDU's cook and carpenter marks and TAFE Queensland's EV mark rest on Australian delivery only. South and North Metropolitan TAFE tie on coverage in Tier 4. CDU's Tier 2 place rests on a conference abstract for two Katalis short courses; on its Timor-Leste delivery alone it would be Tier 3 (rank 8).
 
-Three providers have delivered within 25 km of BSD City: Holmesglen, The Gordon and UNE (Figure 2.11). The interactive map is [web-apps/RTO_offshore_footprint.html](../web-apps/RTO_offshore_footprint.html).
+Three providers have delivered within 25 km of BSD City: Holmesglen, The Gordon and UNE (Figure 1.11). The interactive map is [web-apps/RTO_offshore_footprint.html](../web-apps/RTO_offshore_footprint.html).
 
-![Figure 2.11: Offshore footprint of Australian RTOs in Indonesia and the Asia–Pacific](../figures/3_delivery_model/08_rto_map.png)
+![Figure 1.11: Offshore footprint of Australian RTOs in Indonesia and the Asia–Pacific](../figures/3_delivery_model/08_rto_map.png)
 
-![Figure 2.12: RTO sites near BSD City, with Fuji Academy (Japan caregiver benchmark) in BSD City](../figures/3_delivery_model/09_rto_jakarta.png)
+![Figure 1.12: RTO sites near BSD City, with Fuji Academy (Japan caregiver benchmark) in BSD City](../figures/3_delivery_model/09_rto_jakarta.png)
 
 **Alternative: a Western Australian or Darwin partner.** The ranking puts Indonesian experience first, which matches the partner's stated interest. A Perth or Darwin provider is still worth considering, especially for the trades, because of advantages that grow once workers are in Australia:
 - **Proximity and time zone.** Perth and Darwin are the closest Australian capitals to Jakarta. Perth is one hour ahead of Jakarta and Darwin two and a half, against three to four hours for the east coast. Flying trainers and assessors in, and running joint selection weeks in BSD, would cost less.
 - **Demand for the trades is concentrated in WA.** WA holds 13% of all Australian job vacancies but 31% of welder vacancies (the highest of any state), 28% of metal fitter, 26% of painter and 22% of motor mechanic vacancies (Queensland is higher for fitters and painters). For cooks and chefs WA's share (12–13%) matches its overall share, and for care it is lower (6–8%)<sup>[[176]](#ref-176)</sup>. The WA advantage is therefore a trades advantage, not a care or hospitality one.
-- **Indonesians already go there.** WA received 20% of Indonesian primary skilled visa grants in 2024–25, second only to NSW (§2.1.1)<sup>[[2]](#ref-2)</sup>. Regional WA also has DAMAs with occupation and age concessions<sup><a id="cite-37"></a>[[37]](#ref-37)</sup>.
-- **Employer fit.** The employer shortlist (§2.5) leans to northern Australia, but it is not mainly WA. WA-based or WA-hiring employers are Civmec, Komatsu (roles across WA), Programmed, WA Hino and, in part, BaptistCare, Minor Hotels (Broome) and Sodexo (remote sites). The NT group (ARRCS, Voyages, BMD Group) would favour a Darwin partner. A WA partner would suit the metal trades stream, where these employers sit.
+- **Indonesians already go there.** WA received 20% of Indonesian primary skilled visa grants in 2024–25, second only to NSW (§1.1.1)<sup>[[2]](#ref-2)</sup>. Regional WA also has DAMAs with occupation and age concessions<sup><a id="cite-37"></a>[[37]](#ref-37)</sup>.
+- **Employer fit.** The employer shortlist (§1.5) leans to northern Australia, but it is not mainly WA. WA-based or WA-hiring employers are Civmec, Komatsu (roles across WA), Programmed, WA Hino and, in part, BaptistCare, Minor Hotels (Broome) and Sodexo (remote sites). The NT group (ARRCS, Voyages, BMD Group) would favour a Darwin partner. A WA partner would suit the metal trades stream, where these employers sit.
 - **Regulation.** WA TAFEs are registered with the state regulator (TAC), not ASQA, but issue the same nationally recognised qualifications. TAC registers providers whose training is for domestic students in WA (or WA and Victoria)<sup><a id="cite-305"></a>[[305]](#ref-305)</sup>; South Metropolitan TAFE nonetheless delivers offshore under TAC registration (see *Regulator* below). TAC also accredits WA-specific courses, which could allow tailored short courses, but any qualification used for a visa or skills assessment must be a national training-package qualification.
 - **The trade-off.** No WA provider has delivered in Indonesia. South Metropolitan TAFE (rank 10, Tier 4) is the WA candidate, with large-scale offshore delivery outside the Asia–Pacific; no offshore delivery was found for WA's three regional TAFEs (Tier 5). CDU TAFE (rank 5) is the Darwin candidate and already works in Timor-Leste and through Katalis. A practical option is a split model: an Indonesia-experienced partner for care and cookery, and a WA partner for the metal trades.
 
@@ -545,7 +488,7 @@ Three providers have delivered within 25 km of BSD City: Holmesglen, The Gordon 
 
 **Regulator.** An ASQA-regulated RTO with the qualification on its scope needs no separate approval for offshore delivery<sup>[[85]](#ref-85)</sup>. Providers registered with VRQA or TAC may not need to move to ASQA: South Metropolitan TAFE delivers offshore under TAC registration. This should be confirmed with the regulator case by case<sup>[[87]](#ref-87)<a id="cite-276"></a>[[276]](#ref-276)</sup>.
 
-#### 2.3.5 Ownership structure in Indonesia (IA-CEPA)
+#### 1.3.5 Ownership structure in Indonesia (IA-CEPA)
 
 An RTO campus in BSD City needs a legal vehicle; IA-CEPA and the D-HUB zone offer two options.
 
@@ -555,7 +498,7 @@ Under IA-CEPA, Australians can own up to 67% of a vocational training provider i
 
 *Full ownership and licensing table: Appendix D.2.*
 
-#### 2.3.6 Placement rules in Indonesia (Law 18/2017)
+#### 1.3.6 Placement rules in Indonesia (Law 18/2017)
 
 Once trained, graduates must leave Indonesia through a lawful placement channel.
 
@@ -565,7 +508,7 @@ The Talent Hub is not a licensed P3MI. To obtain a P3MI licence, the Talent Hub 
 
 *Full legal detail, including placement-cost rules: Appendix D.3.*
 
-#### 2.3.7 Employer costs and obligations (Australia)
+#### 1.3.7 Employer costs and obligations (Australia)
 
 On the Australian side the sponsoring employer carries most of the cost, and Indonesia's placement-cost rules, which make the employer pay by default, reinforce this.
 
@@ -581,7 +524,7 @@ Government charges for a 4-year 482 come to **A$5,550–7,950 for the employer, 
 
 Core sponsor obligations: no cost recovery from the worker (even if the worker agrees); pay at least the CSIT of A$79,499 or market rate unless a labour agreement sets a concession (A$51,222 under ACILA); labour market testing (28 days on two national platforms); equal terms and record-keeping for 2–5 years after sponsorship ends.<sup>[[125]](#ref-125)[[123]](#ref-123)[[4]](#ref-4)[[5]](#ref-5)<a id="cite-126"></a>[[126]](#ref-126)</sup> *(Full obligations detail: Appendix D.4.)*
 
-#### 2.3.8 What the Talent Hub could own, partner on or share
+#### 1.3.8 What the Talent Hub could own, partner on or share
 
 Taken together, these rules show which parts of the pipeline the Talent Hub could control directly and which need partners.
 
@@ -599,39 +542,39 @@ Taken together, these rules show which parts of the pipeline the Talent Hub coul
 
 *Takeaway: the three capabilities the Talent Hub still needs are an RTO partner, a P3MI licence or partner, and graduates reaching IELTS 5.0.*
 
-#### 2.3.9 Pathways by occupation
+#### 1.3.9 Pathways by occupation
 
-The flowcharts below trace each occupation from qualification to a visa and, where available, permanent residence, combining the access rules in §2.2 with the delivery model in §2.3. Cooks and chefs share one chart, as do carpenters and painters, because their routes are the same.
+The flowcharts below trace each occupation from qualification to a visa and, where available, permanent residence, combining the access rules in §1.2 with the delivery model in §1.3. Cooks and chefs share one chart, as do carpenters and painters, because their routes are the same.
 
 *Colours: grey = process step, blue = standard sponsorship, green = DAMA or regional route, purple = aged care labour agreement, orange = on-hire or company labour agreement. Employer names appear as text; each is checked against the official Home Affairs list of current labour agreements (current at 30 September 2026).*
 
-![Figure 2.13: Care pathway](../figures/3_delivery_model/10_pathway_care.png)
+![Figure 1.13: Care pathway](../figures/3_delivery_model/10_pathway_care.png)
 
-![Figure 2.14: Metal trades pathway (welding and fabrication)](../figures/3_delivery_model/11_pathway_metal_trades.png)
+![Figure 1.14: Metal trades pathway (welding and fabrication)](../figures/3_delivery_model/11_pathway_metal_trades.png)
 
-![Figure 2.15: Construction trades pathway (carpenters and painters)](../figures/3_delivery_model/12_pathway_construction.png)
+![Figure 1.15: Construction trades pathway (carpenters and painters)](../figures/3_delivery_model/12_pathway_construction.png)
 
-![Figure 2.16: Hospitality pathway (cooks and chefs)](../figures/3_delivery_model/13_pathway_chef.png)
+![Figure 1.16: Hospitality pathway (cooks and chefs)](../figures/3_delivery_model/13_pathway_chef.png)
 
-![Figure 2.17: Motor mechanics pathway](../figures/3_delivery_model/21_pathway_motor_mechanics.png)
+![Figure 1.17: Motor mechanics pathway](../figures/3_delivery_model/21_pathway_motor_mechanics.png)
 
-![Figure 2.18: Case study: ARRCS (Indonesian care workers)](../figures/3_delivery_model/14_pathway_case_arrcs.png)
+![Figure 1.18: Case study: ARRCS (Indonesian care workers)](../figures/3_delivery_model/14_pathway_case_arrcs.png)
 
-![Figure 2.19: Case study: Programmed (Filipino welders, on-hire labour agreement)](../figures/3_delivery_model/15_pathway_case_programmed.png)
+![Figure 1.19: Case study: Programmed (Filipino welders, on-hire labour agreement)](../figures/3_delivery_model/15_pathway_case_programmed.png)
 
-### 2.4 Indonesian worker supply
+### 1.4 Indonesian worker supply
 
 > **Key finding.** Supply of candidates is not the constraint. Indonesia has 5.0 million unemployed people aged 15–29, and an estimated 2.8 million of them are high-school graduates (authors' estimate from BPS education shares). The binding constraints are documented experience, English and skills recognition.
 
 The delivery model needs two kinds of candidate: young people without experience for Streams A and C (Pool A), and experienced workers for Stream B (Pool B). This subsection tests whether Indonesia has enough of each, and whether their experience can be proved.
 
-The Talent Hub can draw on two pools. **Pool A** is unemployed or NEET high-school graduates under 30, who suit the shorter-training streams (care, hospitality). **Pool B** is employed under-30s with experience in the target trades, who suit the visa routes that need 1–3 years of paid experience. Pool A feeds Streams A and C; Pool B feeds Stream B (§2.3.2).
+The Talent Hub can draw on two pools. **Pool A** is unemployed or NEET high-school graduates under 30, who suit the shorter-training streams (care, hospitality). **Pool B** is employed under-30s with experience in the target trades, who suit the visa routes that need 1–3 years of paid experience. Pool A feeds Streams A and C; Pool B feeds Stream B (§1.3.2).
 
-Pool A is large and concentrated close to BSD City. Banten, Jawa Barat and DKI Jakarta hold 2.53 million unemployed, 35% of the national total, and Jawa Barat and Banten (both 6.6%) have the country's third- and fourth-highest unemployment rates, after Papua and Kepulauan Riau (Figure 2.20).
+Pool A is large and concentrated close to BSD City. Banten, Jawa Barat and DKI Jakarta hold 2.53 million unemployed, 35% of the national total, and Jawa Barat and Banten (both 6.6%) have the country's third- and fourth-highest unemployment rates, after Papua and Kepulauan Riau (Figure 1.20).
 
-![Figure 2.20: Unemployment by province, February 2026](../figures/4_worker_supply/16_unemployment_map.png)
+![Figure 1.20: Unemployment by province, February 2026](../figures/4_worker_supply/16_unemployment_map.png)
 
-*Source: BPS Sakernas, February 2026 (Appendix H). Papua's six provinces are shown as the two pre-2022 provinces.*
+*Source: BPS Sakernas, February 2026 (Appendix G). Papua's six provinces are shown as the two pre-2022 provinces.*
 
 | Indicator (August 2025 unless stated) | Value |
 |---|---|
@@ -641,11 +584,11 @@ Pool A is large and concentrated close to BSD City. Banten, Jawa Barat and DKI J
 | Unemployment rate, vocational high-school (SMK) graduates | 8.6% |
 | Unemployed in Banten + Jawa Barat + DKI Jakarta (February 2026) | 2.53 million (35%) |
 
-*Source: BPS Sakernas; see Appendix H.*
+*Source: BPS Sakernas; see Appendix G.*
 
-#### 2.4.1 Where Pool A is concentrated
+#### 1.4.1 Where Pool A is concentrated
 
-Unemployment is highest close to BSD City: Jawa Barat and Banten (both 6.6%) have the third- and fourth-highest rates among Indonesia's provinces (February 2026; Figure 2.20). Nationally, 8.6% of vocational high-school (SMK) graduates were unemployed in August 2025<sup>[[279]](#ref-279)</sup>. BPS's published provincial tables do not give unemployment by education, so the graduate pool cannot yet be located by province.
+Unemployment is highest close to BSD City: Jawa Barat and Banten (both 6.6%) have the third- and fourth-highest rates among Indonesia's provinces (February 2026; Figure 1.20). Nationally, 8.6% of vocational high-school (SMK) graduates were unemployed in August 2025<sup>[[279]](#ref-279)</sup>. BPS's published provincial tables do not give unemployment by education, so the graduate pool cannot yet be located by province.
 
 What vocational high-school graduates do after school varies by field (2021)<sup><a id="cite-278"></a>[[278]](#ref-278)</sup>:
 - technology and engineering: 47% working, 9% unemployed;
@@ -654,7 +597,7 @@ What vocational high-school graduates do after school varies by field (2021)<sup
 
 This points to a pool of health graduates without work experience, which fits the care stream. About 15.8 million Indonesians aged 15–29 are NEET<sup><a id="cite-279"></a>[[279]](#ref-279)</sup>. The total number unemployed was 7.38 million in August 2026<sup><a id="cite-280"></a>[[280]](#ref-280)</sup>.
 
-#### 2.4.2 Pool B: experienced workers
+#### 1.4.2 Pool B: experienced workers
 
 Pool B is large, but size is not the issue; proof of paid work is.
 
@@ -673,15 +616,15 @@ The binding constraint is proof. Assessors accept different evidence of paid wor
 | Statutory declaration | Not a substitute for payroll evidence | Not specified | Not a substitute |
 | Cash-paid work | Needs documentary verification | Informal arrangements may be excluded | Cannot be assessed |
 
-Most informally employed or cash-paid tradespeople could not prove their experience to an Australian assessor. This is why the trade streams build in documented placements (§2.3.2).
+Most informally employed or cash-paid tradespeople could not prove their experience to an Australian assessor. This is why the trade streams build in documented placements (§1.3.2).
 
-#### 2.4.3 Evidence that experienced Indonesians exist
+#### 1.4.3 Evidence that experienced Indonesians exist
 
 Indonesian labour data cannot count experienced workers by trade, so Japan's SSW scheme provides the best indirect evidence.
 
 Japan's SSW scheme employed 69,384 Indonesians in June 2025, 21% of all SSW workers<sup>[[251]](#ref-251)</sup>.
 
-![Figure 2.21: Indonesian SSW workers in Japan by field, June 2025](../figures/4_worker_supply/18_ssw_supply.png)
+![Figure 1.21: Indonesian SSW workers in Japan by field, June 2025](../figures/4_worker_supply/18_ssw_supply.png)
 
 | Final occupation | Evidence | Verdict |
 | --- | --- | --- |
@@ -692,7 +635,7 @@ Japan's SSW scheme employed 69,384 Indonesians in June 2025, 21% of all SSW work
 | Cooks / Chef | 2,555 food-service SSW workers; 4.4–4.5 times penetration in Australia | Partial (strong in Australia) |
 | Motor mechanics | 479 SSW workers; large domestic automotive sector | Partial |
 
-#### 2.4.4 Indonesians already working abroad
+#### 1.4.4 Indonesians already working abroad
 
 Indonesians working abroad are a further pool, though much of their experience is informal and hard to document.
 
@@ -700,11 +643,11 @@ Indonesians working abroad are a further pool, though much of their experience i
 - **Care:** about 60,000 care-related placements (caregiver 52,029; informal elderly caretaker 3,833; care worker 1,562; nursing home 1,467; female caregiver 934)<sup>[[285]](#ref-285)</sup>. Most caregivers work in private households in Taiwan and Hong Kong, often paid in cash, so their experience may not meet ANMAC or Community Work Australia evidence rules.
 - **Australia:** the BP2MI destination table lists only 2 placements to Australia in 2024<sup>[[281]](#ref-281)</sup>. BPS reports 1,048 placements to the Australia and Oceania region, led by Jawa Timur (396) and Bali (168)<sup><a id="cite-286"></a>[[286]](#ref-286)</sup>, but New Zealand alone accounts for 291 in the BP2MI table, so the Australian share is unconfirmed. Indonesians hired directly on 482 visas (2,696 primary holders) do not pass through these registered channels<sup>[[253]](#ref-253)</sup>.
 
-![Figure 2.22: Indonesian migrant worker placements by occupation, 2024 (orange = care jobs, including babysitting)](../figures/4_worker_supply/19_pmi_occupations.png)
+![Figure 1.22: Indonesian migrant worker placements by occupation, 2024 (orange = care jobs, including babysitting)](../figures/4_worker_supply/19_pmi_occupations.png)
 
-![Figure 2.23: Indonesian migrant worker placements by destination, 2024](../figures/4_worker_supply/20_pmi_destinations.png)
+![Figure 1.23: Indonesian migrant worker placements by destination, 2024](../figures/4_worker_supply/20_pmi_destinations.png)
 
-#### 2.4.5 Candidate pools by stream
+#### 1.4.5 Candidate pools by stream
 
 The pools map onto the three training streams as follows.
 
@@ -720,11 +663,11 @@ The pools map onto the three training streams as follows.
 
 *Takeaway:* supply is ample; documented experience and English are scarce. The remaining question is whether Australian employers will hire these workers.
 
-### 2.5 Employer mapping, database and shortlist
+### 1.5 Employer mapping, database and shortlist
 
-With the occupations, delivery model and candidate pools established, the binding constraint is employers willing to sponsor from offshore (§2.1.4). This subsection maps employers against the final nine and shortlists those with the strongest evidence.
+With the occupations, delivery model and candidate pools established, the binding constraint is employers willing to sponsor from offshore (§1.1.4). This subsection maps employers against the final nine and shortlists those with the strongest evidence.
 
-The original database holds 27 employers; three motor mechanic employers were added after alignment with the final nine (§2.5.1), and four scored employers outside the final nine are no longer pursued.<sup><a id="cite-15"></a>[[15]](#ref-15)</sup> 16 hospitality, construction and labour-hire employers passed a screen of 35 for labour agreements, DAMAs, sponsored job ads and overseas recruitment, and were scored out of 100 on whether they could absorb repeat cohorts. Eleven aged care providers with sponsorship evidence were added from a separate search. In line with the Talent Hub's definition, a high-potential employer shows strong demand and already recruits Indonesian or other Southeast Asian workers. Labour agreement details were checked against the official Home Affairs list of current labour agreements (current at 30 September 2026) on 8 December 2026; agreements change, so they should be rechecked before outreach.<sup><a id="cite-130"></a>[[130]](#ref-130)</sup>
+The original database holds 27 employers; three motor mechanic employers were added after alignment with the final nine (§1.5.1), and four scored employers outside the final nine are no longer pursued.<sup><a id="cite-15"></a>[[15]](#ref-15)</sup> 16 hospitality, construction and labour-hire employers passed a screen of 35 for labour agreements, DAMAs, sponsored job ads and overseas recruitment, and were scored out of 100 on whether they could absorb repeat cohorts. Eleven aged care providers with sponsorship evidence were added from a separate search. In line with the Talent Hub's definition, a high-potential employer shows strong demand and already recruits Indonesian or other Southeast Asian workers. Labour agreement details were checked against the official Home Affairs list of current labour agreements (current at 30 September 2026) on 8 December 2026; agreements change, so they should be rechecked before outreach.<sup><a id="cite-130"></a>[[130]](#ref-130)</sup>
 
 *(Full scored table, aged care evidence table, screened-out list and scoring methodology: Appendix E.)*
 
@@ -751,9 +694,9 @@ The original database holds 27 employers; three motor mechanic employers were ad
 
 IRT, Estia and the remaining aged care providers stay on the long-list. Austal, Curtin Heritage Living and Merivale are monitored for a new labour agreement or demand signal. Corps Earthmoving, Dolan Civil and Burgess Earthmoving (plant operators) and ACCIONA (electricians) recruit for occupations outside the final nine and are no longer pursued (Appendix E.3).
 
-**Gaps against the final nine.** The database was built around the earlier stream list. Motor mechanic employers are now added (§2.5.1). Painters and genuine carpentry employers (builders) are still unmapped; Civmec is not a carpentry employer, and BMD Group is the only listed employer recruiting carpenters. Opal HealthCare's sponsorship evidence covers nurses; its labour agreement or DAMA status is unconfirmed. A dedicated employer search for these occupations is needed before the pathways are final.
+**Gaps against the final nine.** The database was built around the earlier stream list. Motor mechanic employers are now added (§1.5.1). Painters and genuine carpentry employers (builders) are still unmapped; Civmec is not a carpentry employer, and BMD Group is the only listed employer recruiting carpenters. Opal HealthCare's sponsorship evidence covers nurses; its labour agreement or DAMA status is unconfirmed. A dedicated employer search for these occupations is needed before the pathways are final.
 
-#### 2.5.1 Motor mechanic employers
+#### 1.5.1 Motor mechanic employers
 
 Motor Mechanics rank fourth of the nine and lead the trades on 482 grants, but were missing from the original database, which was built around an earlier occupation list. A targeted search filled the gap. A targeted search found employers with direct evidence of recruiting mechanics from overseas, mostly in heavy vehicles and mobile plant (Diesel Motor Mechanic, part of the same unit group):
 
@@ -768,9 +711,9 @@ Motor Mechanics rank fourth of the nine and lead the trades on 482 grants, but w
 
 **Indonesian quality signal.** At one edition of Isuzu's world technical competition, Indonesia's team was among the four (with Japan, Thailand and Australia) that finished ahead of the Philippine team<sup><a id="cite-296"></a>[[296]](#ref-296)</sup>. This points to a capable pool in Indonesia's brand service networks, which suits Stream B.
 
-#### 2.5.2 RTO and industry partners as job pathways
+#### 1.5.2 RTO and industry partners as job pathways
 
-Employers can also be reached through training partners, which bears directly on the RTO choice in §2.3.4. Employer links do not have to be built one by one. The evidence shows four kinds of connection the Talent Hub can use.
+Employers can also be reached through training partners, which bears directly on the RTO choice in §1.3.4. Employer links do not have to be built one by one. The evidence shows four kinds of connection the Talent Hub can use.
 
 | Partner type | Example | Job pathway it creates |
 | --- | --- | --- |
@@ -779,15 +722,15 @@ Employers can also be reached through training partners, which bears directly on
 | Industry-association RTO | MTA NSW trains dealer apprentices on site<sup><a id="cite-295"></a>[[295]](#ref-295)</sup>; the MTA South Australia group training scheme is the state's largest employer of automotive apprentices<sup><a id="cite-294"></a>[[294]](#ref-294)</sup> | Direct access to member dealerships and workshops |
 | Employer-run training | Hino and Scania train overseas recruits through their own induction and technician programs<sup>[[289]](#ref-289)[[291]](#ref-291)</sup> | Employers that already train recruits need less pre-arrival training from the Talent Hub |
 
-**Implication.** When choosing an RTO partner (§2.3.4), the strength of its employer network should count alongside its offshore experience. A motor mechanic stream would gain most from an RTO or industry body tied to dealer and fleet networks; CQU's Thiess link already covers heavy diesel.
+**Implication.** When choosing an RTO partner (§1.3.4), the strength of its employer network should count alongside its offshore experience. A motor mechanic stream would gain most from an RTO or industry body tied to dealer and fleet networks; CQU's Thiess link already covers heavy diesel.
 
-### 2.6 Go-to-market: lead stream, engagement and 2027 pilot
+### 1.6 Go-to-market: lead stream, engagement and 2027 pilot
 
 Care should lead the 2027 pilot, followed by hospitality (cooks and chefs) and metal trades (welding), matching the order originally proposed. We recommend an initial pilot of 50 workers (20 care, 15 hospitality, 15 welding) with 16 shortlisted employers, growing to about 145–280 placements a year by 2029. Outreach needs to start in December 2026.
 
 *More detail: full employer evidence tables and scoring methodology in Appendix E; benchmark case studies in Appendix F.*
 
-#### 2.6.1 Benchmarks: the model already works
+#### 1.6.1 Benchmarks: the model already works
 
 Two existing pipelines show that offshore training and placement can work, and set the template for the pilot.
 
@@ -796,9 +739,9 @@ Two existing pipelines show that offshore training and placement can work, and s
 
 *(Full case study breakdowns, lessons and Talent Hub design decisions: Appendix F.)*
 
-#### 2.6.2 Lead stream: care, hospitality or metal trades
+#### 1.6.2 Lead stream: care, hospitality or metal trades
 
-A 2027 pilot can only use occupations with mapped, willing employers. On current evidence that means care, hospitality (cooks and chefs) and welding; motor mechanics, metal fitters, carpenters and painters are not yet ready (§2.5). The comparison is limited to those three.
+A 2027 pilot can only use occupations with mapped, willing employers. On current evidence that means care, hospitality (cooks and chefs) and welding; motor mechanics, metal fitters, carpenters and painters are not yet ready (§1.5). The comparison is limited to those three.
 
 | Factor | Care (aged care labour agreement) | Metal trades: welding & fabrication (standard 482) | Hospitality (cooks and chefs) |
 | --- | --- | --- | --- |
@@ -819,7 +762,7 @@ A 2027 pilot can only use occupations with mapped, willing employers. On current
 2. No aged care labour agreement holder besides ARRCS commits to an offshore Indonesian intake by February 2027, or ARRCS stays exclusive to Talent Connect. Care would then drop to second.
 3. Aged care labour agreement terms tighten, or healthcare loses processing priority.
 
-#### 2.6.3 Recommended 2027 pilot (about 50 workers)
+#### 1.6.3 Recommended 2027 pilot (about 50 workers)
 
 On that comparison, a pilot of about 50 workers is feasible with six employers already shortlisted.
 
@@ -834,7 +777,7 @@ Wave 1 outreach runs December 2026 to February 2027; Wave 2 (Opal, Calvary, Luth
 
 The pilot uses the occupations with mapped employers. Motor Mechanics, Metal Fitters, Carpenters and Painters from the final nine join later cohorts, once employers are mapped and the Stream B and C pipelines are running.
 
-#### 2.6.4 Placeable volume
+#### 1.6.4 Placeable volume
 
 Beyond the pilot, volume grows by adding employers rather than by enlarging cohorts.
 
@@ -861,7 +804,7 @@ Cross-check: 145–280 is 1.4–2.7% of the roughly 10,200 primary 482 visas gra
 | Australian government charges, 4-year 482 | 5,550–7,950, or 9,565–11,965 incl. visa charge<sup>[[4]](#ref-4)</sup> | Same | Same | Employer |
 | Indonesian placement agency licence (if the Talent Hub applies itself) | Rp6.5bn capital and deposit, one-off<sup>[[117]](#ref-117)[[120]](#ref-120)</sup> | Same | Same | Talent Hub |
 
-#### 2.6.5 Employer engagement plan
+#### 1.6.5 Employer engagement plan
 
 Reaching the 2029 range depends on securing employers in three waves, starting with the pilot partners.
 
@@ -875,7 +818,7 @@ All outreach goes ahead only with the Talent Hub operator's approval.
 
 The offer to employers: pre-trained, pre-tested and English-ready cohorts, documented work experience, licensed and ethical recruitment, and pre-departure plus settlement support. Employers sponsor the workers and pay the Australian government charges.
 
-#### 2.6.6 Suggested next steps
+#### 1.6.6 Suggested next steps
 
 1. Recheck each employer's labour agreement on the official Home Affairs list before outreach (all were checked on 8 December 2026).
 2. Score Opal, BaptistCare, IRT and Lutheran Aged Care Albury and approach one as a second care partner.
@@ -887,13 +830,13 @@ The offer to employers: pre-trained, pre-tested and English-ready cohorts, docum
 8. Approach Hino Australia, Scania Australia and Komatsu Australia about Indonesian mechanics, and map metal fitter employers.
 9. Approach CQU and UNE Partnerships as RTO partners, and confirm the D-HUB ownership position with Indonesian counsel.
 
-## 3. Risks
+## 2. Risks
 
-Eighteen risks on the Indonesian side are rated below; three are rated high likelihood and high impact: few employers hire offshore (R6), English (R12) and missing pay evidence (R13). All three sit before the visa application, which is where §2.1.4 found candidates drop out.
+Eighteen risks on the Indonesian side are rated below; three are rated high likelihood and high impact: few employers hire offshore (R6), English (R12) and missing pay evidence (R13). All three sit before the visa application, which is where §1.1.4 found candidates drop out.
 
-![Figure 3.1: Risk matrix: likelihood × impact of the risk register (draft ratings)](../figures/5_risks/22_risk_matrix.png)
+![Figure 2.1: Risk matrix: likelihood × impact of the risk register (draft ratings)](../figures/5_risks/22_risk_matrix.png)
 
-*Draft ratings. Impact follows the severity in the original assessment; likelihood is the authors' judgement; both are to be reviewed. Australian demand risks (Part 1) are still to be added. Data: [`data/outputs/risk/risk_register.csv`](../data/outputs/risk/risk_register.csv), built by `code/analysis/07_risk_register.py`.*
+*Draft ratings. Impact follows the severity in the original assessment; likelihood is the authors' judgement; both are to be reviewed. Data: [`data/outputs/risk/risk_register.csv`](../data/outputs/risk/risk_register.csv), built by `code/analysis/07_risk_register.py`.*
 
 | # | Group | Risk | Likelihood | Impact | Mitigation | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -918,50 +861,50 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 
 *Changes from the 27 November assessment: the labour agreement risk now reflects the check against the official list (R9); Voyages' DAMA after its 2026 sale is resolved, as the new entity holds an NT DAMA for 2026–31 [[145]](#ref-145); competition from Japan's caregiver programs is added (R11).*
 
-## 4. Recommendations
+## 3. Recommendations
 
-*Draft for review. Each recommendation follows from the Part 2 evidence; Part 1 demand themes (priority industries and regions) are still to be added, and the wording must match the executive summary.*
+*Draft for review. Each recommendation follows from the evidence in Section 1.*
 
 **1. Lead a 2027 pilot of about 50 workers with care.**
 - **What:** run a first cohort of about 50: 20 care, 15 hospitality (cooks and chefs) and 15 welding.
-- **Why:** care is the only stream with proven Indonesian hires (ARRCS: 16 from the first cohort, about 22 expected from the second), needs no paid experience, has the lowest English bar and gets first-priority visa processing (§2.2.4, §2.6.2). Hospitality and welding have mapped employers but slower processing or no Indonesian track record (§2.6.2).
+- **Why:** care is the only stream with proven Indonesian hires (ARRCS: 16 from the first cohort, about 22 expected from the second), needs no paid experience, has the lowest English bar and gets first-priority visa processing (§1.2.4, §1.6.2). Hospitality and welding have mapped employers but slower processing or no Indonesian track record (§1.6.2).
 - **Who:** the Talent Hub operator, with ARRCS (through Talent Connect) and a second aged care labour agreement holder.
-- **When:** 2027 pilot; motor mechanics join in a 2028 cohort (§2.6.3).
-- **First step:** letters of intent from the Wave 1 employers by February 2027 (§2.6.5).
+- **When:** 2027 pilot; motor mechanics join in a 2028 cohort (§1.6.3).
+- **First step:** letters of intent from the Wave 1 employers by February 2027 (§1.6.5).
 
 **2. Deliver Australian qualifications through an Indonesia-experienced RTO partner.**
 - **What:** sign a third-party agreement with a provider from the shortlist (ranks 1–6), starting with care (CHC33021) and cookery (SIT30821); consider a WA partner for the metal trades (split model).
-- **Why:** only an Australian RTO can issue the qualification; ranks 1–4 already deliver in Indonesia, and together ranks 1–6 cover all nine occupations (§2.3.3–2.3.4). WA holds 31% of welder vacancies and is an hour from Jakarta (§2.3.4).
+- **Why:** only an Australian RTO can issue the qualification; ranks 1–4 already deliver in Indonesia, and together ranks 1–6 cover all nine occupations (§1.3.3–1.3.4). WA holds 31% of welder vacancies and is an hour from Jakarta (§1.3.4).
 - **Who:** the Talent Hub operator and the RTO partner; Indonesian counsel on the campus structure.
 - **When:** before the first intake (about 6–12 months).
-- **First step:** confirm the exact qualifications on each shortlisted provider's scope, and whether full foreign ownership applies to a training provider in the D-HUB zone (§2.3.5).
+- **First step:** confirm the exact qualifications on each shortlisted provider's scope, and whether full foreign ownership applies to a training provider in the D-HUB zone (§1.3.5).
 
 **3. Build a year of documented, paid work into the trade streams.**
 - **What:** place Stream B and C trainees in 12 months of payroll-documented work, on the developer's group sites or with partner employers, before a 482 is lodged.
-- **Why:** every trade and cook needs a year of formal paid work with verifiable pay evidence; cash-paid work does not count, and only half of high-school-educated workers have employee pay records (§2.2.3, §2.4.2).
+- **Why:** every trade and cook needs a year of formal paid work with verifiable pay evidence; cash-paid work does not count, and only half of high-school-educated workers have employee pay records (§1.2.3, §1.4.2).
 - **Who:** the Talent Hub; host employers in Indonesia.
 - **When:** from 2027, for 2028 trade cohorts.
 - **First step:** identify host sites and payroll arrangements for welders and mechanics.
 
 **4. Place workers only through a licensed placement company, at no cost to the worker.**
 - **What:** partner with a licensed P3MI and use an employer-paid model in every stream.
-- **Why:** Indonesian law requires a lawful placement channel and puts placement costs on the employer by default; Australian sponsors may not recover costs from workers; recruitment debt is a high-impact risk (§2.3.6–2.3.7; R17).
+- **Why:** Indonesian law requires a lawful placement channel and puts placement costs on the employer by default; Australian sponsors may not recover costs from workers; recruitment debt is a high-impact risk (§1.3.6–1.3.7; R17).
 - **Who:** the Talent Hub operator and the P3MI partner.
 - **When:** before the first placements.
 - **First step:** shortlist licensed P3MI partners and agree a cost model with Wave 1 employers.
 
 **5. Grow the employer pipeline in waves and fill the gaps.**
 - **What:** start with employers that already sponsor offshore (Wave 1), add a second cohort of employers in 2027 (Wave 2), and run dedicated searches for carpenters, painters and metal fitters.
-- **Why:** employer appetite for offshore hires is the binding constraint (§2.1.4, R6); volume grows by adding employers, not by enlarging cohorts (§2.6.4); three of the nine occupations have no mapped employer (§2.5).
+- **Why:** employer appetite for offshore hires is the binding constraint (§1.1.4, R6); volume grows by adding employers, not by enlarging cohorts (§1.6.4); three of the nine occupations have no mapped employer (§1.5).
 - **Who:** the Talent Hub operator (employer engagement).
 - **When:** Wave 1 December 2026 – February 2027; Wave 2 first half of 2027; mechanics from mid-2027.
-- **First step:** recheck each employer's labour agreement and open Wave 1 conversations (§2.6.5–2.6.6).
+- **First step:** recheck each employer's labour agreement and open Wave 1 conversations (§1.6.5–1.6.6).
 
 ## Appendices
 
 ### Appendix A: Data and methodology
 
-*Part 2 methods are below (A.1–A.5); the employer scoring method is in Appendix E.4. Part 1 sector standards are still to be added.*
+*Methods are below (A.1–A.5); the employer scoring method is in Appendix E.4.*
 
 #### A.1 Occupation funnel (379 occupations to the final nine)
 
@@ -1032,9 +975,9 @@ Request a custom tabulation or microdata from BPS (silastik.bps.go.id) for *Sake
 | Aged or Disabled Carer | Community Work Australia | 595<sup>[[26]](#ref-26)</sup> | Police check and NDIS worker screening also required |
 | Nursing Support Worker / PCA | ANMAC | 545<sup>[[27]](#ref-27)</sup> | — |
 
-Note: TRA's separate assessment program for 482 applicants from listed countries paused new registrations from 14 March 2026, with new fees due on reopening.<sup><a id="cite-168"></a>[[168]](#ref-168)<a id="cite-169"></a>[[169]](#ref-169)<a id="cite-170"></a>[[170]](#ref-170)</sup> Indonesian passport holders are exempt from this requirement (see §2.2.2).
+Note: TRA's separate assessment program for 482 applicants from listed countries paused new registrations from 14 March 2026, with new fees due on reopening.<sup><a id="cite-168"></a>[[168]](#ref-168)<a id="cite-169"></a>[[169]](#ref-169)<a id="cite-170"></a>[[170]](#ref-170)</sup> Indonesian passport holders are exempt from this requirement (see §1.2.2).
 
-*482 refusal rates and the grants-versus-applications evidence are in §2.1.4.*
+*482 refusal rates and the grants-versus-applications evidence are in §1.1.4.*
 
 ### Appendix C: Meat processing detail
 
@@ -1052,7 +995,7 @@ Occupation screen ranks (of 379, from the earlier occupation screen used in the 
 #### C.2 Meat Industry Labour Agreement (MILA) key terms
 
 - **Covered occupation & visas:** Skilled Meat Worker (070499), covering Slaughterer and Boner/Slicer tasks, via Subclass 482 (up to 4 years), Subclass 494 (regional, 5 years), and Subclass 186.
-- **English:** IELTS 5.0 overall, no minimum per band — the lowest bar in §2.2.
+- **English:** IELTS 5.0 overall, no minimum per band — the lowest bar in §1.2.
 - **Experience:** 482 needs 2 years at an acceptable meat processing establishment (or 9 months at an Australian plant on a 457/482); 186 requires 3 years in Australia.
 - **Skills check:** Practical assessment against Cert III Meat Processing by a MINTRAC-registered assessor, video-recorded with proof of identity.<sup><a id="cite-181"></a>[[181]](#ref-181)<a id="cite-182"></a>[[182]](#ref-182)<a id="cite-183"></a>[[183]](#ref-183)</sup>
 - **Pay:** Meat Industry Award and full CSIT (A$79,499); Category 3 regional plants can pay 90% (A$71,549).
@@ -1089,7 +1032,7 @@ Industry context: PALM workers make up about a third of the red meat processing 
 | Licensing | Business licence through OSS, plus a Ministry of Manpower (Kemnaker) training licence. Business code for technical training: KBLI 85571 (formerly 78421); hospitality and other training areas have separate codes. Foreign-owned providers may need a cooperation agreement with an accredited Indonesian training centre (LPK)<sup>[[115]](#ref-115)[[114]](#ref-114)</sup> |
 | Future changes | IA-CEPA General Review under way, with calls to raise the 67% cap<sup>[[116]](#ref-116)</sup> |
 
-Inside BSD City's D-HUB special economic zone, the zone's developer lists 100% foreign ownership among its facilities, which would allow a fully foreign-owned vocational school (Government Regulation 38/2024)<sup>[[268]](#ref-268)</sup>; this needs confirming by Indonesian counsel (§2.3.5).
+Inside BSD City's D-HUB special economic zone, the zone's developer lists 100% foreign ownership among its facilities, which would allow a fully foreign-owned vocational school (Government Regulation 38/2024)<sup>[[268]](#ref-268)</sup>; this needs confirming by Indonesian counsel (§1.3.5).
 
 #### D.3 Indonesian placement law (Law 18/2017 on the Protection of Indonesian Migrant Workers)
 
@@ -1167,7 +1110,7 @@ Screening came first: an employer passed only with at least one piece of evidenc
 | Demand | 25% | How continuously the employer hires in the Talent Hub's occupations | Job-ad sample from SEEK and Workforce Australia (25 Nov 2026); careers pages<sup><a id="cite-185"></a>[[185]](#ref-185)<a id="cite-216"></a>[[216]](#ref-216)<a id="cite-217"></a>[[217]](#ref-217)</sup> |
 | Sponsorship readiness | 25% | Current labour agreement, DAMA or sponsorship history | Home Affairs list of current labour agreements (current at 30 Sep 2026; checked 8 Dec 2026); DAMA lists; sponsored job ads<sup>[[130]](#ref-130)[[6]](#ref-6)[[66]](#ref-66)</sup> |
 | Cohort capacity | 20% | How many workers it could take per intake (Low 1–2 = 1 … High 20–100+ = 5) | Employer size and sites; reported cohort sizes (ARRCS, Programmed, Voyages)<sup>[[14]](#ref-14)[[21]](#ref-21)</sup> |
-| Occupation alignment | 20% | Match with the Talent Hub's strongest occupations (plant operators capped at Medium; scored before alignment with the final nine) | §2.2 eligibility findings matched to employer ads |
+| Occupation alignment | 20% | Match with the Talent Hub's strongest occupations (plant operators capped at Medium; scored before alignment with the final nine) | §1.2 eligibility findings matched to employer ads |
 | Southeast Asia readiness | 10% | Existing Filipino, Indonesian or other Southeast Asian workforce or recruitment | News, employer releases, PALM data, modern slavery statements, LinkedIn searches<sup><a id="cite-218"></a>[[218]](#ref-218)[[144]](#ref-144)[[132]](#ref-132)</sup> |
 
 Worked example: Programmed is rated 5 / 5 / 4 / 5 / 5, giving (0.25×5 + 0.25×5 + 0.2×4 + 0.2×5 + 0.1×5) × 20 = 96. Each employer's training model was recorded separately and not scored: A develops workers internally, B expects job-ready workers, C uses labour hire. Aged care employers were not run through this scale; they were shortlisted on evidence of sponsorship and Southeast Asian recruitment, and would need to be scored before final outreach.
@@ -1240,11 +1183,7 @@ Key lessons: the employer keeps the trust-critical parts (employer of record, se
 | Holmesglen (Muhammadiyah Foundation; centre at UMT) | Over 10,000 English-centre graduates; teacher and electrotechnology training<sup>[[270]](#ref-270)</sup> | Not a work pipeline | – |
 | Melbourne Polytechnic (Bali) | Not published | Not reported | – |
 
-### Appendix G: Australian labour market figures
-
-*In preparation.*
-
-### Appendix H: Indonesian labour data tables
+### Appendix G: Indonesian labour data tables
 
 The cleaned Indonesian datasets (files 00–13) are in the repository's [data/indonesia/](../data/indonesia) folder; the list of figures and data sources at the end of the References traces every figure to its file.
 
@@ -1252,7 +1191,7 @@ The cleaned Indonesian datasets (files 00–13) are in the repository's [data/in
 | --- | --- | --- |
 | 01 | Labour force activity by age group, 2008–2025 | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
 | 02 | Unemployed by age group and work history, 2021–2025 | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
-| 04 | Labour force activity by province, 2008–2026 (map, Figure 2.20) | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
+| 04 | Labour force activity by province, 2008–2026 (map, Figure 1.20) | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
 | 05–07 | Unemployment rates by age group, education and province | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
 | 08 | Employed by occupation (1-digit) × education, February 2026 | BPS Sakernas<sup>[[279]](#ref-279)</sup> |
 | 11 | BNSP-certified workers by province, 2026 | Kemnaker Satudata<sup>[[281]](#ref-281)</sup> |
@@ -1284,7 +1223,7 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 
 #### Numbered references
 
-*References 1–250 come from the Part 2 assessment (27 November 2026); 251 onward were added for this report. Part 1 references are still to be merged.*
+*References 1–250 come from the original assessment (27 November 2026); 251 onward were added for this report.*
 
 1. <a id="ref-1"></a>[^](#cite-1) Jobs and Skills Australia. ["Occupation Shortage List"](https://www.jobsandskills.gov.au/data/occupation-shortage). 2025 and 2026 releases.
 2. <a id="ref-2"></a>[^](#cite-2) Department of Home Affairs. ["Indonesia country profile"](https://www.homeaffairs.gov.au/research-and-statistics/statistics/country-profiles/profiles/indonesia). Page last updated 12 October 2026; tables saved 9 December 2026 (`data/australia/home-affairs/country_profile_indonesia.csv`).
@@ -1601,7 +1540,7 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 
 #### <a id="data-sources"></a>Data sources for the analyses
 
-*Every input used by the Part 2 models, keyed to the numbered list above. Raw files were downloaded or captured on 25–26 November 2026.*
+*Every input used by the models, keyed to the numbered list above. Raw files were downloaded or captured on 25–26 November 2026.*
 
 - **Occupation screen (379 occupations)** [[175]](#ref-175): [[1]](#ref-1) [[3]](#ref-3) [[16]](#ref-16) [[23]](#ref-23) [[123]](#ref-123) [[124]](#ref-124) [[125]](#ref-125) [[171]](#ref-171) [[176]](#ref-176) [[177]](#ref-177) [[178]](#ref-178) [[179]](#ref-179) [[180]](#ref-180) [[220]](#ref-220) [[221]](#ref-221) [[222]](#ref-222) [[223]](#ref-223)
 - **Job-ad sample** [[185]](#ref-185): [[216]](#ref-216) [[217]](#ref-217)
@@ -1616,25 +1555,24 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 
 | Figure | Title | Section | Data | Built by |
 | --- | --- | --- | --- | --- |
-| 2.1 | Temporary visa grants to Indonesians by category | §2.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00a) |
-| 2.2 | Top 10 occupations, temporary skilled visas to Indonesians | §2.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00b) |
-| 2.3 | Temporary skilled grants to Indonesians by state | §2.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00c) |
-| 2.4 | Indonesian temporary visa holders by visa | §2.1.2 | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` | code/figures.py (01) |
-| 2.5 | Penetration index, Indonesia vs Philippines | §2.1.2 | `data/outputs/ranking/indonesian_penetration_index_9occ.csv` | code/figures.py (02) |
-| 2.6 | Occupation funnel, 379 to 9 | §2.2 | `data/outputs/ranking/step1_…, step3_5_… CSVs` | code/figures.py (03) |
-| 2.7 | Penetration re-rank | §2.2 | `data/outputs/ranking/occupation_rerank_penetration.csv` | code/figures.py (04) |
-| 2.8 | Stream B suitability | §2.3.2 | `data/outputs/rto/stream_b_suitability.csv` | code/figures.py (05) |
-| 2.9 | Stream C time to visa-ready | §2.3.2 | `data/outputs/rto/stream_c_time_to_visa.csv` | code/figures.py (06) |
-| 2.10 | RTO partner ranking | §2.3.4 | `data/outputs/rto/rto_partner_ranking.csv` | code/figures.py (07) |
-| 2.11–2.12 | RTO offshore footprint; sites near BSD City | §2.3.4 | `data/market/rto_offshore_sites.csv` | exported from web-apps/RTO_offshore_footprint.html (08, 09) |
-| 2.13–2.19 | Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed) | §2.3.9 | `rules and employers cited in docs/SOURCES.md` | code/pathways.py (10–15, 21) |
-| 2.20 | Unemployment by province, February 2026 | §2.4 | `data/indonesia/04_activity_by_province_2008-2026.csv; indonesia-prov.geojson` | code/figures.py (16) |
-| 2.21 | Indonesian SSW workers in Japan by field | §2.4.3 | `data/international/japan_ssw_indonesians_jun2025.csv` | code/figures.py (18) |
-| 2.22 | Migrant worker placements by occupation | §2.4.4 | `data/indonesia/placements_by_occupation_2024.csv` | code/figures.py (19) |
-| 2.23 | Migrant worker placements by destination | §2.4.4 | `data/indonesia/13_migrant_worker_placements_2024.csv` | code/figures.py (20) |
-| 3.1 | Risk matrix (draft ratings) | §3 | `data/outputs/risk/risk_register.csv` | code/figures.py (22) |
+| 1.1 | Temporary visa grants to Indonesians by category | §1.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00a) |
+| 1.2 | Top 10 occupations, temporary skilled visas to Indonesians | §1.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00b) |
+| 1.3 | Temporary skilled grants to Indonesians by state | §1.1.1 | `data/australia/home-affairs/country_profile_indonesia.csv` | code/figures.py (00c) |
+| 1.4 | Indonesian temporary visa holders by visa | §1.1.2 | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` | code/figures.py (01) |
+| 1.5 | Penetration index, Indonesia vs Philippines | §1.1.2 | `data/outputs/ranking/indonesian_penetration_index_9occ.csv` | code/figures.py (02) |
+| 1.6 | Occupation funnel, 379 to 9 | §1.2 | `data/outputs/ranking/step1_…, step3_5_… CSVs` | code/figures.py (03) |
+| 1.7 | Penetration re-rank | §1.2 | `data/outputs/ranking/occupation_rerank_penetration.csv` | code/figures.py (04) |
+| 1.8 | Stream B suitability | §1.3.2 | `data/outputs/rto/stream_b_suitability.csv` | code/figures.py (05) |
+| 1.9 | Stream C time to visa-ready | §1.3.2 | `data/outputs/rto/stream_c_time_to_visa.csv` | code/figures.py (06) |
+| 1.10 | RTO partner ranking | §1.3.4 | `data/outputs/rto/rto_partner_ranking.csv` | code/figures.py (07) |
+| 1.11–1.12 | RTO offshore footprint; sites near BSD City | §1.3.4 | `data/market/rto_offshore_sites.csv` | exported from web-apps/RTO_offshore_footprint.html (08, 09) |
+| 1.13–1.19 | Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed) | §1.3.9 | `rules and employers cited in docs/SOURCES.md` | code/pathways.py (10–15, 21) |
+| 1.20 | Unemployment by province, February 2026 | §1.4 | `data/indonesia/04_activity_by_province_2008-2026.csv; indonesia-prov.geojson` | code/figures.py (16) |
+| 1.21 | Indonesian SSW workers in Japan by field | §1.4.3 | `data/international/japan_ssw_indonesians_jun2025.csv` | code/figures.py (18) |
+| 1.22 | Migrant worker placements by occupation | §1.4.4 | `data/indonesia/placements_by_occupation_2024.csv` | code/figures.py (19) |
+| 1.23 | Migrant worker placements by destination | §1.4.4 | `data/indonesia/13_migrant_worker_placements_2024.csv` | code/figures.py (20) |
+| 2.1 | Risk matrix (draft ratings) | §2 | `data/outputs/risk/risk_register.csv` | code/figures.py (22) |
 | A.1 | Occupations removed by each rule | Appendix A.1 | `data/outputs/ranking/step3_5_visa_x_demand_categorised.csv` | code/figures.py (A1) |
-| Part 1 figures | State employment growth map and supporting charts | §1.5, Appendix G | – | In preparation |
 
 **Data limits:** labour agreements were checked against the official Home Affairs list (current at 30 September 2026) and change over time; some tables (Japan SSW, PALM, RTO evidence, course durations) were transcribed from published documents; Census counts under about 100 are indicative; public BPS occupation data is 1-digit only.
 
