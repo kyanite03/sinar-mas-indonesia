@@ -75,14 +75,14 @@ R = [
   "Medium", "Medium", "Confirm with Indonesian counsel before structuring the campus; fall back to a 67% IA-CEPA joint venture",
   "Developer; Indonesian counsel", "268; 112"),
  ("R16", "Operational", "Carpentry skills mismatch",
-  "Carpentry skills mismatch: Australian timber framing versus Indonesian masonry",
-  "High", "Medium", "Framing-specific gap training; Stream B only", "RTO partner", "—"),
+  "Carpentry skills mismatch: Australian residential work is mainly timber framing, Indonesian construction mainly masonry (team judgement); industry has called for carpenter gap training",
+  "High", "Medium", "Framing-specific gap training; Stream B only", "RTO partner", "320"),
  ("R17", "Worker protection", "Recruitment debt and exploitation",
   "Recruitment debt and exploitation (August 2026: the ABF ordered a NSW aged care provider to repay A$118,197 recovered from 13 workers)",
   "Medium", "High", "Employer-paid model; licensed P3MI partner only; audit agents", "Talent Hub operator; P3MI partner", "299"),
  ("R18", "Worker protection", "Overstaying and cash work",
-  "Overstaying and cash work after arrival",
-  "Low", "Low–medium", "Pastoral care; a clear route to permanent residence", "Employers; Talent Hub (pre-departure)", "—"),
+  "Overstaying and cash work after arrival (about 1,800 Indonesian unlawful non-citizens in Australia at 30 June 2023, a third of them overstaying 15 years or more)",
+  "Low", "Low–medium", "Pastoral care; a clear route to permanent residence", "Employers; Talent Hub (pre-departure)", "321"),
 ]
 
 for r in R:
