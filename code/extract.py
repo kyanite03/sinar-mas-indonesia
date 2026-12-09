@@ -18,6 +18,7 @@ One function per source batch, merged from three earlier scripts with their code
   ivi_profiles_anzsco()   JSA Internet Vacancy Index, Your Career profile pages, ABS EQ07a/EQ09,
                           ANZSCO 2022 structure and title index, JSA OSL/OSD report tables
   bp0019()                Home Affairs BP0019 pivot cache -> Indonesia and four peer countries
+  country_profile()       Home Affairs Indonesia country profile page (tables 1-4) -> one long table
 Each function writes to a staging folder; route() then moves every file to its place in data/.
 """
 import argparse, csv, datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, tempfile
@@ -50,6 +51,7 @@ ROUTE = {
     "anzsco_2022_structure.csv": "australia/abs", "anzsco_2022_title_index.csv": "reference",
     "osl_2026_key_findings_tables.csv": "reference", "osd_2026_report_tables.csv": "reference",
     "bp0019_indonesia_and_peers.csv": "australia/home-affairs",
+    "country_profile_indonesia.csv": "australia/home-affairs",
 }
 BP0019_COUNTRIES = {"Indonesia", "India", "Philippines", "Vietnam", "Nepal"}
 
@@ -834,6 +836,52 @@ def bp0019(D, O):
     os.remove(OUT)
 
 
+def country_profile(R, O):
+    """Home Affairs "Country profile - Indonesia" (saved page) -> table, period, row, column, value.
+
+    Tables: 1 permanent places by category; 2 temporary visa grants by category; 3 top occupations
+    (columns: temporary skilled, skill stream; rank 1-10 within each year); 4 state shares (%)."""
+    from html.parser import HTMLParser
+
+    class Tables(HTMLParser):
+        def __init__(self):
+            super().__init__(); self.tables, self.row, self.cell = [], None, None
+        def handle_starttag(self, t, a):
+            if t == "table": self.tables.append([])
+            elif t == "tr": self.row = []
+            elif t in ("td", "th") and self.row is not None: self.cell = ""
+        def handle_endtag(self, t):
+            if t in ("td", "th") and self.cell is not None:
+                self.row.append(re.sub(r"[\s\u200b]+", " ", self.cell).strip()); self.cell = None
+            elif t == "tr" and self.row is not None:
+                self.tables[-1].append(self.row); self.row = None
+        def handle_data(self, d):
+            if self.cell is not None: self.cell += d
+
+    p = Tables(); p.feed(Path(R, "country_profile_indonesia.html").read_text(encoding="utf-8", errors="replace"))
+    t1, t2, t3, t4 = p.tables[:4]
+    num = lambda v: "" if v in ("n/a", "") else int(v.replace(",", ""))
+    clean = lambda v: re.sub(r" \d$", "", v)            # drop footnote markers ("Visitor 1")
+    out = []
+    for name, t in (("1 permanent places", t1), ("2 temporary visa grants", t2)):
+        years = t[0][1:]
+        for r in t[1:]:
+            out += [[name, y, clean(r[0]), "grants", num(v)] for y, v in zip(years, r[1:])]
+    year, rank = None, 0
+    for r in t3[1:]:
+        if len(r) == 5: year, r, rank = r[0], r[1:], 0
+        rank += 1
+        out.append(["3 top occupations", year, r[0], f"temporary skilled (rank {rank})", num(r[1])])
+        out.append(["3 top occupations", year, r[2], f"skill stream (rank {rank})", num(r[3])])
+    states, block = t4[0][1:], None
+    for r in t4[1:]:
+        if len(r) == 1: block = r[0]; continue
+        out += [["4 state shares (%)", block, r[0], st, num(v)] for st, v in zip(states, r[1:])]
+    assert len(t2) == 7 and len(t3) == 41 and sum(1 for r in out if r[0].startswith("4")) == 48, "page layout changed"
+    with open(f"{O}/country_profile_indonesia.csv", "w", newline="") as fo:
+        w = csv.writer(fo); w.writerow(["table", "period", "row", "column", "value"]); w.writerows(out)
+
+
 def job_listings(O):
     """Stack the two listing files into one table with shared column names."""
     s = pd.read_csv(f"{O}/vacancies_seek_listings.csv", dtype=str, keep_default_na=False)
@@ -884,6 +932,8 @@ def main():
         job_listings(O)
         print("IVI, Your Career, ANZSCO")
         ivi_profiles_anzsco(str(flat), str(flat), str(O))
+        print("Home Affairs country profile (Indonesia)")
+        country_profile(str(flat), str(O))
         if a.bp0019:
             bp0019(str(a.bp0019), str(O))
         route(O, a.out / "data")

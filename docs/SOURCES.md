@@ -46,6 +46,8 @@ Temporary resident (skilled) report, 31 Dec 2025 (BR0008; PDF): https://www.home
 
 Combined skilled occupation list (CSOL / MLTSSL / STSOL / ROL, visa subclasses, caveats, assessing authority) — 714 records, captured verbatim from the JSON embedded in https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list (fields still contain HTML markup).
 
+Country profile – Indonesia (page last updated 12 Oct 2026; saved 9 Dec 2026 as `country_profile_indonesia.html`): https://www.homeaffairs.gov.au/research-and-statistics/statistics/country-profiles/profiles/indonesia. Its four tables (permanent places, temporary visa grants, top occupations, state shares) feed `australia/home-affairs/country_profile_indonesia.csv` and figures 00a–00c.
+
 ### Other Australian sources (not rebuilt by `code/extract.py`)
 | Data file | Source |
 |---|---|

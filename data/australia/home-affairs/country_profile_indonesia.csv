@@ -1,0 +1,193 @@
+table,period,row,column,value
+1 permanent places,2021–22,Business Innovation and Investment,grants,116
+1 permanent places,2022–23,Business Innovation and Investment,grants,15
+1 permanent places,2023–24,Business Innovation and Investment,grants,8
+1 permanent places,2024–25,Business Innovation and Investment,grants,0
+1 permanent places,2021–22,Employer Sponsored,grants,218
+1 permanent places,2022–23,Employer Sponsored,grants,306
+1 permanent places,2023–24,Employer Sponsored,grants,297
+1 permanent places,2024–25,Employer Sponsored,grants,330
+1 permanent places,2021–22,Skilled Independent,grants,25
+1 permanent places,2022–23,Skilled Independent,grants,163
+1 permanent places,2023–24,Skilled Independent,grants,213
+1 permanent places,2024–25,Skilled Independent,grants,169
+1 permanent places,2021–22,State/Territory Nominated,grants,171
+1 permanent places,2022–23,State/Territory Nominated,grants,192
+1 permanent places,2023–24,State/Territory Nominated,grants,189
+1 permanent places,2024–25,State/Territory Nominated,grants,255
+1 permanent places,2021–22,Regional,grants,109
+1 permanent places,2022–23,Regional,grants,138
+1 permanent places,2023–24,Regional,grants,161
+1 permanent places,2024–25,Regional,grants,155
+1 permanent places,2021–22,Global Talent (Independent),grants,37
+1 permanent places,2022–23,Global Talent (Independent),grants,34
+1 permanent places,2023–24,Global Talent (Independent),grants,21
+1 permanent places,2024–25,Global Talent (Independent),grants,22
+1 permanent places,2021–22,National Innovation,grants,
+1 permanent places,2022–23,National Innovation,grants,
+1 permanent places,2023–24,National Innovation,grants,
+1 permanent places,2024–25,National Innovation,grants,0
+1 permanent places,2021–22,Partner,grants,1159
+1 permanent places,2022–23,Partner,grants,899
+1 permanent places,2023–24,Partner,grants,845
+1 permanent places,2024–25,Partner,grants,852
+1 permanent places,2021–22,All other categories,grants,131
+1 permanent places,2022–23,All other categories,grants,156
+1 permanent places,2023–24,All other categories,grants,105
+1 permanent places,2024–25,All other categories,grants,196
+1 permanent places,2021–22,Total places granted,grants,1966
+1 permanent places,2022–23,Total places granted,grants,1903
+1 permanent places,2023–24,Total places granted,grants,1839
+1 permanent places,2024–25,Total places granted,grants,1979
+2 temporary visa grants,2021–22,Visitor,grants,32106
+2 temporary visa grants,2022–23,Visitor,grants,116912
+2 temporary visa grants,2023–24,Visitor,grants,93556
+2 temporary visa grants,2024–25,Visitor,grants,96785
+2 temporary visa grants,2021–22,Student,grants,7789
+2 temporary visa grants,2022–23,Student,grants,14765
+2 temporary visa grants,2023–24,Student,grants,10251
+2 temporary visa grants,2024–25,Student,grants,11103
+2 temporary visa grants,2021–22,Temporary Resident (Skilled Employment),grants,779
+2 temporary visa grants,2022–23,Temporary Resident (Skilled Employment),grants,1129
+2 temporary visa grants,2023–24,Temporary Resident (Skilled Employment),grants,1228
+2 temporary visa grants,2024–25,Temporary Resident (Skilled Employment),grants,1939
+2 temporary visa grants,2021–22,Working Holiday Maker,grants,1352
+2 temporary visa grants,2022–23,Working Holiday Maker,grants,8127
+2 temporary visa grants,2023–24,Working Holiday Maker,grants,9016
+2 temporary visa grants,2024–25,Working Holiday Maker,grants,13574
+2 temporary visa grants,2021–22,Other temporary visa grants,grants,2636
+2 temporary visa grants,2022–23,Other temporary visa grants,grants,8355
+2 temporary visa grants,2023–24,Other temporary visa grants,grants,5943
+2 temporary visa grants,2024–25,Other temporary visa grants,grants,5080
+2 temporary visa grants,2021–22,Total temporary visa grants,grants,44662
+2 temporary visa grants,2022–23,Total temporary visa grants,grants,149288
+2 temporary visa grants,2023–24,Total temporary visa grants,grants,119994
+2 temporary visa grants,2024–25,Total temporary visa grants,grants,128481
+3 top occupations,2024–25,Chefs,temporary skilled (rank 1),268
+3 top occupations,2024–25,Chefs,skill stream (rank 1),59
+3 top occupations,2024–25,Cafe and restaurant managers,temporary skilled (rank 2),72
+3 top occupations,2024–25,Early childhood (pre-primary school) teachers,skill stream (rank 2),50
+3 top occupations,2024–25,Mechanical engineering draftspersons and technicians,temporary skilled (rank 3),62
+3 top occupations,2024–25,Accountants,skill stream (rank 3),44
+3 top occupations,2024–25,Cooks,temporary skilled (rank 4),52
+3 top occupations,2024–25,Software and applications programmers,skill stream (rank 4),34
+3 top occupations,2024–25,Accountants,temporary skilled (rank 5),50
+3 top occupations,2024–25,Architects and landscape architects,skill stream (rank 5),25
+3 top occupations,2024–25,Metal fitters and machinists,temporary skilled (rank 6),47
+3 top occupations,2024–25,Civil engineering professionals,skill stream (rank 6),21
+3 top occupations,2024–25,Advertising and marketing professionals,temporary skilled (rank 7),33
+3 top occupations,2024–25,Chemical and materials engineers,skill stream (rank 7),19
+3 top occupations,2024–25,Bakers and pastrycooks,temporary skilled (rank 8),33
+3 top occupations,2024–25,Child carers,skill stream (rank 8),16
+3 top occupations,2024–25,Software and applications programmers,temporary skilled (rank 9),28
+3 top occupations,2024–25,Registered nurses,skill stream (rank 9),15
+3 top occupations,2024–25,Motor mechanics,temporary skilled (rank 10),22
+3 top occupations,2024–25,Mining engineers,skill stream (rank 10),13
+3 top occupations,2023–24,Chefs,temporary skilled (rank 1),142
+3 top occupations,2023–24,Chefs,skill stream (rank 1),115
+3 top occupations,2023–24,Mechanical engineering draftspersons and technicians,temporary skilled (rank 2),69
+3 top occupations,2023–24,Accountants,skill stream (rank 2),45
+3 top occupations,2023–24,Cooks,temporary skilled (rank 3),37
+3 top occupations,2023–24,Early childhood (pre-primary school) teachers,skill stream (rank 3),44
+3 top occupations,2023–24,Deck and fishing hands,temporary skilled (rank 4),34
+3 top occupations,2023–24,Software and applications programmers,skill stream (rank 4),37
+3 top occupations,2023–24,Motor mechanics,temporary skilled (rank 5),24
+3 top occupations,2023–24,Registered nurses,skill stream (rank 5),28
+3 top occupations,2023–24,Accountants,temporary skilled (rank 6),22
+3 top occupations,2023–24,Civil engineering professionals,skill stream (rank 6),15
+3 top occupations,2023–24,Cafe and restaurant managers,temporary skilled (rank 7),21
+3 top occupations,2023–24,"Industrial, mechanical and production engineers",skill stream (rank 7),15
+3 top occupations,2023–24,Metal fitters and machinists,temporary skilled (rank 8),21
+3 top occupations,2023–24,Other engineering professionals,skill stream (rank 8),14
+3 top occupations,2023–24,Civil engineering professionals,temporary skilled (rank 9),17
+3 top occupations,2023–24,ICT business and systems analysts,skill stream (rank 9),13
+3 top occupations,2023–24,Software and applications programmers,temporary skilled (rank 10),17
+3 top occupations,2023–24,Cooks,skill stream (rank 10),12
+3 top occupations,2022–23,Chefs,temporary skilled (rank 1),152
+3 top occupations,2022–23,Early childhood (pre-primary school) teachers,skill stream (rank 1),66
+3 top occupations,2022–23,Deck and fishing hands,temporary skilled (rank 2),47
+3 top occupations,2022–23,Chefs,skill stream (rank 2),60
+3 top occupations,2022–23,Mechanical engineering draftspersons and technicians,temporary skilled (rank 3),33
+3 top occupations,2022–23,Accountants,skill stream (rank 3),40
+3 top occupations,2022–23,Software and applications programmers,temporary skilled (rank 4),30
+3 top occupations,2022–23,Registered nurses,skill stream (rank 4),36
+3 top occupations,2022–23,Accountants,temporary skilled (rank 5),23
+3 top occupations,2022–23,Software and applications programmers,skill stream (rank 5),28
+3 top occupations,2022–23,Cooks,temporary skilled (rank 6),22
+3 top occupations,2022–23,Cafe and restaurant managers,skill stream (rank 6),19
+3 top occupations,2022–23,Motor mechanics,temporary skilled (rank 7),20
+3 top occupations,2022–23,Cooks,skill stream (rank 7),17
+3 top occupations,2022–23,Advertising and marketing professionals,temporary skilled (rank 8),19
+3 top occupations,2022–23,ICT business and systems analysts,skill stream (rank 8),16
+3 top occupations,2022–23,ICT business and systems analysts,temporary skilled (rank 9),17
+3 top occupations,2022–23,Secondary school teachers,skill stream (rank 9),15
+3 top occupations,2022–23,Cafe and restaurant managers,temporary skilled (rank 10),16
+3 top occupations,2022–23,General practitioners and resident medical officers,skill stream (rank 10),13
+3 top occupations,2021–22,Chefs,temporary skilled (rank 1),106
+3 top occupations,2021–22,Chefs,skill stream (rank 1),55
+3 top occupations,2021–22,Deck and fishing hands,temporary skilled (rank 2),51
+3 top occupations,2021–22,Accountants,skill stream (rank 2),50
+3 top occupations,2021–22,Accountants,temporary skilled (rank 3),33
+3 top occupations,2021–22,Software and applications programmers,skill stream (rank 3),24
+3 top occupations,2021–22,Mechanical engineering draftspersons and technicians,temporary skilled (rank 4),29
+3 top occupations,2021–22,Early childhood (pre-primary school) teachers,skill stream (rank 4),20
+3 top occupations,2021–22,Software and applications programmers,temporary skilled (rank 5),27
+3 top occupations,2021–22,Registered nurses,skill stream (rank 5),19
+3 top occupations,2021–22,"Auditors, company secretaries and corporate treasurers",temporary skilled (rank 6),12
+3 top occupations,2021–22,Cooks,skill stream (rank 6),16
+3 top occupations,2021–22,Mining engineers,temporary skilled (rank 7),11
+3 top occupations,2021–22,Civil engineering professionals,skill stream (rank 7),14
+3 top occupations,2021–22,ICT business and systems analysts,temporary skilled (rank 8),10
+3 top occupations,2021–22,Cafe and restaurant managers,skill stream (rank 8),12
+3 top occupations,2021–22,Cooks,temporary skilled (rank 9),10
+3 top occupations,2021–22,"Auditors, company secretaries and corporate treasurers",skill stream (rank 9),10
+3 top occupations,2021–22,Cafe and restaurant managers,temporary skilled (rank 10),8
+3 top occupations,2021–22,General practitioners and resident medical officers,skill stream (rank 10),9
+4 state shares (%),Census 2021 (%),Of all persons,NSW,32
+4 state shares (%),Census 2021 (%),Of all persons,Vic,26
+4 state shares (%),Census 2021 (%),Of all persons,Qld,20
+4 state shares (%),Census 2021 (%),Of all persons,SA,7
+4 state shares (%),Census 2021 (%),Of all persons,WA,10
+4 state shares (%),Census 2021 (%),Of all persons,Tas,2
+4 state shares (%),Census 2021 (%),Of all persons,NT,1
+4 state shares (%),Census 2021 (%),Of all persons,ACT,2
+4 state shares (%),Census 2021 (%),Of Indonesian-born,NSW,44
+4 state shares (%),Census 2021 (%),Of Indonesian-born,Vic,24
+4 state shares (%),Census 2021 (%),Of Indonesian-born,Qld,10
+4 state shares (%),Census 2021 (%),Of Indonesian-born,SA,3
+4 state shares (%),Census 2021 (%),Of Indonesian-born,WA,16
+4 state shares (%),Census 2021 (%),Of Indonesian-born,Tas,1
+4 state shares (%),Census 2021 (%),Of Indonesian-born,NT,2
+4 state shares (%),Census 2021 (%),Of Indonesian-born,ACT,2
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,NSW,29
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,Vic,23
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,Qld,12
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,SA,5
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,WA,18
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,Tas,6
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,NT,4
+4 state shares (%),Permanent additions - 2024–25 (%),Skill stream,ACT,3
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,NSW,35
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,Vic,27
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,Qld,13
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,SA,3
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,WA,18
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,Tas,1
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,NT,3
+4 state shares (%),Permanent additions - 2024–25 (%),Family stream,ACT,1
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,NSW,37
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,Vic,37
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,Qld,9
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,SA,6
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,WA,8
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,Tas,0
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,NT,0
+4 state shares (%),Temporary visa grants - 2024–25 (%),International student visa grants,ACT,3
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,NSW,46
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,Vic,15
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,Qld,12
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,SA,3
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,WA,20
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,Tas,1
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,NT,3
+4 state shares (%),Temporary visa grants - 2024–25 (%),Temporary Resident (Skilled Employment) visa (primary) grants,ACT,0

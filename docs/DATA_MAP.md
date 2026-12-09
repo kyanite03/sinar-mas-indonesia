@@ -33,6 +33,9 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 by `code/pathway
 
 | Figure | File | Data | Built by the analysis step |
 |---|---|---|---|
+| 00a Temporary visa grants to Indonesians by category, 2021–22 to 2024–25 | `figures/1_opportunity/00a_visa_grants.png` | `data/australia/home-affairs/country_profile_indonesia.csv` (table 2) | – |
+| 00b Top 10 occupations, temporary skilled visas to Indonesians, 2024–25 | `figures/1_opportunity/00b_top_occupations.png` | `data/australia/home-affairs/country_profile_indonesia.csv` (table 3) | – |
+| 00c Temporary skilled (primary) grants to Indonesians by state, 2024–25 | `figures/1_opportunity/00c_state_shares.png` | `data/australia/home-affairs/country_profile_indonesia.csv` (table 4) | – |
 | 01 Indonesian temporary visa holders by visa | `figures/1_opportunity/01_temp_visas.png` | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` (30 Sep 2026) | – |
 | 02 Indonesian penetration index, vs the Philippines | `figures/1_opportunity/02_penetration_index.png` | `data/outputs/ranking/indonesian_penetration_index_9occ.csv` | 05 |
 | 03 From 379 occupations to the final nine | `figures/2_occupation_access/03_funnel.png` | `data/outputs/screen/academy_occupation_scores.csv`; `data/outputs/ranking/step1_…`, `step3_5_…` | 01, 05 |

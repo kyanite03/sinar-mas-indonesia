@@ -32,3 +32,4 @@ australia/abs/anzsco_2022_structure.csv,1076,"ABS ANZSCO 2022 structure, Table 5
 reference/anzsco_2022_title_index.csv,3269,ABS ANZSCO 2022 title index,raw_data (see _coverage.csv),alternative titles and specialisations (use to map job-ad titles to codes)
 reference/osl_2026_key_findings_tables.csv,298,JSA 2026 OSL Key Findings figures/tables,raw_data (see _coverage.csv),"tidy long: sheet, row_label, column, value"
 reference/osd_2026_report_tables.csv,270,JSA 2026 OSD report figures/tables,raw_data (see _coverage.csv),tidy long; includes shortage-driver shares by unit group
+australia/home-affairs/country_profile_indonesia.csv,192,Home Affairs Country profile - Indonesia (last updated 12 Oct 2026),country_profile_indonesia.html,tables 1-4 in long form; footnote markers dropped from row labels

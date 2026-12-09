@@ -2,7 +2,8 @@
 
 Run from anywhere: python3 code/figures.py        (the map also needs geopandas)
 
-figures/1_opportunity/        01 temporary visa holders (BP0019)        02 penetration index (Census 2021)
+figures/1_opportunity/        00a-00c visa grants, top occupations, state shares (Home Affairs country profile)
+                              01 temporary visa holders (BP0019)        02 penetration index (Census 2021)
 figures/2_occupation_access/  03 funnel  04 re-rank  A1 unrealistic rules (steps 1-7, code/analysis/05_jobs_visa_funnel.py)
 figures/3_delivery_model/     05 Stream B  06 Stream C  07 RTO ranking (code/analysis/06_rto_and_streams.py)
 figures/4_worker_supply/      16 unemployment map  17 senior-secondary unemployment  18 Japan SSW
@@ -11,6 +12,7 @@ Not built here: 08-09 are exports of web-apps/RTO_offshore_footprint.html and 10
 docs/DATA_MAP.md lists the data file behind each figure.
 """
 import os, matplotlib; matplotlib.use("Agg")
+import matplotlib.ticker
 import matplotlib.pyplot as plt
 import pandas as pd
 from pathlib import Path
@@ -43,6 +45,40 @@ def save(fig, name, title, sub=None):
         fig.text(0.01, 0.995 - 0.075*(4/fig.get_figheight()), sub, ha="left", va="top", color=MUTE, fontsize=9.5)
     (FIG / name).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(FIG / name, facecolor="white"); plt.close(fig)
+
+# 00a-00c Home Affairs country profile, Indonesia (Tables 2-4; page last updated 12 Oct 2026)
+cp = pd.read_csv(J("australia", "home-affairs", "country_profile_indonesia.csv"))
+t2 = cp[cp.table == "2 temporary visa grants"]
+years = list(dict.fromkeys(t2.period))
+SER = [("Working Holiday Maker", "Working Holiday Maker", SEQ[5]), ("Student", "Student", SEQ[2]),
+       ("Temporary Resident (Skilled Employment)", "Temporary skilled (incl. family)", ORANGE)]
+fig, ax = plt.subplots(figsize=(8, 3.8))
+for row, lab, c in SER:
+    v = [int(x) for x in t2[t2.row == row].set_index("period").value.reindex(years)]
+    ax.plot(years, v, color=c, lw=2, marker="o", ms=7, mec="white", mew=1.5, label=lab)
+    ax.text(len(years) - 1 + 0.08, v[-1], f"{v[-1]:,}", va="center", fontsize=9, color=INK)
+ax.yaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True); ax.set_xlim(-0.2, len(years) - 0.5); ax.set_ylim(0)
+ax.tick_params(axis="x", length=0); ax.set_ylabel("Visa grants to Indonesian nationals")
+ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda x, _: f"{x:,.0f}")); ax.legend(frameon=False, loc="lower right", bbox_to_anchor=(0.97, 0.16))
+sk = t2[t2.row == SER[2][0]].set_index("period").value
+save(fig, "1_opportunity/00a_visa_grants.png", f"Skilled visa grants to Indonesians rose {sk[years[-1]] / sk[years[0]] - 1:.0%} in three years",
+     f"Temporary visa grants by category, {years[0]} to {years[-1]} (Home Affairs, Indonesia country profile)")
+
+FINAL9 = {"Chefs", "Cooks", "Metal fitters and machinists", "Motor mechanics"}
+t3 = cp[(cp.table == "3 top occupations") & (cp.period == years[-1]) & cp.column.str.startswith("temporary skilled")]
+fig, ax = plt.subplots(figsize=(8, 4.2))
+hbar(ax, t3.row.str.replace("Mechanical engineering draftspersons and technicians", "Mech. engineering draftspersons/technicians").tolist(),
+     t3.value.tolist(), [ORANGE if o in FINAL9 else SEQ[3] for o in t3.row], xlabel=f"Temporary skilled visa grants to Indonesians, {years[-1]}")
+save(fig, "1_opportunity/00b_top_occupations.png", "Chef is by far the largest occupation for Indonesian skilled visas",
+     f"Top 10 occupations, {years[-1]}; orange = in our final nine (Home Affairs, Indonesia country profile)")
+
+t4 = cp[(cp.table == "4 state shares (%)") & (cp.row == "Temporary Resident (Skilled Employment) visa (primary) grants")]
+t4 = t4[t4.value > 0].sort_values("value", ascending=False, kind="stable")
+fig, ax = plt.subplots(figsize=(8, 3.4))
+hbar(ax, t4.column.tolist(), t4.value.tolist(), [SEQ[5] if st in ("NSW", "WA") else SEQ[2] for st in t4.column],
+     fmt="{:.0f}%", xlabel=f"Share of temporary skilled (primary) visa grants to Indonesians, {years[-1]}")
+save(fig, "1_opportunity/00c_state_shares.png", "NSW and WA take two-thirds of Indonesian skilled visa grants",
+     f"By state or territory of grant, {years[-1]}; ACT 0% (Home Affairs, Indonesia country profile)")
 
 # 1 funnel
 f35 = pd.read_csv(J("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv"))
