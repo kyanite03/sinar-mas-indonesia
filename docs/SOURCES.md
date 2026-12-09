@@ -6,9 +6,16 @@
 
 ## 1. Raw downloads
 
-The raw files are **not published**. Each entry links to the original source so any file can be downloaded again. To rebuild the Australian data with `code/extract.py`, put the downloads in `zz_ignore/3_public_repo_support/raw-data/australia/` (gitignored), using the folder names below.
+The raw files are **not published**, but every one can be downloaded again from the links below.
 
-Retrieved 25 Nov 2026 (AEDT) via browser. Files are unmodified downloads or verbatim API/page captures. No cleaning, analysis or interpretation.
+**To rebuild the Australian data:**
+
+1. Download the files into a `raw-data/` folder at the repository root. Git ignores this folder, so nothing in it is committed.
+2. Run `python3 code/extract.py`.
+
+Folder layout doesn't matter: `extract.py` finds each file by name, so a single flat folder works. The folder names below only group the sources. If a file is missing, the script names it; search this page for that name to find its link.
+
+The files were downloaded on 25 Nov 2026 (AEDT) and saved exactly as published (unmodified files, or verbatim API and page captures).
 
 ### jobs_skills_australia/
 | Folder | File | Source |

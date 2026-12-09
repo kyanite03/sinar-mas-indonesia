@@ -1,6 +1,9 @@
 # Internal material - never commit
 zz_ignore/
 
+# Raw third-party downloads - not published (links in docs/SOURCES.md)
+raw-data/
+
 # Python
 __pycache__/
 *.pyc

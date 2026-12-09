@@ -170,7 +170,7 @@ python3 code/pathways.py
 # reports (HTML with every figure embedded)
 quarto render reports/Ranking_Methodology_v2.qmd
 quarto render reports/RTO_Partner_Model_BSD.qmd
-# datasets: needs the raw downloads in zz_ignore/3_public_repo_support/raw-data/australia/ (see docs/SOURCES.md)
+# datasets: needs the raw downloads in raw-data/ at the repository root, any layout (see docs/SOURCES.md)
 python3 code/extract.py --out /tmp/rebuild   # or no --out to overwrite data/ in place
 ```
 

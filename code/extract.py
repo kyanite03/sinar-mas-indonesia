@@ -1,7 +1,8 @@
 """Raw downloads -> the CSVs in data/australia, data/market and data/reference. No network access.
 
-The raw files are not published (see docs/SOURCES.md for where each one comes from). Put them in
-zz_ignore/3_public_repo_support/raw-data/australia/ with the folder layout listed there, then run from anywhere:
+The raw files are not published: docs/SOURCES.md gives the download link for each one. Save them
+anywhere inside raw-data/ at the repository root (gitignored). Folder layout does not matter: files are
+found by name, so one flat folder works. Then run from anywhere:
 
     python3 code/extract.py                 # rebuild data/ in place
     python3 code/extract.py --out /tmp/x    # write to another folder instead (same sub-folders)
@@ -347,7 +348,7 @@ def jsa_abs_home_affairs(R, O, report_txt):
         print('  skipped visa_482_grants_by_occupation/by_citizenship: no PDF text (install poppler-utils)')
 
 def osl2025_listings_dewr(R2, R1, O, AAPL_TXT):
-    """R2: raw folder with sub-folders; R1: flat folder; O: staging folder; AAPL_TXT: text of the DEWR PDF or None."""
+    """R2: raw folder (unused; kept for the call signature); R1: flat folder; O: staging folder; AAPL_TXT: text of the DEWR PDF or None."""
     def write(name, header, data):
         with open(f"{O}/{name}", 'w', newline='', encoding='utf-8') as f:
             w = csv.writer(f); w.writerow(header); w.writerows(data)
@@ -388,7 +389,7 @@ def osl2025_listings_dewr(R2, R1, O, AAPL_TXT):
 
     # ---------- 1/2. 2025 OSL with state & territory ratings ----------
     ST = ['NSW', 'VIC', 'QLD', 'SA', 'WA', 'TAS', 'NT', 'ACT']
-    J = f"{R2}/jobs_skills_australia/occupation_shortage_list_2025"
+    J = R1  # files are found by name in the flat folder
     for fname, sheet, look, outname in [
             ('2025 Occupation Shortage List - 6 digit ANZSCO and OSCA.xlsx', '2025 OSL (ANZSCO 2022)', osl26_anz, 'shortage_status_occupation_2025_by_state.csv'),
             ('2025 Unit Group Shortage List - 4 digit ANZSCO.xlsx', '2025 Unit group Shortage List', ug26, 'shortage_status_unit_group_2025_by_state.csv')]:
@@ -410,7 +411,7 @@ def osl2025_listings_dewr(R2, R1, O, AAPL_TXT):
     # ---------- 3. Workforce Australia listings ----------
     # Ad text is used only for the sponsorship flag and is not written out: it holds recruiters' names, emails and phone numbers.
     wa_rows, counts = [], []
-    for f in sorted(glob.glob(f"{R2}/workforce_australia/*.json")):
+    for f in sorted(glob.glob(f"{R1}/workforce_australia_vacancies_*.json")):
         d = json.load(open(f, encoding='utf-8'))
         sector = d['sector']
         for q in d['queries']:
@@ -439,7 +440,7 @@ def osl2025_listings_dewr(R2, R1, O, AAPL_TXT):
 
     # ---------- 4. SEEK listings ----------
     sk_rows = []
-    for f in sorted(glob.glob(f"{R2}/seek/*.json")):
+    for f in sorted(glob.glob(f"{R1}/seek_search_results_*.json")):
         d = json.load(open(f, encoding='utf-8'))
         sector = re.search(r'seek_search_results_(.+)_\d{4}-\d\d-\d\d', f).group(1)
         for p in d['pages']:
@@ -912,7 +913,8 @@ def route(O, data):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--raw", default=ROOT / "zz_ignore" / "3_public_repo_support" / "raw-data" / "australia", type=Path)
+    ap.add_argument("--raw", default=ROOT / "raw-data", type=Path,
+                    help="folder holding the raw downloads, any layout (default: raw-data/ at the repository root)")
     ap.add_argument("--out", default=ROOT, type=Path, help="folder that holds data/ (default: the repository)")
     ap.add_argument("--bp0019", type=Path, help="unzipped BP0019 xlsx folder (optional)")
     a = ap.parse_args()
@@ -920,11 +922,15 @@ def main():
         flat, O = Path(tmp) / "flat", Path(tmp) / "out"
         flat.mkdir(); O.mkdir()
         names = Counter()
+        if not a.raw.is_dir():
+            sys.exit(f"No raw folder at {a.raw}. Download the files listed in docs/SOURCES.md into it (any layout), "
+                     "or point --raw at the folder that holds them.")
         for p in a.raw.rglob("*"):
-            if p.is_file():
+            if p.is_file() and not p.name.startswith(".") and p.name not in names:
                 names[p.name] += 1
                 (flat / p.name).symlink_to(p.resolve())
-        assert max(names.values()) == 1, [n for n, c in names.items() if c > 1]
+            elif p.is_file() and p.name in names:
+                print(f"  note: {p.name} appears more than once under {a.raw}; using the first copy")
         print("JSA / ABS / Home Affairs")
         jsa_abs_home_affairs(str(flat), str(O), pdf_text(flat / "VISAtemp-res-skilled-report-31-dec-2025.pdf", tmp))
         print("2025 OSL, listings, DEWR")
@@ -940,4 +946,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except FileNotFoundError as e:
+        sys.exit(f"Missing raw file: {Path(e.filename or '?').name}\n"
+                 "Search docs/SOURCES.md for that file name to find its download link, save it anywhere in raw-data/, "
+                 "and run again.")
