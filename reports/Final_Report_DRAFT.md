@@ -648,7 +648,7 @@ Indonesians working abroad are a further pool, though much of their experience i
 - **Care:** about 60,000 care-related placements (caregiver 52,029; informal elderly caretaker 3,833; care worker 1,562; nursing home 1,467; female caregiver 934)<sup>[[285]](#ref-285)</sup>. Most caregivers work in private households in Taiwan and Hong Kong, often paid in cash, so their experience may not meet ANMAC or Community Work Australia evidence rules.
 - **Australia:** the BP2MI destination table lists only 2 placements to Australia in 2024<sup>[[281]](#ref-281)</sup>. BPS reports 1,048 placements to the Australia and Oceania region, led by Jawa Timur (396) and Bali (168)<sup><a id="cite-286"></a>[[286]](#ref-286)</sup>. That figure covers the whole region (Australia is not reported separately), and New Zealand alone accounts for 291 in the BP2MI table: the registered channel barely reaches Australia. Indonesians hired directly on 482 visas (2,696 primary holders) do not pass through these registered channels<sup>[[253]](#ref-253)</sup>.
 
-![Figure 1.22: Indonesian migrant worker placements by occupation, 2024 (orange = care jobs, including babysitting)](../figures/4_worker_supply/19_pmi_occupations.png)
+![Figure 1.22: Indonesian migrant worker placements by occupation, 2024 (care jobs highlighted, including babysitting)](../figures/4_worker_supply/19_pmi_occupations.png)
 
 ![Figure 1.23: Indonesian migrant worker placements by destination, 2024](../figures/4_worker_supply/20_pmi_destinations.png)
 

@@ -219,7 +219,7 @@ care_rank = pb.occupation_en.tolist().index("Caregiver") + 1
 fig, ax = plt.subplots(figsize=(8, 4))
 hbar(ax, pb.occupation_en.tolist(), pb.value.tolist(), [ORANGE if c == "yes" else BLUE for c in pb.care_related], xlabel="Indonesian migrant worker placements, 2024")
 save(fig, "4_worker_supply/19_pmi_occupations.png", f"Caregiver is the {['', 'largest', 'second-largest', 'third-largest'][care_rank]} job Indonesians are placed abroad in",
-     f"Top 10 of {po_total:,} placements, 2024. Orange: care jobs ({care_total:,} incl. babysitting). Source: BP2MI")
+     f"Top 10 of {po_total:,} placements, 2024. Highlighted: care jobs ({care_total:,} incl. babysitting). Source: BP2MI")
 
 # 20 migrant worker destinations (Kemnaker/BP2MI 2024; file 13 rows halved for formal+informal+total duplication)
 pm = pd.read_csv(J("indonesia", "13_migrant_worker_placements_2024.csv"))
