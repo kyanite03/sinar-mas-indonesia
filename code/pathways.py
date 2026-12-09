@@ -1,4 +1,4 @@
-"""Pathway diagrams 10-15: from qualification to visa route, by occupation.
+"""Pathway diagrams 10-15 and 21: from qualification to visa route, by occupation.
 
 Run:     python3 code/pathways.py           (writes PNG and SVG to figures/3_delivery_model/)
 Content: the visa, assessment and English rules are cited in docs/SOURCES.md (references 6, 27-30, 33, 56)
@@ -85,8 +85,8 @@ def care(ax, y):
     exp = box(ax, 80, y["Certificate"], 30, 0.55, "At least 12 months' full-time work experience in care", wrap=34)
     au = box(ax, 31, y["Completed in"], 14, 0.45, "Australia")
     idn = box(ax, 49, y["Completed in"], 14, 0.45, "Indonesia")
-    ass = box(ax, 80, y["Assessment"], 30, 0.55, "Community Work Australia skills assessment (qualification completed overseas)", wrap=34)
-    eng = box(ax, 58, y["English"], 34, 0.55, "IELTS 5.0 overall (4.5 reading and writing) for the 482;\n5.5 overall for the 186")
+    ass = box(ax, 80, y["Assessment"], 34, 0.7, "Skills assessment (qualification gained overseas):\nCommunity Work Australia (carers)\nANMAC (personal care workers)", size=10)
+    eng = box(ax, 58, y["English"], 40, 0.55, "IELTS 5.0 overall (4.5 reading and writing) for the 482;\n5.5 overall for the 186")
     la = box(ax, 40, y["Visa route"], 28, 0.55, "482 under the Aged Care Industry Labour Agreement", color=ROUTE["labour"], wrap=30)
     dama = box(ax, 80, y["Visa route"], 26, 0.55, "DAMA (regional areas)", color=ROUTE["dama"])
     e1 = employers(ax, 40, y["Employers"], 28, ["BaptistCare", "Calvary", "ARRCS"])
@@ -105,11 +105,11 @@ def metal(ax, y):
     epr = box(ax, 82, y["Experience"], 26, 0.5, "PR or 494: 3 years' formal paid experience", wrap=26)
     ass = box(ax, 82, y["Assessment"], 30, 0.5, "TRA Migration Skills Assessment (MSA)", wrap=30)
     eng = box(ax, 60, y["English"], 44, 0.55, "Temporary (482): IELTS 5.0 in each band\nRegional (494) and PR (186): IELTS 6.0 in each band")
-    v1 = box(ax, 32, y["Visa route"], 24, 0.6, "Standard sponsorship: 482 Core Skills, then 186 PR", color=ROUTE["standard"], wrap=24)
-    v2 = box(ax, 60, y["Visa route"], 24, 0.6, "Regional: 494, then 191 PR, or DAMA concessions", color=ROUTE["dama"], wrap=24)
-    v3 = box(ax, 88, y["Visa route"], 20, 0.6, "Labour agreement (on-hire or company-specific)", color=ROUTE["onhire"], wrap=22)
-    es = [employers(ax, 32, y["Employers"], 24, ["Civmec"]), employers(ax, 60, y["Employers"], 24, ["BMD (NT DAMA III)"]),
-          employers(ax, 88, y["Employers"], 20, ["Programmed (on-hire)", "ACCIONA (company-specific)"])]
+    v1 = box(ax, 32, y["Visa route"], 24, 0.72, "Standard sponsorship: 482 Core Skills, then 186 PR", color=ROUTE["standard"], wrap=24)
+    v2 = box(ax, 60, y["Visa route"], 24, 0.72, "Regional: 494, then 191 PR, or DAMA concessions", color=ROUTE["dama"], wrap=24)
+    v3 = box(ax, 88, y["Visa route"], 20, 0.72, "Labour agreement (on-hire or company-specific)", color=ROUTE["onhire"], wrap=22)
+    es = [employers(ax, 32, y["Employers"], 24, ["Civmec (482 considered)"]), employers(ax, 60, y["Employers"], 24, ["Civmec (Pilbara DAMA)"]),
+          employers(ax, 88, y["Employers"], 20, ["Programmed (on-hire)", "Civmec (company-specific)"])]
     for a, b in [(occ, cert), (cert, loc), (loc, e482), (loc, epr), (epr, ass), (ass, eng), (eng, v1), (eng, v2), (eng, v3),
                  (v1, es[0]), (v2, es[1]), (v3, es[2])]:
         arrow(ax, a, b)
@@ -125,13 +125,12 @@ def construction(ax, y):
     epr = box(ax, 82, y["Experience"], 26, 0.5, "PR or 494: 3 years' paid experience", wrap=26)
     ass = box(ax, 82, y["Assessment"], 30, 0.5, "TRA Migration Skills Assessment (MSA)", wrap=30)
     eng = box(ax, 60, y["English"], 40, 0.5, "Temporary: IELTS 5.0 in each band\nPR: IELTS 6.0 in each band")
-    v1 = box(ax, 32, y["Visa route"], 24, 0.55, "Sponsorship (482) for eligible workers", color=ROUTE["standard"], wrap=24)
-    v2 = box(ax, 60, y["Visa route"], 24, 0.55, "DAMA", color=ROUTE["dama"])
-    v3 = box(ax, 88, y["Visa route"], 20, 0.55, "On-hire labour agreement", color=ROUTE["onhire"], wrap=20)
-    es = [employers(ax, 32, y["Employers"], 24, ["Civmec"]), employers(ax, 60, y["Employers"], 24, ["BMD Constructions", "CORPS"]),
-          employers(ax, 88, y["Employers"], 20, ["Programmed"])]
+    v1 = box(ax, 40, y["Visa route"], 28, 0.55, "Standard sponsorship: 482 Core Skills, then 186 PR", color=ROUTE["standard"], wrap=28)
+    v2 = box(ax, 80, y["Visa route"], 26, 0.55, "DAMA (regional areas)", color=ROUTE["dama"])
+    es = [employers(ax, 40, y["Employers"], 28, ["No employer mapped yet", "(builders search needed)"]),
+          employers(ax, 80, y["Employers"], 26, ["BMD Urban (NT DAMA):", "carpenters"])]
     for a, b in [(occ, cert), (cert, loc), (loc, e482), (loc, epr), (epr, ass), (e482, eng), (ass, eng), (eng, v1), (eng, v2),
-                 (eng, v3), (v1, es[0]), (v2, es[1]), (v3, es[2])]:
+                 (v1, es[0]), (v2, es[1])]:
         arrow(ax, a, b)
 
 
@@ -149,6 +148,23 @@ def chef(ax, y):
     e2 = employers(ax, 80, y["Employers"], 26, ["Accor", "Voyages", "Minor Hotels", "Australian Venue Co."], h=0.85)
     for a, b in [(occ, cert), (cert, e482), (cert, epr), (epr, ass), (e482, eng), (ass, eng), (eng, v1), (eng, v2), (v1, e1), (v2, e2)]:
         arrow(ax, a, b)
+
+
+# ---------------------------------------------------------------- 21 motor mechanics
+def mechanic(ax, y):
+    occ = box(ax, 60, y["Occupation"], 44, 0.55, "Motor Mechanic (General) 321211, Diesel Motor Mechanic 321212 (both on the Core Skills list)", size=11, wrap=56)
+    c1 = box(ax, 40, y["Certificate"], 30, 0.6, "Trainee: Cert III Light Vehicle Mechanical Technology (AUR30620), about 2 years with placement", wrap=36)
+    c2 = box(ax, 80, y["Certificate"], 28, 0.6, "Experienced mechanic: recognition of prior learning and a practical check", wrap=32)
+    loc = box(ax, 60, y["Training location"], 44, 0.55, "Mostly in Indonesia, with a working service centre (to confirm with the RTO); EV units such as AURETH101 can be added", wrap=58)
+    e482 = box(ax, 40, y["Experience"], 26, 0.5, "482: 1 year's formal paid experience", wrap=26)
+    epr = box(ax, 82, y["Experience"], 26, 0.5, "PR or 494: 3 years' formal paid experience", wrap=26)
+    ass = box(ax, 82, y["Assessment"], 30, 0.5, "TRA Migration Skills Assessment (MSA)", wrap=30)
+    eng = box(ax, 60, y["English"], 44, 0.55, "Temporary (482): IELTS 5.0 in each band\nRegional (494) and PR (186): IELTS 6.0 in each band")
+    v1 = box(ax, 60, y["Visa route"], 44, 0.5, "Standard sponsorship: 482 Core Skills, then 186 PR (not first priority for processing)", color=ROUTE["standard"], wrap=56)
+    emp = employers(ax, 60, y["Employers"], 44, ["Hino Australia dealer network; Scania Australia;", "Komatsu Australia (plant mechanics, WA)"])
+    for a, b in [(occ, c1), (occ, c2), (c1, loc), (c2, loc), (loc, e482), (loc, epr), (epr, ass), (ass, eng), (eng, v1), (v1, emp)]:
+        arrow(ax, a, b)
+    arrow(ax, e482, eng, label="No mandatory TRA\nassessment for\nIndonesians (482)")
 
 
 # ---------------------------------------------------------------- 14 ARRCS case
@@ -202,4 +218,7 @@ if __name__ == "__main__":
     diagram("15_pathway_case_programmed", "Case study: Programmed", "Filipino welders through an on-hire labour agreement",
             ["Occupation", "Certificate", "Training period", "Sourcing", "Requirements", "Assessment", "Visa route", "Employer"], programmed,
             "Sources: docs/SOURCES.md §3 (Programmed refs; labour agreement A6); IMMI 18/039 (ref 6).")
-    print("wrote 6 pathway diagrams to", OUT)
+    diagram("21_pathway_motor_mechanics", "Motor mechanics pathway", "Light vehicle and heavy diesel",
+            ["Occupation", "Certificate", "Training location", "Experience", "Assessment", "English", "Visa route", "Employers"], mechanic,
+            "Rules as at November 2026. Sources: docs/SOURCES.md (IMMI 18/039: ref 6; AUR30620, AURETH101 and employers: §3 G).")
+    print("wrote 7 pathway diagrams to", OUT)

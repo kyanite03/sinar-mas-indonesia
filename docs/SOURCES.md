@@ -289,3 +289,12 @@ The last column gives each employer's agreements on the official list (current a
 42. BaptistCare – modern slavery statement (Filipino and Indonesian staff). https://modernslaveryregister.gov.au/statements/ZwOUx7KcS7DKbAs/pdf/
 43. BaptistCare – Meet Rosy, care service employee. https://baptistcare.org.au/careers/meet-the-team/meet-rosy-care-service-employee/
 44. Calvary – International recruitment. https://careers.calvarycare.org.au/international-recruitment
+
+### G. Motor mechanics (pathway diagram 21)
+45. training.gov.au. AUR30620 Certificate III in Light Vehicle Mechanical Technology. https://training.gov.au/Training/Details/AUR30620
+46. training.gov.au. AURETH101 Depower and reinitialise battery electric vehicles. https://training.gov.au/Training/Details/AURETH101
+47. Trucksales. "Hino continues international tech search" (11 May 2022). https://www.trucksales.com.au/editorial/details/hino-continues-international-tech-search-135523/
+48. Hino Australia. "Hino addresses industry skills shortage". https://www.hino.com.au/news/hino-addresses-industry-skills-shortage
+49. Trucksales. "Scania looks overseas for techs" (23 March 2022). https://www.trucksales.com.au/editorial/details/scania-looks-overseas-for-techs-134794/
+50. Komatsu Australia. Workshop and field service positions, visa sponsorship (job advertisement, aggregator copy). https://www.jobstralia.com/detail/8/c1124e139399337665460989d496e6cf
+51. Minister for Home Affairs. Ministerial Directions 121 and 122 (processing priorities, from 19 September 2026). https://immi.homeaffairs.gov.au/Visa-subsite/Pages/Processing-times/skilled-visa-processing-priorities.aspx

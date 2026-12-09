@@ -11,7 +11,7 @@ code/
   extract.py              raw downloads -> data/australia, data/market, data/reference
   analysis/01-06_*.py     the analysis pipeline, run in number order -> data/outputs
   figures.py              every chart and map -> figures/
-  pathways.py             pathway diagrams 10-15 -> figures/3_delivery_model/
+  pathways.py             pathway diagrams 10-15, 21 -> figures/3_delivery_model/
   bps_api_check.py        helper that lists what the BPS WebAPI serves (needs your own key)
 data/
   australia/              Australian government statistics, by agency (abs, dewr, home-affairs, jsa, requirements)
@@ -29,7 +29,7 @@ web-apps/                 interactive RTO footprint map
 
 ## Figures
 
-Charts are built by `code/figures.py`, pathway diagrams 10–15 by `code/pathways.py`; 08–09 are exports of the web app. Every figure is embedded in one of the two reports.
+Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/pathways.py`; 08–09 are exports of the web app. Every figure is embedded in one of the two reports.
 
 | Figure | File | Data | Built by the analysis step |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 by `code/pathway
 | 07 RTO partner ranking | `figures/3_delivery_model/07_rto_ranking.png` | `data/outputs/rto/rto_partner_ranking.csv` | 06 |
 | 08 Offshore footprint of Australian RTOs | `figures/3_delivery_model/08_rto_map.png` | `data/market/rto_offshore_sites.csv` | exported from `web-apps/RTO_offshore_footprint.html` |
 | 09 RTO sites near BSD City | `figures/3_delivery_model/09_rto_jakarta.png` | `data/market/rto_offshore_sites.csv` | exported from the web app |
-| 10–15 Pathway diagrams (care, metal trades, construction, hospitality; ARRCS and Programmed case studies) | `figures/3_delivery_model/10_…` to `15_…` (PNG and SVG) | Visa, assessment and English rules and employer evidence cited in `docs/SOURCES.md` | `code/pathways.py` |
+| 10–15, 21 Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed case studies) | `figures/3_delivery_model/10_…` to `15_…`, `21_pathway_motor_mechanics` (PNG and SVG) | Visa, assessment and English rules and employer evidence cited in `docs/SOURCES.md` | `code/pathways.py` |
 | 16 Unemployment by province, Feb 2026 | `figures/4_worker_supply/16_unemployment_map.png` / `.svg` | `data/indonesia/04_activity_by_province_2008-2026.csv`; `data/indonesia/indonesia-prov.geojson` | – (needs geopandas) |
 | 18 Indonesian SSW workers in Japan by field | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | – |
 | 19 Migrant worker placements by occupation, 2024 | `figures/4_worker_supply/19_pmi_occupations.png` | `data/indonesia/placements_by_occupation_2024.csv` | – |

@@ -8,7 +8,7 @@ figures/2_occupation_access/  03 funnel  04 re-rank  A1 unrealistic rules (steps
 figures/3_delivery_model/     05 Stream B  06 Stream C  07 RTO ranking (code/analysis/06_rto_and_streams.py)
 figures/4_worker_supply/      16 unemployment map  17 senior-secondary unemployment  18 Japan SSW
                               19 placements by occupation  20 placements by destination
-Not built here: 08-09 are exports of web-apps/RTO_offshore_footprint.html and 10-15 are pathway diagrams.
+Not built here: 08-09 are exports of web-apps/RTO_offshore_footprint.html and 10-15, 21 are pathway diagrams.
 docs/DATA_MAP.md lists the data file behind each figure.
 """
 import os, matplotlib; matplotlib.use("Agg")
