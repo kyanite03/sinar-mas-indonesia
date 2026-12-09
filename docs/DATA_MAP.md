@@ -41,8 +41,8 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/
 | 03 From 407 occupations to the final nine | `figures/2_occupation_access/03_funnel.png` | `data/outputs/screen/academy_occupation_scores.csv`; `data/outputs/ranking/step1_…`, `step3_5_…` | 01, 05 |
 | 04 Effect of the penetration re-rank | `figures/2_occupation_access/04_rerank.png` | `data/outputs/ranking/occupation_rerank_penetration.csv` | 05 |
 | A1 Occupations removed by each rule | `figures/2_occupation_access/A1_unrealistic_rules.png` | `data/outputs/ranking/step3_5_visa_x_demand_categorised.csv` | 05 |
-| 05 Stream B suitability | `figures/3_delivery_model/05_streamB.png` | `data/outputs/rto/stream_b_suitability.csv` | 06 |
-| 06 Stream C time to visa-ready | `figures/3_delivery_model/06_streamC.png` | `data/outputs/rto/stream_c_time_to_visa.csv` | 06 |
+| 05 Route B suitability | `figures/3_delivery_model/05_streamB.png` | `data/outputs/rto/stream_b_suitability.csv` | 06 |
+| 06 Route C time to visa-ready | `figures/3_delivery_model/06_streamC.png` | `data/outputs/rto/stream_c_time_to_visa.csv` | 06 |
 | 07 RTO partner ranking | `figures/3_delivery_model/07_rto_ranking.png` | `data/outputs/rto/rto_partner_ranking.csv` | 06 |
 | 08 Offshore footprint of Australian RTOs | `figures/3_delivery_model/08_rto_map.png` | `data/market/rto_offshore_sites.csv` | exported from `web-apps/RTO_offshore_footprint.html` |
 | 09 RTO sites near BSD City | `figures/3_delivery_model/09_rto_jakarta.png` | `data/market/rto_offshore_sites.csv` | exported from the web app |
@@ -69,7 +69,8 @@ Chart 17 (senior-secondary graduate unemployment by province) is withheld until 
 | §4.1, v1 ranks | `data/outputs/screen/v1_pillar_rankings.csv` (`rank_combined`) | `code/analysis/01_occupation_screen.py` |
 | Rule U2 (DAMA-only routes) and the DAMA pathway gate | `data/outputs/dama/high_potential_dama_occupations.csv`, `occupation_dama_penetration.csv` | `code/analysis/02_dama.py` |
 | **RTO_Partner_Model_BSD**, RTO ranking (§4, Appendix A) | `data/market/rto_provider_evidence.csv` → `data/outputs/rto/rto_partner_ranking.csv` | `code/analysis/06_rto_and_streams.py` (asserts every published score) |
-| Stream B and C | `data/outputs/rto/stream_b_suitability.csv`, `stream_c_time_to_visa.csv`, from `data/market/stream_c_course_duration.csv` | `code/analysis/06_rto_and_streams.py` |
+| Route B and C (skilled stream) | `data/outputs/rto/stream_b_suitability.csv`, `stream_c_time_to_visa.csv`, from `data/market/stream_c_course_duration.csv` | `code/analysis/06_rto_and_streams.py` |
+| **Final_Report_DRAFT** §1.5 and Appendix E.1–E.2, employers by school stream (unskilled: care; skilled: chefs, cooks and trades) | `data/outputs/employers/employers_by_school_stream.csv`, `school_stream_coverage.csv` | `code/analysis/04_employers.py` (Part 3) |
 | Offshore footprint map | `data/market/rto_offshore_sites.csv` | the HTML file itself |
 | **docs/METHODOLOGY.md** sections 1–5 | `data/outputs/dama/`, `data/outputs/ranking/apprentice_trust_analysis.csv`, `data/australia/requirements/`, `data/outputs/screen/`, `data/outputs/employers/` | `code/analysis/01`–`04` |
 
@@ -128,13 +129,13 @@ Files 00–13 are cleaned from BPS, Kemnaker, Kementerian PU and BP2MI downloads
 Japan Specified Skilled Workers from Indonesia by field (June 2025) and PALM workers by sector (March 2026), transcribed from the sources named in each row. Both were checked against the source documents on 8 December 2026 and match: the Japan table against table 1 of the Immigration Services Agency release, PALM against page 4 of the March 2026 quarterly report.
 
 ### Sourced tables (accessed 8 December 2026)
-Each row names its original source in its `source_title`, `publisher`, `url` and `table_or_page` columns. The `_sourced` tables add per-row sources to the hand-entered tables of the same name. The two errors they found have been corrected in the tables used by the analysis: Community Work Australia's processing time and the Stream C course durations (see below).
+Each row names its original source in its `source_title`, `publisher`, `url` and `table_or_page` columns. The `_sourced` tables add per-row sources to the hand-entered tables of the same name. The two errors they found have been corrected in the tables used by the analysis: Community Work Australia's processing time and the Route C course durations (see below).
 
 | File | What it is | Source |
 |---|---|---|
 | `indonesia/placements_by_occupation_2024.csv` | Indonesian migrant worker placements by occupation, 2024 (26 published rows; total 297,434). Australia has no separate row in the destination table | Pusdatin KemenP2MI/BP2MI, *Laporan Publikasi Data PMI Januari s.d. Desember 2024* |
 | `australia/requirements/skills_assessment_requirements_sourced.csv` | Assessing authority, program, minimum qualification and experience, fees and processing times for the skills-assessment occupations | TRA MSA and OSAP applicant guidelines (July 2026); Community Work Australia fees and processing times; ANMAC; ACECQA |
-| `market/stream_c_course_duration_sourced.csv` | Course length and work placement for each Stream C qualification, with the range across providers | TAFE SA international course pages, CRICOS provider listings, training.gov.au, IA-CEPA Katalis |
+| `market/stream_c_course_duration_sourced.csv` | Course length and work placement for each Route C qualification, with the range across providers | TAFE SA international course pages, CRICOS provider listings, training.gov.au, IA-CEPA Katalis |
 | `australia/abs/abs_census2021_income_work_data_summary.xlsx` | ABS published table of employed persons by 4-digit occupation and sex (Table 11). It confirms the occupation totals in `census2021_occupation_by_birthplace.csv` (official data, CC BY 4.0) | ABS, *Census of Population and Housing: Income and work data summary, 2021* (released 12 Oct 2022) |
 | `australia/home-affairs/labour_agreements_current_2026-09-30.json` | The full dataset behind the official list of current labour agreements, saved unchanged (official data, CC BY 4.0) | Department of Home Affairs, *List of current labour agreements*, current at 30 Sep 2026 |
 
@@ -150,7 +151,7 @@ Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_s
 | `screen/` | `academy_occupation_scores.csv` (407 occupations: 379 at skill levels 3–5 scored for v1, plus 28 at skill level 2 for the v2 funnel), `v1_pillar_rankings.csv` (v1, 379) | 01 |
 | `dama/` | `dama_master.csv`, `occupation_dama_penetration.csv`, `dama_vacancy_analysis.csv`, `high_potential_dama_occupations.csv`, `dama_combined.csv` | 02 |
 | `ranking/` | `apprentice_trust_analysis.csv` (step 03); `step1_…`, `step2_…`, `step3_5_…`, `indonesian_penetration_index_9occ.csv`, `occupation_rerank_penetration.csv` (step 05) | 03, 05 |
-| `employers/` | `combined_employer_database.csv`, `high_potential_employer_shortlist.csv`, `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv`, `employer_occupation_demand.csv`, `academy_stream_crosswalk.csv` | 04 |
+| `employers/` | `combined_employer_database.csv`, `high_potential_employer_shortlist.csv`, `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv`, `employer_occupation_demand.csv`, `academy_stream_crosswalk.csv`, `employers_by_school_stream.csv`, `school_stream_coverage.csv` | 04 |
 | `rto/` | `rto_partner_ranking.csv`, `stream_b_suitability.csv`, `stream_c_time_to_visa.csv` | 06 |
 | `risk/` | `risk_register.csv`: the draft risk register (hand-coded with its evidence; likelihood and impact are draft ratings) | 07 |
 

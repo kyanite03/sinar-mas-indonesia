@@ -4,9 +4,8 @@ Run: python3 code/analysis/07_risk_register.py  ->  data/outputs/risk/risk_regis
 
 The register is hand-coded here, like the employer evidence in 04_employers.py. Each risk carries the
 evidence it rests on (reference numbers as in reports/Final_Report_DRAFT.md). Likelihood and impact are
-the authors' draft ratings, not measurements: impact follows the severity given in the original
-assessment, likelihood is judgement. Both are to be reviewed, and Part 1 (Australian demand) risks are
-still to be added.
+the authors' judgement against the rating definitions in the report's Appendix A.6 (re-checked 9 December 2026),
+not measurements. Australian demand risks are still to be added.
 
 Scales: likelihood Low / Medium / High; impact Low / Low-medium / Medium / High.
 """
@@ -39,7 +38,7 @@ R = [
   "Low", "Low–medium", "Keep pre-departure skills testing regardless", "Talent Hub", "8"),
  ("R5", "Policy and visa", "Cert III treated as overseas",
   "A Certificate III completed in Indonesia is treated as an overseas qualification, so care graduates need a skills assessment",
-  "High", "Medium", "Budget Community Work Australia or ANMAC assessments; confirm the position with both assessors", "RTO partner", "265; 266"),
+  "High", "Low–medium", "Budget Community Work Australia or ANMAC assessments; confirm the position with both assessors", "RTO partner", "265; 266"),
  ("R6", "Market and employer", "Few employers hire offshore",
   "Few employers hire offshore, and demand for Indonesian workers is unproven (583 of 2,649 aged care agreement visas went offshore, to early 2025)",
   "High", "High", "Letters of intent before training starts; begin with employers already running offshore pipelines",
@@ -51,15 +50,15 @@ R = [
   "The aged care labour agreement requires the employer to sign a union MoU",
   "Medium", "Low–medium", "Partner only with employers that already hold an agreement", "Talent Hub operator; care employers", "5"),
  ("R9", "Market and employer", "Labour agreements change or lapse",
-  "Employers' labour agreements change or lapse (all shortlisted employers were checked against the official list, current at 30 Sep 2026)",
-  "Medium", "Medium", "Recheck the official Home Affairs list before each outreach wave", "Talent Hub operator", "130"),
+  "Employers' labour agreements change or lapse: the South West DAMA is not renewed beyond December 2026, affecting two shortlisted employers that hold other routes (all were checked against the official list, current at 30 Sep 2026)",
+  "High", "Low–medium", "Recheck the official Home Affairs list before each outreach wave", "Talent Hub operator", "130; 186"),
  ("R10", "Market and employer", "Single care partner",
   "A single care partner: ARRCS's Indonesian intake is tied to Talent Connect",
   "Medium", "High", "Secure a second aged care agreement holder by February 2027", "Talent Hub operator", "14"),
  ("R11", "Market and employer", "Japan competes for candidates",
-  "Japan's caregiver programs recruit from the same pool, including a training centre in BSD City (600+ trainees sent by October 2025)",
-  "Medium", "Medium", "Compete on pay and the route to permanent residence; lead the trades streams, where Japan's intake is smaller",
-  "Talent Hub operator", "303; 251"),
+  "Japan's caregiver programs recruit from the same pool, including a training centre in BSD City (600+ trainees sent by October 2025; 26,433 Indonesian SSW caregivers by June 2026)",
+  "High", "Medium", "Compete on pay and the route to permanent residence; lead the trades streams, where Japan's intake is smaller",
+  "Talent Hub operator", "303; 314"),
  ("R12", "Operational", "English",
   "English: Indonesia scores 471 (low) on the EF EPI 2025",
   "High", "High", "Build IELTS training into the curriculum; select at 5.0; lead with care, which has the lowest bar",
@@ -67,16 +66,16 @@ R = [
  ("R13", "Operational", "No formal pay evidence",
   "Candidates lack formal pay evidence (chefs, trades); cash-paid work does not count",
   "High", "High", "12+ months on the developer's group or partner payroll before application", "Talent Hub; employers in Indonesia", "79"),
- ("R14", "Operational", "Placement licence cost",
-  "A P3MI placement licence needs Rp6.5bn in capital and deposit",
-  "High", "Medium", "Partner with an existing licensed P3MI", "Talent Hub operator", "117"),
+ ("R14", "Operational", "No licensed placement partner",
+  "No suitable licensed P3MI partner is secured; applying for a licence directly needs Rp6.5bn in capital and deposit",
+  "Low", "High", "Shortlist and partner with an existing licensed P3MI (many already operate)", "Talent Hub operator", "117"),
  ("R15", "Operational", "Zone ownership unconfirmed",
-  "Full foreign ownership of a training provider in the D-HUB zone is not confirmed in law",
-  "Medium", "Medium", "Confirm with Indonesian counsel before structuring the campus; fall back to a 67% IA-CEPA joint venture",
-  "Developer; Indonesian counsel", "268; 112"),
+  "Full foreign ownership of a training provider in the D-HUB zone is not confirmed in law; government guidance ties 100% ownership in special economic zones to foreign higher education providers meeting QS Top-100 criteria",
+  "High", "Low–medium", "Confirm with Indonesian counsel before structuring the campus; fall back to a 67% IA-CEPA joint venture",
+  "Developer; Indonesian counsel", "268; 112; 323"),
  ("R16", "Operational", "Carpentry skills mismatch",
   "Carpentry skills mismatch: Australian residential work is mainly timber framing, Indonesian construction mainly masonry (team judgement); industry has called for carpenter gap training",
-  "High", "Medium", "Framing-specific gap training; Stream B only", "RTO partner", "320"),
+  "High", "Low–medium", "Framing-specific gap training; Route B only", "RTO partner", "320"),
  ("R17", "Worker protection", "Recruitment debt and exploitation",
   "Recruitment debt and exploitation (August 2026: the ABF ordered a NSW aged care provider to repay A$118,197 recovered from 13 workers)",
   "Medium", "High", "Employer-paid model; licensed P3MI partner only; audit agents", "Talent Hub operator; P3MI partner", "299"),

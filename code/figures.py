@@ -5,7 +5,7 @@ Run from anywhere: python3 code/figures.py        (the map also needs geopandas)
 figures/1_opportunity/        00a-00c visa grants, top occupations, state shares (Home Affairs country profile)
                               01 temporary visa holders (BP0019)        02 penetration index (Census 2021)
 figures/2_occupation_access/  03 funnel  04 re-rank  A1 unrealistic rules (steps 1-7, code/analysis/05_jobs_visa_funnel.py)
-figures/3_delivery_model/     05 Stream B  06 Stream C  07 RTO ranking (code/analysis/06_rto_and_streams.py)
+figures/3_delivery_model/     05 Route B  06 Route C  07 RTO ranking (code/analysis/06_rto_and_streams.py)
 figures/4_worker_supply/      16 unemployment map  17 senior-secondary unemployment  18 Japan SSW
                               19 placements by occupation  20 placements by destination
 figures/5_risks/              22 risk matrix (code/analysis/07_risk_register.py)
@@ -20,8 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 D, FIG = ROOT / "data", ROOT / "figures"
 J = lambda *p: os.path.join(D, *p)
-INK, MUTE, GRID = "#191919", "#666666", "#e6e6e6"
-BLUE, ORANGE, AQUA, YELLOW = "#257de0", "#f47230", "#00b894", "#f2a600"
+INK, MUTE, GRID = "#191919", "#595959", "#e6e6e6"   # MUTE meets 7:1 contrast on white
+BLUE, ORANGE, AQUA, YELLOW = "#257de0", "#c4501a", "#00b894", "#f2a600"   # ORANGE darker than BLUE in greyscale
 SEQ = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 plt.rcParams["svg.hashsalt"] = "bsd"  # deterministic SVG clip-path ids
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": GRID,
@@ -32,7 +32,8 @@ def hbar(ax, labels, vals, colors, fmt="{:,.0f}", xlabel=""):
     y = range(len(labels))[::-1]
     ax.barh(list(y), vals, color=colors, height=0.62, edgecolor="white", linewidth=2)
     ax.set_yticks(list(y)); ax.set_yticklabels(labels)
-    ax.tick_params(axis="y", length=0); ax.xaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0)
+    ax.set_xticks([]); ax.spines["bottom"].set_visible(False)   # bars carry value labels: no value axis, gridlines or ticks
     m = max(vals)
     for yi, v in zip(y, vals): ax.text(v + m*0.01, yi, fmt.format(v), va="center", color=INK, fontsize=9)
     ax.set_xlim(0, m*1.15); ax.set_xlabel(xlabel)
@@ -71,7 +72,7 @@ fig, ax = plt.subplots(figsize=(8, 4.2))
 hbar(ax, t3.row.str.replace("Mechanical engineering draftspersons and technicians", "Mech. engineering draftspersons/technicians").tolist(),
      t3.value.tolist(), [ORANGE if o in FINAL9 else SEQ[3] for o in t3.row], xlabel=f"Temporary skilled visa grants to Indonesians, {years[-1]}")
 save(fig, "1_opportunity/00b_top_occupations.png", "Chef is by far the largest occupation for Indonesian skilled visas",
-     f"Top 10 occupations, {years[-1]}; orange = in our final nine (Home Affairs, Indonesia country profile)")
+     f"Top 10 occupations, {years[-1]}; highlighted bars are in our final nine (Home Affairs, Indonesia country profile)")
 
 t4 = cp[(cp.table == "4 state shares (%)") & (cp.row == "Temporary Resident (Skilled Employment) visa (primary) grants")]
 t4 = t4[t4.value > 0].sort_values("value", ascending=False, kind="stable")
@@ -92,7 +93,7 @@ st = [f"{n379} occupations, skill levels 2–5\n(Step 0: 6-digit ANZSCO)", f"{n1
 v = [n379, n122, n57, n8, n8]
 fig, ax = plt.subplots(figsize=(8, 3.8)); hbar(ax, st, v, [SEQ[2], SEQ[3], SEQ[4], SEQ[5], SEQ[6]])
 ax.set_xticks([])
-save(fig, "2_occupation_access/03_funnel.png", f"From {n379} occupations to a final {n8}",
+save(fig, "2_occupation_access/03_funnel.png", f"Only {n8} of {n379} occupations pass every demand, visa and realism test",
      "Only steps that remove occupations change the count; Steps 1, 3, 4 and 6 rank or check without removing")
 
 # 2 rules
@@ -116,10 +117,11 @@ for o, a, b in zip(occ, old, new):
     c = BLUE if b < a else (ORANGE if b > a else "#9c9c9c")
     ax.plot([0, 1], [a, b], color=c, lw=2, marker="o", ms=7, mec="white", mew=1.5)
     ax.text(-0.04, a, f"{a}. {o}", ha="right", va="center", fontsize=9, color=INK)
-    ax.text(1.04, b, f"{b}. {o}", ha="left", va="center", fontsize=9, color=INK)
+    mk = f"  ▲{a - b}" if b < a else (f"  ▼{b - a}" if b > a else "")
+    ax.text(1.04, b, f"{b}. {o}{mk}", ha="left", va="center", fontsize=9, color=INK, fontweight="bold" if mk else "normal")
 ax.set_ylim(n_fin + 0.6, 0.4); ax.set_xlim(-0.9, 1.9); ax.axis("off")
 ax.text(0, 0.0, "Visa × Demand", ha="center", color=MUTE); ax.text(1, 0.0, "With penetration (20%)", ha="center", color=MUTE)
-save(fig, "2_occupation_access/04_rerank.png", "Factoring in Indonesian penetration moves Cooks up, Carpenters down", "Blue = moved up, orange = moved down, grey = unchanged")
+save(fig, "2_occupation_access/04_rerank.png", "Factoring in Indonesian penetration moves Cooks up, Carpenters down", "▲ moved up, ▼ moved down (places); left: Visa × Demand rank, right: rank with a 20% penetration weight")
 
 # 4 penetration
 PSHORT = {"Nursing Support and Personal Care Workers": "Personal Care Workers", "Aged and Disabled Carers": "Aged Carers",
@@ -127,15 +129,19 @@ PSHORT = {"Nursing Support and Personal Care Workers": "Personal Care Workers", 
           "Metal Fitters and Machinists": "Metal Fitters", "Carpenters and Joiners": "Carpenters"}
 pi = pd.read_csv(J("outputs", "ranking", "indonesian_penetration_index_9occ.csv")).sort_values("indonesia_pi", ascending=False)
 po = [PSHORT.get(o, o) for o in pi.occupation]; ind = pi.indonesia_pi.tolist(); phl = pi.philippines_pi.tolist()
-fig, ax = plt.subplots(figsize=(8, 4.4)); y = range(len(po))[::-1]; h = 0.36
-ax.barh([i+h/2 for i in y], ind, h, color=BLUE, edgecolor="white", lw=1.5, label="Indonesia-born")
-ax.barh([i-h/2 for i in y], phl, h, color=ORANGE, edgecolor="white", lw=1.5, label="Philippines-born")
+fig, ax = plt.subplots(figsize=(8, 4.4)); y = list(range(len(po)))[::-1]
 for i, a, b in zip(y, ind, phl):
-    ax.text(a+0.05, i+h/2, f"{a:.1f}", va="center", fontsize=8.5); ax.text(b+0.05, i-h/2, f"{b:.1f}", va="center", fontsize=8.5, color=MUTE)
-ax.axvline(1, color=INK, lw=1, ls="--"); ax.text(1.03, len(po)-0.4, "1.0 = average", fontsize=8.5, color=MUTE)
-ax.set_yticks(list(y)); ax.set_yticklabels(po); ax.tick_params(axis="y", length=0); ax.xaxis.grid(True, color=GRID); ax.set_axisbelow(True)
-ax.set_xlabel("Penetration index (share of occupation ÷ share of all employed)"); ax.legend(frameon=False, loc="lower right")
-save(fig, "1_opportunity/02_penetration_index.png", "Indonesians are concentrated in kitchens, rare in the trades", "ABS Census 2021, employed persons by birthplace")
+    ax.plot([min(a, b), max(a, b)], [i, i], color=GRID, lw=3, zorder=1)
+ax.scatter(phl, y, s=60, facecolor="white", edgecolor=ORANGE, lw=2, zorder=2)
+ax.scatter(ind, y, s=60, color=SEQ[6], zorder=3)
+for i, a in zip(y, ind): ax.text(a, i + 0.32, f"{a:.1f}", ha="center", fontsize=8.5, color=SEQ[6], fontweight="bold")
+top = y[0]
+ax.text(ind[0] + 0.15, top, "Indonesia-born", va="center", fontsize=9, color=SEQ[6], fontweight="bold")
+ax.text(phl[0] - 0.15, top, "Philippines-born", va="center", ha="right", fontsize=9, color=ORANGE)
+ax.axvline(1, color=INK, lw=1, ls="--"); ax.text(1.03, -0.75, "1.0 = same share as all workers", fontsize=8.5, color=MUTE)
+ax.set_yticks(y); ax.set_yticklabels(po); ax.tick_params(axis="y", length=0); ax.set_ylim(-1, len(po) - 0.4)
+ax.tick_params(axis="x", length=0); ax.set_xlabel("Penetration index (share of occupation ÷ share of all employed)")
+save(fig, "1_opportunity/02_penetration_index.png", "Indonesians cluster in kitchens; Filipinos also fill care and trades", "Filled dots: Indonesia-born; open dots: Philippines-born (ABS Census 2021, employed persons by birthplace)")
 
 # 5 BP0019
 bp = pd.read_csv(J("australia", "home-affairs", "bp0019_indonesia_and_peers.csv"))
@@ -171,32 +177,35 @@ RS = {"Holmesglen Institute": "Holmesglen", "University of New England (UNE)": "
 rk = pd.read_csv(J("outputs", "rto", "rto_partner_ranking.csv"))
 rk = rk[rk["rank"] != "–"]
 rto = [(f"{r}. {RS.get(p, p)}", float(c), int(t)) for r, p, c, t in zip(rk["rank"], rk.provider, rk.coverage_score, rk.tier)]
-TC = {1: "#0b6e4f", 2: "#2f6fb5", 3: "#8a5cc2", 4: "#7a838c", 5: "#b9c2ca"}
+TC = {1: SEQ[6], 2: SEQ[4], 3: SEQ[3], 4: SEQ[1], 5: "#d9d9d9"}   # darker = more presence in Indonesia
 fig, ax = plt.subplots(figsize=(8, 5.2)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for _, _, t in rto], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=TC[1], label="Tier 1: ongoing in Indonesia"), Patch(color=TC[2], label="Tier 2: Indonesian projects"),
     Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere"), Patch(color=TC[5], label="Tier 5: no offshore delivery found")], frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=3, fontsize=8)
-save(fig, "3_delivery_model/07_rto_ranking.png", "RTO ranking: presence in Indonesia first, then coverage", "Rank order is by tier; bars show coverage of our priority occupations within each tier")
+save(fig, "3_delivery_model/07_rto_ranking.png", "The four RTOs already teaching in Indonesia rank first as partners", "Ranked by tier (presence in Indonesia) first, then coverage; bar length is coverage, so a long bar can still rank lower")
 
 # 8 stream B
 BS = {"Metal Fitters and Machinists": "Metal Fitters", "Structural Steel and Welding Trades Workers": "Welders and Fabricators",
       "Carpenters and Joiners": "Carpenters", "Painting Trades Workers": "Painters"}
 sbd = pd.read_csv(J("outputs", "rto", "stream_b_suitability.csv")).sort_values("rank")
 sb = [(BS.get(o, o), float(v)) for o, v in zip(sbd.occupation, sbd.suitability)]
-fig, ax = plt.subplots(figsize=(8, 3.2)); hbar(ax, [a for a, _ in sb], [b for _, b in sb], BLUE, fmt="{:.1f}", xlabel="Stream B suitability score (0–100)")
-save(fig, "3_delivery_model/05_streamB.png", "Stream B (experienced workers): Cooks and Mechanics fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence")
+fig, ax = plt.subplots(figsize=(8, 3.2)); hbar(ax, [a for a, _ in sb], [b for _, b in sb], BLUE, fmt="{:.1f}", xlabel="Route B suitability score (0–100)")
+save(fig, "3_delivery_model/05_streamB.png", "Skilled stream, Route B (experienced workers): Cooks and Mechanics fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence")
 
 # 9 stream C
 scd = pd.read_csv(J("outputs", "rto", "stream_c_time_to_visa.csv"))
 scd = scd[scd.suited_to_stream_c]
-sc = [("Care: Stream A benchmark" if o.startswith("Care") else o, int(a), int(b)) for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
+sc = [("Care (unskilled stream) benchmark" if o.startswith("Care") else o, int(a), int(b)) for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
 fig, ax = plt.subplots(figsize=(8, 3.9)); y = list(range(len(sc)))[::-1]
-ax.barh(y, [a for _, a, _ in sc], color=BLUE, height=0.6, edgecolor="white", lw=2, label="Certificate III course, incl. placement")
+cols = ["#9c9c9c" if o.startswith("Care") else BLUE for o, _, _ in sc]
+ax.barh(y, [a for _, a, _ in sc], color=cols, height=0.6, edgecolor="white", lw=2, label="Certificate III course, incl. placement")
 ax.barh(y, [b for _, _, b in sc], left=[a for _, a, _ in sc], color=SEQ[1], height=0.6, edgecolor="white", lw=2, label="Paid work needed for the 482 (1 year)")
-for yi, (_, a, b) in zip(y, sc): ax.text(a+b+2.5, yi, f"{(a+b)/52:.1f} yrs", va="center", fontsize=9)
-ax.set_yticks(y); ax.set_yticklabels([a for a, _, _ in sc]); ax.tick_params(axis="y", length=0); ax.xaxis.grid(True, color=GRID); ax.set_axisbelow(True)
-ax.set_xlabel("Weeks from enrolment to visa-ready"); ax.set_xlim(0, 185); ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5,-0.22), ncol=2, fontsize=8.5)
-save(fig, "3_delivery_model/06_streamC.png", "Stream C (trainees): Cooks and Mechanics fastest at 2 years", "Care shown for comparison only. Metal Fitters and Chef excluded (apprenticeship-only; Cert IV)")
+for yi, (_, a, b) in zip(y, sc): ax.text(a+b+2.5, yi, f"{a+b} weeks ({(a+b)/52:.1f} yrs)", va="center", fontsize=9)
+ax.set_yticks(y); ax.set_yticklabels([a for a, _, _ in sc]); ax.tick_params(axis="y", length=0)
+ax.set_xticks([]); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, 200)
+from matplotlib.patches import Patch
+ax.legend(handles=[Patch(color=BLUE, label="Certificate III course, incl. placement"), Patch(color=SEQ[1], label="Paid work needed for the 482 (1 year)")], frameon=False, loc="upper center", bbox_to_anchor=(0.5,-0.22), ncol=2, fontsize=8.5)
+save(fig, "3_delivery_model/06_streamC.png", "Skilled stream, Route C (trainees): Cooks and Mechanics fastest, at 2 years", "Grey bar: care (unskilled stream), for comparison. Metal Fitters and Chef excluded (apprenticeship-only; Cert IV)")
 
 # 19 migrant worker placements by occupation (BP2MI, Laporan Publikasi Data PMI Januari s.d. Desember 2024, occupation table)
 po = pd.read_csv(J("indonesia", "placements_by_occupation_2024.csv"))
@@ -249,7 +258,7 @@ fig.text(0.6, y0, "Key (highest rated first)", fontsize=10, fontweight="bold", c
 for n, (_, r) in enumerate(key.iterrows()):
     fig.text(0.6, y0 - 0.04 * (n + 1), f"{r.id}  {r.label}", fontsize=8.8, color=INK, va="top")
 save(fig, "5_risks/22_risk_matrix.png", f"Risk matrix: {int(((rk.likelihood == 'High') & (rk.impact == 'High')).sum())} risks rated high likelihood and high impact",
-     "Draft ratings for the Indonesian side (Part 2); Australian demand risks still to be added. Details: risk register, Section 3")
+     "Ratings against the Appendix A.6 definitions (Indonesian side); Australian demand risks still to be added. Details: risk register")
 
 # 16 provincial unemployment map, February 2026 (needs geopandas)
 # Data:       data/indonesia/04_activity_by_province_2008-2026.csv  (BPS Sakernas, period 2026-02)

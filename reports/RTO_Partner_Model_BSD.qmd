@@ -176,11 +176,11 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 | Chefs | William Angliss | TAFE Queensland, Melbourne Polytechnic | Covered |
 
 
-**Delivery streams.** Stream B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence. Stream C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/analysis/06_rto_and_streams.py`.
+**Delivery streams.** The school has two streams: unskilled (care) and skilled (chefs, cooks and trades). The skilled stream has two entry routes to the same visa and employers. Route B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence. Route C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/analysis/06_rto_and_streams.py`.
 
-![Figure 05. Stream B (experienced workers): suitability by occupation](../figures/3_delivery_model/05_streamB.png){fig-alt="Figure 05. Stream B (experienced workers): suitability by occupation" width="100%"}
+![Figure 05. Route B (experienced workers): suitability by occupation](../figures/3_delivery_model/05_streamB.png){fig-alt="Figure 05. Route B (experienced workers): suitability by occupation" width="100%"}
 
-![Figure 06. Stream C (trainees): years to visa-ready by occupation](../figures/3_delivery_model/06_streamC.png){fig-alt="Figure 06. Stream C (trainees): years to visa-ready by occupation" width="100%"}
+![Figure 06. Route C (trainees): years to visa-ready by occupation](../figures/3_delivery_model/06_streamC.png){fig-alt="Figure 06. Route C (trainees): years to visa-ready by occupation" width="100%"}
 
 **Feasibility enabler: Monash University Indonesia** is in the same BSD building as the project office and hosted the 2026 IA-CEPA workforce skills forum [R18]. It can't issue vocational qualifications, but it could convene partners, give the project access to Victorian TAFE networks (four of the candidates are Victorian), and evaluate a pilot. That makes partnering easier for the project than for a typical new entrant.
 

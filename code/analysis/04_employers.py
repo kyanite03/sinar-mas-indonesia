@@ -564,3 +564,57 @@ with open(f"{OUT}/academy_stream_crosswalk.csv","w",newline="",encoding="utf-8-s
     w = csv.writer(f); w.writerow(["academy_stream","potential_employers","occupations","visa_pathway","suggested_2027_pilot_places","notes"]); w.writerows(X)
 
 for e in E: print(e["score"], e["tier"], e["company"])
+
+# Part 3, employers by school stream (report section 1.5 and Appendix E.1-E.2).
+# The school's occupations split by what the visa needs at entry (final_group in
+# data/outputs/ranking/step3_5_visa_x_demand_categorised.csv):
+#   Unskilled - care: a Certificate III is enough, no prior paid work
+#   Skilled   - chefs, cooks and trades: Certificate III plus 1 year's documented paid work, reached by
+#               Route B (experienced workers) or Route C (trainees plus a work placement)
+# entry_route (skilled employers): "B or C" = develops workers internally, so takes Route C graduates;
+#   "B only" = expects job-ready, experienced workers. From the training model in employer_absorption_analysis.csv
+#   (A develops internally, B expects job-ready) and, for unscored employers, their recruitment evidence.
+# Aged care and motor mechanic employers come from separate searches and are not scored on the 100-point scale.
+# status: shortlist = in the 16-employer shortlist; long-list = kept for later waves; monitor = watch for a new
+# agreement or demand signal.
+SS = [
+ # school_stream, employer, final-nine occupations, visa route, score, tier, status, indicative intake per year, entry_route
+ ("Unskilled", "ARRCS", "Aged and Disabled Carers; Personal Care Workers", "Aged care labour agreement 2026-31; NT DAMA", "91", "1", "shortlist", "20", "n/a (care)"),
+ ("Unskilled", "BaptistCare", "Aged and Disabled Carers", "Labour agreement", "", "", "shortlist", "10-20", "n/a (care)"),
+ ("Unskilled", "Opal HealthCare", "Aged and Disabled Carers (published evidence covers nurses)", "Aged care labour agreement and South West DAMA (DPG Services Pty Ltd)", "", "", "shortlist", "10-20", "n/a (care)"),
+ ("Unskilled", "Calvary", "Aged and Disabled Carers", "Labour agreement", "", "", "shortlist", "10-20", "n/a (care)"),
+ ("Unskilled", "Lutheran Aged Care Albury", "Aged and Disabled Carers", "Labour agreement or regional route to confirm", "", "", "shortlist", "5-10", "n/a (care)"),
+ ("Unskilled", "Curtin Heritage Living", "Aged and Disabled Carers", "Aged care labour agreement (onshore hires so far)", "71", "3", "monitor", "", "n/a (care)"),
+ ("Unskilled", "IRT", "Aged and Disabled Carers", "Supports overseas-qualified nurses", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Estia Health", "Aged and Disabled Carers", "Overseas applications page", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Southern Cross Care (SA)", "Aged and Disabled Carers", "Sponsorship program", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Bupa Aged Care", "Aged and Disabled Carers", "Sponsor", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Uniting NSW/ACT", "Aged and Disabled Carers", "Sponsor", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Catholic Healthcare", "Aged and Disabled Carers", "Sponsor", "", "", "long-list", "", "n/a (care)"),
+ ("Unskilled", "Indochinese Aged Care", "Aged and Disabled Carers", "Sponsor", "", "", "long-list", "", "n/a (care)"),
+ ("Skilled", "Programmed", "Welders and Fabricators", "On-hire labour agreement 2025-30", "96", "1", "shortlist", "10-20", "B or C"),
+ ("Skilled", "Accor ANZ", "Chefs; Cooks", "Chef 482; FNQ DAMA", "94", "1", "shortlist", "5-15", "B or C"),
+ ("Skilled", "Civmec", "Welders and Fabricators", "Company labour agreement and Pilbara DAMA (2026-31)", "92", "1", "shortlist", "5-10", "B or C"),
+ ("Skilled", "Voyages / Ayers Rock Resort", "Chefs; Cooks", "NT DAMA; chef 482", "91", "1", "shortlist", "5-15", "B or C"),
+ ("Skilled", "Minor Hotels", "Chefs; Cooks", "NT DAMA (Oaks); East Kimberley DAMA", "89", "2", "shortlist", "5-10", "B or C (not verified)"),
+ ("Skilled", "Australian Venue Co", "Chefs; Cooks", "FNQ DAMA; chef 482", "80", "2", "shortlist", "5-10", "B only"),
+ ("Skilled", "Sodexo", "Chefs; Cooks", "Chef 482", "76", "2", "shortlist", "5-10", "B only"),
+ ("Skilled", "BMD Group", "Carpenters and Joiners", "NT DAMA", "70", "2", "shortlist", "5-10", "B only"),
+ ("Skilled", "Hino Australia dealer network", "Motor Mechanics", "Standard 482 (dealer sponsors)", "", "", "shortlist", "5-10", "B only"),
+ ("Skilled", "Scania Australia", "Motor Mechanics", "Standard 482", "", "", "shortlist", "5-10", "B only"),
+ ("Skilled", "Komatsu Australia", "Motor Mechanics", "Standard 482", "", "", "shortlist", "5-10", "B only"),
+ ("Skilled", "Austal", "Welders and Fabricators", "None found; defence vetting may block non-citizens", "79", "3", "monitor", "", "B or C"),
+ ("Skilled", "Merivale", "Chefs", "Sponsored 482/186 ads", "61", "3", "monitor", "", "B only"),
+ ("Skilled", "Talyer Auto Academy (intermediary)", "Motor Mechanics", "Not stated", "", "", "long-list", "", "B only"),
+]
+with open(f"{OUT}/employers_by_school_stream.csv", "w", newline="", encoding="utf-8-sig") as f:
+    w = csv.writer(f); w.writerow(["school_stream", "employer", "final_nine_occupations", "visa_route", "score", "tier", "status", "intake_per_year", "entry_route"]); w.writerows(SS)
+FINAL9 = {"Unskilled": ["Aged and Disabled Carers", "Personal Care Workers"],
+          "Skilled": ["Chefs", "Cooks", "Motor Mechanics", "Metal Fitters and Machinists", "Welders and Fabricators", "Carpenters and Joiners", "Painters"]}
+with open(f"{OUT}/school_stream_coverage.csv", "w", newline="", encoding="utf-8-sig") as f:
+    w = csv.writer(f); w.writerow(["school_stream", "occupation", "shortlisted_employers", "employers"])
+    for st, occs in FINAL9.items():
+        for o in occs:
+            emp = [r[1] for r in SS if r[0] == st and r[6] == "shortlist" and o in r[2]]
+            w.writerow([st, o, len(emp), "; ".join(emp)])
+print(f"wrote {len(SS)} employers by school stream")

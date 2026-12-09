@@ -196,7 +196,7 @@ Skills assessment (`skills_assessment_requirements.csv` and `_sourced`):
 79. ANMAC — Direct Care skills assessment. https://www.anmac.org.au/skilled-migrants/apply/direct-care-skills-assessment
 80. ACECQA — Apply for a migration skills assessment. https://www.acecqa.gov.au/qualifications-0/apply-migration-skills-assessment
 
-Stream C course durations (`stream_c_course_duration.csv` and `_sourced`):
+Route C course durations (`stream_c_course_duration.csv` and `_sourced`):
 81. IA-CEPA Katalis — UNE, Binawan and Living Well aged care program, 120 hours practical placement (press release, 7 Aug 2024). https://iacepa-katalis.org/id/siaran-pers/mewujudkan-profesionalisasi-tenaga-kerja-perawat-lansia
 82. The Weekly SOURCE — training Indonesian nurses as aged care workers (six-month program). https://www.theweeklysource.com.au/new-initiative-seeks-to-train-indonesian-nurses-to-work-as-aged-care-workers-in-australia/
 83. TAFE SA — SIT30821 Certificate III in Commercial Cookery, international (2027; 52 weeks, 200 hours placement). https://www.tafesa.edu.au/xml/course/in/in_2027TP01392.aspx

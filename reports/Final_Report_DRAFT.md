@@ -55,7 +55,7 @@ Draft recommendations, set out in full in Section 3:
 
 1. **Lead a 2027 pilot of about 50 workers with care** (20 places), followed by hospitality and welding (15 each).
 2. **Deliver Australian qualifications through an Indonesia-experienced RTO partner**, with a WA partner considered for the metal trades.
-3. **Build a year of documented, paid work into the trade streams** before visa lodgement.
+3. **Build a year of documented, paid work into the skilled stream** before visa lodgement.
 4. **Place workers only through a licensed placement company, at no cost to the worker.**
 5. **Grow the employer pipeline in waves**, starting with employers that already sponsor offshore, and fill the gaps for carpenters, painters and metal fitters.
 
@@ -275,14 +275,14 @@ The table summarises the visa route, English bar, qualification and trainability
 
 | Occupation | Main visa route | On CSOL? | English (temp / PR) | Qualification & experience | Assessment for Indonesians | Trainable in Indonesia? | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aged or Disabled Care| Aged care labour agreement (482 → 186); DAMAs | No | IELTS 5.0 overall (R/W 4.5) / 5.5 overall | Cert III Individual Support or 12 months' experience | CWA A$595 or ANMAC A$545 | Fully, with a care facility for 120 placement hours | Easiest to qualify; needs an employer holding the agreement |
 | Chef | Standard 482 → 186 | Yes | 5.0 each band / 6.0 each band | Cert III/IV Commercial Cookery; 1 yr (temp), 3 yrs paid (PR) | None for 482; TRA MSA A$795 for PR | Fully, with a commercial kitchen | Strong; largest existing Indonesian occupation |
-| Cook | Standard 482 (CSOL, with caveats); DAMAs for concessions | Yes | As Chef | Cert III Commercial Cookery; as Chef | As Chef | Fully | Good in regional areas |
-| Metal trades: welders & fabricators | Standard 482 → 186; on-hire labour agreements | Yes | 5.0 each band / 6.0 each band | Cert III Engineering equivalent; 1 yr / 3 yrs | None for 482; MSA A$795 for 494/PR | Only for experienced welders (RPL + weld test) | Strong; direct edge over the Philippines |
-| Carpenter | Standard 482 / 494 | Yes | As above | Cert III Carpentry; experience cannot replace it | None for 482; MSA for PR | Mostly; White Card in Australia | Viable; timber-framing gap; one employer (BMD) |
 | Personal care worker (PCA / Nursing Support Worker) | Aged care labour agreement (482 → 186); DAMAs | No | As Aged or Disabled Care | Cert III Individual Support with 120 placement hours, or 12 months' paid direct care in the last 5 years | ANMAC A$545 | Fully, with a care facility | Strong; Indonesian nursing graduates fit well |
+| Cook | Standard 482 (CSOL, with caveats); DAMAs for concessions | Yes | As Chef | Cert III Commercial Cookery; as Chef | As Chef | Fully | Good in regional areas |
+| Aged or Disabled Care| Aged care labour agreement (482 → 186); DAMAs | No | IELTS 5.0 overall (R/W 4.5) / 5.5 overall | Cert III Individual Support or 12 months' experience | CWA A$595 or ANMAC A$545 | Fully, with a care facility for 120 placement hours | Easiest to qualify; needs an employer holding the agreement |
 | Motor mechanic | Standard 482 → 186 | Yes | 5.0 each band / 6.0 each band | Cert III Light Vehicle Mechanical Technology (AUR30620) equivalent; 1 yr / 3 yrs | None for 482; MSA for PR | Partly; apprenticeship-length from scratch, RPL for experienced mechanics | Largest trade by 482 grants; no employers mapped yet |
 | Metal fitter & machinist | Standard 482 → 186 | Yes | As above | Cert III Engineering – Mechanical Trade (MEM30219) equivalent; 1 yr / 3 yrs | None for 482; MSA for PR | Only for experienced fitters (RPL); the full course is apprenticeship-only | Experienced workers only |
+| Metal trades: welders & fabricators | Standard 482 → 186; on-hire labour agreements | Yes | 5.0 each band / 6.0 each band | Cert III Engineering equivalent; 1 yr / 3 yrs | None for 482; MSA A$795 for 494/PR | Only for experienced welders (RPL + weld test) | Strong; direct edge over the Philippines |
+| Carpenter | Standard 482 / 494 | Yes | As above | Cert III Carpentry; experience cannot replace it | None for 482; MSA for PR | Mostly; White Card in Australia | Viable; timber-framing gap; one employer (BMD) |
 | Painter | Standard 482 / 494 | Yes | As above | Cert III Painting and Decorating (CPC30620) | None for 482; MSA for PR | Mostly; White Card in Australia | Viable; no employers mapped yet |
 
 *Electricians, plumbers, bricklayers, tilers, plant operators and meat workers were assessed and are not recommended (§1.2.9).*
@@ -298,7 +298,8 @@ The mandatory 482 skills assessment (IMMI 18/039) applies only to passport holde
 | Carpenter | No | Brazil, Fiji, Hong Kong, India, Macau, PNG, Philippines, South Africa, Thailand, Vietnam, Zimbabwe |
 | Welder First Class / Metal Fabricator | No | Brazil, China, Fiji, Hong Kong, India, Macau, Philippines, South Africa, Thailand, Vietnam, Zimbabwe |
 | Cook / Chef | No | Bangladesh, Brazil, China, Fiji, Hong Kong, India, Macau, Nepal, Pakistan, PNG, Philippines, South Africa, Thailand, Vietnam, Zimbabwe |
-| Motor mechanic | No | Includes the Philippines (full list in IMMI 18/039) |
+| Motor mechanic (general and diesel) | No | Fiji, Hong Kong, India, Macau, Philippines, South Africa, Thailand, Vietnam, Zimbabwe |
+| Fitter (General) / Fitter and Turner | No | Brazil, China, Fiji, Hong Kong, India, Macau, Philippines, South Africa, Thailand, Vietnam, Zimbabwe |
 
 Indonesia is not listed for Metal Fitter or Painter either. Caveats: Home Affairs can still request an assessment from anyone; everyone needs one for the 494 and PR; and the country list can be amended.<sup><a id="cite-78"></a>[[78]](#ref-78)<a id="cite-29"></a>[[29]](#ref-29)</sup> Indonesia's real disadvantages are evidence (2 verifiable pay sources per year worked)<sup><a id="cite-79"></a>[[79]](#ref-79)</sup> and employer familiarity (580 Indonesian primary 482 grants in Jul–Dec 2025, against 6,220 for India and 4,710 for the Philippines).<sup>[[3]](#ref-3)</sup>
 
@@ -318,7 +319,7 @@ The rule against: every trade and cook needs a year of documented paid work befo
 
 **Implications for the Talent Hub:**
 - A Cert III gained at a Talent Hub in Indonesia is treated as completed overseas, so care graduates need a Community Work Australia or ANMAC assessment. This should be confirmed with both assessors.
-- A Cert III alone is not enough for the trades: graduates also need 1 year of documented paid work before a 482 can be lodged. This is what the three training streams in §1.3.2 are designed around.
+- A Cert III alone is not enough for the trades: graduates also need 1 year of documented paid work before a 482 can be lodged. This is what the two training streams in §1.3.2 are designed around.
 - **Care demand caveat.** The Occupation Shortage List does not rate Personal Care Assistant or Nursing Support Worker as in shortage. Care's place in the final nine rests on job openings, actual 482 grants and labour-agreement access, not on the shortage list<sup>[[259]](#ref-259)<a id="cite-18"></a>[[18]](#ref-18)</sup>.
 
 #### 1.2.4 Care
@@ -342,7 +343,7 @@ The subsections below give the route and constraints for each occupation group, 
 
 * **Route.** Motor Mechanic (General) (321211) and Diesel Motor Mechanic (321212) are on the CSOL: standard 482 → 186. It is the largest trade by visa use, with 1,720 482 grants in Jul–Dec 2025 (1,510 general plus a lower bound of 210 diesel) and 3,427 job ads in October 2026<sup>[[3]](#ref-3)[[176]](#ref-176)</sup>.
 * **Requirements.** A qualification equivalent to Cert III in Light Vehicle Mechanical Technology (AUR30620)<sup><a id="cite-261"></a>[[261]](#ref-261)</sup> and at least 1 year of paid experience; no mandatory 482 assessment for Indonesians<sup>[[8]](#ref-8)</sup>. Electric-vehicle units such as AURETH101 (depower and reinitialise battery electric vehicles) can be added for EV service work<sup><a id="cite-262"></a>[[262]](#ref-262)</sup>.
-* **Indonesian fit.** Penetration is low (125 Indonesia-born mechanics in 2021), but Indonesia has a large domestic automotive service sector and 479 Indonesians work in automobile maintenance under Japan's SSW scheme<sup>[[254]](#ref-254)[[251]](#ref-251)</sup>. Experienced mechanics from brand service centres suit Stream B; trainees would need about 2 years in Stream C (§1.3.2).
+* **Indonesian fit.** Penetration is low (125 Indonesia-born mechanics in 2021), but Indonesia has a large domestic automotive service sector and 479 Indonesians work in automobile maintenance under Japan's SSW scheme<sup>[[254]](#ref-254)[[251]](#ref-251)</sup>. Experienced mechanics from brand service centres suit Route B; trainees would need about 2 years through Route C (§1.3.2).
 * **Gaps.** Mechanics are not a first-priority occupation for processing<sup>[[42]](#ref-42)</sup>, and employers were missing from the original database; §1.5.1 maps employers with evidence of recruiting mechanics from overseas.
 
 #### 1.2.7 Metal trades: fitters, machinists, welders and fabricators
@@ -398,26 +399,29 @@ A Talent Hub graduate is only placeable if their paperwork matches the visa requ
 
 Cash-paid work does not count as evidence of work, so many people in Indonesia's informal construction and kitchen jobs would not qualify. 
 
-#### 1.3.2 A vocational school with three training streams
+#### 1.3.2 A vocational school with two streams
 
-Care graduates need no prior work experience, but trade and cook graduates do, so one training model cannot serve all nine occupations. Three streams follow from the visa rules.
+Care graduates need no prior work experience, but chef, cook and trade graduates need a year of documented paid work before a 482 can be lodged. The school therefore runs two streams, matching the funnel's own grouping of the final nine (Appendix A.1):
 
-The streams would run at a BSD City school, with an intake of 18+ in every stream (visa rules in §1.2.3).
+- **Unskilled stream (care):** Aged and Disabled Carers and Personal Care Workers. A Certificate III is enough for the visa.
+- **Skilled stream (chefs, cooks and trades):** Chefs, Cooks, Motor Mechanics, Metal Fitters, Welders and Fabricators, Carpenters and Painters. Candidates reach the visa requirement (a Certificate III plus a year of documented paid work) by one of two entry routes: **Route B** for experienced workers, or **Route C** for trainees who complete a work placement.
 
-| | Stream A: care trainees | Stream B: experienced workers | Stream C: trainees plus work placement |
+Both skilled-stream routes lead to the same visa and the same employers (§1.5); they differ only in how a candidate gets there. Chef (Cert IV) and Metal Fitters (apprenticeship-only Cert III) can enter only through Route B. The school would run in BSD City, with an intake of 18+ in every stream (visa rules in §1.2.3).
+
+| | Unskilled stream (care) | Skilled stream, Route B: experienced workers | Skilled stream, Route C: trainees plus work placement |
 | --- | --- | --- | --- |
 | Intake | 18+, no experience needed (including NEET and health graduates) | Under 30, with 3+ years' documented paid experience | 18+, SMK graduates |
 | Qualification | CHC33021 Cert III Individual Support (120 placement hours) | Cert III through RPL plus gap training | Full Cert III, including placement |
 | Extra | Community Work Australia or ANMAC assessment | Employer-verified pay evidence | At least 1 year of documented paid work after training |
 | Time to visa-ready | About 6 months, plus English | About 6–12 months (estimate) | About 2–3 years |
 
-**Stream B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence): Cooks 82.7, Motor Mechanics 77.4, Metal Fitters 62.0, Welders 61.4, Carpenters 60.8, Painters 60.5. Chef fits Stream B only. If only verified offshore RTO delivery counted, Cooks would score about 76, Motor Mechanics 71 and Carpenters 48; the top two would not change.
+**Route B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence): Cooks 82.7, Motor Mechanics 77.4, Metal Fitters 62.0, Welders 61.4, Carpenters 60.8, Painters 60.5. Chef fits Route B only. If only verified offshore RTO delivery counted, Cooks would score about 76, Motor Mechanics 71 and Carpenters 48; the top two would not change.
 
-![Figure 1.8: Stream B suitability by occupation](../figures/3_delivery_model/05_streamB.png)
+![Figure 1.8: Route B (experienced workers) suitability by occupation](../figures/3_delivery_model/05_streamB.png)
 
-**Stream C ranking** (time to visa-ready): Cooks 2.0 years; Motor Mechanics 2.0; Welders 2.8; Painters 2.8; Carpenters 3.0. Metal Fitters are not suitable, because MEM30219 is apprenticeship or trade-recognition only, and Chef needs a Cert IV.
+**Route C ranking** (time to visa-ready): Cooks 2.0 years; Motor Mechanics 2.0; Welders 2.8; Painters 2.8; Carpenters 3.0. Metal Fitters are not suitable, because MEM30219 is apprenticeship or trade-recognition only, and Chef needs a Cert IV.
 
-![Figure 1.9: Stream C time to visa-ready](../figures/3_delivery_model/06_streamC.png)
+![Figure 1.9: Route C (trainees) time to visa-ready](../figures/3_delivery_model/06_streamC.png)
 
 #### 1.3.3 Delivering Australian qualifications in Indonesia
 
@@ -567,9 +571,9 @@ The flowcharts below trace each occupation from qualification to a visa and, whe
 
 > **Key finding.** Supply of candidates is not the constraint. Indonesia has 5.0 million unemployed people aged 15–29, and an estimated 2.8 million of them are high-school graduates (authors' estimate from BPS education shares). The binding constraints are documented experience, English and skills recognition.
 
-The delivery model needs two kinds of candidate: young people without experience for Streams A and C (Pool A), and experienced workers for Stream B (Pool B). This subsection tests whether Indonesia has enough of each, and whether their experience can be proved.
+The delivery model needs two kinds of candidate: young people without experience for the unskilled stream and skilled Route C (Pool A), and experienced workers for skilled Route B (Pool B). This subsection tests whether Indonesia has enough of each, and whether their experience can be proved.
 
-The Talent Hub can draw on two pools. **Pool A** is unemployed or NEET high-school graduates under 30, who suit the shorter-training streams (care, hospitality). **Pool B** is employed under-30s with experience in the target trades, who suit the visa routes that need 1–3 years of paid experience. Pool A feeds Streams A and C; Pool B feeds Stream B (§1.3.2).
+The Talent Hub can draw on two pools. **Pool A** is unemployed or NEET high-school graduates under 30, who suit the shorter-training streams (care, hospitality). **Pool B** is employed under-30s with experience in the target trades, who suit the visa routes that need 1–3 years of paid experience. Pool A feeds the unskilled stream and Route C; Pool B feeds Route B (§1.3.2). The under-30 cut is a sizing assumption for the youth labour pool, not a visa rule: the 482 has no age limit, while the 494 and the 186 require applicants to be under 45 (with exemptions).
 
 Pool A is large and concentrated close to BSD City. Banten, Jawa Barat and DKI Jakarta hold 2.53 million unemployed, 35% of the national total, and Jawa Barat and Banten (both 6.6%) have the country's third- and fourth-highest unemployment rates, after Papua and Kepulauan Riau (Figure 1.20).
 
@@ -617,7 +621,7 @@ The binding constraint is proof. Assessors accept different evidence of paid wor
 | Statutory declaration | Not a substitute for payroll evidence | Not specified | Not a substitute |
 | Cash-paid work | Needs documentary verification | Informal arrangements may be excluded | Cannot be assessed |
 
-Most informally employed or cash-paid tradespeople could not prove their experience to an Australian assessor. This is why the trade streams build in documented placements (§1.3.2).
+Most informally employed or cash-paid tradespeople could not prove their experience to an Australian assessor. This is why the skilled stream builds in documented placements (§1.3.2).
 
 #### 1.4.3 Evidence that experienced Indonesians exist
 
@@ -650,15 +654,15 @@ Indonesians working abroad are a further pool, though much of their experience i
 
 #### 1.4.5 Candidate pools by stream
 
-The pools map onto the three training streams as follows.
+The pools map onto the two streams and their entry routes as follows.
 
-| Pool | Stream | Notes |
+| Pool | Stream and route | Notes |
 | --- | --- | --- |
-| Unemployed or NEET high-school and health graduates (18+) | A (care) | A Cert III with no experience is enough for a care visa |
-| Working tradespeople and cooks under 30, recruited through employers | B | Brand service centres (mechanics), the developer's group sites and manufacturers (metal trades), hotels (cooks); employers can document the experience |
-| SSW returnees from Japan | B | SSW (i) is capped at five years, so many return in their mid-to-late 20s, tested and used to working abroad |
-| Indonesians with care experience abroad | A/B (care) | Experience may need documenting to assessor standards |
-| SMK graduates | C | Need the full Cert III plus at least 1 year of documented paid work |
+| Unemployed or NEET high-school and health graduates (18+) | Unskilled (care) | A Cert III with no experience is enough for a care visa |
+| Working tradespeople and cooks under 30, recruited through employers | Skilled, Route B | Brand service centres (mechanics), the developer's group sites and manufacturers (metal trades), hotels (cooks); employers can document the experience |
+| SSW returnees from Japan | Skilled, Route B | SSW (i) is capped at five years, so many return in their mid-to-late 20s, tested and used to working abroad |
+| Indonesians with care experience abroad | Unskilled (care) | Experience may need documenting to assessor standards |
+| SMK graduates | Skilled, Route C | Need the full Cert III plus at least 1 year of documented paid work |
 
 **Data gap.** No public table counts experienced under-30s by trade, because BPS publishes occupation only at the 1-digit level. A custom Sakernas tabulation would close the gap (Appendix A.5)<sup><a id="cite-287"></a>[[287]](#ref-287)</sup>.
 
@@ -666,36 +670,64 @@ The pools map onto the three training streams as follows.
 
 ### 1.5 Employer mapping, database and shortlist
 
-With the occupations, delivery model and candidate pools established, the binding constraint is employers willing to sponsor from offshore (§1.1.4). This subsection maps employers against the final nine and shortlists those with the strongest evidence.
+With the occupations, delivery model and candidate pools established, the binding constraint is employers willing to sponsor from offshore (§1.1.4). This subsection maps employers against the final nine and shortlists those with the strongest evidence. Employers are grouped by the two kinds of graduate the school would produce, because the visa asks different things of each:
+
+- **Unskilled stream (care).** Aged and Disabled Carers and Personal Care Workers: a Certificate III is enough, with no prior paid work, so graduates come from the unskilled stream (§1.3.2).
+- **Skilled stream (chefs, cooks and trades).** Chefs, Cooks, Motor Mechanics, Metal Fitters and Machinists, Welders and Fabricators, Carpenters and Joiners, and Painters: a Certificate III plus at least a year of documented paid work, so graduates come from the skilled stream, through either entry route (Route B or Route C). Both routes supply the same employers; the skilled table below shows which employers also take Route C graduates and which want experienced workers only.
+
+The split follows the funnel's own grouping of the final nine (Appendix A.1).
 
 The original database holds 27 employers; three motor mechanic employers were added after alignment with the final nine (§1.5.1), and four scored employers outside the final nine are no longer pursued.<sup><a id="cite-15"></a>[[15]](#ref-15)</sup> 16 hospitality, construction and labour-hire employers passed a screen of 35 for labour agreements, DAMAs, sponsored job ads and overseas recruitment, and were scored out of 100 on whether they could absorb repeat cohorts. Eleven aged care providers with sponsorship evidence were added from a separate search. In line with the Talent Hub's definition, a high-potential employer shows strong demand and already recruits Indonesian or other Southeast Asian workers. Labour agreement details were checked against the official Home Affairs list of current labour agreements (current at 30 September 2026) on 8 December 2026; agreements change, so they should be rechecked before outreach.<sup><a id="cite-130"></a>[[130]](#ref-130)</sup>
 
-*(Full scored table, aged care evidence table, screened-out list and scoring methodology: Appendix E.)*
+*(Full employer tables by stream, screened-out list and scoring methodology: Appendix E. Data: [`data/outputs/employers/employers_by_school_stream.csv`](../data/outputs/employers/employers_by_school_stream.csv), built by [`code/analysis/04_employers.py`](../code/analysis/04_employers.py).)*
 
-**Shortlist of 16 high-potential employers, with profiles** *(16 rather than 15, because motor mechanics were added after alignment with the final nine)*
+**Employer coverage of the final nine, by stream** (shortlisted employers)
 
-| Sector | Employer | Profile | Visa route | Indicative intake per year |
+| Stream | Occupation | Shortlisted employers | Employers |
+| --- | --- | --- | --- |
+| Unskilled | Aged and Disabled Carers | 5 | ARRCS, BaptistCare, Opal HealthCare, Calvary, Lutheran Aged Care Albury |
+| Unskilled | Personal Care Workers | 1 | ARRCS |
+| Skilled | Chefs | 5 | Accor ANZ, Voyages, Minor Hotels, Australian Venue Co, Sodexo |
+| Skilled | Cooks | 5 | Accor ANZ, Voyages, Minor Hotels, Australian Venue Co, Sodexo |
+| Skilled | Motor Mechanics | 3 | Hino Australia dealers, Scania Australia, Komatsu Australia |
+| Skilled | Welders and Fabricators | 2 | Programmed, Civmec |
+| Skilled | Carpenters and Joiners | 1 | BMD Group |
+| Skilled | Metal Fitters and Machinists | 0 | None mapped |
+| Skilled | Painters | 0 | None mapped |
+
+*Takeaway: the unskilled stream has five shortlisted employers for one main occupation; the skilled stream has eleven, concentrated in kitchens, welding and mechanics, with no employer yet for fitters or painters.*
+
+**Unskilled stream: 5 shortlisted care employers**
+
+| Employer | Final-nine occupations | Profile | Visa route | Indicative intake per year |
 | --- | --- | --- | --- | --- |
-| Care | ARRCS | Darwin-based not-for-profit serving remote NT and regional SA; already hires Indonesian nurses as care workers<sup>[[14]](#ref-14)</sup> | Aged care labour agreement<sup><a id="cite-131"></a>[[131]](#ref-131)</sup> | 20 |
-| Care | BaptistCare | Large faith-based provider (NSW/ACT, WA) with Filipino and Indonesian staff<sup><a id="cite-132"></a>[[132]](#ref-132)<a id="cite-133"></a>[[133]](#ref-133)</sup> | Labour agreement<sup><a id="cite-134"></a>[[134]](#ref-134)</sup> | 10–20 |
-| Care | Opal HealthCare | One of Australia's largest residential providers; 220 sponsorships in 2025<sup><a id="cite-135"></a>[[135]](#ref-135)</sup> | Sponsorship (nurses); aged care labour agreement and South West DAMA held by DPG Services Pty Ltd, Opal's operating company (Home Affairs list)<sup><a id="cite-136"></a>[[136]](#ref-136)[[130]](#ref-130)</sup> | 10–20 |
-| Care | Calvary | National Catholic provider with a dedicated international recruitment program<sup><a id="cite-137"></a>[[137]](#ref-137)</sup> | Labour agreement<sup><a id="cite-138"></a>[[138]](#ref-138)</sup> | 10–20 |
-| Care | Lutheran Aged Care Albury | Regional provider that solved shortages with a Filipino cohort<sup><a id="cite-139"></a>[[139]](#ref-139)<a id="cite-140"></a>[[140]](#ref-140)</sup> | Labour agreement or regional route to confirm | 5–10 |
-| Hospitality | Accor ANZ | About 135 hotels in Indonesia, which could supply experience;<sup><a id="cite-141"></a>[[141]](#ref-141)</sup> sponsors chefs<sup><a id="cite-142"></a>[[142]](#ref-142)</sup> | Chef 482; FNQ DAMA<sup><a id="cite-143"></a>[[143]](#ref-143)</sup> | 5–15 |
-| Hospitality | Voyages / Ayers Rock Resort | Remote NT resort housing 163 Fijian PALM workers<sup><a id="cite-144"></a>[[144]](#ref-144)</sup> | NT DAMA; chef 482<sup><a id="cite-145"></a>[[145]](#ref-145)<a id="cite-146"></a>[[146]](#ref-146)</sup> | 5–15 |
-| Hospitality | Minor Hotels | Operates Bali resorts;<sup><a id="cite-147"></a>[[147]](#ref-147)</sup> DAMA access at Darwin and Broome<sup><a id="cite-148"></a>[[148]](#ref-148)</sup> | NT DAMA (Oaks); East Kimberley DAMA | 5–10 |
-| Hospitality | Australian Venue Co | Pub group with an international chef program<sup><a id="cite-149"></a>[[149]](#ref-149)</sup> | FNQ DAMA; chef 482<sup><a id="cite-150"></a>[[150]](#ref-150)</sup> | 5–10 |
-| Hospitality | Sodexo | Remote-site catering; ran an offshore chef program before<sup><a id="cite-151"></a>[[151]](#ref-151)</sup> | Chef 482 | 5–10 |
-| Metal trades | Programmed | PERSOL-owned labour hire firm running a Filipino welder pipeline<sup>[[21]](#ref-21)</sup> | On-hire labour agreement<sup>[[59]](#ref-59)</sup> | 10–20 |
-| Metal trades | Civmec | WA heavy engineering; international trades call-out<sup><a id="cite-152"></a>[[152]](#ref-152)</sup> | Company labour agreement and Pilbara DAMA (both 2026–31); 482 considered<sup>[[130]](#ref-130)</sup> | 5–10 |
-| Construction | BMD Group | Civil contractor with NT DAMA access<sup><a id="cite-153"></a>[[153]](#ref-153)<a id="cite-154"></a>[[154]](#ref-154)</sup> | NT DAMA | 5–10 |
-| Motor mechanics | Hino Australia dealer network | Truck maker running a company-wide program recruiting Filipino technicians into its dealers<sup><a id="cite-289"></a>[[289]](#ref-289)<a id="cite-290"></a>[[290]](#ref-290)</sup> | Standard 482 (dealer sponsors) | 5–10 |
-| Motor mechanics | Scania Australia | Company-owned workshops; recruited 15 qualified Filipino technicians after a selection trip<sup><a id="cite-291"></a>[[291]](#ref-291)</sup> | Standard 482 | 5–10 |
-| Motor mechanics | Komatsu Australia | Approved sponsor offering visa sponsorship to plant mechanics living abroad<sup><a id="cite-292"></a>[[292]](#ref-292)</sup> | Standard 482 | 5–10 |
+| ARRCS | Aged and Disabled Carers; Personal Care Workers | Darwin-based not-for-profit serving remote NT and regional SA; already hires Indonesian nurses as care workers<sup>[[14]](#ref-14)</sup> | Aged care labour agreement<sup><a id="cite-131"></a>[[131]](#ref-131)</sup> | 20 |
+| BaptistCare | Aged and Disabled Carers | Large faith-based provider (NSW/ACT, WA) with Filipino and Indonesian staff<sup><a id="cite-132"></a>[[132]](#ref-132)<a id="cite-133"></a>[[133]](#ref-133)</sup> | Labour agreement<sup><a id="cite-134"></a>[[134]](#ref-134)</sup> | 10–20 |
+| Opal HealthCare | Aged and Disabled Carers | One of Australia's largest residential providers; 220 sponsorships in 2025<sup><a id="cite-135"></a>[[135]](#ref-135)</sup> | Sponsorship (nurses); aged care labour agreement and South West DAMA held by DPG Services Pty Ltd, Opal's operating company (Home Affairs list)<sup><a id="cite-136"></a>[[136]](#ref-136)[[130]](#ref-130)</sup> | 10–20 |
+| Calvary | Aged and Disabled Carers | National Catholic provider with a dedicated international recruitment program<sup><a id="cite-137"></a>[[137]](#ref-137)</sup> | Labour agreement<sup><a id="cite-138"></a>[[138]](#ref-138)</sup> | 10–20 |
+| Lutheran Aged Care Albury | Aged and Disabled Carers | Regional provider that solved shortages with a Filipino cohort<sup><a id="cite-139"></a>[[139]](#ref-139)<a id="cite-140"></a>[[140]](#ref-140)</sup> | Labour agreement or regional route to confirm | 5–10 |
 
-IRT, Estia and the remaining aged care providers stay on the long-list. Austal, Curtin Heritage Living and Merivale are monitored for a new labour agreement or demand signal. Corps Earthmoving, Dolan Civil and Burgess Earthmoving (plant operators) and ACCIONA (electricians) recruit for occupations outside the final nine and are no longer pursued (Appendix E.3).
+**Skilled stream: 11 shortlisted employers** *(11 rather than 10, because motor mechanics were added after alignment with the final nine)*
 
-**Gaps against the final nine.** The database was built around the earlier stream list. Motor mechanic employers are now added (§1.5.1). Painters and genuine carpentry employers (builders) are still unmapped; Civmec is not a carpentry employer, and BMD Group is the only listed employer recruiting carpenters. Opal HealthCare holds an aged care labour agreement and a South West DAMA (as DPG Services Pty Ltd)<sup>[[130]](#ref-130)</sup>, but its published sponsorship evidence covers nurses. A dedicated employer search for these occupations is needed before the pathways are final.
+*Entry route taken:* "B or C" means the employer develops workers internally, so it can take Route C trainees once they have a year of documented work; "B only" means it recruits experienced, job-ready workers (training model in Appendix E.4). Both routes meet the same visa test, so the split is an employer preference, not a visa rule. On current evidence, Route C trainees have willing employers for cooks, chefs and welders, while mechanic and carpentry employers want experienced workers, so those occupations should start through Route B.
+
+| Employer | Final-nine occupations | Entry route taken | Profile | Visa route | Indicative intake per year |
+| --- | --- | --- | --- | --- | --- |
+| Programmed | Welders and Fabricators | B or C | PERSOL-owned labour hire firm running a Filipino welder pipeline<sup>[[21]](#ref-21)</sup> | On-hire labour agreement<sup>[[59]](#ref-59)</sup> | 10–20 |
+| Accor ANZ | Chefs; Cooks | B or C | About 135 hotels in Indonesia, which could supply experience;<sup><a id="cite-141"></a>[[141]](#ref-141)</sup> sponsors chefs<sup><a id="cite-142"></a>[[142]](#ref-142)</sup> | Chef 482; FNQ DAMA<sup><a id="cite-143"></a>[[143]](#ref-143)</sup> | 5–15 |
+| Civmec | Welders and Fabricators | B or C | WA heavy engineering; international trades call-out<sup><a id="cite-152"></a>[[152]](#ref-152)</sup> | Company labour agreement and Pilbara DAMA (both 2026–31); 482 considered<sup>[[130]](#ref-130)</sup> | 5–10 |
+| Voyages / Ayers Rock Resort | Chefs; Cooks | B or C | Remote NT resort housing 163 Fijian PALM workers<sup><a id="cite-144"></a>[[144]](#ref-144)</sup> | NT DAMA; chef 482<sup><a id="cite-145"></a>[[145]](#ref-145)<a id="cite-146"></a>[[146]](#ref-146)</sup> | 5–15 |
+| Minor Hotels | Chefs; Cooks | B or C (not verified) | Operates Bali resorts;<sup><a id="cite-147"></a>[[147]](#ref-147)</sup> DAMA access at Darwin and Broome<sup><a id="cite-148"></a>[[148]](#ref-148)</sup> | NT DAMA (Oaks); East Kimberley DAMA | 5–10 |
+| Australian Venue Co | Chefs; Cooks | B only | Pub group with an international chef program<sup><a id="cite-149"></a>[[149]](#ref-149)</sup> | FNQ DAMA; chef 482<sup><a id="cite-150"></a>[[150]](#ref-150)</sup> | 5–10 |
+| Sodexo | Chefs; Cooks | B only | Remote-site catering; ran an offshore chef program before<sup><a id="cite-151"></a>[[151]](#ref-151)</sup> | Chef 482 | 5–10 |
+| BMD Group | Carpenters and Joiners | B only | Civil contractor with NT DAMA access<sup><a id="cite-153"></a>[[153]](#ref-153)<a id="cite-154"></a>[[154]](#ref-154)</sup> | NT DAMA | 5–10 |
+| Hino Australia dealer network | Motor Mechanics | B only | Truck maker running a company-wide program recruiting Filipino technicians into its dealers<sup><a id="cite-289"></a>[[289]](#ref-289)<a id="cite-290"></a>[[290]](#ref-290)</sup> | Standard 482 (dealer sponsors) | 5–10 |
+| Scania Australia | Motor Mechanics | B only | Company-owned workshops; recruited 15 qualified Filipino technicians after a selection trip<sup><a id="cite-291"></a>[[291]](#ref-291)</sup> | Standard 482 | 5–10 |
+| Komatsu Australia | Motor Mechanics | B only | Approved sponsor offering visa sponsorship to plant mechanics living abroad<sup><a id="cite-292"></a>[[292]](#ref-292)</sup> | Standard 482 | 5–10 |
+
+**Long-list and monitored.** Unskilled stream: IRT, Estia and the remaining aged care providers stay on the long-list, and Curtin Heritage Living is monitored. Skilled stream: Austal and Merivale are monitored for a new labour agreement or demand signal. Corps Earthmoving, Dolan Civil and Burgess Earthmoving (plant operators) and ACCIONA (electricians) recruit for occupations outside the final nine and are no longer pursued (Appendix E.3).
+
+**Gaps against the final nine.** The database was built around the earlier stream list. Motor mechanic employers are now added (§1.5.1). In the skilled stream, painters, metal fitters and genuine carpentry employers (builders) are still unmapped; Civmec is not a carpentry employer, and BMD Group is the only listed employer recruiting carpenters. Opal HealthCare holds an aged care labour agreement and a South West DAMA (as DPG Services Pty Ltd)<sup>[[130]](#ref-130)</sup>, but its published sponsorship evidence covers nurses. A dedicated employer search for these occupations is needed before the pathways are final.
 
 #### 1.5.1 Motor mechanic employers
 
@@ -710,7 +742,7 @@ Motor Mechanics rank fourth of the nine and lead the trades on 482 grants, but w
 
 **Intermediaries already doing this from the Philippines.** Talyer Auto Academy, a VACC member, screens experienced Filipino mechanics (at least 5 years' experience) with practical tests and places them in Australian workshops<sup><a id="cite-293"></a>[[293]](#ref-293)</sup>. Perth-based Peloton WorkReady reports placing more than 12,000 Filipino workers over 20 years<sup><a id="cite-298"></a>[[298]](#ref-298)</sup>. These show the intermediary role the Talent Hub could play for Indonesia.
 
-**Indonesian quality signal.** At one edition of Isuzu's world technical competition, Indonesia's team was among the four (with Japan, Thailand and Australia) that finished ahead of the Philippine team<sup><a id="cite-296"></a>[[296]](#ref-296)</sup>. This points to a capable pool in Indonesia's brand service networks, which suits Stream B.
+**Indonesian quality signal.** At one edition of Isuzu's world technical competition, Indonesia's team was among the four (with Japan, Thailand and Australia) that finished ahead of the Philippine team<sup><a id="cite-296"></a>[[296]](#ref-296)</sup>. This points to a capable pool in Indonesia's brand service networks, which suits Route B.
 
 #### 1.5.2 RTO and industry partners as job pathways
 
@@ -776,7 +808,7 @@ On that comparison, a pilot of about 50 workers is feasible with six employers a
 
 Wave 1 outreach runs December 2026 to February 2027; Wave 2 (Opal, Calvary, Lutheran Aged Care Albury, Minor Hotels, Australian Venue Co, Sodexo, BMD) runs in the first half of 2027 for a 2028 cohort. Carpenters and Painters are deferred to 2028 pending a dedicated employer search.
 
-The pilot uses the occupations with mapped employers. Motor Mechanics, Metal Fitters, Carpenters and Painters from the final nine join later cohorts, once employers are mapped and the Stream B and C pipelines are running.
+The pilot uses the occupations with mapped employers. Motor Mechanics, Metal Fitters, Carpenters and Painters from the final nine join later cohorts, once employers are mapped and both skilled-stream routes are running.
 
 #### 1.6.4 Placeable volume
 
@@ -815,21 +847,9 @@ All outreach goes ahead only with the Talent Hub operator's approval.
 | --- | --- | --- | --- | --- |
 | 1 | ARRCS (with Talent Connect), BaptistCare, Accor, Voyages, Programmed, Civmec | Letter of intent for 2027 pilot places; join an academy selection week in Indonesia | Direct to talent acquisition leads; introductions via Austrade Jakarta and the IA-CEPA Katalis program | Dec 2026–Feb 2027 |
 | 2 | Opal, Calvary, Lutheran Aged Care Albury, Minor Hotels, Australian Venue Co, Sodexo, BMD | Second-cohort places for 2028; Minor and Accor to host experience placements at Indonesian properties | Direct, plus industry bodies (Ageing Australia, Australian Hotels Association, Master Builders) | H1 2027 |
-| 3 | Hino Australia (with its dealers), Scania Australia, Komatsu Australia | Letters of intent for experienced mechanics from Stream B for a 2028 cohort | Direct to aftersales and HR leads; introductions via the AADA and MTA bodies | Mid-2027 onward |
+| 3 | Hino Australia (with its dealers), Scania Australia, Komatsu Australia | Letters of intent for experienced mechanics from Route B for a 2028 cohort | Direct to aftersales and HR leads; introductions via the AADA and MTA bodies | Mid-2027 onward |
 
 The offer to employers: pre-trained, pre-tested and English-ready cohorts, documented work experience, licensed and ethical recruitment, and pre-departure plus settlement support. Employers sponsor the workers and pay the Australian government charges.
-
-#### 1.6.6 Suggested next steps
-
-1. Recheck each employer's labour agreement on the official Home Affairs list before outreach (all were checked on 8 December 2026).
-2. Score Opal, BaptistCare, IRT and Lutheran Aged Care Albury and approach one as a second care partner.
-3. Approach Talent Connect about partnering (ARRCS's Indonesian cohorts are employed under its aged care labour agreement).
-4. Seek letters of intent from Programmed and Civmec, and ask Programmed about its Philippine partner model.
-5. Secure an Australian RTO partner and a P3MI partner.
-6. Obtain training cost data from the Fuji Academy (Japan) benchmark before estimating Australian costs.
-7. Run a dedicated employer search for carpenters and painters (HIA, Master Builders).
-8. Approach Hino Australia, Scania Australia and Komatsu Australia about Indonesian mechanics, and map metal fitter employers.
-9. Approach CQU and UNE Partnerships as RTO partners, and confirm the D-HUB ownership position with Indonesian counsel.
 
 ## 2. Risks
 
@@ -837,7 +857,7 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 
 ![Figure 2.1: Risk matrix: likelihood × impact of the risk register (draft ratings)](../figures/5_risks/22_risk_matrix.png)
 
-*Draft ratings. Impact follows the severity in the original assessment; likelihood is the authors' judgement; both are to be reviewed. Data: [`data/outputs/risk/risk_register.csv`](../data/outputs/risk/risk_register.csv), built by `code/analysis/07_risk_register.py`.*
+*Ratings are the authors' judgement against the definitions in Appendix A.6; the evidence for each likelihood rating is cited in the register. Data: [`data/outputs/risk/risk_register.csv`](../data/outputs/risk/risk_register.csv), built by `code/analysis/07_risk_register.py`.*
 
 | # | Group | Risk | Likelihood | Impact | Mitigation | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -845,22 +865,22 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 | R2 | Policy and visa | Hospitality is outside first-priority visa processing, and offshore applicants rank below onshore ones<sup>[[42]](#ref-42)[[21]](#ref-21)</sup> | High | Medium | Weight the pilot to care (first priority); plan 6–8-month visa timelines for hospitality and welding, as Programmed experienced | Talent Hub operator |
 | R3 | Policy and visa | Migration policy tightens (net overseas migration forecast at 245,000 in 2026–27; the Opposition has pledged to cap it at the number of homes built the year before)<sup><a id="cite-300"></a>[[300]](#ref-300)<a id="cite-301"></a>[[301]](#ref-301)</sup> | Medium | Medium | Both major parties pledge to protect skilled and construction visas; spread placements across streams and routes | Talent Hub operator |
 | R4 | Policy and visa | Indonesia is added to the mandatory 482 skills-assessment list (IMMI 18/039)<sup>[[8]](#ref-8)</sup> | Low | Low–medium | Keep pre-departure skills testing regardless | Talent Hub |
-| R5 | Policy and visa | A Certificate III completed in Indonesia is treated as an overseas qualification, so care graduates need a skills assessment<sup>[[265]](#ref-265)[[266]](#ref-266)</sup> | High | Medium | Budget Community Work Australia or ANMAC assessments; confirm the position with both assessors | RTO partner |
+| R5 | Policy and visa | A Certificate III completed in Indonesia is treated as an overseas qualification, so care graduates need a skills assessment<sup>[[265]](#ref-265)[[266]](#ref-266)</sup> | High | Low–medium | Budget Community Work Australia or ANMAC assessments; confirm the position with both assessors | RTO partner |
 | R6 | Market and employer | Few employers hire offshore, and demand for Indonesian workers is unproven (583 of 2,649 aged care agreement visas went offshore, to early 2025)<sup>[[44]](#ref-44)</sup> | High | High | Letters of intent before training starts; begin with employers already running offshore pipelines | Talent Hub operator (employer engagement) |
 | R7 | Market and employer | Competition from the Philippines, India and Nepal, which supply far more sponsored workers<sup>[[3]](#ref-3)[[10]](#ref-10)</sup> | High | Medium | Sell the assessment exemption, pre-tested cohorts and documented work experience | Talent Hub operator |
 | R8 | Market and employer | The aged care labour agreement requires the employer to sign a union MoU<sup>[[5]](#ref-5)</sup> | Medium | Low–medium | Partner only with employers that already hold an agreement | Talent Hub operator; care employers |
-| R9 | Market and employer | Employers' labour agreements change or lapse (all shortlisted employers were checked against the official list, current at 30 Sep 2026)<sup>[[130]](#ref-130)</sup> | Medium | Medium | Recheck the official Home Affairs list before each outreach wave | Talent Hub operator |
+| R9 | Market and employer | Employers' labour agreements change or lapse: the South West DAMA is not renewed beyond December 2026, affecting two shortlisted employers that hold other routes (all were checked against the official list, current at 30 Sep 2026)<sup>[[130]](#ref-130)[[186]](#ref-186)</sup> | High | Low–medium | Recheck the official Home Affairs list before each outreach wave | Talent Hub operator |
 | R10 | Market and employer | A single care partner: ARRCS's Indonesian intake is tied to Talent Connect<sup>[[14]](#ref-14)</sup> | Medium | High | Secure a second aged care agreement holder by February 2027 | Talent Hub operator |
-| R11 | Market and employer | Japan's caregiver programs recruit from the same pool, including a training centre in BSD City (600+ trainees sent by October 2025)<sup>[[303]](#ref-303)[[251]](#ref-251)</sup> | Medium | Medium | Compete on pay and the route to permanent residence; lead the trades streams, where Japan's intake is smaller | Talent Hub operator |
+| R11 | Market and employer | Japan's caregiver programs recruit from the same pool, including a training centre in BSD City (600+ trainees sent by October 2025; 26,433 Indonesian SSW caregivers by June 2026)<sup>[[303]](#ref-303)[[314]](#ref-314)</sup> | High | Medium | Compete on pay and the route to permanent residence; lead the trades streams, where Japan's intake is smaller | Talent Hub operator |
 | R12 | Operational | English: Indonesia scores 471 (low) on the EF EPI 2025<sup>[[10]](#ref-10)</sup> | High | High | Build IELTS training into the curriculum; select at 5.0; lead with care, which has the lowest bar | Talent Hub; RTO partner |
 | R13 | Operational | Candidates lack formal pay evidence (chefs, trades); cash-paid work does not count<sup>[[79]](#ref-79)</sup> | High | High | 12+ months on the developer's group or partner payroll before application | Talent Hub; employers in Indonesia |
-| R14 | Operational | A P3MI placement licence needs Rp6.5bn in capital and deposit<sup>[[117]](#ref-117)</sup> | High | Medium | Partner with an existing licensed P3MI | Talent Hub operator |
-| R15 | Operational | Full foreign ownership of a training provider in the D-HUB zone is not confirmed in law<sup>[[268]](#ref-268)[[112]](#ref-112)</sup> | Medium | Medium | Confirm with Indonesian counsel before structuring the campus; fall back to a 67% IA-CEPA joint venture | Developer; Indonesian counsel |
-| R16 | Operational | Carpentry skills mismatch: Australian residential work is mainly timber framing, Indonesian construction mainly masonry (team judgement); industry has called for carpenter gap training<sup><a id="cite-320"></a>[[320]](#ref-320)</sup> | High | Medium | Framing-specific gap training; Stream B only | RTO partner |
+| R14 | Operational | No suitable licensed P3MI partner is secured; applying for a licence directly needs Rp6.5bn in capital and deposit<sup>[[117]](#ref-117)</sup> | Low | High | Shortlist and partner with an existing licensed P3MI (many already operate) | Talent Hub operator |
+| R15 | Operational | Full foreign ownership of a training provider in the D-HUB zone is not confirmed in law; government guidance ties 100% ownership in special economic zones to foreign higher education providers meeting QS Top-100 criteria<sup>[[268]](#ref-268)[[112]](#ref-112)<a id="cite-323"></a>[[323]](#ref-323)</sup> | High | Low–medium | Confirm with Indonesian counsel before structuring the campus; fall back to a 67% IA-CEPA joint venture | Developer; Indonesian counsel |
+| R16 | Operational | Carpentry skills mismatch: Australian residential work is mainly timber framing, Indonesian construction mainly masonry (team judgement); industry has called for carpenter gap training<sup><a id="cite-320"></a>[[320]](#ref-320)</sup> | High | Low–medium | Framing-specific gap training; Route B only | RTO partner |
 | R17 | Worker protection | Recruitment debt and exploitation (August 2026: the ABF ordered a NSW aged care provider to repay A$118,197 recovered from 13 workers)<sup><a id="cite-299"></a>[[299]](#ref-299)</sup> | Medium | High | Employer-paid model; licensed P3MI partner only; audit agents | Talent Hub operator; P3MI partner |
 | R18 | Worker protection | Overstaying and cash work after arrival (about 1,800 Indonesian unlawful non-citizens in Australia at 30 June 2023, a third of them overstaying 15 years or more)<sup><a id="cite-321"></a>[[321]](#ref-321)</sup> | Low | Low–medium | Pastoral care; a clear route to permanent residence | Employers; Talent Hub (pre-departure) |
 
-*Changes from the 27 November assessment: the labour agreement risk now reflects the check against the official list (R9); Voyages' DAMA after its 2026 sale is resolved, as the new entity holds an NT DAMA for 2026–31 [[145]](#ref-145); competition from Japan's caregiver programs is added (R11).*
+*Changes from the 27 November assessment: the labour agreement risk now reflects the check against the official list (R9); Voyages' DAMA after its 2026 sale is resolved, as the new entity holds an NT DAMA for 2026–31 [[145]](#ref-145); competition from Japan's caregiver programs is added (R11). Re-rated on 9 December against the Appendix A.6 definitions: R5, R16 (impact down), R9, R15 (likelihood up, impact down), R11 (likelihood up) and R14 (reworded: low likelihood, high impact).*
 
 ## 3. Recommendations
 
@@ -880,8 +900,8 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 - **When:** before the first intake (about 6–12 months).
 - **First step:** confirm the exact qualifications on each shortlisted provider's scope, and whether full foreign ownership applies to a training provider in the D-HUB zone (§1.3.5).
 
-**3. Build a year of documented, paid work into the trade streams.**
-- **What:** place Stream B and C trainees in 12 months of payroll-documented work, on the developer's group sites or with partner employers, before a 482 is lodged.
+**3. Build a year of documented, paid work into the skilled stream.**
+- **What:** place skilled-stream candidates (Route B and Route C) in 12 months of payroll-documented work, on the developer's group sites or with partner employers, before a 482 is lodged.
 - **Why:** every trade and cook needs a year of formal paid work with verifiable pay evidence; cash-paid work does not count, and only half of high-school-educated workers have employee pay records (§1.2.3, §1.4.2).
 - **Who:** the Talent Hub; host employers in Indonesia.
 - **When:** from 2027, for 2028 trade cohorts.
@@ -896,10 +916,22 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 
 **5. Grow the employer pipeline in waves and fill the gaps.**
 - **What:** start with employers that already sponsor offshore (Wave 1), add a second cohort of employers in 2027 (Wave 2), and run dedicated searches for carpenters, painters and metal fitters.
-- **Why:** employer appetite for offshore hires is the binding constraint (§1.1.4, R6); volume grows by adding employers, not by enlarging cohorts (§1.6.4); three of the nine occupations have no mapped employer (§1.5).
+- **Why:** employer appetite for offshore hires is the binding constraint (§1.1.4, R6); volume grows by adding employers, not by enlarging cohorts (§1.6.4); in the skilled stream, metal fitters and painters have no mapped employer and carpenters have only one (§1.5).
 - **Who:** the Talent Hub operator (employer engagement).
 - **When:** Wave 1 December 2026 – February 2027; Wave 2 first half of 2027; mechanics from mid-2027.
-- **First step:** recheck each employer's labour agreement and open Wave 1 conversations (§1.6.5–1.6.6).
+- **First step:** recheck each employer's labour agreement and open Wave 1 conversations (§1.6.5; next steps below).
+
+**Next steps (December 2026 to mid-2027)**, with the recommendation each one serves:
+
+1. Recheck each employer's labour agreement on the official Home Affairs list before outreach (all were checked on 8 December 2026). *(Rec. 5)*
+2. Score Opal, BaptistCare, IRT and Lutheran Aged Care Albury and approach one as a second care partner. *(Rec. 1, 5)*
+3. Approach Talent Connect about partnering (ARRCS's Indonesian cohorts are employed under its aged care labour agreement). *(Rec. 1)*
+4. Seek letters of intent from Programmed and Civmec, and ask Programmed about its Philippine partner model. *(Rec. 1, 5)*
+5. Secure an Australian RTO partner and a P3MI partner. *(Rec. 2, 4)*
+6. Obtain training cost data from the Fuji Academy (Japan) benchmark before estimating Australian costs. *(Rec. 4)*
+7. Run a dedicated employer search for carpenters and painters (HIA, Master Builders). *(Rec. 5)*
+8. Approach Hino Australia, Scania Australia and Komatsu Australia about Indonesian mechanics, and map metal fitter employers. *(Rec. 5)*
+9. Approach CQU and UNE Partnerships as RTO partners, and confirm the D-HUB ownership position with Indonesian counsel. *(Rec. 2)*
 
 ## Appendices
 
@@ -937,14 +969,33 @@ Penetration index = Indonesia-born share of the occupation ÷ Indonesia-born sha
 
 Providers are ranked in strict tiers (Indonesian presence first, then offshore experience), and within a tier by coverage of the final nine. Coverage is weighted by occupation rank: a full mark (✔) counts the occupation's full weight and a related-scope mark (○) half; the maximum is 45. Providers with no offshore delivery found are listed last (Tier 5), not ruled out<sup>[[259]](#ref-259)</sup>.
 
-#### A.4 Stream B and C scoring
+#### A.4 Route B and C scoring
 
-- **Stream B suitability** = 0.5 × final occupation score + 0.25 × Indonesian supply score + 0.25 × RTO evidence score.
-- **Stream C time to visa-ready** = nominal Cert III duration delivered with placement + 1 year of documented paid work. Occupations whose Cert III is apprenticeship-only (Metal Fitter) or that need a Cert IV (Chef) are excluded<sup>[[259]](#ref-259)</sup>.
+- **Route B suitability** = 0.5 × final occupation score + 0.25 × Indonesian supply score + 0.25 × RTO evidence score.
+- **Route C time to visa-ready** = nominal Cert III duration delivered with placement + 1 year of documented paid work. Occupations whose Cert III is apprenticeship-only (Metal Fitter) or that need a Cert IV (Chef) are excluded<sup>[[259]](#ref-259)</sup>.
 
 #### A.5 Sizing Pool B with Sakernas microdata
 
 Request a custom tabulation or microdata from BPS (silastik.bps.go.id) for *Sakernas Agustus 2025*: employed persons aged 15+ by **KBJI 2014 four-digit occupation** × age group × employment status × province, with education (SMA and SMK separate) and years in the current job if available, as weighted counts with relative standard errors. The occupation codes are 5321, 5322, 5120, 3434, 7231, 7233, 7223, 7212, 7214, 7115 and 7131. Private-sector buyers need an NPWP (tax number), a usage abstract and a data use agreement<sup>[[287]](#ref-287)<a id="cite-288"></a>[[288]](#ref-288)</sup>.
+
+#### A.6 Risk ratings
+
+Each risk is rated on likelihood and impact over the 2027 pilot and the 2028 scale-up. Ratings are the authors' judgement against the definitions below. The evidence behind each likelihood rating is cited in the register.
+
+| Likelihood | Definition |
+|---|---|
+| High | Already happening, or required by a rule in force: it will affect the pilot unless mitigated |
+| Medium | Plausible in 2027–28: partial evidence, or it depends on a decision by a third party (an employer, a regulator, a government) |
+| Low | Needs a policy change or an unusual event; no current evidence |
+
+| Impact | Definition |
+|---|---|
+| High | Would stop a stream or the pilot, or cause serious harm to workers or to the Talent Hub's reputation |
+| Medium | Delays placements by months, materially raises the cost per worker, or caps one stream's volume |
+| Low–medium | Affects some candidates or one employer; a workaround already exists |
+| Low | Absorbed in normal operations |
+
+A risk is a priority if it is High on both. The matrix (Figure 2.1) plots each risk by its two ratings; no numeric score is calculated.
 
 ### Appendix B: Visa and skills assessment reference
 
@@ -1052,55 +1103,68 @@ Inside BSD City's D-HUB special economic zone, the zone's developer lists 100% f
 
 ### Appendix E: Employer database and evidence
 
-#### E.1 Scored employers (hospitality, construction, labour hire; 16 of 35 screened)
+#### E.1 Unskilled stream employers (care)
 
-| Rank | Employer | Sector | Occupations | Visa route evidence | Score | Tier |
+Care employers come from a separate search and were shortlisted on evidence of sponsorship and Southeast Asian recruitment. Two (ARRCS and Curtin Heritage Living) also appeared in the hospitality and construction screen and were scored on the 100-point scale; the rest are not yet scored.
+
+| Employer | Final-nine occupations | Sponsorship evidence | Southeast Asian / Indonesian recruitment evidence | Score (tier) |
+| --- | --- | --- | --- | --- |
+| ARRCS (NT/SA) | Aged and Disabled Carers; Personal Care Workers | Aged care labour agreement 2026–31; NT DAMA<sup>[[131]](#ref-131)</sup> | 16 + ~22 Indonesian hires via Talent Connect<sup>[[14]](#ref-14)</sup> | 91 (Tier 1) |
+| BaptistCare (NSW/ACT, WA) | Aged and Disabled Carers | Labour agreement<sup>[[134]](#ref-134)</sup> | Filipino and Indonesian staff named in its modern slavery statement; Indonesian employee story<sup>[[132]](#ref-132)[[133]](#ref-133)</sup> | Not scored |
+| Opal HealthCare | Aged and Disabled Carers | 220 sponsorships in 2025 (mainly nurses); overseas nurse page<sup>[[135]](#ref-135)[[136]](#ref-136)<a id="cite-198"></a>[[198]](#ref-198)</sup> | 9 Indonesia-linked staff on LinkedIn | Not scored |
+| Calvary | Aged and Disabled Carers | Labour agreement; international recruitment page<sup>[[138]](#ref-138)[[137]](#ref-137)</sup> | 14 Indonesia-linked staff on LinkedIn | Not scored |
+| Lutheran Aged Care Albury | Aged and Disabled Carers | Overseas recruitment program<sup>[[139]](#ref-139)</sup> | 26 Filipino recruits via Groworx<sup>[[140]](#ref-140)</sup> | Not scored |
+| Curtin Heritage Living (Perth) | Aged and Disabled Carers | Aged care labour agreement (onshore hires so far)<sup><a id="cite-191"></a>[[191]](#ref-191)<a id="cite-192"></a>[[192]](#ref-192)</sup> | Onshore hires so far | 71 (Tier 3) |
+| IRT (Illawarra Retirement Trust) | Aged and Disabled Carers | Supports overseas-qualified nurses (7 in 2024–25)<sup><a id="cite-199"></a>[[199]](#ref-199)<a id="cite-200"></a>[[200]](#ref-200)</sup> | Not stated | Not scored |
+| Estia Health | Aged and Disabled Carers | Overseas applications page; open roles<sup><a id="cite-201"></a>[[201]](#ref-201)<a id="cite-202"></a>[[202]](#ref-202)</sup> | 20 Indonesia-linked staff on LinkedIn | Not scored |
+| Southern Cross Care (SA) | Aged and Disabled Carers | Sponsorship program<sup><a id="cite-203"></a>[[203]](#ref-203)</sup> | Filipino sponsorship case study<sup>[[203]](#ref-203)</sup> | Not scored |
+| Bupa Aged Care | Aged and Disabled Carers | Sponsor<sup><a id="cite-204"></a>[[204]](#ref-204)<a id="cite-205"></a>[[205]](#ref-205)</sup> | Not stated | Not scored |
+| Uniting NSW/ACT | Aged and Disabled Carers | Sponsor<sup>[[205]](#ref-205)</sup> | Not stated | Not scored |
+| Catholic Healthcare | Aged and Disabled Carers | Sponsor<sup><a id="cite-206"></a>[[206]](#ref-206)[[205]](#ref-205)</sup> | Not stated | Not scored |
+| Indochinese Aged Care | Aged and Disabled Carers | Sponsor; open roles<sup><a id="cite-207"></a>[[207]](#ref-207)</sup> | Southeast Asian community focus<sup>[[207]](#ref-207)</sup> | Not scored |
+
+Provider service details were checked against the Aged Care Quality and Safety Commission register.<sup><a id="cite-208"></a>[[208]](#ref-208)</sup>
+
+#### E.2 Skilled stream employers (chefs, cooks and trades)
+
+**Scored employers** (10 of the 16 scored in the screen of 35; the scoring method is in E.4)
+
+| Employer | Sector | Final-nine occupations | Entry route taken | Visa route evidence | Score | Tier |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Programmed Skilled Workforce | Labour hire (trades) | Welder, fabricator | On-hire labour agreement 2025–30;<sup>[[59]](#ref-59)</sup> Philippines welder program<sup>[[21]](#ref-21)</sup> | 96 | 1 |
-| 2 | Accor ANZ | Hotels | Chef, cook | FNQ and South West DAMAs (South West DAMA ends Dec 2026);<sup>[[143]](#ref-143)<a id="cite-186"></a>[[186]](#ref-186)</sup> sponsored chef ads<sup>[[142]](#ref-142)</sup> | 94 | 1 |
-| 3 | Civmec | Heavy engineering | Welder, fabricator, steel fixer | Company labour agreement and Pilbara DAMA (both 2026–31);<sup>[[130]](#ref-130)</sup> 482 considered; international trades call-out<sup>[[152]](#ref-152)<a id="cite-188"></a>[[188]](#ref-188)</sup> | 92 | 1 |
-| 4 | ARRCS | Aged care (NT/SA) | Carer, personal care worker | Aged care labour agreement 2026–31; NT DAMA 2022–27;<sup>[[131]](#ref-131)</sup> Indonesian intake<sup>[[14]](#ref-14)</sup> | 91 | 1 |
-| 5 | Voyages / Ayers Rock Resort | Remote resort | Cook, chef | NT DAMA (two entities, 2024–29 and 2026–31);<sup>[[145]](#ref-145)</sup> 163 Fijian PALM workers<sup>[[144]](#ref-144)</sup> | 91 | 1 |
-| 6 | Minor Hotels | Hotels | Chef, cook | NT DAMA (Oaks); East Kimberley DAMA<sup>[[148]](#ref-148)<a id="cite-187"></a>[[187]](#ref-187)</sup> | 89 | 2 |
-| 7 | Australian Venue Co | Pubs | Chef, cook | FNQ DAMA;<sup>[[150]](#ref-150)</sup> international chef program<sup>[[149]](#ref-149)</sup> | 80 | 2 |
-| 8 | Austal | Shipbuilding | Welder, fabricator | None found; defence vetting may block non-citizens<sup><a id="cite-189"></a>[[189]](#ref-189)</sup> | 79 | 3 |
-| 9 | Sodexo | Remote catering | Chef, cook | Past offshore chef program (lapsed)<sup>[[151]](#ref-151)</sup> | 76 | 2 |
-| 10 | Corps Earthmoving | Civil (Pilbara) | Plant operator | Pilbara DAMA<sup><a id="cite-155"></a>[[155]](#ref-155)<a id="cite-190"></a>[[190]](#ref-190)</sup> | 71 | 2 |
-| 11 | Curtin Heritage Living | Aged care (Perth) | Carer | Aged care labour agreement (onshore hires so far)<sup><a id="cite-191"></a>[[191]](#ref-191)<a id="cite-192"></a>[[192]](#ref-192)</sup> | 71 | 3 |
-| 12 | ACCIONA | Major contractor | Electrician, lineworker | Company labour agreement 2026–31; GTS agreement 2023–28<sup><a id="cite-193"></a>[[193]](#ref-193)<a id="cite-194"></a>[[194]](#ref-194)</sup> | 71 | 3 |
-| 13 | BMD Group | Civil | Carpenter, steel fixer, plant operator | NT DAMA<sup>[[153]](#ref-153)</sup> | 70 | 2 |
-| 14 | Dolan Civil | Civil (NT) | Plant operator | Two NT DAMAs<sup><a id="cite-195"></a>[[195]](#ref-195)</sup> | 62 | 3 |
-| 15 | Merivale | Premium venues | Senior chef | Sponsored 482/186 ads<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> | 61 | 3 |
-| 16 | Burgess Earthmoving | Civil (NSW) | Plant operator | Orana DAMA<sup><a id="cite-197"></a>[[197]](#ref-197)</sup> | 53 | 3 |
+| Programmed Skilled Workforce | Labour hire (trades) | Welders and Fabricators | B or C | On-hire labour agreement 2025–30;<sup>[[59]](#ref-59)</sup> Philippines welder program<sup>[[21]](#ref-21)</sup> | 96 | 1 |
+| Accor ANZ | Hotels | Chefs; Cooks | B or C | FNQ and South West DAMAs (South West DAMA ends Dec 2026);<sup>[[143]](#ref-143)<a id="cite-186"></a>[[186]](#ref-186)</sup> sponsored chef ads<sup>[[142]](#ref-142)</sup> | 94 | 1 |
+| Civmec | Heavy engineering | Welders and Fabricators | B or C | Company labour agreement and Pilbara DAMA (both 2026–31);<sup>[[130]](#ref-130)</sup> 482 considered; international trades call-out<sup>[[152]](#ref-152)<a id="cite-188"></a>[[188]](#ref-188)</sup> | 92 | 1 |
+| Voyages / Ayers Rock Resort | Remote resort | Chefs; Cooks | B or C | NT DAMA (two entities, 2024–29 and 2026–31);<sup>[[145]](#ref-145)</sup> 163 Fijian PALM workers<sup>[[144]](#ref-144)</sup> | 91 | 1 |
+| Minor Hotels | Hotels | Chefs; Cooks | B or C (not verified) | NT DAMA (Oaks); East Kimberley DAMA<sup>[[148]](#ref-148)<a id="cite-187"></a>[[187]](#ref-187)</sup> | 89 | 2 |
+| Australian Venue Co | Pubs | Chefs; Cooks | B only | FNQ DAMA;<sup>[[150]](#ref-150)</sup> international chef program<sup>[[149]](#ref-149)</sup> | 80 | 2 |
+| Austal | Shipbuilding | Welders and Fabricators | B or C | None found; defence vetting may block non-citizens<sup><a id="cite-189"></a>[[189]](#ref-189)</sup> | 79 | 3 |
+| Sodexo | Remote catering | Chefs; Cooks | B only | Past offshore chef program (lapsed)<sup>[[151]](#ref-151)</sup> | 76 | 2 |
+| BMD Group | Civil | Carpenters and Joiners (also steel fixer, plant operator) | B only | NT DAMA<sup>[[153]](#ref-153)</sup> | 70 | 2 |
+| Merivale | Premium venues | Chefs | B only | Sponsored 482/186 ads<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> | 61 | 3 |
 
 Civmec's score rose from 87 to 92 when the official list showed its company labour agreement and Pilbara DAMA (both from September 2026). One tier is set on judgement rather than score: Austal (79) stays in Tier 3 because it has no Australian sponsorship evidence and defence vetting may block non-citizens.
 
-*Rows 10, 12, 14 and 16 (Corps Earthmoving, ACCIONA, Dolan Civil, Burgess Earthmoving) recruit plant operators or electricians, which are outside the final nine; they stay in the table as screening evidence but are not pursued.*
+**Motor mechanic employers** (added after alignment with the final nine; not yet scored, shortlisted on evidence of overseas mechanic recruitment)
 
-#### E.2 Aged care employers (evidence-based; not yet scored on the 100-point scale)
-
-| Employer | Sponsorship evidence | Southeast Asian / Indonesian recruitment evidence |
-| --- | --- | --- |
-| ARRCS (NT/SA) | Aged care labour agreement 2026–31; NT DAMA<sup>[[131]](#ref-131)</sup> | 16 + ~22 Indonesian hires via Talent Connect<sup>[[14]](#ref-14)</sup> |
-| BaptistCare (NSW/ACT, WA) | Labour agreement<sup>[[134]](#ref-134)</sup> | Filipino and Indonesian staff named in its modern slavery statement; Indonesian employee story<sup>[[132]](#ref-132)[[133]](#ref-133)</sup> |
-| Opal HealthCare | 220 sponsorships in 2025 (mainly nurses); overseas nurse page<sup>[[135]](#ref-135)[[136]](#ref-136)<a id="cite-198"></a>[[198]](#ref-198)</sup> | 9 Indonesia-linked staff on LinkedIn |
-| Calvary | Labour agreement; international recruitment page<sup>[[138]](#ref-138)[[137]](#ref-137)</sup> | 14 Indonesia-linked staff on LinkedIn |
-| Lutheran Aged Care Albury | Overseas recruitment program<sup>[[139]](#ref-139)</sup> | 26 Filipino recruits via Groworx<sup>[[140]](#ref-140)</sup> |
-| IRT (Illawarra Retirement Trust) | Supports overseas-qualified nurses (7 in 2024–25)<sup><a id="cite-199"></a>[[199]](#ref-199)<a id="cite-200"></a>[[200]](#ref-200)</sup> | Not stated |
-| Estia Health | Overseas applications page; open roles<sup><a id="cite-201"></a>[[201]](#ref-201)<a id="cite-202"></a>[[202]](#ref-202)</sup> | 20 Indonesia-linked staff on LinkedIn |
-| Southern Cross Care (SA) | Sponsorship program<sup><a id="cite-203"></a>[[203]](#ref-203)</sup> | Filipino sponsorship case study<sup>[[203]](#ref-203)</sup> |
-| Bupa Aged Care | Sponsor<sup><a id="cite-204"></a>[[204]](#ref-204)<a id="cite-205"></a>[[205]](#ref-205)</sup> | Not stated |
-| Uniting NSW/ACT | Sponsor<sup>[[205]](#ref-205)</sup> | Not stated |
-| Catholic Healthcare | Sponsor<sup><a id="cite-206"></a>[[206]](#ref-206)[[205]](#ref-205)</sup> | Not stated |
-| Indochinese Aged Care | Sponsor; open roles<sup><a id="cite-207"></a>[[207]](#ref-207)</sup> | Southeast Asian community focus<sup>[[207]](#ref-207)</sup> |
-
-Provider service details were checked against the Aged Care Quality and Safety Commission register.<sup><a id="cite-208"></a>[[208]](#ref-208)</sup>
+| Employer | Occupations | Entry route taken | Visa route evidence | Overseas recruitment evidence |
+| --- | --- | --- | --- | --- |
+| Hino Australia (dealer network) | Heavy vehicle technician (Diesel Motor Mechanic) | B only | Dealers sponsor; visa not stated in public reports | 20 Filipino technicians from late 2019; second round under way<sup>[[289]](#ref-289)[[290]](#ref-290)</sup> |
+| Scania Australia | Heavy vehicle technician | B only | Not stated in public reports | 15 Filipino technicians with AUR31116<sup>[[291]](#ref-291)</sup> |
+| Komatsu Australia | Plant mechanic | B only | Approved Business Sponsor; visa sponsorship advertised<sup>[[292]](#ref-292)</sup> | Advertises to candidates living abroad |
+| Talyer Auto Academy (intermediary) | Motor mechanic | B only | Not stated | Places experienced Filipino mechanics in Australian workshops<sup>[[293]](#ref-293)</sup> |
 
 #### E.3 Screened out
 
 Marriott, IHG and Hilton (work rights required or no evidence);<sup><a id="cite-209"></a>[[209]](#ref-209)</sup> ALH, Solotel and Redcape;<sup><a id="cite-210"></a>[[210]](#ref-210)</sup> CPB, John Holland, Laing O'Rourke and Downer (no overseas trades recruitment); WorkPac, Chandler Macleod and CoreStaff (labour hire without sponsorship evidence);<sup><a id="cite-211"></a>[[211]](#ref-211)</sup> quick-service chains such as Hungry Jack's, Domino's and Nando's (mainly under-18 workforces; the academy takes 18+ only);<sup><a id="cite-212"></a>[[212]](#ref-212)<a id="cite-213"></a>[[213]](#ref-213)</sup> Busselton Civil & Plant Hire and Delaware North (evidence too weak);<sup><a id="cite-214"></a>[[214]](#ref-214)[[186]](#ref-186)</sup> Fulton Hogan and General Excavators (below the shortlist cut).<sup><a id="cite-215"></a>[[215]](#ref-215)[[15]](#ref-15)</sup>
 
-*Added after alignment with the final nine:* Corps Earthmoving, Dolan Civil and Burgess Earthmoving (plant operators) and ACCIONA (electricians), because their occupations are not in the final nine.
+*Scored, then dropped after alignment with the final nine*, because they recruit plant operators or electricians, which are outside the final nine:
+
+| Employer | Sector | Occupations | Visa route evidence | Score | Tier |
+| --- | --- | --- | --- | --- | --- |
+| Corps Earthmoving | Civil (Pilbara) | Plant operator | Pilbara DAMA<sup><a id="cite-155"></a>[[155]](#ref-155)<a id="cite-190"></a>[[190]](#ref-190)</sup> | 71 | 2 |
+| ACCIONA | Major contractor | Electrician, lineworker | Company labour agreement 2026–31; GTS agreement 2023–28<sup><a id="cite-193"></a>[[193]](#ref-193)<a id="cite-194"></a>[[194]](#ref-194)</sup> | 71 | 3 |
+| Dolan Civil | Civil (NT) | Plant operator | Two NT DAMAs<sup><a id="cite-195"></a>[[195]](#ref-195)</sup> | 62 | 3 |
+| Burgess Earthmoving | Civil (NSW) | Plant operator | Orana DAMA<sup><a id="cite-197"></a>[[197]](#ref-197)</sup> | 53 | 3 |
 
 #### E.4 Scoring methodology
 
@@ -1115,17 +1179,6 @@ Screening came first: an employer passed only with at least one piece of evidenc
 | Southeast Asia readiness | 10% | Existing Filipino, Indonesian or other Southeast Asian workforce or recruitment | News, employer releases, PALM data, modern slavery statements, LinkedIn searches<sup><a id="cite-218"></a>[[218]](#ref-218)[[144]](#ref-144)[[132]](#ref-132)</sup> |
 
 Worked example: Programmed is rated 5 / 5 / 4 / 5 / 5, giving (0.25×5 + 0.25×5 + 0.2×4 + 0.2×5 + 0.1×5) × 20 = 96. Each employer's training model was recorded separately and not scored: A develops workers internally, B expects job-ready workers, C uses labour hire. Aged care employers were not run through this scale; they were shortlisted on evidence of sponsorship and Southeast Asian recruitment, and would need to be scored before final outreach.
-
-#### E.5 Motor mechanic employers (added after alignment with the final nine)
-
-Not yet scored on the 100-point scale; shortlisted on evidence of overseas mechanic recruitment.
-
-| Employer | Occupations | Visa route evidence | Overseas recruitment evidence |
-| --- | --- | --- | --- |
-| Hino Australia (dealer network) | Heavy vehicle technician (Diesel Motor Mechanic) | Dealers sponsor; visa not stated in public reports | 20 Filipino technicians from late 2019; second round under way<sup>[[289]](#ref-289)[[290]](#ref-290)</sup> |
-| Scania Australia | Heavy vehicle technician | Not stated in public reports | 15 Filipino technicians with AUR31116<sup>[[291]](#ref-291)</sup> |
-| Komatsu Australia | Plant mechanic | Approved Business Sponsor; visa sponsorship advertised<sup>[[292]](#ref-292)</sup> | Advertises to candidates living abroad |
-| Talyer Auto Academy (intermediary) | Motor mechanic | Not stated | Places experienced Filipino mechanics in Australian workshops<sup>[[293]](#ref-293)</sup> |
 
 ### Appendix F: Benchmark case studies
 
@@ -1484,7 +1537,7 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 256. <a id="ref-256"></a>[^](#cite-256) The Weekly SOURCE (ARRCS / Talent Connect); UNE Partnerships Indonesia aged care program; Australian Embassy Indonesia (MR25_070). <https://www.theweeklysource.com.au/1100-indonesian-applicants-for-25-australian-pcw-jobs/>
 257. <a id="ref-257"></a>[^](#cite-257) Department of Home Affairs. Data Access Request DA25/06/00246: primary applicants' visa refusal rates by client location, applications decided 1 Mar 2024–31 Mar 2025 (released via Right to Know). <https://www.righttoknow.org.au/request/13258/response/42306/attach/html/4/da%20250600246%20document%20released.pdf.html>
 258. <a id="ref-258"></a>[^](#cite-258) Department of Home Affairs. Data Access Request DA24/02/00115: offshore applicants' visa refusal rates by citizenship, Jan 2023–Feb 2024. <https://www.homeaffairs.gov.au/foi/files/data-request-2024/da-240200115-document-released.PDF>
-259. <a id="ref-259"></a>[^](#cite-259) Authors' analysis. Occupation ranking v2: 407 → 9 funnel, penetration re-rank, RTO ranking and Stream B/C scoring ([`code/analysis/05_jobs_visa_funnel.py`](../code/analysis/05_jobs_visa_funnel.py), `06_rto_and_streams.py`; method in [reports/Ranking_Methodology_v2.qmd](../reports/Ranking_Methodology_v2.qmd)), December 2026.
+259. <a id="ref-259"></a>[^](#cite-259) Authors' analysis. Occupation ranking v2: 407 → 9 funnel, penetration re-rank, RTO ranking and Route B/C scoring ([`code/analysis/05_jobs_visa_funnel.py`](../code/analysis/05_jobs_visa_funnel.py), `06_rto_and_streams.py`; method in [reports/Ranking_Methodology_v2.qmd](../reports/Ranking_Methodology_v2.qmd)), December 2026.
 260. <a id="ref-260"></a>[^](#cite-260) Ministerial Directions 121 and 122 (order of processing, from 19 Sep 2026), as summarised by Hannan Tew Lawyers, Sep 2026. <https://www.hannantew.com.au/?p=33445>
 261. <a id="ref-261"></a>[^](#cite-261) training.gov.au. AUR30620 Certificate III in Light Vehicle Mechanical Technology. <https://training.gov.au/Training/Details/AUR30620>
 262. <a id="ref-262"></a>[^](#cite-262) training.gov.au. AURETH101 Depower and reinitialise battery electric vehicles. <https://training.gov.au/Training/Details/AURETH101>
@@ -1548,6 +1601,7 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 320. <a id="ref-320"></a>[^](#cite-320) Master Builders Australia. *Skilled Migrants* (August 2024), recommendation for a BuildSkills Australia pilot gap training course for carpenters and bricklayers. <https://masterbuilders.com.au/wp-content/uploads/2024/08/Skilled-Migrants_FINAL.pdf>
 321. <a id="ref-321"></a>[^](#cite-321) Department of Home Affairs. FOI data access request DA 23/08/00314 (unlawful non-citizens from Indonesia by length of overstay, as at 30 June 2023). <https://www.homeaffairs.gov.au/foi/files/data-request-2023/da-230800314-document-released.PDF>
 322. <a id="ref-322"></a>[^](#cite-322) Department of Home Affairs. BP0014 Temporary Resident (Skilled) visas granted, pivot table to 30 September 2026 (data.gov.au, "Temporary Work (skilled) visa program"); primary subclass 482 grants, July–December 2025, read 9 December 2026. <https://data.gov.au/data/dataset/visa-temporary-work-skilled>
+323. <a id="ref-323"></a>[^](#cite-323) Coordinating Ministry for Economic Affairs (Kemenko Perekonomian). "Pemerintah dorong investasi pendidikan tinggi untuk pengembangan sumber daya manusia", 21 July 2022. <https://ekon.go.id/unduh/publikasi/4368/pemerintah-dorong-investasi-pendidikan-tinggi-untuk-pengembangan-sumber-daya-manusia>
 
 #### <a id="data-sources"></a>Data sources for the analyses
 
@@ -1573,8 +1627,8 @@ Kementerian Pekerjaan Umum. (2026). *Tenaga kerja konstruksi; Sertifikat kompete
 | 1.5 | Penetration index, Indonesia vs Philippines | §1.1.2 | `data/outputs/ranking/indonesian_penetration_index_9occ.csv` | code/figures.py (02) |
 | 1.6 | Occupation funnel, 407 to 9 | §1.2 | `data/outputs/ranking/step1_…, step3_5_… CSVs` | code/figures.py (03) |
 | 1.7 | Penetration re-rank | §1.2 | `data/outputs/ranking/occupation_rerank_penetration.csv` | code/figures.py (04) |
-| 1.8 | Stream B suitability | §1.3.2 | `data/outputs/rto/stream_b_suitability.csv` | code/figures.py (05) |
-| 1.9 | Stream C time to visa-ready | §1.3.2 | `data/outputs/rto/stream_c_time_to_visa.csv` | code/figures.py (06) |
+| 1.8 | Route B suitability | §1.3.2 | `data/outputs/rto/stream_b_suitability.csv` | code/figures.py (05) |
+| 1.9 | Route C time to visa-ready | §1.3.2 | `data/outputs/rto/stream_c_time_to_visa.csv` | code/figures.py (06) |
 | 1.10 | RTO partner ranking | §1.3.4 | `data/outputs/rto/rto_partner_ranking.csv` | code/figures.py (07) |
 | 1.11–1.12 | RTO offshore footprint; sites near BSD City | §1.3.4 | `data/market/rto_offshore_sites.csv` | exported from web-apps/RTO_offshore_footprint.html (08, 09) |
 | 1.13–1.19 | Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed) | §1.3.9 | `rules and employers cited in docs/SOURCES.md` | code/pathways.py (10–15, 21) |

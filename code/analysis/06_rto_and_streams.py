@@ -1,4 +1,8 @@
-"""Step 6 - RTO partner ranking, Stream B suitability and Stream C time to visa-ready.
+"""Step 6 - RTO partner ranking, Route B suitability and Route C time to visa-ready.
+
+The school has two streams: unskilled (care) and skilled (chefs, cooks, trades). The skilled stream has two
+entry routes to the same visa and employers: Route B (experienced workers, RPL) and Route C (trainees plus
+a year of documented paid work).
 
 Used by: reports/RTO_Partner_Model_BSD.qmd and the delivery-model figures (code/figures.py).
 
@@ -12,7 +16,7 @@ A provider gets the full weight where it is shown to deliver (Y) and half where 
 Providers are ordered by tier first (1 = ongoing in Indonesia ... 4 = elsewhere, 5 = no offshore delivery
 found — ranked last for completeness rather than ruled out), then by coverage.
 
-Stream B suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
+Route B suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
   Supply: Verified = 100, Partial = 50 (Carpenters scored 50: Australian timber framing differs from Indonesian practice).
   RTO evidence: shortlisted providers (ranks 1-6) with Y for the occupation: 2+ = 100, 1 = 50, none = 0.
 """
@@ -50,14 +54,14 @@ rto = rto.drop(columns="tier_order")
 rto.insert(0, "rank", rto.pop("rank"))
 rto.to_csv(os.path.join(OUT, "rto_partner_ranking.csv"), index=False)
 
-# ---- Stream B ----
+# ---- Route B ----
 short = rto[rto["rank"].isin([1, 2, 3, 4, 5, 6])]
 SUPPLY = {"cook": ("Partial", 50), "mech": ("Partial", 50), "fitter": ("Verified", 100), "welder": ("Verified", 100),
           "carpenter": ("Verified, method gap", 50), "painter": ("Verified", 100)}
 rows = []
 for u, r, t, adj in zip(final.unit_group, final.new_rank, final.title, final.adjusted_score):
     k = KEY[u]
-    if k not in SUPPLY:          # care goes to Stream A; Chef is not scored for Stream B (no supply verdict)
+    if k not in SUPPLY:          # care goes to the unskilled (care) stream; Chef is not scored for Route B (no supply verdict)
         continue
     ticks = short.loc[short[f"{k}_status"] == "Y", "provider"].tolist()
     rto_score = 100 if len(ticks) >= 2 else 50 if len(ticks) == 1 else 0
@@ -69,7 +73,7 @@ sb = pd.DataFrame(rows).sort_values("suitability", ascending=False)
 sb.insert(0, "rank", range(1, len(sb) + 1))
 sb.to_csv(os.path.join(OUT, "stream_b_suitability.csv"), index=False)
 
-# ---- Stream C ----
+# ---- Route C ----
 c = sc.copy()
 c["course_weeks"] = pd.to_numeric(c.course_weeks, errors="coerce")
 c["paid_work_after_weeks"] = pd.to_numeric(c.paid_work_after_weeks, errors="coerce")
