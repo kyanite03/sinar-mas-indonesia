@@ -937,7 +937,7 @@ Eighteen risks on the Indonesian side are rated below; three are rated high like
 
 ### Appendix A: Data and methodology
 
-*Methods are below (A.1–A.5); the employer scoring method is in Appendix E.4.*
+*Methods are below (A.1–A.6); the employer scoring method is in Appendix E.4.*
 
 #### A.1 Occupation funnel (407 occupations to the final nine)
 
