@@ -364,7 +364,7 @@ The subsections below give the route and constraints for each occupation group, 
 
 #### 1.2.8 Construction: carpenters and painters
 
-Carpenters and Painters are kept. Both are on the CSOL with no mandatory 482 assessment for Indonesians. As construction-trade occupations they are likely to get first-priority processing under Ministerial Directions 121 and 122; this should be confirmed against the occupation list in Direction 121<sup>[[42]](#ref-42)</sup>. Carpentry evidence is weaker than the 482 numbers suggest, because Australian timber framing differs from Indonesia's concrete and masonry building. Neither occupation has a mapped employer yet (§1.5).
+Carpenters and Painters are kept. Both are on the CSOL with no mandatory 482 assessment for Indonesians. As construction-trade occupations they are likely to get first-priority processing under Ministerial Directions 121 and 122; this should be confirmed against the occupation list in Direction 121<sup>[[42]](#ref-42)</sup>. Carpentry evidence is weaker than the 482 numbers suggest, because Australian timber framing differs from Indonesia's concrete and masonry building. Painters have no mapped employer yet, and carpenters have one (BMD Group, through the NT DAMA; §1.5).
 
 - **There is no general construction labour agreement.** Qualified trades use the CSOL; semi-skilled roles need DAMAs or project agreements.<sup>[[30]](#ref-30)<a id="cite-5"></a>[[5]](#ref-5)</sup>
 - **Apprenticeships:** overseas workers cannot enter as apprentices; states limit them to citizens and permanent residents.<sup><a id="cite-73"></a>[[73]](#ref-73)</sup>
@@ -549,13 +549,13 @@ Taken together, these rules show which parts of the pipeline the Talent Hub coul
 
 #### 1.3.9 Pathways by occupation
 
-The flowcharts below trace each occupation from qualification to a visa and, where available, permanent residence, combining the access rules in §1.2 with the delivery model in §1.3. Cooks and chefs share one chart, as do carpenters and painters, because their routes are the same.
+The flowcharts below trace each occupation from qualification to a visa and, where available, permanent residence, combining the access rules in §1.2 with the delivery model in §1.3. Cooks and chefs share one chart (with separate certificate routes), as do carpenters and painters. Each chart names its school stream (§1.3.2) and, for the skilled stream, the entry route (Route B or Route C).
 
 *Colours: grey = process step, blue = standard sponsorship, green = DAMA or regional route, purple = aged care labour agreement, orange = on-hire or company labour agreement. Employer names appear as text; each is checked against the official Home Affairs list of current labour agreements (current at 30 September 2026).*
 
 ![Figure 1.13: Care pathway](../figures/3_delivery_model/10_pathway_care.png)
 
-![Figure 1.14: Metal trades pathway (welding and fabrication)](../figures/3_delivery_model/11_pathway_metal_trades.png)
+![Figure 1.14: Metal trades pathway (welders, fabricators, fitters and machinists)](../figures/3_delivery_model/11_pathway_metal_trades.png)
 
 ![Figure 1.15: Construction trades pathway (carpenters and painters)](../figures/3_delivery_model/12_pathway_construction.png)
 
