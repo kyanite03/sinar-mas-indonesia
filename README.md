@@ -4,7 +4,7 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 *University of Melbourne internship, 2026. Data is current as at November–December 2026.*
 
-**Draft final report:** [reports/Final_Report_DRAFT.md](reports/Final_Report_DRAFT.md) brings the analysis together with an executive summary, risk register and recommendations. It is unfinished: the Australian demand part is in preparation and the recommendations are provisional.
+**Draft final report:** [reports/Final_Report_DRAFT.md](reports/Final_Report_DRAFT.md) brings the analysis together with an executive summary, risk register and recommendations. It is an unfinished draft: the risk ratings and recommendations are provisional and under review.
 
 ## Key results
 
