@@ -4,6 +4,8 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 *University of Melbourne internship, 2026. Data is current as at November–December 2026.*
 
+**Draft final report:** [reports/Final_Report_DRAFT.md](reports/Final_Report_DRAFT.md) brings the analysis together with an executive summary, risk register and recommendations. It is unfinished: the Australian demand part is in preparation and the recommendations are provisional.
+
 ## Key results
 
 - **Eight occupation groups, plus Chef, pass every test** of job demand, a working visa route, published sponsorship evidence and a supply of experienced Indonesian workers. In order: Personal Care Workers, Cooks, Aged and Disabled Carers, Motor Mechanics, Metal Fitters and Machinists, Welders and Fabricators, Carpenters and Joiners, Painters. Chef is a named exception ([ranking report](reports/Ranking_Methodology_v2.qmd)).
@@ -22,7 +24,7 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 | Folder | Contents |
 |---|---|
-| `reports/` | The ranking methodology and the RTO partner model: Quarto source (`.qmd`) and a self-contained `.html` with every figure embedded (download and open in a browser) |
+| `reports/` | The draft final report (`Final_Report_DRAFT.md`, unfinished); the ranking methodology and the RTO partner model as Quarto source (`.qmd`) and a self-contained `.html` with every figure embedded (download and open in a browser) |
 | `figures/` | Every chart, map and diagram, in one folder per report section: `1_opportunity/`, `2_occupation_access/`, `3_delivery_model/`, `4_worker_supply/`, `5_risks/` |
 | `web-apps/` | Interactive map of Australian RTOs' offshore delivery sites |
 | `data/` | `australia/`, `indonesia/`, `international/` (government statistics); `market/` (job listings, RTO evidence); `outputs/` (analysis results); `reference/` (extracted but unused) |

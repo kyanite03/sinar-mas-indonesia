@@ -18,12 +18,12 @@ data/
   indonesia/              Indonesian labour-market files 00-13 and the province boundary file
   international/          Japan SSW and PALM tables
   market/                 job-ad listings, employers seen in listings, RTO evidence, course durations
-  outputs/                analysis results, by module (screen, dama, ranking, employers, rto, requirements)
+  outputs/                analysis results, by module (screen, dama, ranking, employers, rto, requirements, risk)
   reference/              extracted but not used by any script, figure or report (kept for reuse)
   _manifest.csv           every extracted file: rows, source, raw file, notes
   _coverage.csv           every raw download: the files made from it, or why none were
 figures/                  one folder per report section; file names start with the figure number
-reports/                  the two reports: .qmd source and the self-contained .html rendered from it
+reports/                  Final_Report_DRAFT.md (draft final report, unfinished); the two method reports: .qmd source and the self-contained .html rendered from it
 web-apps/                 interactive RTO footprint map
 ```
 
