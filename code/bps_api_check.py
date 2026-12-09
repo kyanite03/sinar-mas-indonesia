@@ -43,7 +43,7 @@ while True:
     items += rows
     if page >= meta.get("pages", 1): break
     page += 1
-json.dump(items, open(os.path.join(HERE, "..", "zz_ignore", "raw-data", "indonesia", "bps_api_subject520_vars.json"), "w", encoding="utf-8"),
+json.dump(items, open(os.path.join(HERE, "..", "zz_ignore", "3_public_repo_support", "raw-data", "indonesia", "bps_api_subject520_vars.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
 print(f"{len(items)} dynamic tables listed under Tenaga Kerja")
 
@@ -62,7 +62,7 @@ for v in matches:
         out[str(tid)] = {"title": v["title"], "updated": d.get("updt_date"), "html_table": d.get("table")}
     except Exception as e:
         out[str(tid)] = {"title": v["title"], "error": str(e)}
-json.dump(out, open(os.path.join(HERE, "..", "zz_ignore", "raw-data", "indonesia", "bps_api_matches.json"), "w", encoding="utf-8"),
+json.dump(out, open(os.path.join(HERE, "..", "zz_ignore", "3_public_repo_support", "raw-data", "indonesia", "bps_api_matches.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
 print(f"{len(matches)} matching static tables saved to bps_api_matches.json" if matches
       else "No matching tables: the API doesn't expose them either.")

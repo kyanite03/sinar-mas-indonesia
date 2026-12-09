@@ -6,7 +6,7 @@
 
 ## 1. Raw downloads
 
-The raw files are **not published**. Each entry links to the original source so any file can be downloaded again. To rebuild the Australian data with `code/extract.py`, put the downloads in `zz_ignore/raw-data/australia/` (gitignored), using the folder names below.
+The raw files are **not published**. Each entry links to the original source so any file can be downloaded again. To rebuild the Australian data with `code/extract.py`, put the downloads in `zz_ignore/3_public_repo_support/raw-data/australia/` (gitignored), using the folder names below.
 
 Retrieved 25 Nov 2026 (AEDT) via browser. Files are unmodified downloads or verbatim API/page captures. No cleaning, analysis or interpretation.
 

@@ -1,7 +1,7 @@
 """Raw downloads -> the CSVs in data/australia, data/market and data/reference. No network access.
 
 The raw files are not published (see docs/SOURCES.md for where each one comes from). Put them in
-zz_ignore/raw-data/australia/ with the folder layout listed there, then run from anywhere:
+zz_ignore/3_public_repo_support/raw-data/australia/ with the folder layout listed there, then run from anywhere:
 
     python3 code/extract.py                 # rebuild data/ in place
     python3 code/extract.py --out /tmp/x    # write to another folder instead (same sub-folders)
@@ -912,7 +912,7 @@ def route(O, data):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--raw", default=ROOT / "zz_ignore" / "raw-data" / "australia", type=Path)
+    ap.add_argument("--raw", default=ROOT / "zz_ignore" / "3_public_repo_support" / "raw-data" / "australia", type=Path)
     ap.add_argument("--out", default=ROOT, type=Path, help="folder that holds data/ (default: the repository)")
     ap.add_argument("--bp0019", type=Path, help="unzipped BP0019 xlsx folder (optional)")
     a = ap.parse_args()
