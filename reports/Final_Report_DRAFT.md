@@ -266,7 +266,7 @@ The survivorship bias is therefore real, but it sits before the visa application
 
 #### 2.1.5 Japan benchmark (indicative)
 
-Japan is the closest benchmark: the same source workforce, similar occupations, and a model a Japanese-owned school already runs from BSD City.
+Japan is the closest benchmark: the same source workforce, similar occupations, and a model a Japanese caregiver school already runs from BSD City.
 
 The Japan model's recruitment, training, language and employer-matching components could transfer to Australia, but qualifications, English, licensing and sponsor obligations would need adapting (§2.2, §2.3).
 
