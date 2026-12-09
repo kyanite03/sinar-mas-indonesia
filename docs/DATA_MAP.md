@@ -9,7 +9,7 @@ Every chart, map and results table in this repository can be traced to a CSV in 
 ```
 code/
   extract.py              raw downloads -> data/australia, data/market, data/reference
-  analysis/01-06_*.py     the analysis pipeline, run in number order -> data/outputs
+  analysis/01-07_*.py     the analysis pipeline, run in number order -> data/outputs
   figures.py              every chart and map -> figures/
   pathways.py             pathway diagrams 10-15, 21 -> figures/3_delivery_model/
   bps_api_check.py        helper that lists what the BPS WebAPI serves (needs your own key)
@@ -51,6 +51,7 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/
 | 18 Indonesian SSW workers in Japan by field | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | – |
 | 19 Migrant worker placements by occupation, 2024 | `figures/4_worker_supply/19_pmi_occupations.png` | `data/indonesia/placements_by_occupation_2024.csv` | – |
 | 20 Migrant worker placements by destination, 2024 | `figures/4_worker_supply/20_pmi_destinations.png` | `data/indonesia/13_migrant_worker_placements_2024.csv` | – |
+| 22 Risk matrix (draft ratings) | `figures/5_risks/22_risk_matrix.png` | `data/outputs/risk/risk_register.csv` | 07 |
 
 Chart 17 (senior-secondary graduate unemployment by province) is withheld until the original BPS table is available.
 
@@ -151,6 +152,7 @@ Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_s
 | `ranking/` | `apprentice_trust_analysis.csv` (step 03); `step1_…`, `step2_…`, `step3_5_…`, `indonesian_penetration_index_9occ.csv`, `occupation_rerank_penetration.csv` (step 05) | 03, 05 |
 | `employers/` | `combined_employer_database.csv`, `high_potential_employer_shortlist.csv`, `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv`, `employer_occupation_demand.csv`, `academy_stream_crosswalk.csv` | 04 |
 | `rto/` | `rto_partner_ranking.csv`, `stream_b_suitability.csv`, `stream_c_time_to_visa.csv` | 06 |
+| `risk/` | `risk_register.csv`: the draft risk register (hand-coded with its evidence; likelihood and impact are draft ratings) | 07 |
 
 ### `data/reference/`
 Extracted alongside the data above but not used by any script, figure or report: other vacancy-index cuts and the monthly time series (`ivi_occupation_state_timeseries.csv` is 16 MB), industry and state projections, ABS employment by state and industry, the ANZSCO title index, the 2025 unit-group shortage ratings, the DEWR qualification list, 482 grants by citizenship, the OSL/OSD report tables and the keyword vacancy totals. `code/extract.py` rebuilds them.

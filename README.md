@@ -23,10 +23,10 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 | Folder | Contents |
 |---|---|
 | `reports/` | The ranking methodology and the RTO partner model: Quarto source (`.qmd`) and a self-contained `.html` with every figure embedded (download and open in a browser) |
-| `figures/` | Every chart, map and diagram, in one folder per report section: `1_opportunity/`, `2_occupation_access/`, `3_delivery_model/`, `4_worker_supply/` |
+| `figures/` | Every chart, map and diagram, in one folder per report section: `1_opportunity/`, `2_occupation_access/`, `3_delivery_model/`, `4_worker_supply/`, `5_risks/` |
 | `web-apps/` | Interactive map of Australian RTOs' offshore delivery sites |
 | `data/` | `australia/`, `indonesia/`, `international/` (government statistics); `market/` (job listings, RTO evidence); `outputs/` (analysis results); `reference/` (extracted but unused) |
-| `code/` | `extract.py` (raw downloads → data), `analysis/` (the six-step pipeline), `figures.py` (charts and maps), `pathways.py` (pathway diagrams) |
+| `code/` | `extract.py` (raw downloads → data), `analysis/` (the seven-step pipeline), `figures.py` (charts and maps), `pathways.py` (pathway diagrams) |
 | `docs/` | `DATA_MAP.md` (the data and code behind every figure and table), `METHODOLOGY.md` (scoring models, results, limitations), `SOURCES.md` (every raw download and reference) |
 
 ## Reproducing the results

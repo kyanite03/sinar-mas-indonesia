@@ -8,6 +8,7 @@ figures/2_occupation_access/  03 funnel  04 re-rank  A1 unrealistic rules (steps
 figures/3_delivery_model/     05 Stream B  06 Stream C  07 RTO ranking (code/analysis/06_rto_and_streams.py)
 figures/4_worker_supply/      16 unemployment map  17 senior-secondary unemployment  18 Japan SSW
                               19 placements by occupation  20 placements by destination
+figures/5_risks/              22 risk matrix (code/analysis/07_risk_register.py)
 Not built here: 08-09 are exports of web-apps/RTO_offshore_footprint.html and 10-15, 21 are pathway diagrams.
 docs/DATA_MAP.md lists the data file behind each figure.
 """
@@ -221,6 +222,32 @@ n_aus = int(dest["AUSTRALIA"])
 fig, ax = plt.subplots(figsize=(8, 3.6))
 hbar(ax, [a for a, _ in md], [b for _, b in md], BLUE, xlabel="Indonesian migrant workers placed, 2024")
 save(fig, "4_worker_supply/20_pmi_destinations.png", f"{pmi_total:,} registered placements abroad in 2024, led by East Asia", f"BP2MI placements by destination (Kemnaker Satudata). Australia ({n_aus}) not shown: sources conflict")
+
+# 22 risk matrix (draft ratings, code/analysis/07_risk_register.py)
+rk = pd.read_csv(J("outputs", "risk", "risk_register.csv"))
+LIK, IMP = ["Low", "Medium", "High"], ["Low", "Low–medium", "Medium", "High"]
+fig = plt.figure(figsize=(11, 5.8)); ax = fig.add_axes([0.1, 0.12, 0.47, 0.7])
+for i in range(len(IMP)):
+    for j in range(len(LIK)):
+        sc = (i + 1) * (j + 1)
+        ax.add_patch(plt.Rectangle((i, j), 1, 1, fc=SEQ[min(6, sc // 2)], ec="white", lw=3))
+        ids = rk[(rk.impact == IMP[i]) & (rk.likelihood == LIK[j])].id.tolist()
+        dark = sc // 2 >= 4
+        for k, rid in enumerate(ids):
+            ax.text(i + 0.18 + (k % 3) * 0.32, j + 0.75 - (k // 3) * 0.26, rid, ha="center", va="center", fontsize=9.5,
+                    fontweight="bold", color="white" if dark else INK)
+ax.set_xlim(0, len(IMP)); ax.set_ylim(0, len(LIK))
+ax.set_xticks([i + 0.5 for i in range(len(IMP))]); ax.set_xticklabels(IMP)
+ax.set_yticks([j + 0.5 for j in range(len(LIK))]); ax.set_yticklabels(LIK)
+ax.tick_params(length=0); ax.set_xlabel("Impact"); ax.set_ylabel("Likelihood")
+for sp in ax.spines.values(): sp.set_visible(False)
+key = rk.sort_values(["score", "id"], ascending=[False, True], key=lambda c: c.str[1:].astype(int) if c.name == "id" else c)
+y0 = 0.84
+fig.text(0.6, y0, "Key (highest rated first)", fontsize=10, fontweight="bold", color=INK, va="top")
+for n, (_, r) in enumerate(key.iterrows()):
+    fig.text(0.6, y0 - 0.04 * (n + 1), f"{r.id}  {r.label}", fontsize=8.8, color=INK, va="top")
+save(fig, "5_risks/22_risk_matrix.png", f"Risk matrix: {int(((rk.likelihood == 'High') & (rk.impact == 'High')).sum())} risks rated high likelihood and high impact",
+     "Draft ratings for the Indonesian side (Part 2); Australian demand risks still to be added. Details: risk register, Section 3")
 
 # 16 provincial unemployment map, February 2026 (needs geopandas)
 # Data:       data/indonesia/04_activity_by_province_2008-2026.csv  (BPS Sakernas, period 2026-02)
