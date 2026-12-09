@@ -6,8 +6,8 @@ Inputs  (data/market/):          rto_provider_evidence.csv, stream_c_course_dura
         (data/outputs/ranking/):  occupation_rerank_penetration.csv  (final occupation order and score, from 05_jobs_visa_funnel.py)
 Outputs (data/outputs/rto/):      rto_partner_ranking.csv, stream_b_suitability.csv, stream_c_time_to_visa.csv
 
-RTO coverage score: each final occupation is weighted by its rank (rank 1 = 9 ... rank 8 = 2; Chef = 1).
-Personal Care Workers and Aged Carers share one "care" qualification, so care carries 9 + 7 = 16.
+RTO coverage score: each final occupation is weighted by its rank (rank 1 = 9 ... rank 9 = 1).
+Personal Care Workers and Aged Carers share one "care" qualification, so care carries both weights.
 A provider gets the full weight where it is shown to deliver (Y) and half where it is likely (L). Maximum 45.
 Providers are ordered by tier first (1 = ongoing in Indonesia ... 4 = elsewhere, 5 = no offshore delivery
 found — ranked last for completeness rather than ruled out), then by coverage.
@@ -29,10 +29,10 @@ rto = pd.read_csv(os.path.join(D, "market", "rto_provider_evidence.csv"))
 sc = pd.read_csv(os.path.join(D, "market", "stream_c_course_duration.csv"))
 
 # ---- weights from the final occupation order ----
-KEY = {4233: "pcw", 3514: "cook", 4231: "aged", 3212: "mech", 3232: "fitter", 3223: "welder", 3312: "carpenter", 3322: "painter"}
-w = {KEY[u]: 10 - r for u, r in zip(final.unit_group, final.new_rank)}   # rank 1 -> 9 ... rank 8 -> 2
+KEY = {4233: "pcw", 3514: "cook", 4231: "aged", 3212: "mech", 3232: "fitter", 3223: "welder", 3312: "carpenter", 3322: "painter", 3513: "chef"}
+w = {KEY[u]: 10 - r for u, r in zip(final.unit_group, final.new_rank)}   # rank 1 -> 9 ... rank 9 -> 1
 weights = {"care": w["pcw"] + w["aged"], "cook": w["cook"], "mech": w["mech"], "fitter": w["fitter"],
-           "welder": w["welder"], "carpenter": w["carpenter"], "painter": w["painter"], "chef": 1}
+           "welder": w["welder"], "carpenter": w["carpenter"], "painter": w["painter"], "chef": w["chef"]}
 assert sum(weights.values()) == 45
 
 def coverage(row):
@@ -57,7 +57,7 @@ SUPPLY = {"cook": ("Partial", 50), "mech": ("Partial", 50), "fitter": ("Verified
 rows = []
 for u, r, t, adj in zip(final.unit_group, final.new_rank, final.title, final.adjusted_score):
     k = KEY[u]
-    if k not in SUPPLY:          # care goes to Stream A
+    if k not in SUPPLY:          # care goes to Stream A; Chef is not scored for Stream B (no supply verdict)
         continue
     ticks = short.loc[short[f"{k}_status"] == "Y", "provider"].tolist()
     rto_score = 100 if len(ticks) >= 2 else 50 if len(ticks) == 1 else 0
@@ -78,15 +78,11 @@ c["total_years"] = (c.total_weeks / 52).round(1)
 c["suited_to_stream_c"] = c.total_weeks.notna()
 c.to_csv(os.path.join(OUT, "stream_c_time_to_visa.csv"), index=False)
 
-# ---- check against the published figures ----
-pub_cov = {"CQUniversity": 20.0, "Holmesglen Institute": 19.0, "University of New England (UNE)": 16.0, "Melbourne Polytechnic": 11.0,
-           "CDU TAFE": 34.5, "TAFE Queensland": 25.5, "The Gordon Institute of TAFE": 4.0, "South Metropolitan TAFE": 22.5,
-           "Box Hill Institute": 19.5, "William Angliss Institute": 9.0, "North Metropolitan TAFE": 22.5, "Kangan Institute": 14.0,
-           "South Regional TAFE": 24.0, "Central Regional TAFE": 0.0, "North Regional TAFE": 0.0}
+# ---- check against the published figures (updated 9 Dec 2026: nine final occupations, Chef weighted by its rank) ----
+pub_cov = {"CQUniversity": 16.5, "Holmesglen Institute": 15.5, "University of New England (UNE)": 14.0, "Melbourne Polytechnic": 13.0, "CDU TAFE": 29.0, "TAFE Queensland": 25.0, "The Gordon Institute of TAFE": 3.5, "Box Hill Institute": 16.5, "William Angliss Institute": 16.0, "South Metropolitan TAFE": 22.5, "North Metropolitan TAFE": 22.5, "Kangan Institute": 12.0, "South Regional TAFE": 21.0, "Central Regional TAFE": 0.0, "North Regional TAFE": 0.0}
 for p, v in pub_cov.items():
     assert rto.loc[rto.provider == p, "coverage_score"].item() == v, p
-pub_sb = {"Cooks": 83.0, "Motor Mechanics": 78.0, "Metal Fitters and Machinists": 62.7,
-          "Structural Steel and Welding Trades Workers": 61.9, "Carpenters and Joiners": 61.1, "Painting Trades Workers": 61.0}
+pub_sb = {"Cooks": 82.7, "Motor Mechanics": 77.4, "Metal Fitters and Machinists": 62.0, "Structural Steel and Welding Trades Workers": 61.4, "Carpenters and Joiners": 60.8, "Painting Trades Workers": 60.5}
 for t, v in pub_sb.items():
     assert sb.loc[sb.occupation == t, "suitability"].item() == v, t
 print(rto[["rank", "provider", "tier", "coverage_score"]].to_string(index=False))

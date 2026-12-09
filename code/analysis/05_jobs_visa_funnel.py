@@ -16,7 +16,7 @@ Step 2  VISA (jobs)        Visa grants = primary 482 grants Jul-Dec 2025, summed
                                           (aged care; Meat Industry LA for 831211/831212) or >= 3 of 13 DAMAs.
                            Unit groups with no pathway leave the funnel here.
 Step 3  VISA x DEMAND      Score = sqrt( pct(job openings) x pct(visa grants) ), percentiles within the pathway set (0-100)
-Step 4  CATEGORIES         Skilled   = ANZSCO skill level 3 (trade: Cert III/IV, 3-4 yr apprenticeship + experience)
+Step 4  CATEGORIES         Skilled   = ANZSCO skill levels 2-3 (trade or diploma: Cert III/IV or Diploma, 3-4 yr apprenticeship + experience)
                            Unskilled = skill levels 4-5 (Cert II/III or none; trainable in about 1 year or less)
                            Each category is sorted by Trainability (employment-weighted mean of occupation training scores).
 Step 5  UNREALISTIC        Has a pathway and demand, but flagged unrealistic for the Talent Hub if any rule applies:
@@ -30,7 +30,7 @@ Step 5  UNREALISTIC        Has a pathway and demand, but flagged unrealistic for
                            U8 No published sponsorship evidence: not in any Home Affairs 482 grant table (national or state)
 Step 7  RE-RANK            Re-rank the final occupations, factoring in Indonesian penetration (Census 2021).
                            Adjusted score = 0.8 x Visa x Demand + 0.2 x penetration score.
-                           Penetration score = min-max scaled log(penetration index) across the final 8 groups (0-100).
+                           Penetration score = min-max scaled log(penetration index) across the final 9 groups (0-100).
 """
 import os, numpy as np, pandas as pd
 
@@ -111,27 +111,28 @@ e["pct_visa"] = pct(e.visa_grants).round(1)
 e["visa_x_demand"] = np.sqrt(e.pct_demand * e.pct_visa).round(1)
 e["s3_rank"] = e.visa_x_demand.rank(ascending=False, method="min").astype(int)
 # Step 4
-e["category"] = np.where(e.skill_level == 3, "Skilled", "Unskilled")
+e["category"] = np.where(e.skill_level <= 3, "Skilled", "Unskilled")
 # Step 4b CERTIFIABILITY: years of training/experience before recognised as a professional
 #   from_scratch_years  = nominal apprenticeship/traineeship term in Australia (Tasmania State Growth nominal-term list)
-#   experience_years    = ANZSCO: >=3 yrs relevant experience substitutes for a skill level 3 qualification,
+#   experience_years    = ANZSCO: >=3 yrs relevant experience substitutes for a skill level 2 or 3 qualification,
 #                         >=1 yr for skill level 4, none for skill level 5
 QUAL = {"3212": ("AUR30620", 48), "3211": ("AUR30320", 48), "3223": ("MEM31925", 48), "3232": ("MEM30219", 48),
         "3312": ("CPC30220", 48), "3311": ("CPC33020", 48), "3332": ("CPC31020", 48), "3322": ("CPC30620", 48),
         "3334": ("CPC31320", 48), "3941": ("MSF30322", 48), "3421": ("UEE32225", 48), "3514": ("SIT30821", 36),
         "3511": ("FBP30521", 48), "3512": ("AMP30815", 48), "4211": ("CHC30121", 24), "4231": ("CHC33021", 24),
         "4233": ("CHC33021", 24), "7212": ("RII30820", 36), "7331": ("TLI31222", 24), "3411": ("UEE30820", 48),
-        "3341": ("CPC32420", 48)}
-DEFAULT = {3: 48, 4: 24, 5: 6}
+        "3341": ("CPC32420", 48), "3513": ("SIT40521", 48)}
+DEFAULT = {2: 48, 3: 48, 4: 24, 5: 6}
 e["qualification"] = e.unit_group.map(lambda x: QUAL.get(x, ("default by skill level", None))[0])
 e["from_scratch_years"] = e.apply(lambda r: (QUAL.get(r.unit_group, (None, None))[1] or DEFAULT[r.skill_level]) / 12, axis=1)
-e["experience_years"] = e.skill_level.map({3: 3, 4: 1, 5: 0})
+e["experience_years"] = e.skill_level.map({2: 3, 3: 3, 4: 1, 5: 0})
 e["certifiability_rank"] = e.experience_years.rank(method="min").astype(int)
 
 # Step 5
 U5_CHILD = {"4211"}                     # Child Carers: WWCC 'no card, no start', National Early Childhood Worker Register (Feb 2026)
 U6_TRUST = {"7331": "trust High", "7212": "trust Medium + DAMA-only", "8217": "trust High", "7122": "trust Medium-High + DAMA-only"}  # trust ratings: data/outputs/ranking/apprentice_trust_analysis.csv
-U7_STREAM = {"3999", "3611", "3613", "3995"}  # needs a degree-level qualification in Indonesia or has no Indonesian training route (vet nurses, optical dispensers, track riders, sound technicians)
+U7_STREAM = {"3999", "3611", "3613", "3995", "3123", "3125"}  # needs a degree-level qualification in Indonesia or has no Indonesian training route (vet nurses, optical dispensers, track riders, sound technicians;
+#  skill level 2 electrical and mechanical engineering technicians 3123/3125: assessed against an AQF Diploma, Indonesian route is a D3 polytechnic diploma)
 U8_BULK_LA_EXCEPTION = set()  # add a unit group here if a large employer recruits it in bulk under an existing labour agreement
 def flags(r):
     f = []
@@ -183,7 +184,7 @@ d = pd.read_csv(f"{OUT}/step3_5_visa_x_demand_categorised.csv")
 pen = pd.read_csv(OUT / "indonesian_penetration_index_9occ.csv")
 names = {4233:"Nursing Support and Personal Care Workers",3212:"Motor Mechanics",4231:"Aged and Disabled Carers",
          3232:"Metal Fitters and Machinists",3312:"Carpenters and Joiners",3514:"Cooks",
-         3223:"Structural Steel and Welding Trades Workers",3322:"Painting Trades Workers"}
+         3223:"Structural Steel and Welding Trades Workers",3322:"Painting Trades Workers",3513:"Chefs"}
 d = d[d.unit_group.isin(names)][["unit_group","title","visa_x_demand","s3_rank"]].copy()
 d["census_name"] = d.unit_group.map(names)
 d = d.merge(pen[["occupation","indonesia","indonesia_pi"]], left_on="census_name", right_on="occupation")

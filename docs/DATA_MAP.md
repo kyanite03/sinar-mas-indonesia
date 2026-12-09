@@ -38,7 +38,7 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/
 | 00c Temporary skilled (primary) grants to Indonesians by state, 2024–25 | `figures/1_opportunity/00c_state_shares.png` | `data/australia/home-affairs/country_profile_indonesia.csv` (table 4) | – |
 | 01 Indonesian temporary visa holders by visa | `figures/1_opportunity/01_temp_visas.png` | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` (30 Sep 2026) | – |
 | 02 Indonesian penetration index, vs the Philippines | `figures/1_opportunity/02_penetration_index.png` | `data/outputs/ranking/indonesian_penetration_index_9occ.csv` | 05 |
-| 03 From 379 occupations to the final nine | `figures/2_occupation_access/03_funnel.png` | `data/outputs/screen/academy_occupation_scores.csv`; `data/outputs/ranking/step1_…`, `step3_5_…` | 01, 05 |
+| 03 From 407 occupations to the final nine | `figures/2_occupation_access/03_funnel.png` | `data/outputs/screen/academy_occupation_scores.csv`; `data/outputs/ranking/step1_…`, `step3_5_…` | 01, 05 |
 | 04 Effect of the penetration re-rank | `figures/2_occupation_access/04_rerank.png` | `data/outputs/ranking/occupation_rerank_penetration.csv` | 05 |
 | A1 Occupations removed by each rule | `figures/2_occupation_access/A1_unrealistic_rules.png` | `data/outputs/ranking/step3_5_visa_x_demand_categorised.csv` | 05 |
 | 05 Stream B suitability | `figures/3_delivery_model/05_streamB.png` | `data/outputs/rto/stream_b_suitability.csv` | 06 |
@@ -147,7 +147,7 @@ Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_s
 
 | Folder | Files | Step |
 |---|---|---|
-| `screen/` | `academy_occupation_scores.csv` (379 occupations), `v1_pillar_rankings.csv` | 01 |
+| `screen/` | `academy_occupation_scores.csv` (407 occupations: 379 at skill levels 3–5 scored for v1, plus 28 at skill level 2 for the v2 funnel), `v1_pillar_rankings.csv` (v1, 379) | 01 |
 | `dama/` | `dama_master.csv`, `occupation_dama_penetration.csv`, `dama_vacancy_analysis.csv`, `high_potential_dama_occupations.csv`, `dama_combined.csv` | 02 |
 | `ranking/` | `apprentice_trust_analysis.csv` (step 03); `step1_…`, `step2_…`, `step3_5_…`, `indonesian_penetration_index_9occ.csv`, `occupation_rerank_penetration.csv` (step 05) | 03, 05 |
 | `employers/` | `combined_employer_database.csv`, `high_potential_employer_shortlist.csv`, `screened_out_employers.csv`, `employer_absorption_analysis.csv`, `partnership_priority_rankings.csv`, `employer_occupation_demand.csv`, `academy_stream_crosswalk.csv` | 04 |
@@ -170,7 +170,7 @@ python3 code/pathways.py
 # reports (HTML with every figure embedded)
 quarto render reports/Ranking_Methodology_v2.qmd
 quarto render reports/RTO_Partner_Model_BSD.qmd
-# datasets: needs the raw downloads in zz_ignore/raw-data/australia/ (see docs/SOURCES.md)
+# datasets: needs the raw downloads in zz_ignore/3_public_repo_support/raw-data/australia/ (see docs/SOURCES.md)
 python3 code/extract.py --out /tmp/rebuild   # or no --out to overwrite data/ in place
 ```
 

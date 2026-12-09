@@ -1,4 +1,4 @@
-"""Step 1 - occupation screen: 379 blue-collar occupations, plus the v1 pillar rankings.
+"""Step 1 - occupation screen: 407 occupations at skill levels 2-5 (v1 scores and ranks use the 379 at levels 3-5), plus the v1 pillar rankings.
 
 Outputs: data/outputs/screen/academy_occupation_scores.csv, data/outputs/screen/v1_pillar_rankings.csv
 Run from anywhere: python3 code/analysis/01_occupation_screen.py
@@ -20,7 +20,18 @@ CSIT = 79423  # Core Skills Income Threshold, nominations lodged 1 Jul 2026 - 30
 _FILES = {os.path.basename(p): p for d in ("australia", "market") for p in glob.glob(f"{DATA / d}/**/*.csv", recursive=True)}
 rd = lambda f: pd.read_csv(_FILES[f], dtype=str)
 num = lambda s: pd.to_numeric(s, errors="coerce")
-pct = lambda s: s.rank(pct=True) * 100  # percentile within the blue-collar universe
+def pct(s):
+    """Percentile (0-100) within the v1 universe: skill levels 3-5, the 379 occupations the v1 screen was built on.
+    Skill level 2 rows (added for the v2 funnel, 9 Dec 2026) are placed against that distribution, so adding them
+    leaves every v1 score and rank unchanged."""
+    m = df.loc[s.index, "skill_level"].astype(int) >= 3
+    base = s[m]
+    out = base.rank(pct=True) * 100
+    b = np.sort(base.dropna().to_numpy()); n = len(b)
+    oth = s[~m]
+    placed = pd.Series([(np.searchsorted(b, x, "left") + np.searchsorted(b, x, "right") + 1) / 2 / n * 100 if pd.notna(x) else np.nan
+                        for x in oth], index=oth.index, dtype=float)
+    return pd.concat([out, placed]).reindex(s.index)
 
 so = rd("shortage_status_occupation.csv")
 ug = rd("shortage_status_unit_group.csv")
@@ -38,12 +49,14 @@ age = rd("employment_age_by_occupation_submajor.csv")
 struct = rd("anzsco_2022_structure.csv")
 yc = rd("your_career_profiles.csv")
 
-# ---- universe: all ANZSCO 2022 occupations in major groups 3,4,7,8 at skill level 3-5.
+# ---- universe: all ANZSCO 2022 occupations in major groups 3,4,7,8 at skill levels 2-5
+#      (skill level 2 added 9 Dec 2026 so Chef and other diploma-level trades go through the v2 funnel;
+#       the v1 scores and ranks below still use skill levels 3-5 only).
 # (Built from the ANZSCO structure, not the OSL: the OSL does not rate skill level 5, so building from it
 #  silently dropped labourers, kitchenhands, farm and meat process workers.)
 # Australian skill level: some ANZSCO 2022 rows read e.g. "3 Aus,4 NZ" -> take the Australian value
 struct["skill_level"] = struct.skill_level.str.extract(r"(\d)\s*Aus", expand=False).fillna(struct.skill_level.str[0])
-df = struct[struct.major_group_code.isin(list("3478")) & struct.skill_level.isin(list("345"))][
+df = struct[struct.major_group_code.isin(list("3478")) & struct.skill_level.isin(list("2345"))][
     ["anzsco_code", "occupation", "skill_level", "major_group_code"]].copy()
 df["occupation"] = df.occupation.str.replace(r" \(Aus\).*$", "", regex=True).str.strip()
 drop = ("311", "313", "391", "411", "422", "44", "45")
@@ -178,10 +191,10 @@ df["growth_score"] = (0.5 * pct(df.projected_growth_2025_2030_pct) + 0.3 * pct(d
 # TRAINING: how feasibly an academy can produce a job-ready worker.
 # ANZSCO skill level (5 = Cert I/short course ... 3 = Cert III + apprenticeship) and
 # share of the current workforce NOT holding diploma/degree (lower formal barrier).
-lvl = df.skill_level.map({5: 100, 4: 85, 3: 55})
+lvl = df.skill_level.map({5: 100, 4: 85, 3: 55, 2: 35})
 nondeg = 100 - df[["edu_postgrad_pct", "edu_bachelor_pct", "edu_diploma_pct"]].sum(axis=1, min_count=1)
 # + DEWR apprenticeship priority: defined national qualifications (TGA codes) an academy can align its curriculum to
-df["training_score"] = 0.55 * lvl + 0.30 * nondeg.fillna(nondeg.median()) + 15 * df.apprenticeship_priority
+df["training_score"] = 0.55 * lvl + 0.30 * nondeg.fillna(nondeg[df.skill_level >= 3].median()) + 15 * df.apprenticeship_priority
 
 # MIGRATION: real visa pathway for an Indonesian worker.
 la = df.grants_482_h2_2025.gt(0) & df.lists.isna()   # 482 grants with no list = labour-agreement route in use
@@ -190,7 +203,7 @@ df["pathway"] = np.select([b("on_csol"), b("on_rol") | b("visa_494_employer"), l
     ["Core Skills list (482/186)", "Regional list only (494)", "Labour agreement (482 grants, no list)",
      "Regional RSMS list only", "Listed - limited visas"], "No standard pathway (LA/DAMA only)")
 perm = 10 * b("visa_186_direct") + 5 * (b("visa_190") | b("visa_491_state"))
-uptake = 20 * np.log1p(df.grants_482_h2_2025) / np.log1p(df.grants_482_h2_2025.max())
+uptake = 20 * np.log1p(df.grants_482_h2_2025) / np.log1p(df.grants_482_h2_2025[df.skill_level >= 3].max())  # scale fixed to the v1 universe (skill levels 3-5)
 wage = np.where(df.annual_ft_earnings >= CSIT, 10, np.where(df.annual_ft_earnings.isna(), 5, 0))
 df["migration_score"] = np.clip(base + perm + uptake + wage, 0, 100)
 df["meets_csit"] = np.where(df.annual_ft_earnings.isna(), "unknown",
@@ -216,7 +229,11 @@ def sector(c, name):
 df["sector"] = [sector(c, n) for c, n in zip(df.anzsco_code, df.occupation)]
 
 out = df.assign(**{k: df[k].round(1) for k in S + ["academy_score"]}).sort_values(["academy_score", "demand_score"], ascending=False, kind="stable")  # ties broken by current demand
-out.insert(0, "rank", range(1, len(out) + 1))
+# v1 rank: among the 379 skill level 3-5 occupations only, so the published v1 ranks stay fixed.
+# Skill level 2 rows (used by the v2 funnel, not by v1) get no v1 rank.
+v1 = out.skill_level >= 3
+out.insert(0, "rank", pd.Series(pd.NA, index=out.index, dtype="Int64"))
+out.loc[v1, "rank"] = range(1, v1.sum() + 1)
 cols = ["rank", "occupation", "demand_score", "growth_score", "training_score", "migration_score", "academy_score",
         "anzsco_code", "sector", "skill_level", "osl_rating", "lists", "assessing_authority",
         "states_in_shortage_2025", "vacancies_ivi_unit_group", "vacancy_rate_pct", "vacancy_change_12m_pct",
@@ -244,6 +261,7 @@ print(len(out), out.sector.value_counts().to_dict())
 # Sensitivity  A3 = (J x T x V)^(1/3)                (equal thirds)
 # ==================================================================================================
 d = pd.read_csv(OUT, dtype={"anzsco_code": str})
+d = d[d.skill_level >= 3].copy()   # v1 universe: skill levels 3-5 (379 occupations)
 f = lambda s: s.clip(lower=5)
 d["job_demand"] = np.sqrt(f(d.demand_score) * f(d.growth_score)).round(1)
 d["trainability"] = d.training_score

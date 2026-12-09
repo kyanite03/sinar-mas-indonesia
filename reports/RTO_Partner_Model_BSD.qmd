@@ -110,23 +110,23 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 
 1. **Presence in Indonesia.** Tier 1: an ongoing delivery site or program in Indonesia. Tier 2: has delivered training in Indonesia, but only as projects or short courses.
 2. **Other offshore experience**, preferably in the Pacific or Southeast Asia. Tier 3: offshore delivery in the Pacific or Southeast Asia, but none in Indonesia. Tier 4: offshore experience elsewhere only. Tier 5: no offshore delivery found — ranked last for completeness, not ruled out.
-3. **Within each tier: occupation coverage**, weighted by our occupation ranking (Ranking Methodology v2, §3.6). Each occupation gets a weight from 9 (Personal Care Workers, rank 1) down to 2 (Painters, rank 8), and 1 for Chef. A provider scores the full weight for each occupation with evidence (✔) and half for each that is likely but unverified (○). Maximum: 45. Large multi-sector TAFEs score higher here because they cover more occupations.
+3. **Within each tier: occupation coverage**, weighted by our occupation ranking (Ranking Methodology v2, §3.6). Each occupation gets a weight from 9 (Chefs, rank 1) down to 1 (Painters, rank 9). A provider scores the full weight for each occupation with evidence (✔) and half for each that is likely but unverified (○). Maximum: 45. Large multi-sector TAFEs score higher here because they cover more occupations.
 
 | Rank | Provider | Tier | Indonesia | Other offshore (Pacific/SE Asia in bold) | Coverage score (of 45) |
 |---|---|---|---|---|---|
-| 1 | **CQUniversity** | 1 | Training Thiess's Indonesian workforce for 32 years, to a CQU Cert III [R8] | – | 20.0 |
-| 2 | **Holmesglen Institute** | 1 | English training centre with Muhammadiyah 2014–2020; TSDC (PT ODG) electrotechnology facility, East Jakarta, ongoing [R11][R46] | – | 19.0 |
-| 3 | **UNE** | 1 | Cert III Individual Support delivered in Jakarta with Binawan University [R15] | – | 16.0 |
-| 4 | **Melbourne Polytechnic** | 1 | Commercial cookery campus in Bali with IHMS [R12] | – | 11.0 |
-| 5 | **CDU TAFE** | 2 | Two Katalis short courses, reported in a 2025 conference abstract; no public program listing found [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 34.5 |
-| 6 | **TAFE Queensland** | 2 | Projects in Indonesia (digital literacy with Katalis and Traveloka; marketing skill set for Papuan students) [R5][R31] | **APTC (Pacific), Nauru, East Timor**; China, Korea, Taiwan, Middle East [R4][R6] | 25.5 |
-| 7 | The Gordon | 2 | One short-course project (food safety, meat, cookery) [R14] | – | 4.0 |
-| 8 | Box Hill Institute | 3 | None found | **Singapore**; partner campuses in China and elsewhere [R32] | 19.5 |
-| 9 | William Angliss Institute | 3 | None found | **Vietnam**; China, Sri Lanka [R13] | 9.0 |
+| 1 | **CQUniversity** | 1 | Training Thiess's Indonesian workforce for 32 years, to a CQU Cert III [R8] | – | 16.5 |
+| 2 | **Holmesglen Institute** | 1 | English training centre with Muhammadiyah 2014–2020; TSDC (PT ODG) electrotechnology facility, East Jakarta, ongoing [R11][R46] | – | 15.5 |
+| 3 | **UNE** | 1 | Cert III Individual Support delivered in Jakarta with Binawan University [R15] | – | 14.0 |
+| 4 | **Melbourne Polytechnic** | 1 | Commercial cookery campus in Bali with IHMS [R12] | – | 13.0 |
+| 5 | **CDU TAFE** | 2 | Two Katalis short courses, reported in a 2025 conference abstract; no public program listing found [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 29.0 |
+| 6 | **TAFE Queensland** | 2 | Projects in Indonesia (digital literacy with Katalis and Traveloka; marketing skill set for Papuan students) [R5][R31] | **APTC (Pacific), Nauru, East Timor**; China, Korea, Taiwan, Middle East [R4][R6] | 25.0 |
+| 7 | The Gordon | 2 | One short-course project (food safety, meat, cookery) [R14] | – | 3.5 |
+| 8 | Box Hill Institute | 3 | None found | **Singapore**; partner campuses in China and elsewhere [R32] | 16.5 |
+| 9 | William Angliss Institute | 3 | None found | **Vietnam**; China, Sri Lanka [R13] | 16.0 |
 | 10 | South Metropolitan TAFE | 4 | None found | Mauritius (Charles Telfair Campus, since 2005); Abu Dhabi (since 2007); China, India, Kazakhstan. Its Malaysian client (Expro Marine) trained at the Munster campus in Perth [R22][R45][R47] | 22.5 |
 | 11 | North Metropolitan TAFE | 4 | None found | Mauritius: Charles Telfair Campus, Graphic Design and Interior Design under offshore delivery agreement [R24] | 22.5 |
-| 12 | Kangan Institute | 4 | None found | Knowledge partner, not accredited delivery: ACE Cambodia, Phnom Penh (automotive) and iACE, Gujarat, India; teaching agreements in China [R44][R48][R49] | 14.0 |
-| 13 | South Regional TAFE | 5 | None found | None found | 24.0 |
+| 12 | Kangan Institute | 4 | None found | Knowledge partner, not accredited delivery: ACE Cambodia, Phnom Penh (automotive) and iACE, Gujarat, India; teaching agreements in China [R44][R48][R49] | 12.0 |
+| 13 | South Regional TAFE | 5 | None found | None found | 21.0 |
 | 14 | Central Regional TAFE | 5 | None found | None found | 0.0 |
 | 15 | North Regional TAFE | 5 | None found | None found | 0.0 |
 
@@ -146,7 +146,7 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 - **Metal trades (fitters, welders):** Holmesglen ○, CQU ○. No provider has direct offshore evidence.
 - **Carpenters:** CDU TAFE ✔.
 - **Painters:** TAFE Queensland ○, Holmesglen ○. This is the weakest coverage.
-- **Chef:** TAFE Queensland ○, Melbourne Polytechnic ○. William Angliss (rank 9) is the only provider with ✔.
+- **Chefs** (rank 1 in the occupation ranking): TAFE Queensland ○, Melbourne Polytechnic ○. William Angliss (rank 9) is the only provider with ✔, so the top occupation has no shortlisted provider with direct evidence.
 
 **Caveats on the order:**
 - **The strict order puts presence ahead of breadth.** CDU TAFE and TAFE Queensland have the widest coverage and Pacific delivery, but rank 5–6 because their Indonesian work has been project-based. If a criterion is relaxed, they are the first to move up.
@@ -173,7 +173,7 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 | Carpenters and Joiners | CDU TAFE | TAFE Queensland, CQU, Holmesglen, Box Hill, Melbourne Polytechnic | Covered onshore; no offshore evidence |
 | Painters | – | TAFE Queensland, Holmesglen, Melbourne Polytechnic | **Weakest:** no evidence found |
 | Cooks | Melbourne Polytechnic (Bali), William Angliss, CDU TAFE | TAFE Queensland, Box Hill, The Gordon | Well covered, with an existing Indonesian campus |
-| Chef (named exception) | William Angliss | TAFE Queensland, Melbourne Polytechnic | Covered |
+| Chefs | William Angliss | TAFE Queensland, Melbourne Polytechnic | Covered |
 
 
 **Delivery streams.** Stream B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence. Stream C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/analysis/06_rto_and_streams.py`.

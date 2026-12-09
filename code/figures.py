@@ -86,12 +86,14 @@ f35 = pd.read_csv(J("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv
 n379 = len(pd.read_csv(J("outputs", "screen", "academy_occupation_scores.csv")))
 n122 = len(pd.read_csv(J("outputs", "ranking", "step1_demand_all_unit_groups.csv")))
 n57 = int(f35.has_pathway.sum()); n8 = int(f35.final_group.isin(["Skilled", "Unskilled"]).sum())
-st = [f"{n379} blue-collar occupations\n(6-digit ANZSCO)", f"{n122} unit groups\n(Step 1: demand)", f"{n57} with a visa pathway\n(Step 2)",
-      f"{n8} realistic groups\n(Steps 4–5)", f"{n8} groups + Chef,\nre-ranked (Steps 6–7)"]
-v = [n379, n122, n57, n8, n8 + 1]
+st = [f"{n379} occupations, skill levels 2–5\n(Step 0: 6-digit ANZSCO)", f"{n122} unit groups\n(Step 0 grouping; Step 1 ranks by demand)",
+      f"{n57} with a visa pathway\n(Step 2; Step 3 scores Visa × Demand)", f"{n8} realistic groups\n(Step 4 sorts; Step 5 rules remove {n57 - n8})",
+      f"{n8} groups re-ranked\n(Step 6 supply check; Step 7 penetration)"]
+v = [n379, n122, n57, n8, n8]
 fig, ax = plt.subplots(figsize=(8, 3.8)); hbar(ax, st, v, [SEQ[2], SEQ[3], SEQ[4], SEQ[5], SEQ[6]])
 ax.set_xticks([])
-save(fig, "2_occupation_access/03_funnel.png", f"From {n379} occupations to a final {n8 + 1}", "Each step is a separate list; numbers are occupations or unit groups remaining")
+save(fig, "2_occupation_access/03_funnel.png", f"From {n379} occupations to a final {n8}",
+     "Only steps that remove occupations change the count; Steps 1, 3, 4 and 6 rank or check without removing")
 
 # 2 rules
 RULE = {"U4": "U4 fewer than 500 job openings", "U3": "U3 fewer than 5,000 employed", "U8": "U8 no published sponsorship",
@@ -105,17 +107,17 @@ save(fig, "2_occupation_access/A1_unrealistic_rules.png", f"{n_unreal} of the {n
 
 # 3 slope
 SHORT = {4233: "Personal Care Workers", 3514: "Cooks", 4231: "Aged and Disabled Carers", 3212: "Motor Mechanics",
-         3232: "Metal Fitters", 3223: "Welders and Fabricators", 3312: "Carpenters", 3322: "Painters"}
+         3232: "Metal Fitters", 3223: "Welders and Fabricators", 3312: "Carpenters", 3322: "Painters", 3513: "Chefs"}
 rr = pd.read_csv(J("outputs", "ranking", "occupation_rerank_penetration.csv")).sort_values("new_rank")
-rr["old_pos"] = rr.old_rank_visa_x_demand.rank(method="first").astype(int)   # position among the final 8
-occ = [SHORT[u] for u in rr.unit_group]; old = rr.old_pos.tolist(); new = rr.new_rank.tolist()
-fig, ax = plt.subplots(figsize=(7.5, 4.6))
+rr["old_pos"] = rr.old_rank_visa_x_demand.rank(method="first").astype(int)   # position among the final groups
+occ = [SHORT[u] for u in rr.unit_group]; old = rr.old_pos.tolist(); new = rr.new_rank.tolist(); n_fin = len(rr)
+fig, ax = plt.subplots(figsize=(7.5, 4.9))
 for o, a, b in zip(occ, old, new):
     c = BLUE if b < a else (ORANGE if b > a else "#9c9c9c")
     ax.plot([0, 1], [a, b], color=c, lw=2, marker="o", ms=7, mec="white", mew=1.5)
     ax.text(-0.04, a, f"{a}. {o}", ha="right", va="center", fontsize=9, color=INK)
     ax.text(1.04, b, f"{b}. {o}", ha="left", va="center", fontsize=9, color=INK)
-ax.set_ylim(8.6, 0.4); ax.set_xlim(-0.9, 1.9); ax.axis("off")
+ax.set_ylim(n_fin + 0.6, 0.4); ax.set_xlim(-0.9, 1.9); ax.axis("off")
 ax.text(0, 0.0, "Visa × Demand", ha="center", color=MUTE); ax.text(1, 0.0, "With penetration (20%)", ha="center", color=MUTE)
 save(fig, "2_occupation_access/04_rerank.png", "Factoring in Indonesian penetration moves Cooks up, Carpenters down", "Blue = moved up, orange = moved down, grey = unchanged")
 
@@ -170,10 +172,10 @@ rk = pd.read_csv(J("outputs", "rto", "rto_partner_ranking.csv"))
 rk = rk[rk["rank"] != "–"]
 rto = [(f"{r}. {RS.get(p, p)}", float(c), int(t)) for r, p, c, t in zip(rk["rank"], rk.provider, rk.coverage_score, rk.tier)]
 TC = {1: "#0b6e4f", 2: "#2f6fb5", 3: "#8a5cc2", 4: "#7a838c", 5: "#b9c2ca"}
-fig, ax = plt.subplots(figsize=(8, 4.6)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for _, _, t in rto], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
+fig, ax = plt.subplots(figsize=(8, 5.2)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for _, _, t in rto], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=TC[1], label="Tier 1: ongoing in Indonesia"), Patch(color=TC[2], label="Tier 2: Indonesian projects"),
-    Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere"), Patch(color=TC[5], label="Tier 5: no offshore delivery found")], frameon=False, loc="lower right", fontsize=8.5)
+    Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere"), Patch(color=TC[5], label="Tier 5: no offshore delivery found")], frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=3, fontsize=8)
 save(fig, "3_delivery_model/07_rto_ranking.png", "RTO ranking: presence in Indonesia first, then coverage", "Rank order is by tier; bars show coverage of our priority occupations within each tier")
 
 # 8 stream B
