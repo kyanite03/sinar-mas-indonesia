@@ -100,7 +100,7 @@
 92. <a id="ref-92"></a>[^](#cite-92) ASQA. ["Add or remove training products (change of scope)"](https://www.asqa.gov.au/for-providers/manage-registration/change-scope-registration/change-rto-scope/add-or-remove-training-products).
 93. <a id="ref-93"></a>[^](#cite-93) ASQA. ["Keep delivery locations updated"](https://www.asqa.gov.au/node/189).
 94. <a id="ref-94"></a>[^](#cite-94) Trades Recognition Australia. ["Construction occupations: prioritised and streamlined assessments FAQ"](https://www.tradesrecognitionaustralia.gov.au/node/46).
-95. <a id="ref-95"></a>[^](#cite-95) Trades Recognition Australia. ["Current processing times for MSA and MPA"](https://www.tradesrecognitionaustralia.gov.au/node/427).
+95. <a id="ref-95"></a>[^](#cite-95) Trades Recognition Australia. [\"Current processing times for MSA and MPA\" (page removed; current processing times are on the MSA Program page, ref 99)](https://www.tradesrecognitionaustralia.gov.au/programs/migration-skills-assessment).
 96. <a id="ref-96"></a>[^](#cite-96) Trades Recognition Australia. ["Electrician (General and Special Class) pathway"](https://tradesrecognitionaustralia.gov.au/node/117).
 97. <a id="ref-97"></a>[^](#cite-97) Trades Recognition Australia. ["Licensing for overseas-trained tradespeople"](https://www.tradesrecognitionaustralia.gov.au/licensing).
 98. <a id="ref-98"></a>[^](#cite-98) Trades Recognition Australia. ["Migration Skills Assessment applicant guidelines"](https://www.tradesrecognitionaustralia.gov.au/download/169/migration-skills-assessment-applicant-guidelines/519/migration-skills-assessment-applicant-guidelines/pdf). May 2026.
@@ -147,7 +147,7 @@
 139. <a id="ref-139"></a>[^](#cite-139) training.gov.au. AURETH101 Depower and reinitialise battery electric vehicles. [https://training.gov.au/Training/Details/AURETH101](https://training.gov.au/Training/Details/AURETH101)
 140. <a id="ref-140"></a>[^](#cite-140) VETNet. ["CHC Community Services Companion Volume Implementation Guide"](https://vetnet.gov.au/Pages/TrainingDocs.aspx?q=5e0c25cc-3d9d-4b43-80d3-bd22cc4f1e53).
 141. <a id="ref-141"></a>[^](#cite-141) Department of Agriculture. ["Australian Government Authorised Halal Program guidelines"](https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat/elmer-3/notices/2009/mn09-08).
-142. <a id="ref-142"></a>[^](#cite-142) Department of Education. ["Fact sheet: changes to offshore education delivery"](https://www.education.gov.au/download/19887/fact-sheet-changes-offshore-education-delivery/43859/document/pdf).
+142. <a id="ref-142"></a>[^](#cite-142) Department of Education / TEQSA. ["Fact sheet: changes to offshore higher education delivery"](https://www.education.gov.au/download/19887/fact-sheet-changes-offshore-education-delivery/43859/document/pdf).
 143. <a id="ref-143"></a>[^](#cite-143) Department of Education. ["International student numbers by country, by state and territory"](https://www.education.gov.au/international-education-data-and-research/international-student-numbers-country-state-and-territory).
 144. <a id="ref-144"></a>[^](#cite-144) Department of Health, Disability and Ageing. ["Screening requirements for the aged care workforce"](https://www.health.gov.au/topics/aged-care-workforce/screening-requirements).
 145. <a id="ref-145"></a>[^](#cite-145) DFAT. ["Call for submissions to the IA-CEPA General Review"](https://www.dfat.gov.au/trade/agreements/in-force/iacepa/call-submissions-general-review-indonesia-australia-comprehensive-economic-partnership-agreement).

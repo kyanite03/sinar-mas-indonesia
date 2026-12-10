@@ -44,7 +44,7 @@ Every stream depends on Australian qualifications delivered in Indonesia, which 
 
 | Requirement | Type | Timing |
 | --- | --- | --- |
-| RTO regulated by ASQA | Registration | Before delivery<sup><a id="cite-178"></a>[[178]](#ref-178)</sup> |
+| RTO registered with ASQA, VRQA or TAC (ASQA required only if delivering onshore to student-visa holders under CRICOS or across referring states) | Registration | Before delivery<sup><a id="cite-178"></a>[[178]](#ref-178)</sup> |
 | Qualification on the RTO's scope | Approval, if not already held | Before delivery<sup><a id="cite-92"></a>[[92]](#ref-92)</sup> |
 | Indonesian delivery location | Notification | As soon as possible<sup><a id="cite-93"></a>[[93]](#ref-93)</sup> |
 | Third-party agreement with Indonesian partner | Notification | Within 30 days of start and end<sup><a id="cite-57"></a>[[57]](#ref-57)</sup> |
