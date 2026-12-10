@@ -25,7 +25,8 @@ Both trades & hospitality routes lead to the same visa and the same employers (�
 | | Care stream | Trades & hospitality stream, Route B: experienced workers | Trades & hospitality stream, Route C: trainees plus work placement |
 | --- | --- | --- | --- |
 | Intake | 18+, no experience needed (including NEET and health graduates; under-30 used for sizing in §1.4) | 18+ (under-30 sizing target), with 1+ year documented paid experience for 482 (3+ years for PR / 494) | 18+, SMK graduates |
-| Qualification | CHC33021 Cert III Individual Support (120 placement hours) | Cert III through RPL plus gap training | Full Cert III, including placement |
+| Qualification | CHC33021 Cert III Individual Support (120 placement hours) | Cert III through RPL plus gap training (Chef: Cert IV SIT40521, Route B only; Metal Fitters: apprenticeship-only Cert III, Route B only) | Full Cert III, including placement |
+| English | IELTS 5.0 overall (R/W 4.5) / 5.5 overall (aged care labour agreement) | 5.0 each band / 6.0 each band | 5.0 each band / 6.0 each band |
 | Extra | Community Work Australia or ANMAC assessment | Employer-verified pay evidence | At least 1 year of documented paid work after training |
 | Time to visa-ready | About 6 months, plus English | About 6–12 months (estimate) | About 2–3 years |
 

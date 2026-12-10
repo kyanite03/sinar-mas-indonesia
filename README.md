@@ -8,7 +8,7 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 ## Key results
 
-- **Nine occupation groups pass every test** of job demand, a working visa route, published sponsorship evidence and a supply of experienced Indonesian workers, out of 407 occupations at ANZSCO skill levels 2–5. In order: Chefs, Personal Care Workers, Motor Mechanics, Metal Fitters and Machinists, Aged and Disabled Carers, Cooks, Carpenters and Joiners, Welders and Fabricators, Painters. The top three places hold at every penetration weight we tested from 0% to 60%; places 4–8 are within 2.8 points of each other and should be read as a group ([methodology](docs/METHODOLOGY.md)).
+- **Nine occupation groups pass every test** of job demand, a working visa route, published sponsorship evidence and a supply of experienced Indonesian workers, selected from 132 ANZSCO unit groups (drawn from 407 occupations at skill levels 2–5). In order: Chefs, Personal Care Workers, Motor Mechanics, Metal Fitters and Machinists, Aged and Disabled Carers, Cooks, Carpenters and Joiners, Welders and Fabricators, Painters. The top three places hold at every penetration weight we tested from 0% to 60%; places 4–8 are within 2.8 points of each other and should be read as a group ([methodology](docs/METHODOLOGY.md)).
 - **High-demand jobs ruled out:**
   - Electricians and plumbers: state licensing and an onshore practical assessment.
   - Child carers: child safety.

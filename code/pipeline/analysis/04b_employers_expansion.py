@@ -190,6 +190,35 @@ BP0014_OPTIONAL = [
 
 
 if __name__ == "__main__":
+    import csv
+    from pathlib import Path
+
+    OUT_CSV = Path(__file__).resolve().parents[3] / "data" / "outputs" / "employers" / "employers_expansion_scored_2026-12-10.csv"
+    OUT_CSV.parent.mkdir(parents=True, exist_ok=True)
+
+    rows = []
+    for row in AGED_CARE_SCORED + NEW_TRADES_EMPLOYERS + BP0014_OPTIONAL:
+        sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"]) if "d" in row else ""
+        t = assign_tier(sc, row.get("tier_override")) if "d" in row else ""
+        rows.append({
+            "employer": row["employer"],
+            "occupations": row.get("occupations", row.get("occupation", "")),
+            "agreements": row.get("agreements", ""),
+            "score": sc,
+            "tier": t,
+            "notes": row.get("notes", row.get("note", "")),
+        })
+    rows.sort(key=lambda r: (-r["score"] if isinstance(r["score"], int) else -10**9, r["employer"]))
+    with open(OUT_CSV, "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(
+            fh,
+            fieldnames=["employer", "occupations", "agreements", "score", "tier", "notes"],
+            lineterminator="\n",
+        )
+        writer.writeheader()
+        writer.writerows(rows)
+
+    print(f"wrote {len(rows)} employer scores to {OUT_CSV}")
     print("=== AGED CARE SCORES ===")
     for row in AGED_CARE_SCORED:
         sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"])

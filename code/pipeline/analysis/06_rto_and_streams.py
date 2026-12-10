@@ -89,6 +89,8 @@ c["course_weeks"] = pd.to_numeric(c.course_weeks, errors="coerce")
 c["paid_work_after_weeks"] = pd.to_numeric(c.paid_work_after_weeks, errors="coerce")
 c["total_weeks"] = c.course_weeks + c.paid_work_after_weeks
 c["total_years"] = (c.total_weeks / 52).round(1)
+# Data convention (see rto source CSV): weeks are left blank exactly where the analyst judged the
+# occupation "not suited to Stream C" (Metal Fitters, Chef) — blank means unsuitable, not missing.
 c["suited_to_stream_c"] = c.total_weeks.notna()
 c.to_csv(os.path.join(OUT, "stream_c_time_to_visa.csv"), index=False)
 

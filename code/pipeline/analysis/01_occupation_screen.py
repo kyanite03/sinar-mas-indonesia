@@ -30,7 +30,7 @@ def pct(s):
     b = np.sort(base.dropna().to_numpy()); n = len(b)
     oth = s[~m]
     placed = pd.Series([(np.searchsorted(b, x, "left") + np.searchsorted(b, x, "right") + 1) / 2 / n * 100 if pd.notna(x) else np.nan
-                        for x in oth], index=oth.index, dtype=float)
+                        for x in oth], index=oth.index, dtype=float).clip(upper=100.0)  # clamp: a level-2 value above every level>=3 value must not exceed 100
     return pd.concat([out, placed]).reindex(s.index)
 
 so = rd("shortage_status_occupation.csv")
@@ -203,7 +203,7 @@ df["pathway"] = np.select([b("on_csol"), b("on_rol") | b("visa_494_employer"), l
     ["Core Skills list (482/186)", "Regional list only (494)", "Labour agreement (482 grants, no list)",
      "Regional RSMS list only", "Listed - limited visas"], "No standard pathway (LA/DAMA only)")
 perm = 10 * b("visa_186_direct") + 5 * (b("visa_190") | b("visa_491_state"))
-uptake = 20 * np.log1p(df.grants_482_h2_2025) / np.log1p(df.grants_482_h2_2025[df.skill_level >= 3].max())  # scale fixed to the v1 universe (skill levels 3-5)
+uptake = np.minimum(20 * np.log1p(df.grants_482_h2_2025) / np.log1p(df.grants_482_h2_2025[df.skill_level >= 3].max()), 20)  # scale fixed to the v1 universe (skill levels 3-5); cap at the documented 20 points (Chef exceeds the level>=3 ceiling)
 wage = np.where(df.annual_ft_earnings >= CSIT, 10, np.where(df.annual_ft_earnings.isna(), 5, 0))
 df["migration_score"] = np.clip(base + perm + uptake + wage, 0, 100)
 df["meets_csit"] = np.where(df.annual_ft_earnings.isna(), "unknown",

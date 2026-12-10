@@ -67,14 +67,14 @@ A 2027 pilot can only use occupations with mapped, willing employers. On current
 | --- | --- | --- | --- |
 | Training route | Cert III Individual Support; up to 5 months for nursing graduates<sup>[[112]](#ref-112)[[332]](#ref-332)</sup> | Cert III is apprenticeship-length; only RPL of experienced welders works<sup>[[134]](#ref-134)</sup> | Cert III/IV Commercial Cookery; needs a commercial kitchen<sup>[[135]](#ref-135)</sup> |
 | 12 months' paid experience needed? | No<sup>[[32]](#ref-32)</sup> | Yes<sup>[[39]](#ref-39)</sup> | Yes<sup>[[39]](#ref-39)</sup> |
-| National intake, 2024–25 primary 482 grants | Personal care assistants ~1,000;<sup><a id="cite-69"></a>[[69]](#ref-69)</sup> ACILA offshore only 583 cumulative to early 2025<sup>[[334]](#ref-334)</sup> | Welder First Class ~850; metal fabricators 450+<sup>[[43]](#ref-43)</sup> | Chef ~6,360; Cook ~1,560<sup>[[43]](#ref-43)</sup> |
+| National primary 482 grants, FY2024–25 (full year) | Personal care assistants ~1,000;<sup><a id="cite-69"></a>[[69]](#ref-69)</sup> ACILA offshore only 583 cumulative to early 2025<sup>[[334]](#ref-334)</sup> | Welder First Class ~850; metal fabricators 450+<sup>[[43]](#ref-43)</sup> | Chef ~6,360; Cook ~1,560<sup>[[43]](#ref-43)</sup> |
 | Indonesian track record | ARRCS: 16 + ~22 Indonesian hires<sup>[[331]](#ref-331)</sup> | None yet; Programmed placed 10 Filipinos in ~2 years<sup>[[319]](#ref-319)</sup> | Chef is the top Indonesian 482 occupation (268)<sup>[[31]](#ref-31)</sup> |
 | Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[32]](#ref-32)</sup> | A$79,423<sup>[[36]](#ref-36)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[36]](#ref-36)[[27]](#ref-27)</sup> |
 | Processing priority (MD 121/122) | First priority (healthcare)<sup>[[55]](#ref-55)</sup> | Priority set by nominated occupation; welders and fabricators are not first priority<sup>[[55]](#ref-55)</sup> | Not first priority<sup>[[55]](#ref-55)</sup> |
 | Developer advantage | Limited; placements need a partner aged care facility | Strong: construction and industrial sites provide payroll experience | Hotels and hospitality assets |
 | Main risk | Reputation (ABF sanctions for cost recovery); few employers hire offshore | Employer demand for Indonesians unproven; 6.0 PR English hurts retention | Processing delays |
 
-**Verdict: care leads, confirming the originally proposed priority.** It is the only stream with proven Indonesian hires, the fastest route to job-ready, the lowest English bar, no paid-experience requirement, a realistic route to permanent residence and first-priority visa processing. Hospitality and welding follow with 15 places each. Chefs top the occupation ranking (Appendix A.2), which measures demand, visa access and Indonesian presence; the choice of lead stream also weighs processing priority, the paid-experience requirement and the visa route, where care is stronger. Chefs are the largest existing Indonesian occupation but sit outside first-priority processing. Welding pays more and can use the developer's group sites for payroll experience, but has no Indonesian track record yet.
+**Verdict: care leads, confirming the originally proposed priority.** It is the only stream with proven Indonesian hires, the fastest route to job-ready, the lowest English bar, no paid-experience requirement, a realistic route to permanent residence and first-priority visa processing. Hospitality and welding follow with 15 places each. Chefs top the occupation ranking (Appendix A.2), which measures demand, visa access and Indonesian presence; the choice of lead sector also weighs processing priority, the paid-experience requirement and the visa route, where care is stronger. Chefs are the largest existing Indonesian occupation but sit outside first-priority processing. Welding pays more and can use the developer's group sites for payroll experience, but has no Indonesian track record yet.
 
 **What would change the verdict:**
 
@@ -86,7 +86,7 @@ A 2027 pilot can only use occupations with mapped, willing employers. On current
 
 On that comparison, a pilot of about 50 workers is feasible with six employers already shortlisted.
 
-| Stream | Places | Employers | Visa route | Condition |
+| Sector | Places | Employers | Visa route | Condition |
 | --- | --- | --- | --- | --- |
 | Care | 20 | ARRCS 10; BaptistCare 10 (or Opal / Calvary) | Aged care labour agreement | Second employer commits by Feb 2027 |
 | Hospitality (cooks and chefs) | 15 | Accor 5–10; Voyages 5–10 | Standard 482 | Letters of intent (Voyages Tourism Australia, the post-sale entity, holds an NT DAMA for 2026–31)<sup><a id="cite-162"></a>[[162]](#ref-162)[[19]](#ref-19)</sup> |
@@ -105,7 +105,7 @@ About 50 Indonesian workers can be placed in 2027, rising to roughly 145–280 a
 
 **Bottom-up employer capacity scales from 50 pilot placements in 2027 to 145–280 a year by 2029** *(partner employers × workers per employer per year)*
 
-| Stream | 2027 pilot | 2029 estimate | Basis for 2029 |
+| Sector | 2027 pilot | 2029 estimate | Basis for 2029 |
 | --- | --- | --- | --- |
 | Care | 20 | 60–125 | 3–5 aged care employers × 20–25 a year (ARRCS takes ~20 per cohort)<sup>[[331]](#ref-331)</sup> |
 | Hospitality | 15 | 40–75 | 4–5 employers × 10–15 a year |
@@ -121,6 +121,7 @@ Cross-check: 145–280 is 1.4–2.7% of the roughly 10,200 primary 482 visas gra
 | Cert III course fee (published fee, international where offered; offshore delivery will differ) | 6,300 (CHC33021, TAFE Queensland international, 6 months, 2027 intakes)<sup><a id="cite-212"></a>[[212]](#ref-212)</sup> | 17,482 tuition plus about 3,750 resources and materials (SIT30821, South Metropolitan TAFE international, 2027 intakes)<sup><a id="cite-211"></a>[[211]](#ref-211)</sup> | ~14,800 via RPL (31 units × A$478, CQUniversity 2026); full course 21,635 (domestic full fee; not offered to international students)<sup><a id="cite-203"></a>[[203]](#ref-203)</sup> | Talent Hub / employer (never the worker) |
 | Skills assessment, temporary visa | 545 (ANMAC) or 595 (CWA)<sup>[[153]](#ref-153)[[239]](#ref-239)</sup> | 0 for Indonesians<sup>[[60]](#ref-60)</sup> | 0 for Indonesians<sup>[[60]](#ref-60)</sup> | Talent Hub / employer |
 | Skills assessment, permanent visa | As above | 795 (TRA MSA)<sup>[[99]](#ref-99)</sup> | 795 (TRA MSA)<sup>[[99]](#ref-99)</sup> | Talent Hub / employer |
+| Skills assessment + English test, combined | 895–945 (ANMAC/CWA 545–595 + ~A$350 IELTS) | ~350 (IELTS only; no assessment for Indonesians) | ~350 (IELTS only; no assessment for Indonesians) | Talent Hub / employer |
 | Australian government charges, 4-year 482 | 5,550–7,950, or 9,565–11,965 incl. visa charge<sup>[[39]](#ref-39)</sup> | Same | Same | Employer |
 | Indonesian placement agency licence (if the Talent Hub applies itself) | Rp6.5bn capital and deposit, one-off<sup>[[216]](#ref-216)[[234]](#ref-234)</sup> | Same | Same | Talent Hub |
 

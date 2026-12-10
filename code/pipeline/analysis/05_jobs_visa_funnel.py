@@ -83,6 +83,9 @@ rows = []
 for ug, g in sc.groupby("ug"):
     best = g.sort_values(["route_rank", "employed"], ascending=False).iloc[0]
     w = g.employed.fillna(0) + 1
+    # mode() tie-break note: 9 of 132 unit groups span more than one skill level; pandas takes the
+    # lowest mode silently. The only pathway-set group with a tied mode is Child Carers (4211),
+    # removed by rule U5 regardless, so the silent tie-break has no effect on the final nine.
     rows.append(dict(
         unit_group=ug, title=None, skill_level=int(g.skill_level.mode().iloc[0]), sector=g.sector.mode().iloc[0],
         employed=emp.get(ug, np.nan), job_ads=ads.get(ug, np.nan),

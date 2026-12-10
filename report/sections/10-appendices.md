@@ -211,23 +211,23 @@ Inside BSD City's D-HUB special economic zone, the zone's developer lists 100% f
 
 #### E.1 Care stream employers
 
-Care employers come from a separate search and were shortlisted on evidence of sponsorship and Southeast Asian recruitment. Two (ARRCS and Curtin Heritage Living) also appeared in the hospitality and construction screen and were scored on the 100-point scale; the rest are not yet scored.
+Care employers come from a separate search and were shortlisted on evidence of sponsorship and Southeast Asian recruitment. All 13 aged care employers are now scored on the calibrated Appendix E.4 formula (the 20–100 scale), with the agreement evidence verified against the official Home Affairs register.
 
 | Employer | Final-nine occupations | Sponsorship evidence | Southeast Asian / Indonesian recruitment evidence | Score (tier) |
 | --- | --- | --- | --- | --- |
 | ARRCS (NT/SA) | Aged and Disabled Carers; Personal Care Workers | Aged care labour agreement 2026–31; NT DAMA<sup>[[3]](#ref-3)</sup> | 16 + ~22 Indonesian hires via Talent Connect<sup>[[331]](#ref-331)</sup> | 91 (Tier 1) |
-| BaptistCare (NSW/ACT, WA) | Aged and Disabled Carers | Labour agreement<sup>[[4]](#ref-4)</sup> | Filipino and Indonesian staff named in its modern slavery statement; Indonesian employee story<sup>[[155]](#ref-155)[[281]](#ref-281)</sup> | Not scored |
-| Opal HealthCare | Aged and Disabled Carers | 220 sponsorships in 2025 (mainly nurses); overseas nurse page<sup>[[318]](#ref-318)[[317]](#ref-317)<a id="cite-316"></a>[[316]](#ref-316)</sup> | 9 Indonesia-linked staff on LinkedIn | Not scored |
-| Calvary | Aged and Disabled Carers | Labour agreement; international recruitment page<sup>[[15]](#ref-15)[[288]](#ref-288)</sup> | 14 Indonesia-linked staff on LinkedIn | Not scored |
-| Lutheran Aged Care Albury | Aged and Disabled Carers | Overseas recruitment program<sup>[[311]](#ref-311)</sup> | 26 Filipino recruits via Groworx<sup>[[299]](#ref-299)</sup> | Not scored |
+| BaptistCare (NSW/ACT, WA) | Aged and Disabled Carers | Labour agreement<sup>[[4]](#ref-4)</sup> | Filipino and Indonesian staff named in its modern slavery statement; Indonesian employee story<sup>[[155]](#ref-155)[[281]](#ref-281)</sup> | 94 (Tier 1) |
+| Opal HealthCare | Aged and Disabled Carers | 220 sponsorships in 2025 (mainly nurses); overseas nurse page<sup>[[318]](#ref-318)[[317]](#ref-317)<a id="cite-316"></a>[[316]](#ref-316)</sup> | 9 Indonesia-linked staff on LinkedIn | 92 (Tier 1) |
+| Calvary | Aged and Disabled Carers | Labour agreement; international recruitment page<sup>[[15]](#ref-15)[[288]](#ref-288)</sup> | 14 Indonesia-linked staff on LinkedIn | 92 (Tier 1) |
+| Lutheran Aged Care Albury | Aged and Disabled Carers | Overseas recruitment program<sup>[[311]](#ref-311)</sup> | 26 Filipino recruits via Groworx<sup>[[299]](#ref-299)</sup> | 82 (Tier 2) |
 | Curtin Heritage Living (Perth) | Aged and Disabled Carers | Aged care labour agreement (onshore hires so far)<sup><a id="cite-9"></a>[[9]](#ref-9)<a id="cite-56"></a>[[56]](#ref-56)</sup> | Onshore hires so far | 71 (Tier 3) |
-| IRT (Illawarra Retirement Trust) | Aged and Disabled Carers | Supports overseas-qualified nurses (7 in 2024–25)<sup><a id="cite-308"></a>[[308]](#ref-308)<a id="cite-307"></a>[[307]](#ref-307)</sup> | Not stated | Not scored |
-| Estia Health | Aged and Disabled Carers | Overseas applications page; open roles<sup><a id="cite-297"></a>[[297]](#ref-297)<a id="cite-296"></a>[[296]](#ref-296)</sup> | 20 Indonesia-linked staff on LinkedIn | Not scored |
-| Southern Cross Care (SA) | Aged and Disabled Carers | Sponsorship program<sup><a id="cite-325"></a>[[325]](#ref-325)</sup> | Filipino sponsorship case study<sup>[[325]](#ref-325)</sup> | Not scored |
-| Bupa Aged Care | Aged and Disabled Carers | Sponsor<sup><a id="cite-286"></a>[[286]](#ref-286)<a id="cite-20"></a>[[20]](#ref-20)</sup> | Not stated | Not scored |
-| Uniting NSW/ACT | Aged and Disabled Carers | Sponsor<sup>[[20]](#ref-20)</sup> | Not stated | Not scored |
-| Catholic Healthcare | Aged and Disabled Carers | Sponsor<sup><a id="cite-290"></a>[[290]](#ref-290)[[20]](#ref-20)</sup> | Not stated | Not scored |
-| Indochinese Aged Care | Aged and Disabled Carers | Sponsor; open roles<sup><a id="cite-305"></a>[[305]](#ref-305)</sup> | Southeast Asian community focus<sup>[[305]](#ref-305)</sup> | Not scored |
+| IRT (Illawarra Retirement Trust) | Aged and Disabled Carers | Supports overseas-qualified nurses (7 in 2024–25)<sup><a id="cite-308"></a>[[308]](#ref-308)<a id="cite-307"></a>[[307]](#ref-307)</sup> | Not stated | 76 (Tier 2) |
+| Estia Health | Aged and Disabled Carers | Overseas applications page; open roles<sup><a id="cite-297"></a>[[297]](#ref-297)<a id="cite-296"></a>[[296]](#ref-296)</sup> | 20 Indonesia-linked staff on LinkedIn | 94 (Tier 1) |
+| Southern Cross Care (SA) | Aged and Disabled Carers | Sponsorship program<sup><a id="cite-325"></a>[[325]](#ref-325)</sup> | Filipino sponsorship case study<sup>[[325]](#ref-325)</sup> | 80 (Tier 2) |
+| Bupa Aged Care | Aged and Disabled Carers | Sponsor<sup><a id="cite-286"></a>[[286]](#ref-286)<a id="cite-20"></a>[[20]](#ref-20)</sup> | Not stated | 90 (Tier 1) |
+| Uniting NSW/ACT | Aged and Disabled Carers | Sponsor<sup>[[20]](#ref-20)</sup> | Not stated | 80 (Tier 2) |
+| Catholic Healthcare | Aged and Disabled Carers | Sponsor<sup><a id="cite-290"></a>[[290]](#ref-290)[[20]](#ref-20)</sup> | Not stated | 81 (Tier 2) |
+| Indochinese Aged Care | Aged and Disabled Carers | Sponsor; open roles<sup><a id="cite-305"></a>[[305]](#ref-305)</sup> | Southeast Asian community focus<sup>[[305]](#ref-305)</sup> | 66 (Tier 3) |
 
 Provider service details were checked against the Aged Care Quality and Safety Commission register.<sup><a id="cite-152"></a>[[152]](#ref-152)</sup>
 
@@ -274,7 +274,7 @@ Marriott, IHG and Hilton (work rights required or no evidence);<sup><a id="cite-
 
 #### E.4 Scoring methodology
 
-Screening came first: an employer passed only with at least one piece of evidence of a labour agreement, a DAMA agreement, sponsored job ads or overseas recruitment. Each employer that passed was rated from 1 (low) to 5 (high) on five criteria; the score out of 100 is the weighted average of those ratings × 20.
+Screening came first: an employer passed only with at least one piece of evidence of a labour agreement, a DAMA agreement, sponsored job ads or overseas recruitment. Each employer that passed was rated from 1 (low) to 5 (high) on five criteria; the score is the weighted average of those ratings × 20, giving a 20–100 scale.
 
 | Criterion | Weight | What it measures | Data source |
 | --- | --- | --- | --- |
