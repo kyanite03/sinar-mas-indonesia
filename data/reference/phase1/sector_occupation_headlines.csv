@@ -1,0 +1,21 @@
+sector,anzsco_code,occupation,osl_unit_group_code,osl_2026_rating,osl_2026_shortage_driver,anzsco_2022_skill_levels,osl_2026_6digit_in_shortage,osl_2026_6digit_total,osl_2025_states_in_shortage,osl_2025_states_regional_or_full,employment_2025,projected_growth_2025_2030_pct,projected_growth_2025_2035_pct,ivi_vacancies_oct2026,ivi_change_12m_pct,ivi_change_5y_pct,ivi_regional_share_pct,median_weekly_earnings,median_age,cert_iii_iv_share_pct,visa_list_6digit_on_csol,visa_list_6digit_494_eligible,visa_list_6digit_total,grants_482_jul_dec_2025_top15
+Aged care & healthcare support,4231,Aged and Disabled Carers,4231,S,Education and training gap,4,1,1,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,370154,10.75,18.12,3648.7,-2.7,2.8,44.1,1761,41,36.6,0,0,0,
+Aged care & healthcare support,4233,Nursing Support and Personal Care Workers,4233,NS,,4,0,4,NT,NT,115049,13.8,24.68,1481.7,-7.2,9.5,47.0,1612,40,36,0,0,0,600
+Construction & infrastructure,3312,Carpenters and Joiners,3312,S,Education and training gap,3,3,3,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,149259,6.42,10.92,1010,-12.2,-25.8,30.9,1760,30,67.1,3,3,3,
+Construction & infrastructure,3311,Bricklayers and Stonemasons,3311,S,Retention gap,3,2,2,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,26586,5.23,9.81,86.3,-20.3,-41.7,30.2,2317,39,58.1,2,2,2,
+Construction & infrastructure,3341,Plumbers,3341,S,Education and training gap,3,6,6,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,103573,5.2,10.22,1391.7,-1.1,15.2,28.8,1990,34,72.7,6,5,6,
+Construction & infrastructure,3411,Electricians,3411,S,Suitability gap,3,1,3,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,194917,6.68,11.98,3106.7,4.5,13.6,31.9,2191,33,73.1,2,3,3,
+Construction & infrastructure,8212,Concreters,8212,"not assessed (skill level 5, outside OSL)",,5,0,0,,,36445,2.34,5.69,152.3,-21.3,-30.2,39.7,2209,35,35.1,0,0,0,
+Construction & infrastructure,8211,Building and Plumbing Labourers,8211,"not assessed (skill level 5, outside OSL)",,5,0,0,,,73043,2.99,6.37,965.3,3.4,-13.4,36.7,1827,32,29.3,0,0,0,
+Agriculture & horticulture,8412,Crop Farm Workers,8422,NS,,4;5,0,4,,,24000,0.12,5.55,95.7,-10.9,-75.0,83.9,,33,13.1,0,0,0,
+Agriculture & horticulture,8415,Livestock Farm Workers,8423,NS,,4;5,0,7,,,28346,-2.28,1.85,117.7,21.7,11.7,74.8,,37,21.3,0,0,0,
+Agriculture & horticulture,8416,Mixed Crop and Livestock Farm Workers,8424,"not assessed (skill level 5, outside OSL)",,5,0,0,,,3985,-1.84,2.59,187.7,-4.9,-31.0,83.4,,33,26.8,0,0,0,
+Manufacturing,8399,Other Factory Process Workers,8399,"not assessed (skill level 5, outside OSL)",,"5 Aus,4 NZ",0,0,,,12395,-0.29,3.69,399.3,-0.9,-50.2,27.1,1519,37,15.8,0,0,0,
+Manufacturing,3223,Structural Steel and Welding Trades Workers,3223,S,Education and training gap,3,2,3,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,77184,2.93,7.48,1669.3,13.4,-11.0,36.8,1688,39,66.1,3,3,3,
+Manufacturing,8311,Food and Drink Factory Workers,8311,"not assessed (skill level 5, outside OSL)",,"5;5 Aus,4 NZ",0,0,,,28135,-0.82,2.75,174,36.6,-2.2,45.3,1647,44,18.2,0,0,0,
+Meat processing,8312,"Meat Boners and Slicers, and Slaughterers",8312,S,Retention gap,4,1,2,NSW;WA,NSW;WA,5602,-5.55,-3.36,38.7,-10.1,-21.1,43.6,1627,38,17.9,0,0,0,
+Meat processing,8313,"Meat, Poultry and Seafood Process Workers",8313,"not assessed (skill level 5, outside OSL)",,5,0,0,,,13575,-4.52,-1.99,67,-6.1,-25.8,49.3,1244,39,13.3,0,0,0,
+Hospitality,3513,Chefs,3513,S,Education and training gap,2,1,1,NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,124895,5.76,12.47,3658.7,11.6,24.8,31.4,1423,34,37.3,1,1,1,3280
+Hospitality,3514,Cooks,3514,S,Retention gap,"3 Aus,4 NZ",1,1,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,NSW;VIC;QLD;SA;WA;TAS;NT;ACT,39447,5.97,12.54,1301.7,12.3,-47.8,39.0,1432,36,20.4,1,1,1,710
+Hospitality,8513,Kitchenhands,8513,"not assessed (skill level 5, outside OSL)",,5,0,0,,,151627,3.3,8.8,1083.7,10.4,-52.8,37.7,1292,22,10.6,0,0,0,
+Hospitality,8114,Housekeepers,8114,"not assessed (skill level 5, outside OSL)",,5,0,0,,,32932,-1.33,4.22,867.7,5.0,38.8,43.4,1230,40,14.9,0,0,0,
