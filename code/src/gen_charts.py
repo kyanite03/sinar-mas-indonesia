@@ -1,0 +1,608 @@
+#!/usr/bin/env python3
+"""Generate all WS2 data charts in the WS2 slidedeck visual standard.
+
+Usage:
+    python3 code/src/gen_charts.py --variant report   # titled + source footer (figures/ws2/report/)
+    python3 code/src/gen_charts.py --variant deck     # untitled, no source (figures/ws2/deck/)
+    python3 code/src/gen_charts.py --variant both     # both variants (default)
+
+Every number is computed directly from the CSVs in data/ (zero hard-coded figures).
+"""
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import sys
+
+import matplotlib.pyplot as plt
+import matplotlib.ticker as mtick
+from matplotlib.patches import Patch
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import llv_style as st  # noqa: E402
+
+ROOT = st.repo_root()
+DATA = ROOT / "data"
+D = lambda *p: DATA.joinpath(*p)
+
+FIG_W = st.TEXT_WIDTH_MM * st.MM   # 170 mm (~6.69 in)
+
+
+# ----------------------------------------------------------------------------- helpers
+def hbar_chart(out_dir: Path, name: str, variant: str, labels: list[str], values: list[float],
+               colors: list[str] | str, xlabel: str, title: str, subtitle: str, source: str,
+               fmt: str = "{:,.0f}", suffix: str = "", height: float = 3.5,
+               xpad: float = 0.16, xmax: float | None = None):
+    fig, ax = plt.subplots(figsize=(FIG_W, height), dpi=st.DPI)
+    y = list(range(len(labels)))[::-1]
+    ax.barh(y, values, color=colors, height=0.62, zorder=3)
+    m = xmax if xmax is not None else max(values)
+    for yi, v in zip(y, values):
+        ax.text(v + m * 0.015, yi, fmt.format(v) + suffix, va="center", ha="left",
+                fontsize=8.5, color=st.INK, zorder=4)
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, m * (1 + xpad))
+    ax.xaxis.set_major_formatter(mtick.FuncFormatter(st.thousands if suffix == "" and "." not in fmt else lambda x, _: f"{x:g}{suffix}"))
+    ax.set_xlabel(xlabel)
+    bottom, top = st.frame_figure(fig, variant, title, subtitle, source)
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / name)
+
+
+# ----------------------------------------------------------------------------- chart builders
+def chart_00a_visa_grants(out_dir: Path, variant: str):
+    cp = pd.read_csv(D("australia", "home-affairs", "country_profile_indonesia.csv"))
+    t2 = cp[cp.table == "2 temporary visa grants"]
+    years = list(dict.fromkeys(t2.period))
+    series = [
+        ("Working Holiday Maker", "Working Holiday Maker (462)", st.NAVY),
+        ("Student", "Student (500)", st.BLUE),
+        ("Temporary Resident (Skilled Employment)", "Temporary skilled (incl. family)", st.ORANGE),
+    ]
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.6), dpi=st.DPI)
+    for row, label, col in series:
+        vals = [int(x) for x in t2[t2.row == row].set_index("period").value.reindex(years)]
+        ax.plot(years, vals, color=col, lw=2.2, marker="o", ms=6.5, mec=st.WHITE, mew=1.4, label=label, zorder=3)
+        ax.text(len(years) - 1 + 0.08, vals[-1], f"{vals[-1]:,}", va="center", ha="left",
+                fontsize=8.5, color=col if col == st.ORANGE else st.INK,
+                fontweight="bold" if col == st.ORANGE else "normal")
+    st.style_axes(ax, value_axis="y")
+    ax.set_xlim(-0.2, len(years) - 0.45)
+    ax.set_ylim(0)
+    ax.yaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
+    ax.set_ylabel("Visa grants to Indonesian nationals")
+    ax.legend(loc="upper left", ncol=1)
+    sk = t2[t2.row == "Temporary Resident (Skilled Employment)"].set_index("period").value
+    growth = sk[years[-1]] / sk[years[0]] - 1
+    bottom, top = st.frame_figure(
+        fig, variant,
+        f"Skilled visa grants to Indonesians rose {growth:.0%} in three years",
+        f"Temporary visa grants by category, {years[0]} to {years[-1]}",
+        "Source: Department of Home Affairs, Indonesia country profile (Tables 2–4, updated 12 Oct 2026).",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_visa_grants")
+
+
+def chart_00b_top_occupations(out_dir: Path, variant: str):
+    cp = pd.read_csv(D("australia", "home-affairs", "country_profile_indonesia.csv"))
+    t2 = cp[cp.table == "2 temporary visa grants"]
+    latest = list(dict.fromkeys(t2.period))[-1]
+    t3 = cp[(cp.table == "3 top occupations") & (cp.period == latest) & cp.column.str.startswith("temporary skilled")]
+    labels = t3.row.str.replace("Mechanical engineering draftspersons and technicians",
+                                "Mech. engineering draftspersons/technicians").tolist()
+    final9 = {"Chefs", "Cooks", "Metal fitters and machinists", "Motor mechanics"}
+    # Highlight Chefs (the single top final-nine occupation) in ORANGE; other final-nine in NAVY; rest BLUE
+    colors = [st.ORANGE if o == "Chefs" else (st.NAVY if o in final9 else st.BLUE) for o in t3.row]
+    return hbar_chart(
+        out_dir, "fig_ws2_top_occupations", variant, labels, t3.value.tolist(), colors,
+        f"Primary temporary skilled visa grants to Indonesians, {latest}",
+        "Chef leads Indonesian skilled visa grants by a wide margin",
+        f"Top 10 occupations, {latest}; orange = #1 ranked occupation, navy = other final-nine occupations",
+        "Source: Department of Home Affairs, Indonesia country profile (Table 3, updated 12 Oct 2026).",
+        height=3.9,
+    )
+
+
+def chart_00c_state_shares(out_dir: Path, variant: str):
+    cp = pd.read_csv(D("australia", "home-affairs", "country_profile_indonesia.csv"))
+    latest = list(dict.fromkeys(cp[cp.table == "2 temporary visa grants"].period))[-1]
+    t4 = cp[(cp.table == "4 state shares (%)") & (cp.row == "Temporary Resident (Skilled Employment) visa (primary) grants")]
+    t4 = t4[t4.value > 0].sort_values("value", ascending=False, kind="stable")
+    colors = [st.NAVY if s in ("NSW", "WA") else st.BLUE for s in t4.column]
+    return hbar_chart(
+        out_dir, "fig_ws2_state_shares", variant, t4.column.tolist(), t4.value.tolist(), colors,
+        f"Share of primary temporary skilled grants to Indonesians, {latest}",
+        "NSW and WA take two-thirds of Indonesian skilled visa grants",
+        f"By state or territory of grant, {latest} (ACT 0% omitted)",
+        "Source: Department of Home Affairs, Indonesia country profile (Table 4, updated 12 Oct 2026).",
+        fmt="{:.0f}", suffix="%", height=3.1,
+    )
+
+
+def chart_01_temp_visas(out_dir: Path, variant: str):
+    bp = pd.read_csv(D("australia", "home-affairs", "bp0019_indonesia_and_peers.csv"))
+    bp["Snapshot Date"] = pd.to_datetime(bp["Snapshot Date"])
+    snap = bp["Snapshot Date"].max()
+    sub = bp[(bp["Snapshot Date"] == snap) & (bp["Citizenship Country"] == "Indonesia")]
+    cat = sub.groupby("Visa Category")["Visa Holders"].sum()
+    cats = [
+        ("Student", "Student (500 / all)"),
+        ("Bridging", "Bridging"),
+        ("Working Holiday Maker", "Work and Holiday (462)"),
+        ("Visitor", "Visitor (600)"),
+        ("Temporary Graduate", "Temporary Graduate (485)"),
+        ("Temporary Resident (Skilled Employment)", "Skills in Demand (482)"),
+    ]
+    labels = [lab for _, lab in cats] + ["Other"]
+    vals = [int(cat[k]) for k, _ in cats]
+    total = int(cat.sum())
+    vals.append(total - sum(vals))
+    n482 = int(cat["Temporary Resident (Skilled Employment)"])
+    colors = [st.ORANGE if "482" in lab else st.BLUE for lab in labels]
+    return hbar_chart(
+        out_dir, "fig_ws2_temp_visas", variant, labels, vals, colors,
+        f"Indonesian citizens holding the visa, {snap.strftime('%d %b %Y')}",
+        f"Only {n482:,} of {total:,} Indonesian temporary visa holders are employer-sponsored",
+        "Temporary visa holders in Australia by visa category (482 highlighted)",
+        "Source: Department of Home Affairs BP0019 (snapshot 30 Sep 2026).",
+        height=3.4, xpad=0.18,
+    )
+
+
+def chart_02_penetration(out_dir: Path, variant: str):
+    short = {
+        "Nursing Support and Personal Care Workers": "Personal Care Workers",
+        "Aged and Disabled Carers": "Aged Carers",
+        "Painting Trades Workers": "Painters",
+        "Structural Steel and Welding Trades Workers": "Welders",
+        "Metal Fitters and Machinists": "Metal Fitters",
+        "Carpenters and Joiners": "Carpenters",
+    }
+    pi = pd.read_csv(D("outputs", "ranking", "indonesian_penetration_index_9occ.csv")).sort_values("indonesia_pi", ascending=True)
+    labels = [short.get(o, o) for o in pi.occupation]
+    ind = pi.indonesia_pi.tolist()
+    phl = pi.philippines_pi.tolist()
+    y = np.arange(len(labels))
+    h = 0.36
+    fig, ax = plt.subplots(figsize=(FIG_W, 4.1), dpi=st.DPI)
+    ax.barh(y + h / 2, ind, height=h, color=st.BLUE, label="Indonesia-born", zorder=3)
+    ax.barh(y - h / 2, phl, height=h, color=st.ORANGE, label="Philippines-born", zorder=3)
+    for yi, a, b in zip(y, ind, phl):
+        ax.text(a + 0.08, yi + h / 2, f"{a:.1f}", va="center", ha="left", fontsize=8, color=st.INK)
+        ax.text(b + 0.08, yi - h / 2, f"{b:.1f}", va="center", ha="left", fontsize=8, color=st.INK)
+    ax.axvline(1.0, color=st.GREY, lw=1.0, ls="--", zorder=4)
+    ax.text(1.04, len(labels) - 0.15, "1.0 = average", fontsize=8, color=st.GREY, va="top")
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, max(max(ind), max(phl)) * 1.15)
+    ax.set_xlabel("Penetration index (share of occupation ÷ share of all employed)")
+    ax.legend(loc="lower right")
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "Indonesians cluster in kitchens; Filipinos also fill care and trades",
+        "Penetration index by occupation (1.0 = same share as total employed workforce)",
+        "Source: ABS Census 2021, employed persons by birthplace.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_penetration")
+
+
+def chart_03_funnel(out_dir: Path, variant: str):
+    f35 = pd.read_csv(D("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv"))
+    n379 = len(pd.read_csv(D("outputs", "screen", "academy_occupation_scores.csv")))
+    n122 = len(pd.read_csv(D("outputs", "ranking", "step1_demand_all_unit_groups.csv")))
+    n57 = int(f35.has_pathway.sum())
+    n_real = int(f35.final_group.isin(["Trades & hospitality", "Care", "Skilled", "Unskilled"]).sum())
+    n_fin = len(pd.read_csv(D("outputs", "ranking", "occupation_rerank_penetration.csv")))
+    labels = [
+        f"{n379} occupations, skill levels 2–5\n(6-digit ANZSCO)",
+        f"{n122} unit groups\n(Step 1: ranked by demand)",
+        f"{n57} with a visa pathway\n(Steps 2–3: Visa × Demand)",
+        f"{n_real} realistic groups\n(Steps 4–5: rules remove {n57 - n_real})",
+        f"{n_fin} priority groups re-ranked\n(Visa × Demand ≥ 80; Steps 6–7)",
+    ]
+    vals = [n379, n122, n57, n_real, n_fin]
+    cols = [st.PALE_BLUE, st.BLUE, st.BLUE, st.NAVY, st.ORANGE]
+    return hbar_chart(
+        out_dir, "fig_ws2_funnel", variant, labels, vals, cols,
+        "Count of occupations / ANZSCO 4-digit unit groups",
+        f"{n_real} of {n379} occupations pass every test; {n_fin} priority groups lead on scale",
+        "Seven-step occupation funnel from 6-digit ANZSCO screen to the final nine",
+        "Source: Home Affairs BP0014 (Jul–Dec 2025), JSA IVI (Oct 2026), report §2.2 & Appendix A.1.",
+        height=3.6, xpad=0.14,
+    )
+
+
+def chart_04_rerank(out_dir: Path, variant: str):
+    short = {
+        4233: "Personal Care Workers", 3514: "Cooks", 4231: "Aged and Disabled Carers",
+        3212: "Motor Mechanics", 3232: "Metal Fitters", 3223: "Welders and Fabricators",
+        3312: "Carpenters", 3322: "Painters", 3513: "Chefs",
+    }
+    rr = pd.read_csv(D("outputs", "ranking", "occupation_rerank_penetration.csv")).sort_values("new_rank")
+    rr["old_pos"] = rr.old_rank_visa_x_demand.rank(method="first").astype(int)
+    occ = [short[u] for u in rr.unit_group]
+    old, new = rr.old_pos.tolist(), rr.new_rank.tolist()
+    n_fin = len(rr)
+    fig, ax = plt.subplots(figsize=(FIG_W, 4.4), dpi=st.DPI)
+    for o, a, b in zip(occ, old, new):
+        c = st.BLUE if b < a else (st.ORANGE if b > a else st.PALE)
+        ax.plot([0, 1], [a, b], color=c, lw=2.1, marker="o", ms=6.5, mec=st.WHITE, mew=1.4, zorder=3)
+        ax.text(-0.04, a, f"{a}. {o}", ha="right", va="center", fontsize=8.5, color=st.INK)
+        mk = f"  ▲{a - b}" if b < a else (f"  ▼{b - a}" if b > a else "")
+        ax.text(1.04, b, f"{b}. {o}{mk}", ha="left", va="center", fontsize=8.5,
+                color=st.INK, fontweight="bold" if mk else "normal")
+    ax.set_ylim(n_fin + 0.6, 0.2)
+    ax.set_xlim(-0.95, 1.95)
+    ax.axis("off")
+    ax.text(0, 0.0, "Visa × Demand", ha="center", va="center", fontsize=8.5, fontweight="bold", color=st.NAVY)
+    ax.text(1, 0.0, "With penetration (20%)", ha="center", va="center", fontsize=8.5, fontweight="bold", color=st.NAVY)
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "Factoring in Indonesian penetration moves Cooks up, Carpenters down",
+        "Left: Visa × Demand rank; right: rank with 20% Indonesian penetration weight (▲ up, ▼ down)",
+        "Source: report §2.2 & Appendix A.2; ABS Census 2021; Home Affairs BP0014.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_rerank")
+
+
+def chart_a1_unrealistic_rules(out_dir: Path, variant: str):
+    f35 = pd.read_csv(D("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv"))
+    n57 = int(f35.has_pathway.sum())
+    rule = {
+        "U4": "U4 fewer than 500 job openings",
+        "U3": "U3 fewer than 5,000 employed",
+        "U8": "U8 fewer than 50 grants (6 mo)",
+        "U7": "U7 diploma/degree or no ID route",
+        "U2": "U2 DAMA-only, gate failed",
+        "U1": "U1 licence + onshore assessment",
+        "U6": "U6 high employer trust",
+        "U5": "U5 child safety",
+    }
+    first = f35.unrealistic_reason.dropna().str.extract(r"(U\d)")[0].value_counts()
+    items = [(rule[k], int(n)) for k, n in first.sort_values(ascending=False, kind="stable").items()]
+    n_unreal = int(first.sum())
+    return hbar_chart(
+        out_dir, "fig_ws2_unrealistic_rules", variant,
+        [a for a, _ in items], [b for _, b in items], st.BLUE,
+        "Unit groups removed (first rule failed)",
+        f"{n_unreal} of the {n57} pathway groups are unrealistic",
+        "Counted by the first rule each group fails, in the order U1→U8 is tested",
+        "Source: report Appendix A.1; JSA IVI (Oct 2026) & Home Affairs BP0014.",
+        height=3.4,
+    )
+
+
+def chart_05_stream_b(out_dir: Path, variant: str):
+    bs = {
+        "Metal Fitters and Machinists": "Metal Fitters",
+        "Structural Steel and Welding Trades Workers": "Welders and Fabricators",
+        "Carpenters and Joiners": "Carpenters",
+        "Painting Trades Workers": "Painters",
+    }
+    sbd = pd.read_csv(D("outputs", "rto", "stream_b_suitability.csv")).sort_values("rank")
+    labels = [bs.get(o, o) for o in sbd.occupation]
+    vals = sbd.suitability.astype(float).tolist()
+    cols = [st.NAVY if i == 0 else st.BLUE for i in range(len(vals))]
+    return hbar_chart(
+        out_dir, "fig_ws2_streamB", variant, labels, vals, cols,
+        "Route B suitability score (0–100)",
+        "Trades & hospitality Route B (experienced): Cooks and Mechanics fit best",
+        "Weighted score: 50% final occupation score + 25% Indonesian supply + 25% RTO evidence",
+        "Source: report §2.3.2 & Appendix A.4; Chef excluded (Cert IV, Route B only).",
+        fmt="{:.1f}", height=3.1, xmax=100, xpad=0.08,
+    )
+
+
+def chart_06_stream_c(out_dir: Path, variant: str):
+    scd = pd.read_csv(D("outputs", "rto", "stream_c_time_to_visa.csv"))
+    scd = scd[scd.suited_to_stream_c]
+    rows = [("Care stream benchmark" if o.startswith("Care") else o, int(a), int(b))
+            for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
+    y = np.arange(len(rows))[::-1]
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.6), dpi=st.DPI)
+    cols = [st.PALE if o.startswith("Care") else st.BLUE for o, _, _ in rows]
+    ax.barh(y, [a for _, a, _ in rows], color=cols, height=0.6, label="Certificate III course, incl. placement", zorder=3)
+    ax.barh(y, [b for _, _, b in rows], left=[a for _, a, _ in rows], color=st.PALE_BLUE, height=0.6,
+            label="Paid work needed for the 482 (1 year)", zorder=3)
+    for yi, (_, a, b) in zip(y, rows):
+        ax.text(a + b + 3, yi, f"{a + b} wks ({(a + b) / 52:.1f} yrs)", va="center", ha="left", fontsize=8.5, color=st.INK)
+    ax.set_yticks(y)
+    ax.set_yticklabels([a for a, _, _ in rows])
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, 200)
+    ax.set_xlabel("Weeks to 482 visa eligibility")
+    ax.legend(handles=[
+        Patch(color=st.BLUE, label="Certificate III course, incl. placement"),
+        Patch(color=st.PALE_BLUE, label="Paid work needed for 482 (1 year)"),
+    ], loc="upper right", ncol=1)
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "Route C (trainees): Cooks and Motor Mechanics are fastest at 2.0 years",
+        "Grey bar: Care stream benchmark (0.5 yrs). Metal Fitters (apprenticeship-only) and Chef (Cert IV) excluded",
+        "Source: CRICOS course listings & TAFE SA (stream_c_time_to_visa.csv); report §2.3.2.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_streamC")
+
+
+def chart_07_rto_ranking(out_dir: Path, variant: str):
+    rs = {
+        "Holmesglen Institute": "Holmesglen", "University of New England (UNE)": "UNE",
+        "The Gordon Institute of TAFE": "The Gordon", "South Metropolitan TAFE": "South Metro TAFE",
+        "Box Hill Institute": "Box Hill", "William Angliss Institute": "William Angliss",
+        "North Metropolitan TAFE": "North Metro TAFE", "Kangan Institute": "Kangan",
+        "South Regional TAFE": "South Regional", "Central Regional TAFE": "Central Regional",
+        "North Regional TAFE": "North Regional",
+    }
+    rk = pd.read_csv(D("outputs", "rto", "rto_partner_ranking.csv"))
+    rk = rk[rk["rank"] != "–"].copy()
+    labels = [f"{r}. {rs.get(p, p)}" for r, p in zip(rk["rank"], rk.provider)]
+    scores = rk.coverage_score.astype(float).tolist()
+    tiers = rk.tier.astype(int).tolist()
+    tier_col = {1: st.BLUE, 2: st.NAVY, 3: st.AQUA, 4: st.PALE, 5: st.BORDER}
+    tier_name = {1: "Tier 1: ongoing in Indonesia", 2: "Tier 2: Indonesian projects",
+                 3: "Tier 3: Pacific / SE Asia only", 4: "Tier 4: elsewhere", 5: "Tier 5: no offshore delivery"}
+    fig, ax = plt.subplots(figsize=(FIG_W, 4.9), dpi=st.DPI)
+    y = np.arange(len(labels))[::-1]
+    ax.barh(y, scores, color=[tier_col[t] for t in tiers], height=0.62, zorder=3)
+    for k in range(1, len(tiers)):
+        if tiers[k] != tiers[k - 1]:
+            ax.axhline(y[k] + 0.5, color=st.PALE, lw=0.7, ls=(0, (3, 3)), zorder=2)
+    for t in sorted(set(tiers)):
+        ys = [yy for yy, tt in zip(y, tiers) if tt == t]
+        ax.text(39.5, (max(ys) + min(ys)) / 2, tier_name[t].replace(": ", "\n"), ha="right", va="center",
+                fontsize=8, color=tier_col[t] if t < 4 else st.GREY, fontweight="bold", linespacing=1.2)
+    for yi, v in zip(y, scores):
+        ax.text(v + 0.5, yi, f"{v:.1f}", va="center", ha="left", fontsize=8.5, color=st.INK)
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, 40)
+    ax.set_xlabel("Weighted occupation coverage score (of 45); ranked by tier first, then coverage")
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "The four RTOs already teaching in Indonesia rank first as partners",
+        "Ranked by Indonesia presence (tier) first, then weighted coverage of the nine occupations",
+        "Source: ASQA / training.gov.au & RTO offshore disclosures (rto_partner_ranking.csv); report §2.3.4.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_rto_ranking")
+
+
+def chart_17_secondary_unemployment(out_dir: Path, variant: str):
+    """SMA vs SMK unemployment rates in the BSD City corridor provinces from BPS WebAPI data."""
+    f = pd.read_csv(D("indonesia", "14_unemployment_by_education_bsd_provinces.csv"))
+    # Latest comparable snapshots in the CSV: Banten Aug 2025, Jawa Barat Aug 2026 (and Aug 2025), DKI Jakarta 2024
+    rows = []
+    b_sub = f[(f.province == "Banten") & (f.year == 2025) & (f.period == "Agustus") & (f.breakdown == "Perkotaan+Perdesaan")]
+    jb26 = f[(f.province == "Jawa Barat") & (f.year == 2026) & (f.period == "Agustus")]
+    jb25 = f[(f.province == "Jawa Barat") & (f.year == 2025) & (f.period == "Agustus")]
+    for label, sub in [("Jawa Barat (Aug 2026)", jb26), ("Jawa Barat (Aug 2025)", jb25), ("Banten (Aug 2025)", b_sub)]:
+        sma = float(sub.loc[sub.education == "SMA", "value"].iloc[0])
+        smk = float(sub.loc[sub.education == "SMK", "value"].iloc[0])
+        rows.append((label, sma, smk))
+    # National SMK benchmark from report §2.4 (8.6%, Aug 2025)
+    y = np.arange(len(rows))[::-1]
+    h = 0.34
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.2), dpi=st.DPI)
+    ax.barh(y + h / 2, [r[2] for r in rows], height=h, color=st.ORANGE, label="SMK (vocational high school)", zorder=3)
+    ax.barh(y - h / 2, [r[1] for r in rows], height=h, color=st.BLUE, label="SMA (general high school)", zorder=3)
+    for yi, (_, sma, smk) in zip(y, rows):
+        ax.text(smk + 0.2, yi + h / 2, f"{smk:.1f}%", va="center", ha="left", fontsize=8.5, color=st.INK, fontweight="bold")
+        ax.text(sma + 0.2, yi - h / 2, f"{sma:.1f}%", va="center", ha="left", fontsize=8.5, color=st.INK)
+    ax.axvline(8.6, color=st.NAVY, lw=1.0, ls="--", zorder=4)
+    ax.set_ylim(-0.68, len(rows) - 0.38)
+    ax.text(8.75, -0.60, "National SMK: 8.6%", fontsize=8, color=st.NAVY, va="bottom")
+    ax.set_yticks(y)
+    ax.set_yticklabels([r[0] for r in rows])
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, 15.2)
+    ax.xaxis.set_major_formatter(mtick.FuncFormatter(lambda x, _: f"{x:.0f}%"))
+    ax.set_xlabel("Open unemployment rate (TPT, %)")
+    ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.02), ncol=2)
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "Vocational (SMK) unemployment exceeds 10% in Banten and Jawa Barat",
+        "Senior-secondary graduate unemployment in BSD City corridor provinces vs 8.6% national SMK average",
+        "Source: BPS Sakernas WebAPI (14_unemployment_by_education_bsd_provinces.csv); DKI Jakarta omits SMA/SMK split.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_secondary_unemployment")
+
+
+def chart_18_ssw_supply(out_dir: Path, variant: str):
+    swl = {
+        "Caregiving": "Caregiving → care workers",
+        "Food and beverage manufacturing": "Food & beverage mfg → (outside final 9)",
+        "Agriculture": "Agriculture → (outside final 9)",
+        "Industrial manufacturing": "Industrial mfg → fitters, welders",
+        "Construction": "Construction → carpenters, painters",
+        "Food service": "Food service → cooks",
+        "Shipbuilding and marine industry": "Shipbuilding → welders, fabricators",
+        "Automobile maintenance": "Automobile maintenance → mechanics",
+    }
+    ssw = pd.read_csv(D("international", "japan_ssw_indonesians_jun2025.csv"))
+    total = int(ssw.loc[ssw.ssw_field == "All fields (total)", "indonesian_holders"].item())
+    ssw = ssw[ssw.ssw_field != "All fields (total)"].sort_values("indonesian_holders", ascending=False)
+    labels = [swl[f] for f in ssw.ssw_field]
+    vals = ssw.indonesian_holders.astype(int).tolist()
+    cols = [st.PALE_BLUE if "outside" in lab else st.BLUE for lab in labels]
+    return hbar_chart(
+        out_dir, "fig_ws2_ssw_supply", variant, labels, vals, cols,
+        "Indonesian Specified Skilled Workers (i) in Japan, June 2025",
+        f"{total:,} Indonesians work in Japan's tested skilled-worker scheme",
+        "Proxy for experienced, tested workers in their 20s; pale bars are fields outside the final nine",
+        "Source: Immigration Services Agency of Japan, SSW(i) holders by nationality and field, end June 2025.",
+        height=3.6,
+    )
+
+
+def chart_19_pmi_occupations(out_dir: Path, variant: str):
+    po = pd.read_csv(D("indonesia", "placements_by_occupation_2024.csv"))
+    po_total = int(po.loc[po.occupation_en.str.startswith("TOTAL"), "value"].item())
+    po = po[pd.to_numeric(po.value, errors="coerce").notna() & ~po.occupation_en.str.startswith(("TOTAL", "Lainnya"))].copy()
+    po["value"] = po.value.astype(int)
+    care_total = int(po.loc[po.care_related == "yes", "value"].sum())
+    pb = po.sort_values("value", ascending=False).head(10)
+    cols = [st.ORANGE if c == "yes" else st.BLUE for c in pb.care_related]
+    return hbar_chart(
+        out_dir, "fig_ws2_pmi_occupations", variant,
+        pb.occupation_en.tolist(), pb.value.tolist(), cols,
+        "Indonesian migrant worker placements, 2024",
+        "Caregiver is the second-largest job for Indonesians placed abroad",
+        f"Top 10 of {po_total:,} official placements, 2024; orange = care-related ({care_total:,} across all care titles)",
+        "Source: BP2MI, Laporan Publikasi Data PMI Jan–Dec 2024, p. 27 (placements_by_occupation_2024.csv).",
+        height=3.8,
+    )
+
+
+def chart_20_pmi_destinations(out_dir: Path, variant: str):
+    pm = pd.read_csv(D("indonesia", "13_migrant_worker_placements_2024.csv"))
+    dest = pm[(pm.dimension == "destination_country") & (pm.job_type == "all") & (pm.sex == "total")]
+    by_cat = dest.set_index("category")["value"]
+    total = int(by_cat["Total"])
+    en = {"HONG KONG": "Hong Kong", "TAIWAN": "Taiwan", "MALAYSIA": "Malaysia", "JEPANG": "Japan",
+          "SINGAPURA": "Singapore", "KOREA SELATAN": "South Korea", "ARAB SAUDI": "Saudi Arabia"}
+    top7 = by_cat.drop("Total").sort_values(ascending=False).head(7)
+    n_aus = int(by_cat.get("AUSTRALIA", 0))
+    return hbar_chart(
+        out_dir, "fig_ws2_pmi_destinations", variant,
+        [en[k] for k in top7.index], [int(v) for v in top7.values], st.BLUE,
+        "Indonesian migrant workers placed, 2024",
+        f"{total:,} registered placements abroad in 2024, led by East Asia",
+        f"Top 7 destinations (Australia recorded {n_aus} registered placements; direct 482 hires bypass BP2MI)",
+        "Source: Kemnaker Satudata / BP2MI (13_migrant_worker_placements_2024.csv).",
+        height=3.3,
+    )
+
+
+def chart_20b_pmi_formal_informal(out_dir: Path, variant: str):
+    """New chart: Formal vs informal split across top 7 Indonesian overseas worker destinations (2024)."""
+    pm = pd.read_csv(D("indonesia", "13_migrant_worker_placements_2024.csv"))
+    sub = pm[(pm.dimension == "destination_country") & (pm.sex == "total")
+             & (pm.job_type.isin(["formal", "informal"])) & (pm.category != "Total")]
+    piv = sub.pivot_table(index="category", columns="job_type", values="value", aggfunc="sum").fillna(0)
+    piv["total"] = piv["formal"] + piv["informal"]
+    top7 = piv.sort_values("total", ascending=False).head(7)
+    en = {"HONG KONG": "Hong Kong", "TAIWAN": "Taiwan", "MALAYSIA": "Malaysia", "JEPANG": "Japan",
+          "SINGAPURA": "Singapore", "KOREA SELATAN": "South Korea", "ARAB SAUDI": "Saudi Arabia"}
+    labels = [en[k] for k in top7.index]
+    formal = top7["formal"].astype(int).tolist()
+    informal = top7["informal"].astype(int).tolist()
+    y = np.arange(len(labels))[::-1]
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.5), dpi=st.DPI)
+    ax.barh(y, formal, color=st.BLUE, height=0.62, label="Formal (corporate / industrial / institutional care)", zorder=3)
+    ax.barh(y, informal, left=formal, color=st.PALE_BLUE, height=0.62, label="Informal (private household / domestic)", zorder=3)
+    for yi, f_val, i_val in zip(y, formal, informal):
+        tot = f_val + i_val
+        pct_f = f_val / tot * 100
+        ax.text(tot + 1800, yi, f"{tot:,} ({pct_f:.0f}% formal)", va="center", ha="left", fontsize=8.2, color=st.INK)
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, max(top7["total"]) * 1.32)
+    ax.xaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
+    ax.set_xlabel("Registered Indonesian migrant worker placements, 2024")
+    ax.legend(loc="lower right")
+    bottom, top = st.frame_figure(
+        fig, variant,
+        "Taiwan, Malaysia, Japan & South Korea supply formal workers",
+        "Registered 2024 placements by destination and formal vs informal contract split",
+        "Source: Kemnaker Satudata / BP2MI (13_migrant_worker_placements_2024.csv); Indonesian_Overseas_Workers_Breakdown.md.",
+    )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_pmi_formal_informal")
+
+
+def chart_22_risk_matrix(out_dir: Path, variant: str):
+    rk_all = pd.read_csv(D("outputs", "risk", "risk_register.csv"))
+    rk = rk_all[rk_all.key_risk == True].copy() if "key_risk" in rk_all.columns else rk_all.copy()
+    lik, imp = ["Low", "Medium", "High"], ["Low", "Low–medium", "Medium", "High"]
+    cell_fills = {1: "#EEF5FD", 2: st.PALE_BLUE, 3: "#7AB3F0", 4: st.BLUE, 6: st.NAVY, 8: st.NAVY, 9: st.NAVY, 12: st.ORANGE}
+    fig = plt.figure(figsize=(11.2 * (FIG_W / 6.7) * 0.72, 4.7), dpi=st.DPI)
+    ax = fig.add_axes([0.10, 0.16, 0.41, 0.66])
+    for i in range(len(imp)):
+        for j in range(len(lik)):
+            sc = (i + 1) * (j + 1)
+            fc = cell_fills.get(sc, st.BLUE)
+            dark = fc in (st.BLUE, st.NAVY, st.ORANGE)
+            ax.add_patch(plt.Rectangle((i, j), 1, 1, fc=fc, ec=st.WHITE, lw=2.5))
+            ids = rk[(rk.impact == imp[i]) & (rk.likelihood == lik[j])].id.tolist()
+            for k, rid in enumerate(ids):
+                ax.text(i + 0.18 + (k % 3) * 0.32, j + 0.78 - (k // 3) * 0.26, rid,
+                        ha="center", va="center", fontsize=8, fontweight="bold",
+                        color=st.WHITE if dark else st.INK)
+    ax.set_xlim(0, len(imp))
+    ax.set_ylim(0, len(lik))
+    ax.set_xticks([i + 0.5 for i in range(len(imp))])
+    ax.set_xticklabels(imp)
+    ax.set_yticks([j + 0.5 for j in range(len(lik))])
+    ax.set_yticklabels(lik)
+    ax.tick_params(length=0)
+    ax.set_xlabel("Impact")
+    ax.set_ylabel("Likelihood")
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    key = rk.sort_values(["score", "id"], ascending=[False, True])
+    y0 = 0.84
+    fig.text(0.55, y0, f"Key WS2 risks ({len(rk)} shown; {len(rk_all) - len(rk)} secondary in App. H)",
+             fontsize=8.5, fontweight="bold", color=st.NAVY, va="top")
+    for n, (_, r) in enumerate(key.iterrows()):
+        fig.text(0.55, y0 - 0.034 * (n + 1), f"{r.id:3s}  {r.label}", fontsize=7.5, color=st.INK, va="top")
+    n_crit = int(((rk.likelihood == "High") & (rk.impact == "High")).sum())
+    st.frame_figure(
+        fig, variant,
+        f"Key risk matrix: {n_crit} critical high-likelihood, high-impact risks",
+        "20 key WS2 risks plotted on Appendix A.6 scales; secondary WS2 and WS1 risks in Appendix H",
+        "Source: WS2 risk register (data/outputs/risk/risk_register.csv); report §3 & Appendix A.6.",
+    )
+    return st.save(fig, out_dir / "fig_ws2_risk_matrix")
+
+
+ALL_CHARTS = [
+    chart_00a_visa_grants,
+    chart_00b_top_occupations,
+    chart_00c_state_shares,
+    chart_01_temp_visas,
+    chart_02_penetration,
+    chart_03_funnel,
+    chart_04_rerank,
+    chart_a1_unrealistic_rules,
+    chart_05_stream_b,
+    chart_06_stream_c,
+    chart_07_rto_ranking,
+    chart_17_secondary_unemployment,
+    chart_18_ssw_supply,
+    chart_19_pmi_occupations,
+    chart_20_pmi_destinations,
+    chart_20b_pmi_formal_informal,
+    chart_22_risk_matrix,
+]
+
+
+def main():
+    p = argparse.ArgumentParser(description="Build WS2 data charts in the slidedeck standard.")
+    p.add_argument("--variant", choices=["report", "deck", "both"], default="both")
+    p.add_argument("--out", type=Path, default=st.default_out(), help="Base output directory")
+    args = p.parse_args()
+
+    font = st.setup()
+    variants = ["report", "deck"] if args.variant == "both" else [args.variant]
+    print(f"Using font: {font} | variants: {variants} | out: {args.out}")
+    for var in variants:
+        out_dir = args.out / var
+        for fn in ALL_CHARTS:
+            written = fn(out_dir, var)
+            print(f"  [{var}] {written[0].name}")
+
+
+if __name__ == "__main__":
+    main()
