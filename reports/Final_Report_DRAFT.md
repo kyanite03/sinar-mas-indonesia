@@ -280,7 +280,7 @@ Of the nine occupations, care is the easiest to qualify for, but access depends 
 
 *Primary subclass 482 grants cover all nationalities from Home Affairs' complete BP0014 dataset (Jul–Dec 2025), replacing the truncated top-15 published tables in BR0008. Totals for the nine priority groups: 8,901 grants, 19,785 job ads and 4,445 Indonesia-born workers, about 91% of them in kitchens and care. Totals may not add due to rounding.*
 
-The penetration re-rank moves Cooks from eighth to third. The top five places hold under other reasonable weights; the four trades at places 6–9 score within about 5 points of each other<sup>[[272]](#ref-272)</sup>. Under the complete BP0014 grant data, 9 additional trades pass rules U1–U8 below the top-9 priority cut (Visa × Demand ≥ 80), led by Bakers and Pastrycooks (323 grants) and Bricklayers (137 grants) (Appendix A.1).
+The penetration re-rank moves Cooks from eighth to sixth and Metal Fitters from sixth to fourth; Carpenters fall from fifth to seventh, having had no Indonesian 482 grants at all in FY 2025–26 out of 887 grants to all nationalities. Chefs, Personal Care Workers and Motor Mechanics hold the top three at any penetration weight from 0% to 60%; places 4–8 score within 2.8 points of each other and reorder under other weights<sup>[[272]](#ref-272)</sup>. Under the complete BP0014 grant data, 9 additional trades pass rules U1–U8 below the top-9 priority cut (Visa × Demand ≥ 80), led by Bakers and Pastrycooks (323 grants) and Bricklayers (137 grants) (Appendix A.1).
 
 ![Figure 1.7: Effect of the Indonesian penetration re-rank](../figures/2_occupation_access/04_rerank.png)
 
@@ -430,7 +430,7 @@ Both trades & hospitality routes lead to the same visa and the same employers (�
 | Extra | Community Work Australia or ANMAC assessment | Employer-verified pay evidence | At least 1 year of documented paid work after training |
 | Time to visa-ready | About 6 months, plus English | About 6–12 months (estimate) | About 2–3 years |
 
-**Route B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence): Cooks 82.5, Motor Mechanics 77.4, Metal Fitters 62.4, Welders 61.9, Carpenters 61.4, Painters 60.0. Chef fits Route B only. If only verified offshore RTO delivery counted, Cooks would score about 76, Motor Mechanics 71 and Carpenters 49; the top two would not change.
+**Route B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence — the three criteria are z-standardised across the six before weighting, so the coefficients match their actual influence): Motor Mechanics 90.9, Metal Fitters 89.7, Cooks 89.4, Welders 88.3, Carpenters 88.2, Painters 85.1. Chef fits Route B only. The six sit within 5.8 points of each other, so only Motor Mechanics' lead over Painters is clear; places 2–6 should be read as a group. **[To re-derive: the earlier "if only verified offshore RTO delivery counted" counterfactual (Cooks ~76, Motor Mechanics 71, Carpenters 49) predates the standardised Route B scoring, and its claim that the top two would not change no longer holds.]**
 
 ![Figure 1.8: Route B (experienced workers) suitability by occupation](../figures/3_delivery_model/05_streamB.png)
 
@@ -1020,9 +1020,11 @@ Eighteen realistic unit groups remain (2 Care + 16 Trades & hospitality). The to
 
 *Rules U5–U7 and the 20% penetration weight are the authors' judgement. Full method: [Ranking methodology](../reports/Ranking_Methodology_v2.qmd).*
 
-#### A.2 Indonesian penetration re-rank
+#### A.2 Indonesian sponsorship re-rank
 
-Penetration index = Indonesia-born share of the occupation ÷ Indonesia-born share of all employed workers (ABS Census 2021). The penetration score is the min–max scaled natural log of the index across the nine priority occupations. Final score = 0.8 × visa × demand score + 0.2 × penetration score. On the BP0014-rebased scores, the re-rank gives: Chefs 98.2, Personal Care Workers 91.5, Cooks 90.0, Aged and Disabled Carers 84.3, Motor Mechanics 79.8, Metal Fitters 74.8, Welders 73.8, Carpenters 72.8, Painters 69.9. Chefs rank first at any penetration weight from 0% to 60%; Cooks overtake Personal Care Workers from a weight of 23%<sup>[[272]](#ref-272)</sup>.
+Indonesian index = the occupation's Indonesian share of its FY 2025–26 primary 482 grants ÷ the national Indonesian share of all 482 grants (1.79%), from Home Affairs BP0014. An index of 1.0 means Indonesians are sponsored in that occupation at the national average rate. The penetration score is the percentile of that index among the 118 unit groups with at least 100 grants in the year; because the reference population is fixed, a group's score does not change when a different set of occupations reaches this step. Final score = 0.8 × visa × demand score + 0.2 × penetration score, with both terms z-standardised across the nine before weighting — so the coefficients match their actual influence — and the result re-expressed on the visa × demand scale. The re-rank gives: Chefs 97.6, Personal Care Workers 96.9, Motor Mechanics 92.7, Metal Fitters 90.7, Aged and Disabled Carers 90.3, Cooks 89.6, Carpenters 89.3, Welders 87.9, Painters 81.5. Chefs, Personal Care Workers and Motor Mechanics hold first to third at any penetration weight from 0% to 60%; places 4–8 lie within 2.8 points and reorder at other weights. The order is unchanged for every minimum-grant threshold tested for the reference population (50 to 1,000)<sup>[[272]](#ref-272)</sup>.
+
+*This replaces an earlier version that used the ABS Census 2021 penetration index (Indonesia-born share of the occupation ÷ Indonesia-born share of all employed workers), min–max scaled across the nine. The census measures the existing Indonesia-born workforce — including students, permanent residents and family-stream arrivals — and was counted on 10 August 2021, while the border was closed to most temporary visa holders; it is not a measure of sponsorship. The two agree where it matters most (both put kitchens first and carpentry last) but disagree sharply on care: the census puts Aged and Disabled Carers near parity at 0.90, while only 2 of that group's 531 grants went to Indonesians. The census index is still reported in §1.1.2 and figure 1.5 as context.*
 
 #### A.3 RTO partner ranking
 

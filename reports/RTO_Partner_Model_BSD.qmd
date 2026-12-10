@@ -114,19 +114,19 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 
 | Rank | Provider | Tier | Indonesia | Other offshore (Pacific/SE Asia in bold) | Coverage score (of 45) |
 |---|---|---|---|---|---|
-| 1 | **CQUniversity** | 1 | Training Thiess's Indonesian workforce for 32 years, to a CQU Cert III [R8] | – | 16.5 |
-| 2 | **Holmesglen Institute** | 1 | English training centre with Muhammadiyah 2014–2020; TSDC (PT ODG) electrotechnology facility, East Jakarta, ongoing [R11][R46] | – | 15.5 |
-| 3 | **UNE** | 1 | Cert III Individual Support delivered in Jakarta with Binawan University [R15] | – | 14.0 |
-| 4 | **Melbourne Polytechnic** | 1 | Commercial cookery campus in Bali with IHMS [R12] | – | 13.0 |
-| 5 | **CDU TAFE** | 2 | Two Katalis short courses, reported in a 2025 conference abstract; no public program listing found [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 29.0 |
-| 6 | **TAFE Queensland** | 2 | Projects in Indonesia (digital literacy with Katalis and Traveloka; marketing skill set for Papuan students) [R5][R31] | **APTC (Pacific), Nauru, East Timor**; China, Korea, Taiwan, Middle East [R4][R6] | 25.0 |
-| 7 | The Gordon | 2 | One short-course project (food safety, meat, cookery) [R14] | – | 3.5 |
-| 8 | Box Hill Institute | 3 | None found | **Singapore**; partner campuses in China and elsewhere [R32] | 16.5 |
-| 9 | William Angliss Institute | 3 | None found | **Vietnam**; China, Sri Lanka [R13] | 16.0 |
+| 1 | **CQUniversity** | 1 | Training Thiess's Indonesian workforce for 32 years, to a CQU Cert III [R8] | – | 19.0 |
+| 2 | **Holmesglen Institute** | 1 | English training centre with Muhammadiyah 2014–2020; TSDC (PT ODG) electrotechnology facility, East Jakarta, ongoing [R11][R46] | – | 14.5 |
+| 3 | **UNE** | 1 | Cert III Individual Support delivered in Jakarta with Binawan University [R15] | – | 13.0 |
+| 4 | **Melbourne Polytechnic** | 1 | Commercial cookery campus in Bali with IHMS [R12] | – | 10.5 |
+| 5 | **CDU TAFE** | 2 | Two Katalis short courses, reported in a 2025 conference abstract; no public program listing found [R16] | **Cert III Individual Support in Timor-Leste** [R17] | 27.5 |
+| 6 | **TAFE Queensland** | 2 | Projects in Indonesia (digital literacy with Katalis and Traveloka; marketing skill set for Papuan students) [R5][R31] | **APTC (Pacific), Nauru, East Timor**; China, Korea, Taiwan, Middle East [R4][R6] | 26.0 |
+| 7 | The Gordon | 2 | One short-course project (food safety, meat, cookery) [R14] | – | 2.0 |
+| 8 | Box Hill Institute | 3 | None found | **Singapore**; partner campuses in China and elsewhere [R32] | 17.0 |
+| 9 | William Angliss Institute | 3 | None found | **Vietnam**; China, Sri Lanka [R13] | 13.0 |
 | 10 | South Metropolitan TAFE | 4 | None found | Mauritius (Charles Telfair Campus, since 2005); Abu Dhabi (since 2007); China, India, Kazakhstan. Its Malaysian client (Expro Marine) trained at the Munster campus in Perth [R22][R45][R47] | 22.5 |
 | 11 | North Metropolitan TAFE | 4 | None found | Mauritius: Charles Telfair Campus, Graphic Design and Interior Design under offshore delivery agreement [R24] | 22.5 |
-| 12 | Kangan Institute | 4 | None found | Knowledge partner, not accredited delivery: ACE Cambodia, Phnom Penh (automotive) and iACE, Gujarat, India; teaching agreements in China [R44][R48][R49] | 12.0 |
-| 13 | South Regional TAFE | 5 | None found | None found | 21.0 |
+| 12 | Kangan Institute | 4 | None found | Knowledge partner, not accredited delivery: ACE Cambodia, Phnom Penh (automotive) and iACE, Gujarat, India; teaching agreements in China [R44][R48][R49] | 13.5 |
+| 13 | South Regional TAFE | 5 | None found | None found | 17.0 |
 | 14 | Central Regional TAFE | 5 | None found | None found | 0.0 |
 | 15 | North Regional TAFE | 5 | None found | None found | 0.0 |
 
@@ -176,7 +176,7 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 | Chefs | William Angliss | TAFE Queensland, Melbourne Polytechnic | Covered |
 
 
-**Delivery streams.** The school has two streams: **Care stream** (no prior paid work required) and **Trades & hospitality stream** (chefs, cooks and trades). The Trades & hospitality stream has two entry routes to the same visa and employers. Route B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence. Route C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/analysis/06_rto_and_streams.py`.
+**Delivery streams.** The school has two streams: **Care stream** (no prior paid work required) and **Trades & hospitality stream** (chefs, cooks and trades). The Trades & hospitality stream has two entry routes to the same visa and employers. Route B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence, with the three criteria z-standardised across the six scored occupations before weighting so that the coefficients describe their actual influence, and the result re-expressed on the occupation-score scale. Route C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/analysis/06_rto_and_streams.py`.
 
 ![Figure 05. Route B (experienced workers): suitability by occupation](../figures/3_delivery_model/05_streamB.png){fig-alt="Figure 05. Route B (experienced workers): suitability by occupation" width="100%"}
 

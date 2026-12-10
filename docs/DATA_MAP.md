@@ -65,7 +65,7 @@ Chart 17 (senior-secondary graduate unemployment by province) is withheld until 
 | §3.4, agriculture and meat (PALM) | `data/international/palm_workers_by_sector_mar2026.csv` | – |
 | §3.5, temporary visa holders | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` | `code/extract.py --bp0019` (checked 8 Dec 2026: all 17,792 rows match the 31 October 2026 release on data.gov.au) |
 | §3.5, penetration index | `data/outputs/ranking/indonesian_penetration_index_9occ.csv`, from `data/australia/abs/census2021_occupation_by_birthplace.csv` | `code/analysis/05_jobs_visa_funnel.py` (step 6b: country-born share of the occupation ÷ country-born share of all employed) |
-| §3.6, final re-rank (step 7) | `data/outputs/ranking/occupation_rerank_penetration.csv` | `code/analysis/05_jobs_visa_funnel.py` |
+| §3.6, final re-rank (step 7) | `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv` (Indonesian share of FY2025–26 primary 482 grants) | `code/analysis/05_jobs_visa_funnel.py` (step 7: index against the 1.79% national Indonesian share, percentiled over the 118 unit groups with ≥100 FY grants; 0.8/0.2 z-standardised blend) |
 | §4.1, v1 ranks | `data/outputs/screen/v1_pillar_rankings.csv` (`rank_combined`) | `code/analysis/01_occupation_screen.py` |
 | Rule U2 (DAMA-only routes) and the DAMA pathway gate | `data/outputs/dama/high_potential_dama_occupations.csv`, `occupation_dama_penetration.csv` | `code/analysis/02_dama.py` |
 | **RTO_Partner_Model_BSD**, RTO ranking (§4, Appendix A) | `data/market/rto_provider_evidence.csv` → `data/outputs/rto/rto_partner_ranking.csv` | `code/analysis/06_rto_and_streams.py` (asserts every published score) |
