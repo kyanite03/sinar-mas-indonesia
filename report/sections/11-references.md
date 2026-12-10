@@ -2,7 +2,7 @@
 
 #### Numbered references
 
-*References are ordered by source tier: **1. Australian Federal Government** (#1–165), **2. Australian State/Territory/Local Governments & Regional DAMAs** (#166–214), **3. Indonesian Government** (#215–234), **4. International Governments & Agencies** (#235–238), **5. Industry Bodies, Assessing Authorities & Legal/Research Publications** (#239–269), **6. Employers, Private Providers, Media & Authors' Analyses** (#270–341), **7A. BSD City / D-HUB SEZ Publicly Referenceable Sources** (#342–346), and **International Government Open Data Additions** (#347–349).*
+*References are ordered by source tier: **1. Australian Federal Government** (#1–165), **2. Australian State/Territory/Local Governments & Regional DAMAs** (#166–214), **3. Indonesian Government** (#215–234), **4. International Governments & Agencies** (#235–238), **5. Industry Bodies, Assessing Authorities & Legal/Research Publications** (#239–269), **6. Employers, Private Providers, Media & Authors' Analyses** (#270–341), **7A. BSD City / D-HUB SEZ Publicly Referenceable Sources** (#342–346), **International Government Open Data Additions** (#347–349), and **8. Workstream 1: Australian Labour Market, Industry and Qualification Sources** (#350–395).*
 
 ##### 1. Australian Federal Government and Statutory Bodies
 
@@ -236,7 +236,7 @@
 222. <a id="ref-222"></a>[^](#cite-222) JDIH Kemnaker. ["Peraturan Menteri Ketenagakerjaan Nomor 14 Tahun 2025"](https://jdih.kemnaker.go.id/peraturan/detail/2790/peraturan-menteri-ketenagakerjaan-nomor-14-tahun-2025).
 223. <a id="ref-223"></a>[^](#cite-223) Ministry of Manpower. Regulation No. 2 of 2026 revoking the ministry's migrant-worker placement and protection regulations, including Regulation No. 9 of 2019 on placement procedures (State Gazette 2019 No. 729). Set 15 January 2026, promulgated 19 January 2026. [https://jdih.kemnaker.go.id/peraturan/detail/2826/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-2026](https://jdih.kemnaker.go.id/peraturan/detail/2826/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-2026)
 224. <a id="ref-224"></a>[^](#cite-224) BPS. Berita Resmi Statistik: Keadaan Ketenagakerjaan Indonesia Agustus 2026. [https://www.bps.go.id/id/pressrelease](https://www.bps.go.id/id/pressrelease)
-225. <a id="ref-225"></a>BPS. Indikator Pasar Tenaga Kerja Indonesia, Februari 2026. [https://www.bps.go.id/id/publication/2026/06/26/f00a5821056e518c20d1546e/indikator-pasar-tenaga-kerja-indonesia-februari-2026.html](https://www.bps.go.id/id/publication/2026/06/26/f00a5821056e518c20d1546e/indikator-pasar-tenaga-kerja-indonesia-februari-2026.html) *Not cited in the text; kept for the merged reference list.*
+225. <a id="ref-225"></a>BPS. Indikator Pasar Tenaga Kerja Indonesia, Februari 2026. [https://www.bps.go.id/id/publication/2026/06/26/f00a5821056e518c20d1546e/indikator-pasar-tenaga-kerja-indonesia-februari-2026.html](https://www.bps.go.id/id/publication/2026/06/26/f00a5821056e518c20d1546e/indikator-pasar-tenaga-kerja-indonesia-februari-2026.html)
 226. <a id="ref-226"></a>[^](#cite-226) BPS. Keadaan Pekerja di Indonesia, Februari 2026. [https://www.bps.go.id/id/publication/2026/06/26/8395855e90dcfd9940fa50c0/keadaan-pekerja-di-indonesia-februari-2026.html](https://www.bps.go.id/id/publication/2026/06/26/8395855e90dcfd9940fa50c0/keadaan-pekerja-di-indonesia-februari-2026.html)
 227. <a id="ref-227"></a>[^](#cite-227) BPS. Sakernas tables 2008–Feb 2026; compiled in `data/indonesia/` files 01–07. [https://www.bps.go.id/id/statistics-table?subject=520](https://www.bps.go.id/id/statistics-table?subject=520)
 228. <a id="ref-228"></a>[^](#cite-228) BPS. SILASTIK data service. [https://silastik.bps.go.id](https://silastik.bps.go.id)
@@ -322,7 +322,7 @@
 299. <a id="ref-299"></a>[^](#cite-299) Groworx Global. ["Lutheran Albury success story"](https://www.groworxglobal.com/success-stories/lutheran-albury-success-story).
 300. <a id="ref-300"></a>[^](#cite-300) Hino Australia. ["Hino addresses industry skills shortage"](https://www.hino.com.au/news/hino-addresses-industry-skills-shortage).
 301. <a id="ref-301"></a>[^](#cite-301) Hungry Jack's. ["About HJ's (480+ restaurants)"](https://app.hungryjacks.com.au/about-hj-s).
-302. <a id="ref-302"></a>IBISWorld. ["Australia industry reports"](https://my.ibisworld.com/collections/geography/australia). Subscription database. *Not cited in the text; kept for the merged reference list.*
+302. <a id="ref-302"></a>IBISWorld. ["Australia industry reports"](https://my.ibisworld.com/collections/geography/australia). Subscription database.
 303. <a id="ref-303"></a>[^](#cite-303) IBISWorld. ["PERSOL Australia Holdings Pty Ltd company profile (20,476 employees, 2025)"](https://www.ibisworld.com/australia/company/persol-australia-holdings-pty-ltd/448503/).
 304. <a id="ref-304"></a>Immersive Technologies. ["Green operator training"](https://www.immersivetechnologies.com/solutions/Green-Operator-Training.htm).
 305. <a id="ref-305"></a>[^](#cite-305) Indochinese Aged Care. ["Care service employee"](https://indochineseagedcare.org.au/careers/care-service-employee/).
@@ -374,6 +374,59 @@
 348. <a id="ref-348"></a>[^](#cite-348) Immigration Department, Hong Kong (ImmD). *Statistics on the Number of Foreign Domestic Helpers in Hong Kong (Breakdown by Countries)* (2016–2025; [`data/international/hk_immd_fdh_by_nationality_2016_2025.csv`](../data/international/hk_immd_fdh_by_nationality_2016_2025.csv)). [https://www.immd.gov.hk/opendata/hks/law-and-security/visas/statistics_FDH.csv](https://www.immd.gov.hk/opendata/hks/law-and-security/visas/statistics_FDH.csv) (accessed 10 December 2026).
 349. <a id="ref-349"></a>[^](#cite-349) Ministry of Manpower, Singapore (MOM). *Foreign Workforce Numbers* (Dec 2021–Jun 2026; [`data/international/sg_mom_foreign_workforce_numbers.csv`](../data/international/sg_mom_foreign_workforce_numbers.csv)) and Work Permit sector-specific approved source-country requirements (Construction, Manufacturing and Services). [https://www.mom.gov.sg/foreign-workforce-numbers](https://www.mom.gov.sg/foreign-workforce-numbers) ; [https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/construction-sector-requirements](https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/construction-sector-requirements) (accessed 10 December 2026).
 
+##### 8. Workstream 1: Australian Labour Market, Industry and Qualification Sources
+
+*Sources used by the Workstream 1 demand analysis (Appendices A.7, H.2–H.3 and I) that are not already listed above. Workstream 1 also draws on references 23, 31, 60, 72, 73, 74, 79, 81, 84, 107, 112, 134, 135, 146, 242 and 243.*
+
+350. <a id="ref-350"></a>[^](#cite-350) Jobs and Skills Australia. *2026 Occupation Shortage Drivers Report* (including 2025–26 Survey of Employers data). October 2026.
+351. <a id="ref-351"></a>[^](#cite-351) Jobs and Skills Australia. *Labour Force Trending: national and state occupation and industry trend*. February 2026.
+352. <a id="ref-352"></a>[^](#cite-352) Jobs and Skills Australia. *Construction profile: Industry insights*. October 2026.
+353. <a id="ref-353"></a>[^](#cite-353) Australian Bureau of Statistics. ["Labour Force, Australia, October 2026"](https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release). Released 19 November 2026.
+354. <a id="ref-354"></a>[^](#cite-354) Australian Bureau of Statistics. ["Job Vacancies, Australia, August 2026"](https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release). Released 1 October 2026.
+355. <a id="ref-355"></a>Australian Bureau of Statistics. ["Australian System of National Accounts, 2025–26"](https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/latest-release). Cat. 5204.0, Tables 1 and 5.
+356. <a id="ref-356"></a>Australian Bureau of Statistics. ["Australian National Accounts: State Accounts, 2025–26"](https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-state-accounts/latest-release).
+357. <a id="ref-357"></a>[^](#cite-357) Australian Bureau of Statistics. ["Labour Account Australia: modelled state and territory estimates by industry, June quarter 2026"](https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/latest-release).
+358. <a id="ref-358"></a>[^](#cite-358) Australian Bureau of Statistics. ["Census of Population and Housing 2021, TableBuilder"](https://www.abs.gov.au/statistics/microdata-tablebuilder/tablebuilder). Place of work; occupation (OCCP 4-digit), industry (INDP) and country of birth. Extracted November–December 2026. (The occupation × birthplace extract used in Section 1 is reference 80.)
+359. <a id="ref-359"></a>[^](#cite-359) Australian Bureau of Statistics. ["Australia's Population by Country of Birth"](https://www.abs.gov.au/statistics/people/population/australias-population-country-birth/latest-release). 34090DO001, Table 1.1. 2025.
+360. <a id="ref-360"></a>Australian National University. *Indonesian diaspora factsheet*. 2024.
+361. <a id="ref-361"></a>Austrade. *Education and training – Indonesia*.
+362. <a id="ref-362"></a>[^](#cite-362) Trades Recognition Australia. *Changes to Migration Skills Assessment arrangements for selected construction occupations from 1 December 2026*. 25 November 2026.
+363. <a id="ref-363"></a>[^](#cite-363) Commonwealth of Australia (The Treasury). ["Intergenerational Report 2023: Australia's future to 2063"](https://treasury.gov.au/publication/2023-intergenerational-report). August 2023.
+364. <a id="ref-364"></a>Committee for Economic Development of Australia (CEDA). *Duty of care: meeting the aged care workforce challenge*. 2021.
+365. <a id="ref-365"></a>Australian Institute of Health and Welfare. *2023 Aged Care Provider Workforce Survey*. 28 August 2024.
+366. <a id="ref-366"></a>Australian Institute of Health and Welfare, GEN Aged Care Data. *Support at Home Program Data Report, November to December 2025*.
+367. <a id="ref-367"></a>Ageing Australia. *Workforce Strategy*.
+368. <a id="ref-368"></a>Australian National Audit Office. *Design and Early Implementation of Residential Aged Care Reforms*.
+369. <a id="ref-369"></a>Department of Social Services. *National Cabinet commits to a sustainable NDIS*. 2023.
+370. <a id="ref-370"></a>Australian Government. ["2026–27 Federal Budget"](https://budget.gov.au). 12 May 2026.
+371. <a id="ref-371"></a>BuildSkills Australia. *Residential Construction Mobility Study* and housing workforce analysis.
+372. <a id="ref-372"></a>Housing Industry Association. *All Hands on Deck* and analysis of the 2021 Census.
+373. <a id="ref-373"></a>Master Builders Australia. *Future-proofing construction: a workforce blueprint*. 2023.
+374. <a id="ref-374"></a>Manufacturing Industry Skills Alliance (MISA). *National Manufacturing Workforce Plan*. 2026.
+375. <a id="ref-375"></a>Ai Group. Analysis of recent migrants in manufacturing. 2025.
+376. <a id="ref-376"></a>Accommodation Australia. *Pre-Budget Submission 2026–27*. 2026.
+377. <a id="ref-377"></a>Tourism Research Australia. *Tourism Forecasts for Australia 2025 to 2030*. December 2025.
+378. <a id="ref-378"></a>Food Standards Australia New Zealand. *Food safety management tools*.
+379. <a id="ref-379"></a>[^](#cite-379) State government infrastructure and budget sources: Victorian Budget (Our Big Build, Suburban Rail Loop); NSW State Infrastructure Plan 2025–26; Infrastructure Canberra; Queensland Department of State Development (Brisbane 2032 venues); Australian Submarine Agency; Tasmanian Government (Macquarie Point); WA Economic Profile, July 2026; NT Treasury, June 2026.
+380. <a id="ref-380"></a>[^](#cite-380) William Angliss Institute. *International Course Fees 2026*.
+381. <a id="ref-381"></a>[^](#cite-381) TAFE Queensland (international course price list, January and July 2027 intakes); TAFE International WA; TAFE SA; Charles Darwin University course pages. Checked 3 December 2026.
+382. <a id="ref-382"></a>[^](#cite-382) The Gordon and TAFE Gippsland. Construction course listings. 2026.
+383. <a id="ref-383"></a>training.gov.au. ["MEM30219 Certificate III in Engineering – Mechanical Trade"](https://training.gov.au/Training/Details/MEM30219).
+384. <a id="ref-384"></a>training.gov.au. ["FBP30521 Certificate III in Baking"](https://training.gov.au/Training/Details/FBP30521).
+385. <a id="ref-385"></a>training.gov.au. ["MSF30322 Certificate III in Cabinet Making and Timber Technology"](https://training.gov.au/Training/Details/MSF30322).
+386. <a id="ref-386"></a>training.gov.au. ["SIT31021 Certificate III in Patisserie"](https://training.gov.au/Training/Details/SIT31021).
+387. <a id="ref-387"></a>training.gov.au. ["SIT40521 Certificate IV in Kitchen Management"](https://training.gov.au/Training/Details/SIT40521).
+388. <a id="ref-388"></a>[^](#cite-388) Bank Indonesia and Reserve Bank of Australia. Exchange rates, 1 to 3 December 2026.
+389. <a id="ref-389"></a>[^](#cite-389) Authors' analysis (Workstream 1). *Standards for all sector analyses*: metric definitions, formulas and ranking rule (Appendix A.7). December 2026.
+390. <a id="ref-390"></a>[^](#cite-390) Authors' analysis (Workstream 1). *Healthcare and aged care: standardised findings workbook* (workforce Methods A and B, new jobs, Indonesia-born estimates). December 2026.
+391. <a id="ref-391"></a>Authors' analysis (Workstream 1). *Findings: Australian healthcare* (healthcare costs and qualifications). December 2026.
+392. <a id="ref-392"></a>[^](#cite-392) Authors' analysis (Workstream 1). *Manufacturing industry and occupation analysis* (final v19), including the occupation scorecard and certification costs. 3 December 2026.
+393. <a id="ref-393"></a>[^](#cite-393) Authors' analysis (Workstream 1). *Construction findings* and industry analysis slides. December 2026.
+394. <a id="ref-394"></a>Authors' analysis (Workstream 1). *Hospitality findings*. December 2026.
+395. <a id="ref-395"></a>[^](#cite-395) Authors' analysis (Workstream 1). *Market overview findings*. December 2026.
+396. <a id="ref-396"></a>[^](#cite-396) Authors' analysis (Workstream 1). *Top 10 in-demand blue-collar occupations: methodology notes and demand data workbook* (Workstream 1 analysis pack). 10 December 2026.
+397. <a id="ref-397"></a>[^](#cite-397) Jobs and Skills Australia. ["Total new vacancies"](https://www.jobsandskills.gov.au/data/total-new-vacancies).
+
 #### <a id="data-sources"></a>Data sources for the analyses
 
 *Every input used by the models, keyed to the numbered list above. Raw files were downloaded or captured on 25–26 November 2026.*
@@ -384,6 +437,14 @@
 - **Occupation requirements and construction universe**: [[26]](#ref-26) [[29]](#ref-29) [[30]](#ref-30) [[39]](#ref-39) [[41]](#ref-41) [[58]](#ref-58) [[59]](#ref-59) [[62]](#ref-62) [[63]](#ref-63) [[64]](#ref-64) [[82]](#ref-82) [[91]](#ref-91) [[94]](#ref-94) [[97]](#ref-97) [[99]](#ref-99) [[101]](#ref-101) [[103]](#ref-103) [[104]](#ref-104) [[144]](#ref-144) [[157]](#ref-157) [[158]](#ref-158) [[171]](#ref-171) [[172]](#ref-172) [[173]](#ref-173) [[174]](#ref-174) [[175]](#ref-175) [[182]](#ref-182) [[183]](#ref-183)
 - **Apprentice pipeline and employer trust analysis**: [[45]](#ref-45) [[61]](#ref-61) [[71]](#ref-71) [[89]](#ref-89) [[96]](#ref-96) [[102]](#ref-102) [[166]](#ref-166) [[168]](#ref-168) [[179]](#ref-179) [[186]](#ref-186) [[213]](#ref-213) [[242]](#ref-242) [[243]](#ref-243) [[249]](#ref-249) [[251]](#ref-251) [[294]](#ref-294) [[304]](#ref-304)
 - **Employer mapping and absorption scoring** [[271]](#ref-271): [[1]](#ref-1) [[2]](#ref-2) [[3]](#ref-3) [[5]](#ref-5) [[6]](#ref-6) [[8]](#ref-8) [[9]](#ref-9) [[10]](#ref-10) [[12]](#ref-12) [[13]](#ref-13) [[14]](#ref-14) [[16]](#ref-16) [[17]](#ref-17) [[18]](#ref-18) [[19]](#ref-19) [[56]](#ref-56) [[60]](#ref-60) [[148]](#ref-148) [[149]](#ref-149) [[150]](#ref-150) [[151]](#ref-151) [[162]](#ref-162) [[216]](#ref-216) [[234]](#ref-234) [[248]](#ref-248) [[267]](#ref-267) [[274]](#ref-274) [[276]](#ref-276) [[277]](#ref-277) [[278]](#ref-278) [[280]](#ref-280) [[285]](#ref-285) [[291]](#ref-291) [[292]](#ref-292) [[295]](#ref-295) [[298]](#ref-298) [[301]](#ref-301) [[303]](#ref-303) [[312]](#ref-312) [[313]](#ref-313) [[315]](#ref-315) [[319]](#ref-319) [[322]](#ref-322) [[324]](#ref-324) [[327]](#ref-327) [[331]](#ref-331) [[332]](#ref-332) [[333]](#ref-333) [[338]](#ref-338) [[340]](#ref-340) [[341]](#ref-341)
+- **WS1 healthcare workforce estimate (Methods A and B) and new jobs** [[390]](#ref-390): [[351]](#ref-351) [[72]](#ref-72) [[84]](#ref-84) [[358]](#ref-358) [[81]](#ref-81)
+- **WS1 healthcare demand, shortage and growth (Table I.4)** [[390]](#ref-390): [[79]](#ref-79) [[73]](#ref-73) [[351]](#ref-351) [[72]](#ref-72)
+- **WS1 Indonesian presence (all sectors)**: [[358]](#ref-358) [[359]](#ref-359) [[23]](#ref-23) [[31]](#ref-31)
+- **WS1 construction outlook and pathways** [[393]](#ref-393): [[350]](#ref-350) [[72]](#ref-72) [[352]](#ref-352) [[107]](#ref-107) [[362]](#ref-362) [[371]](#ref-371) [[372]](#ref-372) [[242]](#ref-242) [[243]](#ref-243) [[379]](#ref-379) [[382]](#ref-382)
+- **WS1 manufacturing demand, scoring and certification cost** [[392]](#ref-392): [[79]](#ref-79) [[350]](#ref-350) [[73]](#ref-73) [[351]](#ref-351) [[72]](#ref-72) [[355]](#ref-355) [[23]](#ref-23) [[374]](#ref-374) [[375]](#ref-375) [[381]](#ref-381) [[383]](#ref-383) [[134]](#ref-134) [[384]](#ref-384) [[385]](#ref-385) [[388]](#ref-388)
+- **WS1 hospitality demand and costs** [[394]](#ref-394): [[79]](#ref-79) [[73]](#ref-73) [[74]](#ref-74) [[354]](#ref-354) [[355]](#ref-355) [[357]](#ref-357) [[376]](#ref-376) [[377]](#ref-377) [[378]](#ref-378) [[380]](#ref-380) [[135]](#ref-135) [[386]](#ref-386) [[387]](#ref-387)
+- **WS1 market overview** [[395]](#ref-395): [[79]](#ref-79) [[350]](#ref-350) [[353]](#ref-353) [[354]](#ref-354) [[359]](#ref-359) [[23]](#ref-23) [[146]](#ref-146) [[363]](#ref-363) [[364]](#ref-364) [[367]](#ref-367) [[371]](#ref-371)
+
 #### List of figures and data sources
 
 *Every figure is built from data in this repository; [docs/DATA_MAP.md](../docs/DATA_MAP.md) gives the rebuild commands. Numbers in brackets are the figure file numbers in `figures/`.*

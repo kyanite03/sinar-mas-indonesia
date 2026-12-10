@@ -37,7 +37,7 @@ Twenty key risks on the Indonesian delivery and migration side are summarised be
 | **O3** | P3MI licence capital and deposit | Obtaining a P3MI licence directly requires Rp6.5bn capital and deposit plus recruitment permits<sup>[[216]](#ref-216)[[234]](#ref-234)</sup> | High | Medium | High (6) | Partner with an existing licensed P3MI rather than applying directly | Talent Hub operator |
 | **O4** | D-HUB 100% foreign ownership unconfirmed | Government guidance ties 100% SEZ education ownership to QS Top-100 universities; VET applicability untested<sup>[[343]](#ref-343)[[147]](#ref-147)[[231]](#ref-231)</sup> | Medium | Medium | Medium (4) | Confirm with Indonesian legal counsel; keep 67% IA-CEPA joint venture as fallback | Developer; Indonesian counsel |
 | **O5** | Carpentry skills mismatch | Australian residential framing is timber vs Indonesian masonry; industry calls for bridging training<sup>[[250]](#ref-250)</sup> | High | Medium | High (6) | Introduce framing-specific bridging training; Route B experienced carpenters only | RTO partner |
-| **O11** | Evidence and data gaps | Trade-level Pool B sizing requires Sakernas microdata; WS1 sector figures pending final reconciliation<sup>[[228]](#ref-228)</sup> | Medium | Medium | Medium (4) | Submit BPS SILASTIK microdata request; reconcile all WS1/WS2 figures before launch | WS1 / WS2 |
+| **O11** | Evidence and data gaps | Trade-level Pool B sizing requires Sakernas microdata; WS1 present and projected demand rankings in Appendix I (Tables I.19–I.20)<sup>[[228]](#ref-228)</sup> | Medium | Medium | Medium (4) | Submit BPS SILASTIK microdata request; reconcile all WS1/WS2 figures before launch | WS1 / WS2 |
 
 #### D. Reputational and Ethical Risks (Key)
 

@@ -1,5 +1,5 @@
 # Nine WS2 pathway flowcharts — single source of truth for text, fees, visa rules and employers.
-# Every fact is sourced strictly from Final_Report_Draft_WS2_combined.md (§2.2–§2.6, Appendices B, E, F)
+# Every fact is sourced strictly from full_feasibility.md (§2.2–§2.6, Appendices B, E, F)
 # and repo CSVs. Unverified or missing items are marked [TBC].
 
 defaults:

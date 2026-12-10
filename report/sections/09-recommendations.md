@@ -1,10 +1,56 @@
-### 1.6 Go-to-market: lead stream, engagement and 2027 pilot
+## 3. Go-to-market
 
 Care should lead the 2027 pilot, followed by hospitality (cooks and chefs) and metal trades (welding), matching the order originally proposed. We recommend an initial pilot of 50 workers (20 care, 15 hospitality, 15 welding) with 16 shortlisted employers, growing to about 145–280 placements a year by 2029. Outreach needs to start in December 2026.
 
-*More detail: full employer evidence tables and scoring methodology in Appendix E; benchmark case studies in Appendix F.*
+*This section brings together the former §1.6 go-to-market and the recommendations: the two covered the same decisions — the lead sector, the 2027 pilot, the employer waves and the volume path — and now sit in one place. Evidence and detail: Appendix E (employers) and Appendix F (benchmarks).*
 
-#### 1.6.1 Benchmarks: the model already works
+### 3.1 Recommendations (draft for review)
+
+*Each recommendation follows from the evidence in Section 1.*
+
+**1. Lead a 2027 pilot of about 50 workers with care.**
+- **What:** run a first cohort of about 50: 20 care, 15 hospitality (cooks and chefs) and 15 welding.
+- **Why:** care is the only stream with proven Indonesian hires (ARRCS: 16 from the first cohort, about 22 expected from the second), needs no paid experience, has the lowest English bar and gets first-priority visa processing (§1.2.4, §3.3). Hospitality and welding have mapped employers but slower processing or no Indonesian track record (§3.3).
+- **Who:** the Talent Hub operator, with ARRCS (through Talent Connect) and a second aged care labour agreement holder.
+- **When:** 2027 pilot; motor mechanics join in a 2028 cohort (§3.4).
+- **First step:** letters of intent from the Wave 1 employers by February 2027 (§3.6).
+
+**2. Deliver Australian qualifications through an Indonesia-experienced RTO partner.**
+- **What:** sign a third-party agreement with a provider from the shortlist (ranks 1–6), starting with care (CHC33021) and cookery (SIT30821); consider a WA partner for the metal trades (split model).
+- **Why:** only an Australian RTO can issue the qualification; ranks 1–4 already deliver in Indonesia, and together ranks 1–6 cover all nine occupations (§1.3.3–1.3.4). WA holds 31% of welder vacancies and is an hour from Jakarta (§1.3.4).
+- **Who:** the Talent Hub operator and the RTO partner; Indonesian counsel on the campus structure.
+- **When:** before the first intake (about 6–12 months).
+- **First step:** confirm the exact qualifications on each shortlisted provider's scope, and whether full foreign ownership applies to a training provider in the D-HUB zone (§1.3.5).
+
+**3. Build a year of documented, paid work into the trades & hospitality stream.**
+- **What:** place trades & hospitality candidates (Route B and Route C) in 12 months of payroll-documented work, on the developer's group sites or with partner employers, before a 482 is lodged.
+- **Why:** every trade and cook needs a year of formal paid work with verifiable pay evidence; cash-paid work does not count, and only half of high-school-educated workers have employee pay records (§1.2.3, §1.4.2).
+- **Who:** the Talent Hub; host employers in Indonesia.
+- **When:** from 2027, for 2028 trade cohorts.
+- **First step:** identify host sites and payroll arrangements for welders and mechanics.
+
+**4. Place workers only through a licensed placement company, at no cost to the worker.**
+- **What:** partner with a licensed P3MI and use an employer-paid model in every stream.
+- **Why:** Indonesian law requires a lawful placement channel and puts placement costs on the employer by default; Australian sponsors may not recover costs from workers; recruitment debt is a Critical-impact risk (§1.3.6–1.3.7; Risk E1)<sup>[[216]](#ref-216)[[220]](#ref-220)</sup>.
+- **Who:** the Talent Hub operator and the P3MI partner.
+- **When:** before the first placements.
+- **First step:** shortlist licensed P3MI partners and agree a cost model with Wave 1 employers.
+
+**5. Grow the employer pipeline in waves and fill the gaps.**
+- **What:** start with employers that already sponsor offshore (Wave 1), add a second cohort of employers in 2027 (Wave 2), and run dedicated searches for carpenters, painters and metal fitters.
+- **Why:** employer appetite for offshore hires is the binding constraint (§1.1.4, Risk M1); volume grows by adding employers, not by enlarging cohorts (§3.5); in the trades & hospitality stream, initial Home Affairs register searches have now mapped sponsors for metal fitters (8), carpenters (7) and painters (4), which must be converted into active outreach (§1.5)<sup>[[12]](#ref-12)</sup>.
+- **Who:** the Talent Hub operator (employer engagement).
+- **When:** Wave 1 December 2026 – February 2027; Wave 2 first half of 2027; mechanics from mid-2027.
+- **First step:** recheck each employer's labour agreement and open Wave 1 conversations (§3.6; next steps below).
+
+**6. Match each cohort to lasting Australian demand and the states where it is strongest.**
+- **What:** keep each cohort on occupations in lasting national shortage (carers first, then the licence-free trades and kitchen roles in the final nine), approach employers first in each occupation's lead states, and hold electricians, plumbers and bakers and pastrycooks as later options.
+- **Why:** aged and disabled carers are the largest priority occupation (326,700 in healthcare) and account for about 33,200 of the 61,100 new blue-collar healthcare jobs projected to May 2030 (Appendix I, Table I.4). Trade and kitchen shortages are structural: 279 occupations (about 27%) remain in national shortage despite 4.9% unemployment, and online ads for chefs and cooks rose more than 11% in the year to October 2026 while all ads fell 0.6% (Appendix I, Tables I.1, I.4, I.17). The combined present/projected demand ranking keeps six of the final nine inside the top 10 (Tables I.19–I.20). Demand concentrates by state: Victoria, NSW and Queensland for construction and care; Queensland and WA for the metal trades (55% of focus-trade ads); Queensland, WA and Victoria for hospitality (66.1% of vacancies) (Tables I.5, I.11, I.14). Electricians and plumbers need a provisional licence and supervised gap training (Tables I.8–I.9; §1.2.9), and bakers fall below the funnel's scale threshold (Appendix A.1).
+- **Who:** the Talent Hub operator (occupation focus and outreach order); the RTO partner (qualifications offered); employers in the lead states.
+- **When:** from the 2027 pilot; later options reviewed before the 2028 cohort.
+- **First step:** within 90 days, set up a quarterly demand tracker for the shortlisted occupations (shortage rating, JSA online job ads and ads per 100 employed, by state) with a one-page map of lead states by occupation, and refresh both when the next Internet Vacancy Index and shortage list are released.
+
+### 3.2 Benchmarks: the model already works
 
 Two existing pipelines show that offshore training and placement can work, and set the template for the pilot.
 
@@ -13,7 +59,7 @@ Two existing pipelines show that offshore training and placement can work, and s
 
 *(Full case study breakdowns, lessons and Talent Hub design decisions: Appendix F.)*
 
-#### 1.6.2 Lead sector: care, hospitality or metal trades
+### 3.3 Lead sector: care, hospitality or metal trades
 
 A 2027 pilot can only use occupations with mapped, willing employers. On current evidence that means care, hospitality (cooks and chefs) and welding; motor mechanics, metal fitters, carpenters and painters are not yet ready (§1.5). The comparison is limited to those three.
 
@@ -36,7 +82,7 @@ A 2027 pilot can only use occupations with mapped, willing employers. On current
 2. No aged care labour agreement holder besides ARRCS commits to an offshore Indonesian intake by February 2027, or ARRCS stays exclusive to Talent Connect. Care would then drop to second.
 3. Aged care labour agreement terms tighten, or healthcare loses processing priority.
 
-#### 1.6.3 Recommended 2027 pilot (about 50 workers)
+### 3.4 The recommended 2027 pilot (about 50 workers)
 
 On that comparison, a pilot of about 50 workers is feasible with six employers already shortlisted.
 
@@ -51,7 +97,7 @@ Wave 1 outreach runs December 2026 to February 2027; Wave 2 (Opal, Calvary, Luth
 
 The pilot uses the occupations with mapped employers. Motor Mechanics, Metal Fitters, Carpenters and Painters from the final nine join later cohorts, once employers are mapped and both skilled-stream routes are running.
 
-#### 1.6.4 Placeable volume
+### 3.5 Placeable volume and cost per worker
 
 Beyond the pilot, volume grows by adding employers rather than by enlarging cohorts.
 
@@ -78,7 +124,7 @@ Cross-check: 145–280 is 1.4–2.7% of the roughly 10,200 primary 482 visas gra
 | Australian government charges, 4-year 482 | 5,550–7,950, or 9,565–11,965 incl. visa charge<sup>[[39]](#ref-39)</sup> | Same | Same | Employer |
 | Indonesian placement agency licence (if the Talent Hub applies itself) | Rp6.5bn capital and deposit, one-off<sup>[[216]](#ref-216)[[234]](#ref-234)</sup> | Same | Same | Talent Hub |
 
-#### 1.6.5 Employer engagement plan
+### 3.6 Employer engagement plan
 
 Reaching the 2029 range depends on securing employers in three waves, starting with the pilot partners.
 
@@ -92,3 +138,16 @@ All outreach goes ahead only with the Talent Hub operator's approval.
 
 The offer to employers: pre-trained, pre-tested and English-ready cohorts, documented work experience, licensed and ethical recruitment, and pre-departure plus settlement support. Employers sponsor the workers and pay the Australian government charges.
 
+### 3.7 Next steps (December 2026 to mid-2027)
+
+The next steps, with the recommendation each one serves:
+
+1. Recheck each employer's labour agreement on the official Home Affairs list before outreach (all were checked on 8 December 2026). *(Rec. 5)*
+2. Score Opal, BaptistCare, IRT and Lutheran Aged Care Albury and approach one as a second care partner. *(Rec. 1, 5)*
+3. Approach Talent Connect about partnering (ARRCS's Indonesian cohorts are employed under its aged care labour agreement). *(Rec. 1)*
+4. Seek letters of intent from Programmed and Civmec, and ask Programmed about its Philippine partner model. *(Rec. 1, 5)*
+5. Secure an Australian RTO partner and a P3MI partner. *(Rec. 2, 4)*
+6. Obtain training cost data from the Fuji Academy (Japan) benchmark before estimating Australian costs. *(Rec. 4)*
+7. Run a dedicated employer search for carpenters and painters (HIA, Master Builders). *(Rec. 5)*
+8. Approach Hino Australia, Scania Australia and Komatsu Australia about Indonesian mechanics, and map metal fitter employers. *(Rec. 5)*
+9. Approach CQU and UNE Partnerships as RTO partners, and confirm the D-HUB ownership position with Indonesian counsel. *(Rec. 2)*

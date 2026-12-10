@@ -1,6 +1,6 @@
 # WS2 Operational Fact-Checks, Citation Cleanups & Code Notes (10 Dec 2026)
 
-_Covers Task C (Operational & Cost Fact-Checks + Blocked Downloads status) and Task D (Minor Citation Cleanups + Care Flowchart Update). Ready to merge into `report/Final_Report_DRAFT.md`, `Final_Report_Draft_WS2_combined.md`, and `code/report/pathways.py`._
+_Covers Task C (Operational & Cost Fact-Checks + Blocked Downloads status) and Task D (Minor Citation Cleanups + Care Flowchart Update). Ready to merge into `report/Final_Report_DRAFT.md`, `full_feasibility.md`, and `code/report/pathways.py`._
 
 ---
 

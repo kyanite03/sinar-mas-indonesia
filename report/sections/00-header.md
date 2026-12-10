@@ -4,7 +4,7 @@
 
 *Draft report · December 2026*
 
-> **DRAFT: unfinished, not for citation.** It covers Indonesian workforce opportunities, the training and placement model, worker supply and employers. The risk ratings and recommendations are provisional and under review, and numbers and figures may still change. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)). Last updated 9 December 2026.
+> **DRAFT: unfinished, not for citation.** It covers Australian labour demand, Indonesian workforce opportunities, the training and placement model, worker supply and employers. The risk ratings and recommendations are provisional and under review, and numbers and figures may still change. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)). Last updated 10 December 2026.
 
 ## Contents
 
@@ -20,9 +20,8 @@
   - [1.3 The delivery model: producing eligible, placeable workers](#13-the-delivery-model-producing-eligible-placeable-workers)
   - [1.4 Indonesian worker supply](#14-indonesian-worker-supply)
   - [1.5 Employer mapping, database and shortlist](#15-employer-mapping-database-and-shortlist)
-  - [1.6 Go-to-market: lead stream, engagement and 2027 pilot](#16-go-to-market-lead-stream-engagement-and-2027-pilot)
 - [2. Risks](#2-risks)
-- [3. Recommendations](#3-recommendations)
+- [3. Go-to-market](#3-go-to-market)
 - [Appendices](#appendices)
   - [Appendix A: Data and methodology](#appendix-a-data-and-methodology)
   - [Appendix B: Visa and skills assessment reference](#appendix-b-visa-and-skills-assessment-reference)
@@ -32,6 +31,8 @@
   - [Appendix F: Benchmark case studies](#appendix-f-benchmark-case-studies)
   - [Appendix G: Indonesian labour data tables](#appendix-g-indonesian-labour-data-tables)
   - [Appendix H: Full Risk Register (WS1 and WS2)](#appendix-h-full-risk-register-workstream-1-and-workstream-2)
+  - [Appendix I: Australian labour market figures](#appendix-i-australian-labour-market-figures)
+  - [Appendix J: Other materials considered](#appendix-j-other-materials-considered)
   - [References](#references)
 
 ---

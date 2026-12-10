@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC_PATH = ROOT / "report" / "Final_Report_DRAFT.md"
-INTERNAL_PATH = ROOT / "zz_ignore" / "1_llv_submission" / "report" / "Final_Report_Draft_WS2_combined.md"
+INTERNAL_PATH = ROOT / "zz_ignore" / "1_llv_submission" / "report" / "full_feasibility.md"
 MAP_CSV = ROOT / "zz_ignore" / "agent working" / "claude" / "reference_renumbering_map_2026-12-10.csv"
 
 CATEGORIES = [

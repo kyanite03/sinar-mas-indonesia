@@ -35,8 +35,8 @@ Paths below are relative to the repository root. The authoritative figure→data
 | 1.21 | 06 | Indonesian SSW workers in Japan by field, Jun 2026 | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | Horizontal bar |
 | 1.22 | 06 | Migrant worker placements by occupation, 2024 | `figures/4_worker_supply/19_pmi_occupations.png` | `data/indonesia/placements_by_occupation_2024.csv` | Horizontal bar; highlight care occupations |
 | 1.23 | 06 | Migrant worker placements by destination, 2024 | `figures/4_worker_supply/20_pmi_destinations.png` | `data/indonesia/13_migrant_worker_placements_2024.csv` | Bar. **Watch:** file 13 counts each destination three times (formal/informal/total); `code/report/figures.py` halves the sum — replicate that |
-| 2.1 | `report/sections/09-risks.md` | Risk matrix: likelihood × impact of the 20 key WS2 risks | `figures/5_risks/22_risk_matrix.png` | `data/outputs/risk/risk_register.csv` | Scatter/bubble (Kimi); Gamma: styled table fallback |
-| A.1 | `report/sections/11-appendices.md` | Occupations removed by each rule | `figures/2_occupation_access/A1_unrealistic_rules.png` | `data/outputs/ranking/step3_5_visa_x_demand_categorised.csv` | Horizontal bar by rule |
+| 2.1 | `report/sections/08-risks.md` | Risk matrix: likelihood × impact of the 20 key WS2 risks | `figures/5_risks/22_risk_matrix.png` | `data/outputs/risk/risk_register.csv` | Scatter/bubble (Kimi); Gamma: styled table fallback |
+| A.1 | `report/sections/10-appendices.md` | Occupations removed by each rule | `figures/2_occupation_access/A1_unrealistic_rules.png` | `data/outputs/ranking/step3_5_visa_x_demand_categorised.csv` | Horizontal bar by rule |
 
 ## QA checklist (per figure, after generation)
 

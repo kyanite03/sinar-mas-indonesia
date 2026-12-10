@@ -20,11 +20,10 @@ This folder holds the draft final report as **one generated file** plus the **se
 | 05 | [`sections/05-mapping-1-3-delivery-model.md`](sections/05-mapping-1-3-delivery-model.md) | §1.3 The delivery model: producing eligible, placeable workers |
 | 06 | [`sections/06-mapping-1-4-worker-supply.md`](sections/06-mapping-1-4-worker-supply.md) | §1.4 Indonesian worker supply |
 | 07 | [`sections/07-mapping-1-5-employer-mapping.md`](sections/07-mapping-1-5-employer-mapping.md) | §1.5 Employer mapping, database and shortlist |
-| 08 | [`sections/08-mapping-1-6-go-to-market.md`](sections/08-mapping-1-6-go-to-market.md) | §1.6 Go-to-market: lead stream, engagement and 2027 pilot |
-| 09 | [`sections/09-risks.md`](sections/09-risks.md) | §2 Risks |
-| 10 | [`sections/10-recommendations.md`](sections/10-recommendations.md) | §3 Recommendations |
-| 11 | [`sections/11-appendices.md`](sections/11-appendices.md) | Appendices A–H |
-| 12 | [`sections/12-references.md`](sections/12-references.md) | References |
+| 08 | [`sections/08-risks.md`](sections/08-risks.md) | §2 Risks |
+| 09 | [`sections/09-recommendations.md`](sections/09-recommendations.md) | §3 Go-to-market: recommendations, lead stream, pilot and employer engagement |
+| 10 | [`sections/10-appendices.md`](sections/10-appendices.md) | Appendices A–J |
+| 11 | [`sections/11-references.md`](sections/11-references.md) | References |
 
 ## Conventions for editing
 
