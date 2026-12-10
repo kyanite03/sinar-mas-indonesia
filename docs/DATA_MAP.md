@@ -8,11 +8,15 @@ Every chart, map and results table in this repository can be traced to a CSV in 
 
 ```
 code/
-  extract.py              raw downloads -> data/australia, data/market, data/reference
-  analysis/01-07_*.py     the analysis pipeline, run in number order -> data/outputs
-  figures.py              every chart and map -> figures/
-  pathways.py             pathway diagrams 10-15, 21 -> figures/3_delivery_model/
-  bps_api_check.py        helper that lists what the BPS WebAPI serves (needs your own key)
+  pipeline/
+    extract.py            raw downloads -> data/australia, data/market, data/reference
+    analysis/01-07_*.py   the analysis pipeline, run in number order -> data/outputs
+    indonesia_workbook/   rebuilds the Indonesian labour data workbook
+  report/
+    figures.py            every chart and map -> figures/
+    pathways.py           pathway diagrams 10-15, 21 -> figures/3_delivery_model/
+  acquisition/            raw-download helpers (BPS API checks, BP0014 and external-source extracts)
+  legacy/                 superseded scripts
 data/
   australia/              Australian government statistics, by agency (abs, dewr, home-affairs, jsa, requirements)
   indonesia/              Indonesian labour-market files 00-13 and the province boundary file
@@ -23,13 +27,13 @@ data/
   _manifest.csv           every extracted file: rows, source, raw file, notes
   _coverage.csv           every raw download: the files made from it, or why none were
 figures/                  one folder per report section; file names start with the figure number
-reports/                  Final_Report_DRAFT.md (draft final report, unfinished); the two method reports: .qmd source and the self-contained .html rendered from it
+report/                   Final_Report_DRAFT.md (draft final report, unfinished; built from sections/ by build.sh)
 web-apps/                 interactive RTO footprint map
 ```
 
 ## Figures
 
-Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/pathways.py`; 08–09 are exports of the web app. Every figure is embedded in one of the two reports.
+Charts are built by `code/report/figures.py`, pathway diagrams 10–15 and 21 by `code/report/pathways.py`; 08–09 are exports of the web app. Every figure is embedded in the report or `docs/METHODOLOGY.md`.
 
 | Figure | File | Data | Built by the analysis step |
 |---|---|---|---|
@@ -46,7 +50,7 @@ Charts are built by `code/figures.py`, pathway diagrams 10–15 and 21 by `code/
 | 07 RTO partner ranking | `figures/3_delivery_model/07_rto_ranking.png` | `data/outputs/rto/rto_partner_ranking.csv` | 06 |
 | 08 Offshore footprint of Australian RTOs | `figures/3_delivery_model/08_rto_map.png` | `data/market/rto_offshore_sites.csv` | exported from `web-apps/RTO_offshore_footprint.html` |
 | 09 RTO sites near BSD City | `figures/3_delivery_model/09_rto_jakarta.png` | `data/market/rto_offshore_sites.csv` | exported from the web app |
-| 10–15, 21 Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed case studies) | `figures/3_delivery_model/10_…` to `15_…`, `21_pathway_motor_mechanics` (PNG and SVG) | Visa, assessment and English rules and employer evidence cited in `docs/SOURCES.md` | `code/pathways.py` |
+| 10–15, 21 Pathway diagrams (care, metal trades, construction, hospitality, motor mechanics; ARRCS and Programmed case studies) | `figures/3_delivery_model/10_…` to `15_…`, `21_pathway_motor_mechanics` (PNG and SVG) | Visa, assessment and English rules and employer evidence cited in `docs/SOURCES.md` | `code/report/pathways.py` |
 | 16 Unemployment by province, Feb 2026 | `figures/4_worker_supply/16_unemployment_map.png` / `.svg` | `data/indonesia/04_activity_by_province_2008-2026.csv`; `data/indonesia/indonesia-prov.geojson` | – (needs geopandas) |
 | 18 Indonesian SSW workers in Japan by field | `figures/4_worker_supply/18_ssw_supply.png` | `data/international/japan_ssw_indonesians_jun2025.csv` | – |
 | 19 Migrant worker placements by occupation, 2024 | `figures/4_worker_supply/19_pmi_occupations.png` | `data/indonesia/placements_by_occupation_2024.csv` | – |
@@ -59,27 +63,27 @@ Chart 17 (senior-secondary graduate unemployment by province) is withheld until 
 
 | Report section | Data | Code |
 |---|---|---|
-| **Ranking_Methodology_v2**, steps 1–5 | `data/outputs/ranking/step1_demand_all_unit_groups.csv`, `step2_visa_pathway_unit_groups.csv`, `step3_5_visa_x_demand_categorised.csv` | `code/analysis/05_jobs_visa_funnel.py` |
+| **METHODOLOGY.md Part 1**, occupation ranking (steps 1–5) | `data/outputs/ranking/step1_demand_all_unit_groups.csv`, `step2_visa_pathway_unit_groups.csv`, `step3_5_visa_x_demand_categorised.csv` | `code/pipeline/analysis/05_jobs_visa_funnel.py` |
 | step 6, Indonesian supply check | `data/international/japan_ssw_indonesians_jun2025.csv`; `data/indonesia/` files 01, 08, 12 | – |
-| Rule U6 (employer trust) | `data/outputs/ranking/apprentice_trust_analysis.csv` | `code/analysis/03_apprentice_trust.py` |
+| Rule U6 (employer trust) | `data/outputs/ranking/apprentice_trust_analysis.csv` | `code/pipeline/analysis/03_apprentice_trust.py` |
 | §3.4, agriculture and meat (PALM) | `data/international/palm_workers_by_sector_mar2026.csv` | – |
-| §3.5, temporary visa holders | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` | `code/extract.py --bp0019` (checked 8 Dec 2026: all 17,792 rows match the 31 October 2026 release on data.gov.au) |
-| §3.5, penetration index | `data/outputs/ranking/indonesian_penetration_index_9occ.csv`, from `data/australia/abs/census2021_occupation_by_birthplace.csv` | `code/analysis/05_jobs_visa_funnel.py` (step 6b: country-born share of the occupation ÷ country-born share of all employed) |
-| §3.6, final re-rank (step 7) | `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv` (Indonesian share of FY2025–26 primary 482 grants) | `code/analysis/05_jobs_visa_funnel.py` (step 7: index against the 1.79% national Indonesian share, percentiled over the 118 unit groups with ≥100 FY grants; 0.8/0.2 z-standardised blend) |
-| §4.1, v1 ranks | `data/outputs/screen/v1_pillar_rankings.csv` (`rank_combined`) | `code/analysis/01_occupation_screen.py` |
-| Rule U2 (DAMA-only routes) and the DAMA pathway gate | `data/outputs/dama/high_potential_dama_occupations.csv`, `occupation_dama_penetration.csv` | `code/analysis/02_dama.py` |
-| **RTO_Partner_Model_BSD**, RTO ranking (§4, Appendix A) | `data/market/rto_provider_evidence.csv` → `data/outputs/rto/rto_partner_ranking.csv` | `code/analysis/06_rto_and_streams.py` (asserts every published score) |
-| Route B and C (skilled stream) | `data/outputs/rto/stream_b_suitability.csv`, `stream_c_time_to_visa.csv`, from `data/market/stream_c_course_duration.csv` | `code/analysis/06_rto_and_streams.py` |
-| **Final_Report_DRAFT** §1.5 and Appendix E.1–E.2, employers by school stream (unskilled: care; skilled: chefs, cooks and trades) | `data/outputs/employers/employers_by_school_stream.csv`, `school_stream_coverage.csv` | `code/analysis/04_employers.py` (Part 3) |
+| §3.5, temporary visa holders | `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` | `code/pipeline/extract.py --bp0019` (checked 8 Dec 2026: all 17,792 rows match the 31 October 2026 release on data.gov.au) |
+| §3.5, penetration index | `data/outputs/ranking/indonesian_penetration_index_9occ.csv`, from `data/australia/abs/census2021_occupation_by_birthplace.csv` | `code/pipeline/analysis/05_jobs_visa_funnel.py` (step 6b: country-born share of the occupation ÷ country-born share of all employed) |
+| §3.6, final re-rank (step 7) | `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv` (Indonesian share of FY2025–26 primary 482 grants) | `code/pipeline/analysis/05_jobs_visa_funnel.py` (step 7: index against the 1.79% national Indonesian share, percentiled over the 118 unit groups with ≥100 FY grants; 0.8/0.2 z-standardised blend) |
+| §4.1, v1 ranks | `data/outputs/screen/v1_pillar_rankings.csv` (`rank_combined`) | `code/pipeline/analysis/01_occupation_screen.py` |
+| Rule U2 (DAMA-only routes) and the DAMA pathway gate | `data/outputs/dama/high_potential_dama_occupations.csv`, `occupation_dama_penetration.csv` | `code/pipeline/analysis/02_dama.py` |
+| **METHODOLOGY.md Part 2**, RTO ranking (§4, Appendix A) | `data/market/rto_provider_evidence.csv` → `data/outputs/rto/rto_partner_ranking.csv` | `code/pipeline/analysis/06_rto_and_streams.py` (asserts every published score) |
+| Route B and C (skilled stream) | `data/outputs/rto/stream_b_suitability.csv`, `stream_c_time_to_visa.csv`, from `data/market/stream_c_course_duration.csv` | `code/pipeline/analysis/06_rto_and_streams.py` |
+| **Final_Report_DRAFT** §1.5 and Appendix E.1–E.2, employers by school stream (unskilled: care; skilled: chefs, cooks and trades) | `data/outputs/employers/employers_by_school_stream.csv`, `school_stream_coverage.csv` | `code/pipeline/analysis/04_employers.py` (Part 3) |
 | Offshore footprint map | `data/market/rto_offshore_sites.csv` | the HTML file itself |
-| **docs/METHODOLOGY.md** sections 1–5 | `data/outputs/dama/`, `data/outputs/ranking/apprentice_trust_analysis.csv`, `data/australia/requirements/`, `data/outputs/screen/`, `data/outputs/employers/` | `code/analysis/01`–`04` |
+| **docs/METHODOLOGY.md** Parts 1–3 (occupation ranking, RTO model, overseas worker pool) | figure and table data traced in the Figures table above; Part 3 data in `data/indonesia/` and `data/international/` | `code/pipeline/analysis/01`–`07`, `code/report/figures.py` |
 
 Figures quoted from publications rather than computed (visa rules and fees, course rules, wages, employer evidence) are cited in each report's reference list or in `docs/SOURCES.md`. They are not stored as data.
 
 ## Data folders
 
 ### `data/australia/` and `data/market/`
-Built from the raw downloads by `code/extract.py`, except `bp0019_…` (optional `--bp0019` step), `census2021_…` (ABS TableBuilder export), `australia/requirements/` (compiled by hand from visa and assessing-authority pages; `english_requirements.csv` cites a source in each row, while the skills-assessment tables do not yet and are being traced) and the three RTO and course tables in `market/` (transcribed from the sources named in each row). `_manifest.csv` lists every extracted file with its raw source and notes.
+Built from the raw downloads by `code/pipeline/extract.py`, except `bp0019_…` (optional `--bp0019` step), `census2021_…` (ABS TableBuilder export), `australia/requirements/` (compiled by hand from visa and assessing-authority pages; `english_requirements.csv` cites a source in each row, while the skills-assessment tables do not yet and are being traced) and the three RTO and course tables in `market/` (transcribed from the sources named in each row). `_manifest.csv` lists every extracted file with its raw source and notes.
 
 `market/job_listings.csv` stacks 1,488 Workforce Australia and 819 SEEK listings (the `source` column says which). Ad text was dropped because it held recruiters' names, emails, phone numbers and addresses; each SEEK row keeps the link to its ad.
 
@@ -119,7 +123,7 @@ Files 00–13 are cleaned from BPS, Kemnaker, Kementerian PU and BP2MI downloads
 
 **Points to watch:**
 - **Corrected BPS figures:** BPS's February 2026 unemployed counts for Kalimantan Utara (153,492) and Papua Selatan (116,682) are about 10× too high. File 04 uses labour force minus employed (15,349 and 11,668) and keeps the published value in its `note` column.
-- **File 13 counts each destination three times** (formal, informal and total rows). `code/figures.py` halves the sum.
+- **File 13 counts each destination three times** (formal, informal and total rows). `code/report/figures.py` halves the sum.
 - **Coarse occupation detail:** no public table crosses age × education × activity or age × occupation, and file 08 has 1-digit occupation groups only. Trade-level counts need Sakernas microdata.
 - **Breaks in the series:** BPS backcast 2011–2013 and 2018–2020 with revised weights, so long trends can show level shifts. The new Papua provinces appear only from 2023–2024.
 - **Proxies:** files 11–12 count certified or registered workers, not total employment.
@@ -144,7 +148,7 @@ Each row names its original source in its `source_title`, `publisher`, `url` and
 - `stream_c_course_duration.csv`: Welders and Fabricators now use MEM31925, which superseded MEM31922 on 4 Sep 2025. MEM31922 listings give 94 weeks, not 92. Painters stay at 92 weeks, but that is two named providers' figure, not the median of listings (listings run 52–104 weeks). Figure 06 and `stream_c_time_to_visa.csv` were rebuilt; the years to visa-ready are unchanged.
 
 ### `data/outputs/`
-Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_skills_assessment_exemptions.csv`, which was compiled by hand from the Migration (IMMI 18/039) instrument (sources in each row).
+Everything here is rebuilt by `code/pipeline/analysis/`, except `requirements/indonesia_skills_assessment_exemptions.csv`, which was compiled by hand from the Migration (IMMI 18/039) instrument (sources in each row).
 
 | Folder | Files | Step |
 |---|---|---|
@@ -156,23 +160,20 @@ Everything here is rebuilt by `code/analysis/`, except `requirements/indonesia_s
 | `risk/` | `risk_register.csv`: the draft risk register (hand-coded with its evidence; likelihood and impact are draft ratings) | 07 |
 
 ### `data/reference/`
-Extracted alongside the data above but not used by any script, figure or report: other vacancy-index cuts and the monthly time series (`ivi_occupation_state_timeseries.csv` is 16 MB), industry and state projections, ABS employment by state and industry, the ANZSCO title index, the 2025 unit-group shortage ratings, the DEWR qualification list, 482 grants by citizenship, the OSL/OSD report tables and the keyword vacancy totals. `code/extract.py` rebuilds them.
+Extracted alongside the data above but not used by any script, figure or report: other vacancy-index cuts and the monthly time series (`ivi_occupation_state_timeseries.csv` is 16 MB), industry and state projections, ABS employment by state and industry, the ANZSCO title index, the 2025 unit-group shortage ratings, the DEWR qualification list, 482 grants by citizenship, the OSL/OSD report tables and the keyword vacancy totals. `code/pipeline/extract.py` rebuilds them.
 
 ## Rebuilding
 
-Needs Python 3 with `pandas`, `numpy`, `matplotlib` and `openpyxl`; the map also needs `geopandas`, and rendering the reports needs Quarto. Every script finds `data/` from its own location, so it can be run from any folder.
+Needs Python 3 with `pandas`, `numpy`, `matplotlib` and `openpyxl`; the map also needs `geopandas`. Every script finds `data/` from its own location, so it can be run from any folder.
 
 ```bash
 # analysis: run in order (each step reads the outputs of the earlier ones)
-for s in code/analysis/0*.py; do python3 "$s"; done
+for s in code/pipeline/analysis/0*.py; do python3 "$s"; done
 # figures and diagrams
-python3 code/figures.py
-python3 code/pathways.py
-# reports (HTML with every figure embedded)
-quarto render reports/Ranking_Methodology_v2.qmd
-quarto render reports/RTO_Partner_Model_BSD.qmd
+python3 code/report/figures.py
+python3 code/report/pathways.py
 # datasets: needs the raw downloads in raw-data/ at the repository root, any layout (see docs/SOURCES.md)
-python3 code/extract.py --out /tmp/rebuild   # or no --out to overwrite data/ in place
+python3 code/pipeline/extract.py --out /tmp/rebuild   # or no --out to overwrite data/ in place
 ```
 
-`code/extract.py` reproduces every file it builds without a PDF byte for byte from the raw downloads. Two sources are PDFs and need `pdftotext -layout` (poppler-utils); without it they are skipped. They are the 482 grant tables (`australia/home-affairs/visa_482_grants_by_occupation.csv`, `reference/visa_482_grants_by_citizenship.csv`) and the DEWR apprenticeship lists. The analysis pipeline reproduces the saved outputs exactly; `06_rto_and_streams.py` also checks every score published in the RTO report. The figure scripts reproduce every PNG and SVG byte for byte (SVGs are written without a timestamp and with fixed clip-path ids) with the versions in `requirements.txt`. Scripts create their output folders. The `data/outputs/employers/` CSVs are written with a UTF-8 byte-order mark so that Excel opens them correctly. All other CSVs are plain UTF-8.
+`code/pipeline/extract.py` reproduces every file it builds without a PDF byte for byte from the raw downloads. Two sources are PDFs and need `pdftotext -layout` (poppler-utils); without it they are skipped. They are the 482 grant tables (`australia/home-affairs/visa_482_grants_by_occupation.csv`, `reference/visa_482_grants_by_citizenship.csv`) and the DEWR apprenticeship lists. The analysis pipeline reproduces the saved outputs exactly; `06_rto_and_streams.py` also checks every score published in the RTO report. The figure scripts reproduce every PNG and SVG byte for byte (SVGs are written without a timestamp and with fixed clip-path ids) with the versions in `requirements.txt`. Scripts create their output folders. The `data/outputs/employers/` CSVs are written with a UTF-8 byte-order mark so that Excel opens them correctly. All other CSVs are plain UTF-8.

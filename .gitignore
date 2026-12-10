@@ -6,6 +6,9 @@ zz_ignore/
 # Raw third-party downloads - not published (links in docs/SOURCES.md)
 raw-data/
 
+# Kimi/Gamma handoff bundles (local artifacts)
+handoff-*.zip
+
 # Python
 __pycache__/
 *.pyc

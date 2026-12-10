@@ -11,7 +11,7 @@ The raw files are **not published**, but every one can be downloaded again from 
 **To rebuild the Australian data:**
 
 1. Download the files into a `raw-data/` folder at the repository root. Git ignores this folder, so nothing in it is committed.
-2. Run `python3 code/extract.py`.
+2. Run `python3 code/pipeline/extract.py`.
 
 Folder layout doesn't matter: `extract.py` finds each file by name, so a single flat folder works. The folder names below only group the sources. If a file is missing, the script names it; search this page for that name to find its link.
 
@@ -51,16 +51,16 @@ Note: DEWR's Skills Priority List no longer exists under that name; it moved to 
 ### home_affairs/
 Temporary resident (skilled) report, 31 Dec 2025 (BR0008; PDF): https://www.homeaffairs.gov.au/research-and-stats/files/temp-res-skilled-report-31-dec-2025.PDF. Its 482 grant tables (1.03, 1.05, x.18) feed `visa_482_grants_by_occupation.csv` and `visa_482_grants_by_citizenship.csv`.
 
-BP0014 Temporary Resident (Skilled) visas granted, pivot table to 30 Sep 2026 (data.gov.au, dataset "Temporary Work (skilled) visa program"): https://data.gov.au/data/dataset/visa-temporary-work-skilled. Extracted by `code/extract_bp0014.py` into `data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv` (primary 482 grants for H1 2025–26, FY 2025–26, offshore, Indonesia, and FY 2024–25 across all 305 unit groups) and now used as the complete grant input to `code/analysis/05_jobs_visa_funnel.py`.
+BP0014 Temporary Resident (Skilled) visas granted, pivot table to 30 Sep 2026 (data.gov.au, dataset "Temporary Work (skilled) visa program"): https://data.gov.au/data/dataset/visa-temporary-work-skilled. Extracted by `code/acquisition/extract_bp0014.py` into `data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv` (primary 482 grants for H1 2025–26, FY 2025–26, offshore, Indonesia, and FY 2024–25 across all 305 unit groups) and now used as the complete grant input to `code/pipeline/analysis/05_jobs_visa_funnel.py`.
 
 Combined skilled occupation list (CSOL / MLTSSL / STSOL / ROL, visa subclasses, caveats, assessing authority) — 714 records, captured verbatim from the JSON embedded in https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list (fields still contain HTML markup).
 
 Country profile – Indonesia (page last updated 12 Oct 2026; saved 9 Dec 2026 as `country_profile_indonesia.html`): https://www.homeaffairs.gov.au/research-and-statistics/statistics/country-profiles/profiles/indonesia. Its four tables (permanent places, temporary visa grants, top occupations, state shares) feed `australia/home-affairs/country_profile_indonesia.csv` and figures 00a–00c.
 
-### Other Australian sources (not rebuilt by `code/extract.py`)
+### Other Australian sources (not rebuilt by `code/pipeline/extract.py`)
 | Data file | Source |
 |---|---|
-| `australia/home-affairs/bp0019_indonesia_and_peers.csv` | Home Affairs BP0019, temporary visa holders in Australia, quarterly to 30 Sep 2026 (data.gov.au): https://www.data.gov.au/data/dataset/temporary-entrants-visa-holders. Parsed from the workbook's pivot cache by `code/extract.py --bp0019`, keeping Indonesia, India, the Philippines, Vietnam and Nepal. Only the latest release stays online; all 17,792 rows match the 31 October 2026 release (checked 8 Dec 2026), which adds an October snapshot |
+| `australia/home-affairs/bp0019_indonesia_and_peers.csv` | Home Affairs BP0019, temporary visa holders in Australia, quarterly to 30 Sep 2026 (data.gov.au): https://www.data.gov.au/data/dataset/temporary-entrants-visa-holders. Parsed from the workbook's pivot cache by `code/pipeline/extract.py --bp0019`, keeping Indonesia, India, the Philippines, Vietnam and Nepal. Only the latest release stays online; all 17,792 rows match the 31 October 2026 release (checked 8 Dec 2026), which adds an October snapshot |
 | `australia/abs/census2021_occupation_by_birthplace.csv` | ABS Census 2021 TableBuilder: employed persons by occupation (OCCP) and country of birth (BPLP) |
 | `australia/requirements/*.csv` | Assessing authorities and regulators (Trades Recognition Australia, Home Affairs, ANMAC, Community Work Australia, ACECQA, VETASSESS). `english_requirements.csv` cites a URL in each row. `skills_assessment_requirements_sourced.csv` gives per-row sources for the skills-assessment table (references 75–80 below). |
 | `international/japan_ssw_indonesians_jun2025.csv` | Immigration Services Agency of Japan, SSW (i) holders by nationality and field, end of June 2025, table 1: https://www.jfa.maff.go.jp/j/kikaku/attach/pdf/tokuteikyogikai-42.pdf (checked 8 Dec 2026) |
@@ -69,17 +69,17 @@ Country profile – Indonesia (page last updated 12 Oct 2026; saved 9 Dec 2026 a
 | `market/stream_c_course_duration.csv` | Course pages named in each row's `source` column. URLs are in `stream_c_course_duration_sourced.csv` (references 81–90 below) |
 | `australia/abs/abs_census2021_income_work_data_summary.xlsx` | ABS, Census of Population and Housing: Income and work data summary, 2021, Table 11: https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/income-and-work-census/2021 (accessed 8 Dec 2026) |
 | `australia/home-affairs/labour_agreements_current_2026-09-30.json` | Department of Home Affairs, List of current labour agreements (current at 30 Sep 2026), the dataset behind the page: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements (accessed 8 Dec 2026) |
-| `australia/home-affairs/salary_thresholds_2026.csv` | Extracted by `code/extract_external_sources.py` from `raw-data/australia/external-review/home_affairs_salary_requirements.html` (accessed 10 Dec 2026): official CSIT/TSMIT (AUD 79,423 for 1 Jul 2026 – 30 Jun 2027) and SSIT (AUD 146,576): https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements |
-| `australia/home-affairs/processing_priorities_md121_md122.csv` | Extracted by `code/extract_external_sources.py` from `raw-data/australia/external-review/home_affairs_processing_priorities.html` (accessed 10 Dec 2026): Ministerial Directions 121 and 122 priority tiers (effective 19 Sep 2026): https://immi.homeaffairs.gov.au/Visa-subsite/Pages/Processing-times/skilled-visa-processing-priorities.aspx |
-| `australia/requirements/tra_pause_and_iacepa_sde.csv` | Extracted by `code/extract_external_sources.py` from `raw-data/australia/external-review/tra_pause_notice_node466.html` (reopened 30 Mar 2026) and `dfat_iacepa_sde_pilot.html` (12-month duration, 400/500 caps, 7 eligible sectors; aged care excluded) |
-| `reference/jsc_and_corporate_sources_2026.csv` | Extracted by `code/extract_external_sources.py` from `raw-data/australia/external-review/` (accessed 10 Dec 2026): BuildSkills Australia 2026–27 Workforce Plan, Manufacturing Industry Skills Alliance 2026 National Manufacturing Workforce Plan, HumanAbility, Service and Creative Skills Australia (SaCSA), and Civmec Limited FY26 Annual Report PDF |
+| `australia/home-affairs/salary_thresholds_2026.csv` | Extracted by `code/acquisition/extract_external_sources.py` from `raw-data/australia/external-review/home_affairs_salary_requirements.html` (accessed 10 Dec 2026): official CSIT/TSMIT (AUD 79,423 for 1 Jul 2026 – 30 Jun 2027) and SSIT (AUD 146,576): https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements |
+| `australia/home-affairs/processing_priorities_md121_md122.csv` | Extracted by `code/acquisition/extract_external_sources.py` from `raw-data/australia/external-review/home_affairs_processing_priorities.html` (accessed 10 Dec 2026): Ministerial Directions 121 and 122 priority tiers (effective 19 Sep 2026): https://immi.homeaffairs.gov.au/Visa-subsite/Pages/Processing-times/skilled-visa-processing-priorities.aspx |
+| `australia/requirements/tra_pause_and_iacepa_sde.csv` | Extracted by `code/acquisition/extract_external_sources.py` from `raw-data/australia/external-review/tra_pause_notice_node466.html` (reopened 30 Mar 2026) and `dfat_iacepa_sde_pilot.html` (12-month duration, 400/500 caps, 7 eligible sectors; aged care excluded) |
+| `reference/jsc_and_corporate_sources_2026.csv` | Extracted by `code/acquisition/extract_external_sources.py` from `raw-data/australia/external-review/` (accessed 10 Dec 2026): BuildSkills Australia 2026–27 Workforce Plan, Manufacturing Industry Skills Alliance 2026 National Manufacturing Workforce Plan, HumanAbility, Service and Creative Skills Australia (SaCSA), and Civmec Limited FY26 Annual Report PDF |
 
 ### Indonesia
 The Indonesian files (`data/indonesia/` 00–13) were cleaned from these downloads, pulled 2 December 2026. The cleaning was done in a workbook, not by a script; `docs/DATA_MAP.md` lists what was changed.
 | Source | Used for | Link |
 |---|---|---|
 | BPS Statistics Indonesia, Sakernas tables (website) | files 01–10 | https://www.bps.go.id/id/statistics-table?subject=520 (each raw file header has its own table URL) |
-| BPS WebAPI, static tables 1904, 1907, 1909 and dynamic variables (national `0000`, plus provincial `3600` Banten var 1003/1011, `3200` Jawa Barat var 988, `3100` DKI Jakarta var 1282) | files 01, 03, 04 (2008–2024 history), trend series, and `14_unemployment_by_education_bsd_provinces.csv` (`code/bps_provincial_fetch.py`) | https://webapi.bps.go.id (key in gitignored `.env`; `code/bps_api_check.py`, `code/bps_provincial_fetch.py`) |
+| BPS WebAPI, static tables 1904, 1907, 1909 and dynamic variables (national `0000`, plus provincial `3600` Banten var 1003/1011, `3200` Jawa Barat var 988, `3100` DKI Jakarta var 1282) | files 01, 03, 04 (2008–2024 history), trend series, and `14_unemployment_by_education_bsd_provinces.csv` (`code/acquisition/bps_provincial_fetch.py`) | https://webapi.bps.go.id (key in gitignored `.env`; `code/acquisition/bps_api_check.py`, `code/acquisition/bps_provincial_fetch.py`) |
 | Kemnaker Satudata: BNSP-certified workers, Q1–Q3 2026; BP2MI migrant worker placements 2024 | files 11, 13 | https://satudata.kemnaker.go.id/data/kumpulan-data/2409 |
 | Pusdatin KemenP2MI/BP2MI, Laporan Publikasi Data PMI Januari s.d. Desember 2024 (PDF, occupation table) | `placements_by_occupation_2024.csv` (accessed 8 Dec 2026) | https://jabar.bp2mi.go.id/statpenempatan/file/data_08-01-2025_Laporan_Publikasi_Data_PMI_Januari_s_d__Desember_2024.pdf |
 | Kementerian PU, Portal Data PU: registered construction workers (TKK) and certificates (SKK) | file 12 | https://data.pu.go.id |
@@ -218,7 +218,7 @@ The tables in `data/australia/requirements/` draw on Trades Recognition Australi
 
 ## 3. Employer mapping and case studies
 
-Research date: 25–26 November 2026. Script: `code/analysis/04_employers.py`. Employer evidence is hand-coded inside the script from the sources below. Re-running it rebuilds the CSVs in `data/outputs/employers/`.
+Research date: 25–26 November 2026. Script: `code/pipeline/analysis/04_employers.py`. Employer evidence is hand-coded inside the script from the sources below. Re-running it rebuilds the CSVs in `data/outputs/employers/`.
 
 **Source of record:** Department of Home Affairs, "List of current labour agreements" (current at 30 Sep 2026), https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/list-of-current-labour-agreements. Every employer in table A was checked against it on 8 Dec 2026; the full dataset is saved as `data/australia/home-affairs/labour_agreements_current_2026-09-30.json`. Where agreement types or dates differ, the official list prevails. The oneuedu.com entries below are a third-party mirror and are kept only as the original research trail. Agreements change, so recheck the official list before outreach.
 

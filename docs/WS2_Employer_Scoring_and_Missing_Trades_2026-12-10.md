@@ -1,6 +1,6 @@
 # WS2 Employer Scoring, Unmapped Trades Search & Open Confirmations (10 Dec 2026)
 
-_Prepared against `data/australia/home-affairs/labour_agreements_current_2026-09-30.json` (6,382 active records, current at 30 Sep 2026), Appendix E.4 scoring methodology, and targeted web verification on 10 December 2026. Ready to merge into `code/analysis/04_employers.py`, §2.5 / §1.5, and Appendix E._
+_Prepared against `data/australia/home-affairs/labour_agreements_current_2026-09-30.json` (6,382 active records, current at 30 Sep 2026), Appendix E.4 scoring methodology, and targeted web verification on 10 December 2026. Ready to merge into `code/pipeline/analysis/04_employers.py`, §2.5 / §1.5, and Appendix E._
 
 ---
 

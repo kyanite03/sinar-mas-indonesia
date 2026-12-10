@@ -1,6 +1,6 @@
 # WS2 Operational Fact-Checks, Citation Cleanups & Code Notes (10 Dec 2026)
 
-_Covers Task C (Operational & Cost Fact-Checks + Blocked Downloads status) and Task D (Minor Citation Cleanups + Care Flowchart Update). Ready to merge into `reports/Final_Report_DRAFT.md`, `Final_Report_Draft_WS2_combined.md`, and `code/pathways.py`._
+_Covers Task C (Operational & Cost Fact-Checks + Blocked Downloads status) and Task D (Minor Citation Cleanups + Care Flowchart Update). Ready to merge into `report/Final_Report_DRAFT.md`, `Final_Report_Draft_WS2_combined.md`, and `code/report/pathways.py`._
 
 ---
 
@@ -39,12 +39,12 @@ Primary citations & verified operational terms to add to Risk R8 and Appendix B 
    - **UWU** (United Workers Union) — `agedcarelabouragreements@unitedworkers.org.au` (`unitedworkers.org.au`).
 - **Implication for Risk R8:** Reword R8 as proposed in `Risk_Rating_Method_and_Recheck.md`: *"New care partners need a union MoU (with ANMF, HSU/HWU, or UWU) before they can sponsor under ACILA"* — mitigated cleanly by prioritizing the **11+ shortlisted/long-listed providers that already hold active ACILAs** on the 30 Sep 2026 register.
 
-### 1.4 Care Flowchart Note Update (`code/pathways.py` — Task D.2)
+### 1.4 Care Flowchart Note Update (`code/report/pathways.py` — Task D.2)
 - **Verified rule (Department of Health & Aged Care / Home Affairs ACILA / ANMAC / Community Work Australia):**
   - If an ACILA applicant does **not** hold an AQF Certificate III (or equivalent), they may substitute **at least 12 months of relevant full-time paid work experience** (or part-time equivalent).
   - **Confirmed:** This 12 months of experience **can be gained either in Indonesia (overseas) or in Australia**.
   - **Skills assessment trigger:** Any candidate relying on an overseas qualification **or** the 12-month experience substitution **must** pass a skills assessment with **Community Work Australia** (ANZSCO 423111) or **ANMAC** (ANZSCO 423312 / 423313).
-- **Exact text to add to Care flowchart in `code/pathways.py`:**
+- **Exact text to add to Care flowchart in `code/report/pathways.py`:**
   - Branch label: `OR >=12 months' paid care experience (Indonesian or Australian; triggers CWA/ANMAC skills assessment)`
 
 ---
