@@ -44,7 +44,7 @@ for path in sorted(glob.glob(RAW+"/*.csv")):
     ws.row_dimensions[hdr].height=45
     meta.append((code,parts[0],parts[1] if len(parts)>1 else "",parts[2] if len(parts)>2 else "",parts[-1],hdr))
 # Index
-idx["A1"]="Indonesian labour-market datasets for the LLV Talent Hub (Workstream 2)"; idx["A1"].font=H
+idx["A1"]="Indonesian labour-market datasets for the Talent Hub (Workstream 2)"; idx["A1"].font=H
 idx["A2"]="Pulled 2 Dec 2026 from BPS (Sakernas tables; BPS_19-26 via the BPS WebAPI), Kemnaker Satudata, and Kementerian PU open data. Numbers converted from Indonesian format (1.234,5 -> 1,234.5). Rates are in percent units (23.34 = 23.34%). Blank = '-' in source."; idx["A2"].font=Font(name="Arial",size=9,italic=True)
 for j,h in enumerate(["Sheet","Table","Source","Last updated (source)","URL"],1):
     c=idx.cell(4,j,h); c.font=B; c.fill=HF

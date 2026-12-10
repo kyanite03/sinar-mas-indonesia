@@ -306,7 +306,7 @@ for r in short: print(r["rank"], r["total_score"], r["priority_tier"], r["compan
 # ==================================================================================================
 W = dict(demand=.25, sponsor=.25, cohort=.20, align=.20, sea=.10)
 CAP = {"High": 5, "Medium/High": 4, "Medium": 3, "Low/Medium": 2, "Low": 1}
-ALN = {"High": 5, "Medium/High": 4, "Medium": 3, "Low": 1}
+ALN = {"High": 5, "Medium/High": 4, "Medium": 3, "Low/Medium": 2, "Low": 1}
 
 # d=demand, s=sponsorship readiness, sea=SE Asia readiness (1-5); cap/aln are categorical
 E = [

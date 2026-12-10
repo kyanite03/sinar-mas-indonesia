@@ -84,17 +84,17 @@ save(fig, "1_opportunity/00c_state_shares.png", "NSW and WA take two-thirds of I
 
 # 1 funnel
 f35 = pd.read_csv(J("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv"))
-n379 = len(pd.read_csv(J("outputs", "screen", "academy_occupation_scores.csv")))
-n122 = len(pd.read_csv(J("outputs", "ranking", "step1_demand_all_unit_groups.csv")))
-n57 = int(f35.has_pathway.sum()); n_real = int(f35.final_group.isin(["Trades & hospitality", "Care", "Skilled", "Unskilled"]).sum())
+n_occ = len(pd.read_csv(J("outputs", "screen", "academy_occupation_scores.csv")))
+n_ug = len(pd.read_csv(J("outputs", "ranking", "step1_demand_all_unit_groups.csv")))
+n_path = int(f35.has_pathway.sum()); n_real = int(f35.final_group.isin(["Trades & hospitality", "Care", "Skilled", "Unskilled"]).sum())
 n_fin = len(pd.read_csv(J("outputs", "ranking", "occupation_rerank_penetration.csv")))
-st = [f"{n379} occupations, skill levels 2–5\n(Step 0: 6-digit ANZSCO)", f"{n122} unit groups\n(Step 0 grouping; Step 1 ranks by demand)",
-      f"{n57} with a visa pathway\n(Step 2; Step 3 scores Visa × Demand)", f"{n_real} realistic groups\n(Step 4 sorts; Step 5 rules remove {n57 - n_real})",
+st = [f"{n_occ} occupations, skill levels 2–5\n(Step 0: 6-digit ANZSCO)", f"{n_ug} unit groups\n(Step 0 grouping; Step 1 ranks by demand)",
+      f"{n_path} with a visa pathway\n(Step 2; Step 3 scores Visa × Demand)", f"{n_real} realistic groups\n(Step 4 sorts; Step 5 rules remove {n_path - n_real})",
       f"{n_fin} priority groups re-ranked\n(Visa × Demand ≥ 80; Step 6 supply; Step 7 penetration)"]
-v = [n379, n122, n57, n_real, n_fin]
+v = [n_occ, n_ug, n_path, n_real, n_fin]
 fig, ax = plt.subplots(figsize=(8, 3.8)); hbar(ax, st, v, [SEQ[2], SEQ[3], SEQ[4], SEQ[5], SEQ[6]])
 ax.set_xticks([])
-save(fig, "2_occupation_access/03_funnel.png", f"{n_real} of {n379} occupations pass every test; {n_fin} priority groups lead on scale",
+save(fig, "2_occupation_access/03_funnel.png", f"{n_real} of {n_ug} unit groups pass every test; {n_fin} priority groups lead on scale",
      "BP0014 complete 482 grants (Jul–Dec 2025). Secondary groups (#10–18, led by Bakers and Bricklayers) sit below the ≥80 priority cut")
 
 # 2 rules
@@ -105,13 +105,13 @@ first = f35.unrealistic_reason.dropna().str.extract(r"(U\d)")[0].value_counts()
 r = [(RULE[k], int(n)) for k, n in first.sort_values(ascending=False, kind="stable").items()]
 n_unreal = int(first.sum())
 fig, ax = plt.subplots(figsize=(8, 3.6)); hbar(ax, [a for a, _ in r], [b for _, b in r], BLUE, xlabel="Unit groups removed (first rule failed)")
-save(fig, "2_occupation_access/A1_unrealistic_rules.png", f"{n_unreal} of the {n57} pathway groups are unrealistic", "Counted by the first rule each group fails, in the order U1→U8 is tested")
+save(fig, "2_occupation_access/A1_unrealistic_rules.png", f"{n_unreal} of the {n_path} pathway groups are unrealistic", "Counted by the first rule each group fails, in the order U1→U8 is tested")
 
 # 3 slope
 SHORT = {4233: "Personal Care Workers", 3514: "Cooks", 4231: "Aged and Disabled Carers", 3212: "Motor Mechanics",
          3232: "Metal Fitters", 3223: "Welders and Fabricators", 3312: "Carpenters", 3322: "Painters", 3513: "Chefs"}
 rr = pd.read_csv(J("outputs", "ranking", "occupation_rerank_penetration.csv")).sort_values("new_rank")
-rr["old_pos"] = rr.old_rank_visa_x_demand.rank(method="first").astype(int)   # position among the final groups
+rr["old_pos"] = rr.old_rank_visa_x_demand.rank(method="min").astype(int)   # position among the final groups (ties share rank)
 occ = [SHORT[u] for u in rr.unit_group]; old = rr.old_pos.tolist(); new = rr.new_rank.tolist(); n_fin = len(rr)
 fig, ax = plt.subplots(figsize=(7.5, 4.9))
 for o, a, b in zip(occ, old, new):
@@ -122,7 +122,7 @@ for o, a, b in zip(occ, old, new):
     ax.text(1.04, b, f"{b}. {o}{mk}", ha="left", va="center", fontsize=9, color=INK, fontweight="bold" if mk else "normal")
 ax.set_ylim(n_fin + 0.6, 0.4); ax.set_xlim(-0.9, 1.9); ax.axis("off")
 ax.text(0, 0.0, "Visa × Demand", ha="center", color=MUTE); ax.text(1, 0.0, "With penetration (20%)", ha="center", color=MUTE)
-save(fig, "2_occupation_access/04_rerank.png", "Factoring in Indonesian penetration moves Cooks up, Carpenters down", "▲ moved up, ▼ moved down (places); left: Visa × Demand rank, right: rank with a 20% penetration weight")
+save(fig, "2_occupation_access/04_rerank.png", "Factoring in Indonesian penetration moves Cooks up, Carpenters down", "▲ moved up, ▼ moved down (places); left: Visa × Demand rank, right: rank with a 20% weight on demonstrated Indonesian sponsorship (BP0014 482 grants, FY2025–26)")
 
 # 4 penetration
 PSHORT = {"Nursing Support and Personal Care Workers": "Personal Care Workers", "Aged and Disabled Carers": "Aged Carers",
@@ -191,7 +191,7 @@ BS = {"Metal Fitters and Machinists": "Metal Fitters", "Structural Steel and Wel
 sbd = pd.read_csv(J("outputs", "rto", "stream_b_suitability.csv")).sort_values("rank")
 sb = [(BS.get(o, o), float(v)) for o, v in zip(sbd.occupation, sbd.suitability)]
 fig, ax = plt.subplots(figsize=(8, 3.2)); hbar(ax, [a for a, _ in sb], [b for _, b in sb], BLUE, fmt="{:.1f}", xlabel="Route B suitability score (0–100)")
-save(fig, "3_delivery_model/05_streamB.png", "Trades & hospitality stream, Route B (experienced): Cooks and Mechanics fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence")
+save(fig, "3_delivery_model/05_streamB.png", "Trades & hospitality stream, Route B (experienced): Mechanics and Metal Fitters fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence; the three are z-standardised across the six so the weights match their influence")
 
 # 9 stream C
 scd = pd.read_csv(J("outputs", "rto", "stream_c_time_to_visa.csv"))

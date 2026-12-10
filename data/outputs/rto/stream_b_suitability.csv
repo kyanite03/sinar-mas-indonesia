@@ -1,7 +1,7 @@
 rank,occupation,final_rank,final_occupation_score,indonesian_supply,supply_score,shortlisted_rtos_with_evidence,rto_score,suitability
-1,Cooks,3,90.0,Partial,50,Melbourne Polytechnic; CDU TAFE,100,82.5
-2,Motor Mechanics,5,79.8,Partial,50,CQUniversity; TAFE Queensland,100,77.4
-3,Metal Fitters and Machinists,6,74.8,Verified,100,None,0,62.4
-4,Structural Steel and Welding Trades Workers,7,73.8,Verified,100,None,0,61.9
-5,Carpenters and Joiners,8,72.8,"Verified, method gap",50,CDU TAFE,50,61.4
-6,Painting Trades Workers,9,69.9,Verified,100,None,0,60.0
+1,Motor Mechanics,3,92.7,Partial,50,CQUniversity; TAFE Queensland,100,90.9
+2,Metal Fitters and Machinists,4,90.7,Verified,100,None,0,89.7
+3,Cooks,6,89.6,Partial,50,Melbourne Polytechnic; CDU TAFE,100,89.4
+4,Structural Steel and Welding Trades Workers,8,87.9,Verified,100,None,0,88.3
+5,Carpenters and Joiners,7,89.3,"Verified, method gap",50,CDU TAFE,50,88.2
+6,Painting Trades Workers,9,81.5,Verified,100,None,0,85.1

@@ -28,9 +28,14 @@ Step 5  UNREALISTIC        Has a pathway and demand, but flagged unrealistic for
                            U6 High employer trust needed before unsupervised work (ratings from data/outputs/ranking/apprentice_trust_analysis.csv)
                            U7 Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists (incl. all 312x diploma technicians)
                            U8 Fewer than 50 primary 482 grants in six months (Jul-Dec 2025, BP0014)
-Step 7  RE-RANK            Re-rank the top 9 priority groups (Visa x Demand >= 80), factoring in Indonesian penetration (Census 2021).
-                           Adjusted score = 0.8 x Visa x Demand + 0.2 x penetration score.
-                           Penetration score = min-max scaled log(penetration index) across the final 9 groups (0-100).
+Step 7  RE-RANK            Re-rank the top 9 priority groups (Visa x Demand >= 80), factoring in demonstrated
+                           Indonesian sponsorship from BP0014 rather than the Census 2021 workforce stock.
+                           Penetration score = percentile of (the group's Indonesian share of its FY2025-26
+                           482 grants / the national Indonesian share) among all unit groups with >= 100 FY
+                           grants - a fixed reference set, so the score does not depend on which groups qualify.
+                           Adjusted score = 0.8 x Visa x Demand + 0.2 x penetration, both z-standardised so the
+                           weights are proportional to each term's contribution, then re-expressed on the
+                           Visa x Demand scale.
 """
 import os, numpy as np, pandas as pd
 
@@ -175,21 +180,61 @@ for k, col in COUNTRIES:
 pi.sort_values("indonesia_pi", ascending=False).to_csv(OUT / "indonesian_penetration_index_9occ.csv", index=False)
 
 # ==================================================================================================
-# Step 7: re-rank the final occupations with Indonesian penetration (Census 2021)
+# Step 7: re-rank the final occupations by demonstrated Indonesian sponsorship (Home Affairs BP0014)
+#   ind_index          the group's Indonesian share of its FY2025-26 primary 482 grants, divided by
+#                      the national Indonesian share. 1.0 = Indonesians are sponsored in this
+#                      occupation at the national average rate. This replaces the Census 2021
+#                      penetration index, which measured the existing Indonesia-born workforce
+#                      (students, permanent residents, family stream) rather than the sponsored
+#                      pipeline, and was counted on 10 Aug 2021 while the border was closed to most
+#                      temporary visa holders. The census index is kept as a comparison column and
+#                      still drives figure 02 (Step 6b).
+#   penetration_score  percentile of ind_index among all unit groups with >= MIN_FY_GRANTS grants -
+#                      a fixed reference set, so the score does not depend on which groups reach
+#                      this step (min-max scaling across the final 9 did, and forced the extremes
+#                      to 0 and 100 regardless of how close the underlying values were).
+#   adjusted_score     0.8 x Visa x Demand + 0.2 x penetration, both z-standardised first. Without
+#                      standardising, the two terms are not on comparable spreads - visa_x_demand
+#                      spans about 17 points across the final nine - and the 0.2 term carried 68%
+#                      of the variance. Standardising makes the contributions proportional to the
+#                      weights (sd ratio 4:1). Re-expressed on the Visa x Demand scale to read.
 # ==================================================================================================
+MIN_FY_GRANTS = 100  # reference-set floor; the ranking is unchanged at 50, 200 and 500
 d = pd.read_csv(f"{OUT}/step3_5_visa_x_demand_categorised.csv")
 pen = pd.read_csv(OUT / "indonesian_penetration_index_9occ.csv")
 names = {4233:"Nursing Support and Personal Care Workers",3212:"Motor Mechanics",4231:"Aged and Disabled Carers",
          3232:"Metal Fitters and Machinists",3312:"Carpenters and Joiners",3514:"Cooks",
          3223:"Structural Steel and Welding Trades Workers",3322:"Painting Trades Workers",3513:"Chefs"}
 d = d[d.unit_group.isin(names)][["unit_group","title","visa_x_demand","s3_rank"]].copy()
-d["census_name"] = d.unit_group.map(names)
-d = d.merge(pen[["occupation","indonesia","indonesia_pi"]], left_on="census_name", right_on="occupation")
-lg = np.log(d.indonesia_pi)
-d["penetration_score"] = ((lg-lg.min())/(lg.max()-lg.min())*100).round(1)
-d["adjusted_score"] = (0.8*d.visa_x_demand + 0.2*d.penetration_score).round(1)
+d["unit_group"] = d.unit_group.astype(str)
+
+bpc = bp.dropna(subset=["unit_group"])  # exclude the 'Not Specified' bucket from the national rate
+NAT_IND_SHARE = bpc.grants_482_fy_2025_26_indonesia.fillna(0).sum() / bpc.grants_482_fy_2025_26.sum()
+ref = bpc[bpc.grants_482_fy_2025_26 >= MIN_FY_GRANTS]
+ref_idx = np.sort((ref.grants_482_fy_2025_26_indonesia.fillna(0) / ref.grants_482_fy_2025_26 / NAT_IND_SHARE).to_numpy())
+
+d = d.merge(bpc[["unit_group","grants_482_fy_2025_26","grants_482_fy_2025_26_indonesia"]], on="unit_group", how="left")
+d["indonesian_grants_fy"] = d.grants_482_fy_2025_26_indonesia.fillna(0).astype(int)
+share = d.grants_482_fy_2025_26_indonesia.fillna(0) / d.grants_482_fy_2025_26
+d["ind_share_pct"] = (100 * share).round(2)
+ind_index = share / NAT_IND_SHARE
+d["ind_index"] = ind_index.round(3)
+lo = np.searchsorted(ref_idx, ind_index.to_numpy(), "left")
+hi = np.searchsorted(ref_idx, ind_index.to_numpy(), "right")
+d["penetration_score"] = ((lo + hi) / 2 / len(ref_idx) * 100).round(1)
+
+d = d.merge(pen[["occupation","indonesia_pi"]], left_on="title", right_on="occupation", how="left").rename(
+    columns={"indonesia_pi": "census_2021_pi"}).drop(columns="occupation")
+
+z = lambda s: (s - s.mean()) / s.std(ddof=0)
+blend = 0.8 * z(d.visa_x_demand) + 0.2 * z(d.penetration_score)
+d["adjusted_score"] = (d.visa_x_demand.mean() + blend * d.visa_x_demand.std(ddof=0)).round(1)
 d = d.sort_values("adjusted_score", ascending=False)
 d["new_rank"] = range(1, len(d)+1)
 d = d.rename(columns={"s3_rank":"old_rank_visa_x_demand"})
-d[["new_rank","unit_group","title","visa_x_demand","old_rank_visa_x_demand","indonesia","indonesia_pi","penetration_score","adjusted_score"]].to_csv(OUT / "occupation_rerank_penetration.csv", index=False)
-print(d[["new_rank","title","visa_x_demand","indonesia_pi","penetration_score","adjusted_score"]].to_string(index=False))
+cols = ["new_rank","unit_group","title","visa_x_demand","old_rank_visa_x_demand","indonesian_grants_fy",
+        "grants_482_fy_2025_26","ind_share_pct","ind_index","penetration_score","census_2021_pi","adjusted_score"]
+d[cols].to_csv(OUT / "occupation_rerank_penetration.csv", index=False)
+print(f"national Indonesian share of 482 grants {100*NAT_IND_SHARE:.2f}%; "
+      f"penetration percentiled against {len(ref_idx)} unit groups with >= {MIN_FY_GRANTS} FY grants")
+print(d[["new_rank","title","visa_x_demand","indonesian_grants_fy","ind_share_pct","ind_index","penetration_score","census_2021_pi","adjusted_score"]].to_string(index=False))

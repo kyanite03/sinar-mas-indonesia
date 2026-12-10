@@ -200,7 +200,7 @@ The corridor is growing, but rival source countries are far larger and, in two c
 
 Competition is strong, since three rival countries already supply a large share of Australia's sponsored care and trade workers and two of them (the Philippines and Nepal) have stronger English. Indonesia starts far behind on volume and records the lowest EF EPI ranking among the comparison countries.
 
-| Country | EF EPI 2025 score (rank, band)<sup><a id="cite-248"></a>[[248]](#ref-248)</sup> | Primary temporary skilled grants, 2024–25<sup>[[43]](#ref-43)</sup> | All grants incl. family |
+| Country | EF EPI 2025 score (rank, band)<sup><a id="cite-248"></a>[[248]](#ref-248)</sup> | Primary temporary skilled grants, 2024–25<sup>[[42]](#ref-42)</sup> | All grants incl. family |
 | --- | --- | --- | --- |
 | Philippines | 569 (28th, high) | 10,140 | 17,995 |
 | India | 484 (74th, low) | 12,360 | 26,875 |
@@ -1054,7 +1054,7 @@ Each risk is rated on likelihood and impact over the 2027 pilot and the 2028 sca
 | Low–medium | Affects some candidates or one employer; a workaround already exists |
 | Low | Absorbed in normal operations |
 
-A risk is scored numerically as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = Low, 2 = Medium, 3 = High, 4 = Critical)**, yielding Low (1–2), Medium (3–4), High (6), and Critical (8–9) bands plotted on the risk matrix (Figure 2.1).
+A risk is scored numerically as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = Low, 2 = Medium, 3 = High, 4 = Critical)**, yielding Low (1–2), Medium (3–4), High (6), and Critical (8–9) bands plotted on the risk matrix (Figure 2.1). Non-sequential IDs in §2 (`P1–P8`, `M1–M8`, `O1–O11`, `E1–E2`) match the master register in Appendix H, which holds the remaining secondary risks.
 
 ### Appendix B: Visa and skills assessment reference
 

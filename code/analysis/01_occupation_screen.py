@@ -224,7 +224,7 @@ def sector(c, name):
     if c[:4] in ("8312", "8313"): s = "Meat Processing"
     if c[:3] in ("351", "431", "851") or "chef" in n or "cook" in n: s = "Hospitality"
     if not s and (c[:2] in ("32", "39", "83", "71") or c[:3] in ("323", "839")): s = "Manufacturing"
-    if not s and c[:2] in ("73", "72", "74") or c[:3] in ("741", "733"): s = s or "Transport & Logistics"
+    if not s and (c[:2] in ("73", "72", "74") or c[:3] in ("741", "733")): s = s or "Transport & Logistics"
     return s or "Other"
 df["sector"] = [sector(c, n) for c, n in zip(df.anzsco_code, df.occupation)]
 

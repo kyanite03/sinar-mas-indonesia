@@ -1,10 +1,10 @@
-new_rank,unit_group,title,visa_x_demand,old_rank_visa_x_demand,indonesia,indonesia_pi,penetration_score,adjusted_score
-1,3513,Chefs,97.7,1,1798,4.48,100.0,98.2
-2,4233,Nursing Support and Personal Care Workers,97.7,1,626,1.34,66.7,91.5
-3,3514,Cooks,87.7,9,716,4.37,99.3,90.0
-4,4231,Aged and Disabled Carers,91.4,4,911,0.9,55.7,84.3
-5,3212,Motor Mechanics,93.2,3,125,0.31,26.2,79.8
-6,3232,Metal Fitters and Machinists,89.6,6,82,0.21,15.5,74.8
-7,3223,Structural Steel and Welding Trades Workers,87.8,8,65,0.23,18.0,73.8
-8,3312,Carpenters and Joiners,91.0,5,62,0.12,0.0,72.8
-9,3322,Painting Trades Workers,80.4,12,60,0.33,27.9,69.9
+new_rank,unit_group,title,visa_x_demand,old_rank_visa_x_demand,indonesian_grants_fy,grants_482_fy_2025_26,ind_share_pct,ind_index,penetration_score,census_2021_pi,adjusted_score
+1,3513,Chefs,97.7,1,263,5794,4.54,2.531,91.9,4.48,97.6
+2,4233,Nursing Support and Personal Care Workers,97.7,1,27,1301,2.08,1.157,71.6,1.34,96.9
+3,3212,Motor Mechanics,93.2,3,35,3578,0.98,0.545,55.5,0.31,92.7
+4,3232,Metal Fitters and Machinists,89.6,6,24,990,2.42,1.352,80.1,0.21,90.7
+5,4231,Aged and Disabled Carers,91.4,4,2,531,0.38,0.21,29.2,0.9,90.3
+6,3514,Cooks,87.7,9,83,1658,5.01,2.791,92.8,4.37,89.6
+7,3312,Carpenters and Joiners,91.0,5,0,887,0.0,0.0,12.3,0.12,89.3
+8,3223,Structural Steel and Welding Trades Workers,87.8,8,12,1650,0.73,0.406,42.8,0.23,87.9
+9,3322,Painting Trades Workers,80.4,12,3,721,0.42,0.232,30.9,0.33,81.5

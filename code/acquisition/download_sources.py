@@ -15,7 +15,7 @@ import sys, time, urllib.request
 from pathlib import Path
 
 RAW = Path(sys.argv[1] if len(sys.argv) > 1 else "raw_data")
-UA = {"User-Agent": "Mozilla/5.0 (research download; LLV WS2 internship)"}
+UA = {"User-Agent": "Mozilla/5.0 (research download; Talent Hub WS2)"}
 
 JSA = "https://www.jobsandskills.gov.au/sites/default/files"
 ABS_LFS = "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia-detailed/mar-2026"
