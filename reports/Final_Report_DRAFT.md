@@ -430,7 +430,7 @@ Both trades & hospitality routes lead to the same visa and the same employers (�
 | Extra | Community Work Australia or ANMAC assessment | Employer-verified pay evidence | At least 1 year of documented paid work after training |
 | Time to visa-ready | About 6 months, plus English | About 6–12 months (estimate) | About 2–3 years |
 
-**Route B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence — the three criteria are z-standardised across the six before weighting, so the coefficients match their actual influence): Motor Mechanics 90.9, Metal Fitters 89.7, Cooks 89.4, Welders 88.3, Carpenters 88.2, Painters 85.1. Chef fits Route B only. The six sit within 5.8 points of each other, so only Motor Mechanics' lead over Painters is clear; places 2–6 should be read as a group. **[To re-derive: the earlier "if only verified offshore RTO delivery counted" counterfactual (Cooks ~76, Motor Mechanics 71, Carpenters 49) predates the standardised Route B scoring, and its claim that the top two would not change no longer holds.]**
+**Route B ranking** (50% final score, 25% Indonesian supply, 25% RTO evidence — the three criteria are z-standardised across the six before weighting, so the coefficients match their actual influence): Motor Mechanics 90.9, Metal Fitters 89.7, Cooks 89.4, Welders 88.3, Carpenters 88.2, Painters 85.1. Chef fits Route B only. The six sit within 5.8 points of each other, so only Motor Mechanics' lead over Painters is clear; places 2–6 should be read as a group.
 
 ![Figure 1.8: Route B (experienced workers) suitability by occupation](../figures/3_delivery_model/05_streamB.png)
 
