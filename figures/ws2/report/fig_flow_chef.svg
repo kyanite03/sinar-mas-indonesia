@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="581.893685pt" viewBox="0 0 481.889764 581.893685" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 581.893685 
+L 481.889764 581.893685 
+L 481.889764 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 287.716535 65.489921 
+Q 287.716535 71.442677 287.716535 76.389202 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 73.389202 
+L 287.716535 76.389202 
+L 286.216535 73.389202 
+L 289.216535 73.389202 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 287.716535 114.572378 
+Q 287.716535 120.525134 287.716535 125.471659 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 122.471659 
+L 287.716535 125.471659 
+L 286.216535 122.471659 
+L 289.216535 122.471659 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 287.716535 163.654835 
+Q 287.716535 169.607591 287.716535 174.554116 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 171.554116 
+L 287.716535 174.554116 
+L 286.216535 171.554116 
+L 289.216535 171.554116 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 287.716535 212.737291 
+Q 287.716535 218.690047 287.716535 223.636573 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 220.636573 
+L 287.716535 223.636573 
+L 286.216535 220.636573 
+L 289.216535 220.636573 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 287.716535 261.819748 
+Q 287.716535 267.772504 287.716535 272.719029 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 269.719029 
+L 287.716535 272.719029 
+L 286.216535 269.719029 
+L 289.216535 269.719029 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 287.716535 310.902205 
+Q 287.716535 316.854961 287.716535 321.801486 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 318.801486 
+L 287.716535 321.801486 
+L 286.216535 318.801486 
+L 289.216535 318.801486 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 287.716535 359.984661 
+Q 287.716535 365.937417 287.716535 370.883943 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 367.883943 
+L 287.716535 370.883943 
+L 286.216535 367.883943 
+L 289.216535 367.883943 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 287.716535 409.067118 
+Q 287.716535 415.019874 287.716535 419.966399 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 416.966399 
+L 287.716535 419.966399 
+L 286.216535 416.966399 
+L 289.216535 416.966399 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 287.716535 458.149575 
+Q 287.716535 464.102331 287.716535 469.048856 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 466.048856 
+L 287.716535 469.048856 
+L 286.216535 466.048856 
+L 289.216535 466.048856 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 103.181102 65.489921 
+L 472.251969 65.489921 
+Q 476.220472 65.489921 476.220472 61.521417 
+L 476.220472 41.424409 
+Q 476.220472 37.455906 472.251969 37.455906 
+L 103.181102 37.455906 
+Q 99.212598 37.455906 99.212598 41.424409 
+L 99.212598 61.521417 
+Q 99.212598 65.489921 103.181102 65.489921 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 103.181102 114.572378 
+L 472.251969 114.572378 
+Q 476.220472 114.572378 476.220472 110.603874 
+L 476.220472 81.363937 
+Q 476.220472 77.395433 472.251969 77.395433 
+L 103.181102 77.395433 
+Q 99.212598 77.395433 99.212598 81.363937 
+L 99.212598 110.603874 
+Q 99.212598 114.572378 103.181102 114.572378 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 103.181102 163.654835 
+L 472.251969 163.654835 
+Q 476.220472 163.654835 476.220472 159.686331 
+L 476.220472 130.446394 
+Q 476.220472 126.47789 472.251969 126.47789 
+L 103.181102 126.47789 
+Q 99.212598 126.47789 99.212598 130.446394 
+L 99.212598 159.686331 
+Q 99.212598 163.654835 103.181102 163.654835 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 103.181102 212.737291 
+L 472.251969 212.737291 
+Q 476.220472 212.737291 476.220472 208.768787 
+L 476.220472 179.52885 
+Q 476.220472 175.560346 472.251969 175.560346 
+L 103.181102 175.560346 
+Q 99.212598 175.560346 99.212598 179.52885 
+L 99.212598 208.768787 
+Q 99.212598 212.737291 103.181102 212.737291 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 103.181102 261.819748 
+L 472.251969 261.819748 
+Q 476.220472 261.819748 476.220472 257.851244 
+L 476.220472 228.611307 
+Q 476.220472 224.642803 472.251969 224.642803 
+L 103.181102 224.642803 
+Q 99.212598 224.642803 99.212598 228.611307 
+L 99.212598 257.851244 
+Q 99.212598 261.819748 103.181102 261.819748 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 103.181102 310.902205 
+L 472.251969 310.902205 
+Q 476.220472 310.902205 476.220472 306.933701 
+L 476.220472 277.693764 
+Q 476.220472 273.72526 472.251969 273.72526 
+L 103.181102 273.72526 
+Q 99.212598 273.72526 99.212598 277.693764 
+L 99.212598 306.933701 
+Q 99.212598 310.902205 103.181102 310.902205 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 103.181102 359.984661 
+L 472.251969 359.984661 
+Q 476.220472 359.984661 476.220472 356.016157 
+L 476.220472 326.77622 
+Q 476.220472 322.807717 472.251969 322.807717 
+L 103.181102 322.807717 
+Q 99.212598 322.807717 99.212598 326.77622 
+L 99.212598 356.016157 
+Q 99.212598 359.984661 103.181102 359.984661 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 103.181102 409.067118 
+L 472.251969 409.067118 
+Q 476.220472 409.067118 476.220472 405.098614 
+L 476.220472 375.858677 
+Q 476.220472 371.890173 472.251969 371.890173 
+L 103.181102 371.890173 
+Q 99.212598 371.890173 99.212598 375.858677 
+L 99.212598 405.098614 
+Q 99.212598 409.067118 103.181102 409.067118 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 103.181102 458.149575 
+L 472.251969 458.149575 
+Q 476.220472 458.149575 476.220472 454.181071 
+L 476.220472 424.941134 
+Q 476.220472 420.97263 472.251969 420.97263 
+L 103.181102 420.97263 
+Q 99.212598 420.97263 99.212598 424.941134 
+L 99.212598 454.181071 
+Q 99.212598 458.149575 103.181102 458.149575 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 103.181102 507.232031 
+L 472.251969 507.232031 
+Q 476.220472 507.232031 476.220472 503.263528 
+L 476.220472 474.023591 
+Q 476.220472 470.055087 472.251969 470.055087 
+L 103.181102 470.055087 
+Q 99.212598 470.055087 99.212598 474.023591 
+L 99.212598 503.263528 
+Q 99.212598 507.232031 103.181102 507.232031 
+z
+" clip-path="url(#p6b41198a65)" style="fill: #f47230"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 99.212598 517.153291 
+L 476.220472 517.153291 
+" clip-path="url(#p6b41198a65)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 5.669291 552.183843 
+L 476.220472 552.183843 
+" clip-path="url(#p6b41198a65)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #0e3d7e; font: 700 11px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="14.027573" transform="rotate(-0 5.669291 14.027573)">Chef pathway (SIT40521)</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="26.048041" transform="rotate(-0 5.669291 26.048041)">Trades &amp; hospitality stream: #1 ranked occupation overall; Route B (experienced) only</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="54.09432" transform="rotate(-0 287.716535 54.09432)">Chef · ANZSCO 351311</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="53.349288" transform="rotate(-0 5.669291 53.349288)">OCCUPATION</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="92.406864" transform="rotate(-0 287.716535 92.406864)">Route B — experienced chefs only</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="105.147978" transform="rotate(-0 287.716535 105.147978)">1+ yr paid work for 482 (3+ yrs for PR); not suited to Route C</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="97.860281" transform="rotate(-0 5.669291 97.860281)">RECRUITMENT</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="141.489321" transform="rotate(-0 287.716535 141.489321)">SIT40521 Cert IV in Kitchen Management</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="154.230435" transform="rotate(-0 287.716535 154.230435)">RPL + gap training (Cert III/IV Commercial Cookery)</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="146.942737" transform="rotate(-0 5.669291 146.942737)">TRAINING</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="190.571777" transform="rotate(-0 287.716535 190.571777)">Fully in Indonesia</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="203.312892" transform="rotate(-0 287.716535 203.312892)">Delivered with an operating commercial kitchen</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="196.025194" transform="rotate(-0 5.669291 196.025194)">CERTIFICATION</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="239.68939" transform="rotate(-0 287.716535 239.68939)">None for Indonesians on 482</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="252.395348" transform="rotate(-0 287.716535 252.395348)">TRA MSA (A$795) needed for 494 and permanent residence</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 241.300394)">SKILLS</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 248.914907)">ASSESSMENT</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="288.771847" transform="rotate(-0 287.716535 288.771847)">IELTS 5.0 in each band</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="301.477805" transform="rotate(-0 287.716535 301.477805)">6.0 in each band for permanent residence (186)</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="294.190107" transform="rotate(-0 5.669291 294.190107)">ENGLISH</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="337.854304" transform="rotate(-0 287.716535 337.854304)">Standard 482 (CSOL) → 186 PR, or DAMA</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #dcebfa; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="350.560262" transform="rotate(-0 287.716535 350.560262)">Job offer before arrival; #1 Indonesian 482 occupation (268 grants)</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="343.272564" transform="rotate(-0 5.669291 343.272564)">VISA ROUTE</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="386.93676" transform="rotate(-0 287.716535 386.93676)">None required</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="399.642719" transform="rotate(-0 287.716535 399.642719)">Not first-priority under MD 121/122 (expect longer waits)</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 388.547764)">ONSHORE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 396.162277)">TRAINING</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="436.019217" transform="rotate(-0 287.716535 436.019217)">186 permanent residence</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="448.725175" transform="rotate(-0 287.716535 448.725175)">After 2 years on 482; TRA MSA needs 3 years' paid work</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="441.437477" transform="rotate(-0 5.669291 441.437477)">OUTCOME</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="485.066517" transform="rotate(-0 287.716535 485.066517)">Highest penetration (4.5×) &amp; largest 482 volume</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #ffe4d6; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="497.807632" transform="rotate(-0 287.716535 497.807632)">135 Accor hotels in Indonesia can supply documented experience</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 486.712678)">LLV</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 494.32719)">ADVANTAGE</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 533.446347)">EXAMPLE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 541.06086)">EMPLOYERS</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="532.503978" transform="rotate(-0 287.716535 532.503978)">Accor ANZ · Voyages (Ayers Rock Resort) · Minor Hotels · Australian</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="542.223978" transform="rotate(-0 287.716535 542.223978)">Venue Co. · Sodexo</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="561.374795" transform="rotate(-0 5.669291 561.374795)">Source: Final Report §2.2.5, §2.3.2, §2.5; Home Affairs Indonesia profile; IMMI 18/039.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b41198a65">
+   <rect x="0" y="0" width="481.889764" height="581.893685"/>
+  </clipPath>
+ </defs>
+</svg>

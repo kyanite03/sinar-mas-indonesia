@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="223.2pt" viewBox="0 0 481.889764 223.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.2 
+L 481.889764 223.2 
+L 481.889764 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.31 172.78 
+L 478.739764 172.78 
+L 478.739764 37.93 
+L 27.31 37.93 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 27.31 172.78 
+L 27.31 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m01d6f3c900" d="M 0 0 
+L 0 3 
+" style="stroke: #d9d9d9; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m01d6f3c900" x="27.31" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="27.31" y="185.35875" transform="rotate(-0 27.31 185.35875)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 111.91078 172.78 
+L 111.91078 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="111.91078" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="111.91078" y="185.35875" transform="rotate(-0 111.91078 185.35875)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 196.511561 172.78 
+L 196.511561 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="196.511561" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="196.511561" y="185.35875" transform="rotate(-0 196.511561 185.35875)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 281.112341 172.78 
+L 281.112341 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="281.112341" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="281.112341" y="185.35875" transform="rotate(-0 281.112341 185.35875)">30%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 365.713121 172.78 
+L 365.713121 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="365.713121" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="365.713121" y="185.35875" transform="rotate(-0 365.713121 185.35875)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 450.313902 172.78 
+L 450.313902 37.93 
+" clip-path="url(#p82a7e4b62b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="450.313902" y="172.78" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: middle" x="450.313902" y="185.35875" transform="rotate(-0 450.313902 185.35875)">50%</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="fill: #666666; font: 8.5px 'DejaVu Sans'; text-anchor: middle" x="253.024882" y="197.481172" transform="rotate(-0 253.024882 197.481172)">Share of primary temporary skilled grants to Indonesians, 2024–25</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="53.029543" transform="rotate(-0 23.31 53.029543)">NSW</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="71.547808" transform="rotate(-0 23.31 71.547808)">WA</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="90.066072" transform="rotate(-0 23.31 90.066072)">Vic</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="108.584336" transform="rotate(-0 23.31 108.584336)">Qld</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="127.1026" transform="rotate(-0 23.31 127.1026)">SA</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="145.620864" transform="rotate(-0 23.31 145.620864)">NT</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_14">
+      <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: end" x="23.31" y="164.139129" transform="rotate(-0 23.31 164.139129)">Tas</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 27.31 172.78 
+L 478.739764 172.78 
+" style="fill: none; stroke: #d9d9d9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 27.31 55.540869 
+L 416.473589 55.540869 
+L 416.473589 44.059545 
+L 27.31 44.059545 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 27.31 74.059133 
+L 196.511561 74.059133 
+L 196.511561 62.57781 
+L 27.31 62.57781 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 27.31 92.577398 
+L 154.21117 92.577398 
+L 154.21117 81.096074 
+L 27.31 81.096074 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 27.31 111.095662 
+L 128.830936 111.095662 
+L 128.830936 99.614338 
+L 27.31 99.614338 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 27.31 129.613926 
+L 52.690234 129.613926 
+L 52.690234 118.132602 
+L 27.31 118.132602 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 27.31 148.13219 
+L 52.690234 148.13219 
+L 52.690234 136.650867 
+L 27.31 136.650867 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 27.31 166.650455 
+L 35.770078 166.650455 
+L 35.770078 155.169131 
+L 27.31 155.169131 
+z
+" clip-path="url(#p82a7e4b62b)" style="fill: #257de0"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="422.311043" y="52.145676" transform="rotate(-0 422.311043 52.145676)">46%</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="202.349014" y="70.66394" transform="rotate(-0 202.349014 70.66394)">20%</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="160.048624" y="89.182205" transform="rotate(-0 160.048624 89.182205)">15%</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="134.66839" y="107.700469" transform="rotate(-0 134.66839 107.700469)">12%</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="58.527688" y="126.218733" transform="rotate(-0 58.527688 126.218733)">3%</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="58.527688" y="144.736997" transform="rotate(-0 58.527688 144.736997)">3%</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #191919; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="41.607532" y="163.255261" transform="rotate(-0 41.607532 163.255261)">1%</text>
+   </g>
+  </g>
+  <g id="line2d_20">
+   <path d="M 5.76 205.39 
+L 478.289764 205.39 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+  </g>
+  <g id="text_22">
+   <text style="fill: #0e3d7e; font: 700 11px 'DejaVu Sans'; text-anchor: start" x="5.76" y="12.678281" transform="rotate(-0 5.76 12.678281)">NSW and WA take two-thirds of Indonesian skilled visa grants</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: start" x="5.76" y="24.69875" transform="rotate(-0 5.76 24.69875)">By state or territory of grant, 2024–25 (ACT 0% omitted)</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.76" y="218.248203" transform="rotate(-0 5.76 218.248203)">Source: Department of Home Affairs, Indonesia country profile (Table 4, updated 12 Oct 2026).</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p82a7e4b62b">
+   <rect x="27.31" y="37.93" width="451.429764" height="134.85"/>
+  </clipPath>
+ </defs>
+</svg>

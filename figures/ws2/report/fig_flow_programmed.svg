@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="585.952268pt" viewBox="0 0 481.889764 585.952268" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 585.952268 
+L 481.889764 585.952268 
+L 481.889764 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 287.716535 77.649921 
+Q 287.716535 83.602677 287.716535 88.549202 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 85.549202 
+L 287.716535 88.549202 
+L 286.216535 85.549202 
+L 289.216535 85.549202 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 287.716535 126.732378 
+Q 287.716535 132.685134 287.716535 137.631659 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 134.631659 
+L 287.716535 137.631659 
+L 286.216535 134.631659 
+L 289.216535 134.631659 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 287.716535 175.814835 
+Q 287.716535 181.767591 287.716535 186.714116 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 183.714116 
+L 287.716535 186.714116 
+L 286.216535 183.714116 
+L 289.216535 183.714116 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 287.716535 224.897291 
+Q 287.716535 230.850047 287.716535 235.796573 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 232.796573 
+L 287.716535 235.796573 
+L 286.216535 232.796573 
+L 289.216535 232.796573 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 287.716535 273.979748 
+Q 287.716535 279.932504 287.716535 284.879029 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 281.879029 
+L 287.716535 284.879029 
+L 286.216535 281.879029 
+L 289.216535 281.879029 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 287.716535 323.062205 
+Q 287.716535 329.014961 287.716535 333.961486 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 330.961486 
+L 287.716535 333.961486 
+L 286.216535 330.961486 
+L 289.216535 330.961486 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 287.716535 372.144661 
+Q 287.716535 378.097417 287.716535 383.043943 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 380.043943 
+L 287.716535 383.043943 
+L 286.216535 380.043943 
+L 289.216535 380.043943 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 287.716535 421.227118 
+Q 287.716535 427.179874 287.716535 432.126399 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 429.126399 
+L 287.716535 432.126399 
+L 286.216535 429.126399 
+L 289.216535 429.126399 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 287.716535 470.309575 
+Q 287.716535 476.262331 287.716535 481.208856 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 478.208856 
+L 287.716535 481.208856 
+L 286.216535 478.208856 
+L 289.216535 478.208856 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 103.181102 77.649921 
+L 472.251969 77.649921 
+Q 476.220472 77.649921 476.220472 73.681417 
+L 476.220472 41.424409 
+Q 476.220472 37.455906 472.251969 37.455906 
+L 103.181102 37.455906 
+Q 99.212598 37.455906 99.212598 41.424409 
+L 99.212598 73.681417 
+Q 99.212598 77.649921 103.181102 77.649921 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 103.181102 126.732378 
+L 472.251969 126.732378 
+Q 476.220472 126.732378 476.220472 122.763874 
+L 476.220472 93.523937 
+Q 476.220472 89.555433 472.251969 89.555433 
+L 103.181102 89.555433 
+Q 99.212598 89.555433 99.212598 93.523937 
+L 99.212598 122.763874 
+Q 99.212598 126.732378 103.181102 126.732378 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 103.181102 175.814835 
+L 472.251969 175.814835 
+Q 476.220472 175.814835 476.220472 171.846331 
+L 476.220472 142.606394 
+Q 476.220472 138.63789 472.251969 138.63789 
+L 103.181102 138.63789 
+Q 99.212598 138.63789 99.212598 142.606394 
+L 99.212598 171.846331 
+Q 99.212598 175.814835 103.181102 175.814835 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 103.181102 224.897291 
+L 472.251969 224.897291 
+Q 476.220472 224.897291 476.220472 220.928787 
+L 476.220472 191.68885 
+Q 476.220472 187.720346 472.251969 187.720346 
+L 103.181102 187.720346 
+Q 99.212598 187.720346 99.212598 191.68885 
+L 99.212598 220.928787 
+Q 99.212598 224.897291 103.181102 224.897291 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 103.181102 273.979748 
+L 472.251969 273.979748 
+Q 476.220472 273.979748 476.220472 270.011244 
+L 476.220472 240.771307 
+Q 476.220472 236.802803 472.251969 236.802803 
+L 103.181102 236.802803 
+Q 99.212598 236.802803 99.212598 240.771307 
+L 99.212598 270.011244 
+Q 99.212598 273.979748 103.181102 273.979748 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 103.181102 323.062205 
+L 472.251969 323.062205 
+Q 476.220472 323.062205 476.220472 319.093701 
+L 476.220472 289.853764 
+Q 476.220472 285.88526 472.251969 285.88526 
+L 103.181102 285.88526 
+Q 99.212598 285.88526 99.212598 289.853764 
+L 99.212598 319.093701 
+Q 99.212598 323.062205 103.181102 323.062205 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 103.181102 372.144661 
+L 472.251969 372.144661 
+Q 476.220472 372.144661 476.220472 368.176157 
+L 476.220472 338.93622 
+Q 476.220472 334.967717 472.251969 334.967717 
+L 103.181102 334.967717 
+Q 99.212598 334.967717 99.212598 338.93622 
+L 99.212598 368.176157 
+Q 99.212598 372.144661 103.181102 372.144661 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 103.181102 421.227118 
+L 472.251969 421.227118 
+Q 476.220472 421.227118 476.220472 417.258614 
+L 476.220472 388.018677 
+Q 476.220472 384.050173 472.251969 384.050173 
+L 103.181102 384.050173 
+Q 99.212598 384.050173 99.212598 388.018677 
+L 99.212598 417.258614 
+Q 99.212598 421.227118 103.181102 421.227118 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 103.181102 470.309575 
+L 472.251969 470.309575 
+Q 476.220472 470.309575 476.220472 466.341071 
+L 476.220472 437.101134 
+Q 476.220472 433.13263 472.251969 433.13263 
+L 103.181102 433.13263 
+Q 99.212598 433.13263 99.212598 437.101134 
+L 99.212598 466.341071 
+Q 99.212598 470.309575 103.181102 470.309575 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f2f2f2; stroke: #0e3d7e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 103.181102 519.392031 
+L 472.251969 519.392031 
+Q 476.220472 519.392031 476.220472 515.423528 
+L 476.220472 486.183591 
+Q 476.220472 482.215087 472.251969 482.215087 
+L 103.181102 482.215087 
+Q 99.212598 482.215087 99.212598 486.183591 
+L 99.212598 515.423528 
+Q 99.212598 519.392031 103.181102 519.392031 
+z
+" clip-path="url(#paacf00fd0d)" style="fill: #f47230"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 99.212598 529.313291 
+L 476.220472 529.313291 
+" clip-path="url(#paacf00fd0d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 5.669291 556.242425 
+L 476.220472 556.242425 
+" clip-path="url(#paacf00fd0d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #0e3d7e; font: 700 11px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="14.027573" transform="rotate(-0 5.669291 14.027573)">Programmed case study — Filipino welding pipeline</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #666666; font: 8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="26.048041" transform="rotate(-0 5.669291 26.048041)">Live benchmark: on-hire labour agreement placing welders across host employers</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="54.09432" transform="rotate(-0 287.716535 54.09432)">Welders and Metal Fabricators (3223) · Philippines</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 700 9.5px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="66.25432" transform="rotate(-0 287.716535 66.25432)">benchmark</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="59.429288" transform="rotate(-0 5.669291 59.429288)">OCCUPATION</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="104.60202" transform="rotate(-0 287.716535 104.60202)">Philippine partners source candidates</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="117.307978" transform="rotate(-0 287.716535 117.307978)">DMW-licensed channel; ~2 years of partner building</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="110.020281" transform="rotate(-0 5.669291 110.020281)">RECRUITMENT</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="153.649321" transform="rotate(-0 287.716535 153.649321)">Experienced welders — no retraining</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="166.390435" transform="rotate(-0 287.716535 166.390435)">Recognition of prior learning + accredited weld test</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="159.102737" transform="rotate(-0 5.669291 159.102737)">TRAINING</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="202.766934" transform="rotate(-0 287.716535 202.766934)">Pre-departure weld test</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="215.472892" transform="rotate(-0 287.716535 215.472892)">Practical verification before employer selection</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="208.185194" transform="rotate(-0 5.669291 208.185194)">CERTIFICATION</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="251.814234" transform="rotate(-0 287.716535 251.814234)">Mandatory TRA assessment for Filipino cohort</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="264.555348" transform="rotate(-0 287.716535 264.555348)">Indonesians are exempt on the 482 (§2.2.2)</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 253.460394)">SKILLS</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 261.074907)">ASSESSMENT</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="300.896691" transform="rotate(-0 287.716535 300.896691)">About IELTS 5.0 (labour agreement)</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="313.637805" transform="rotate(-0 287.716535 313.637805)">Stronger baseline English in the Philippines (EF EPI 569)</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="306.350107" transform="rotate(-0 5.669291 306.350107)">ENGLISH</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="349.979147" transform="rotate(-0 287.716535 349.979147)">482 under an on-hire labour agreement</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #dcebfa; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="362.720262" transform="rotate(-0 287.716535 362.720262)">Valid Jun 2025 – Jun 2030; visas took 6–8 months</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="355.432564" transform="rotate(-0 5.669291 355.432564)">VISA ROUTE</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="399.061604" transform="rotate(-0 287.716535 399.061604)">Programmed induction &amp; pastoral care</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="411.802719" transform="rotate(-0 287.716535 411.802719)">Employed by Programmed, placed with host clients</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 400.707764)">ONSHORE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 408.322277)">TRAINING</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="448.179217" transform="rotate(-0 287.716535 448.179217)">10 workers placed</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="460.885175" transform="rotate(-0 287.716535 460.885175)">2 started September 2025, 8 in early 2026</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="453.597477" transform="rotate(-0 5.669291 453.597477)">OUTCOME</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="497.226517" transform="rotate(-0 287.716535 497.226517)">LLV can be the Indonesian sourcing partner</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #ffe4d6; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="509.967632" transform="rotate(-0 287.716535 509.967632)">Second source country with no mandatory 482 TRA assessment</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 498.872678)">LLV</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 506.48719)">ADVANTAGE</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="545.362895" transform="rotate(-0 5.669291 545.362895)">EMPLOYER</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="545.47327" transform="rotate(-0 287.716535 545.47327)">Programmed (PERSOL Group, on-hire labour agreement)</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="565.433378" transform="rotate(-0 5.669291 565.433378)">Source: Final Report §2.6.1 &amp; Appendix F.2 (Programmed case study); IMMI 18/039.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paacf00fd0d">
+   <rect x="0" y="0" width="481.889764" height="585.952268"/>
+  </clipPath>
+ </defs>
+</svg>
