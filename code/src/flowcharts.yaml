@@ -1,0 +1,412 @@
+# Nine WS2 pathway flowcharts — single source of truth for text, fees, visa rules and employers.
+# Every fact is sourced strictly from Final_Report_Draft_WS2_combined.md (§2.2–§2.6, Appendices B, E, F)
+# and repo CSVs. Unverified or missing items are marked [TBC].
+
+defaults:
+  std_assess:
+    title: "None for Indonesians on 482"
+    sub: "TRA MSA (A$795) needed for 494 and permanent residence"
+  std_english:
+    title: "IELTS 5.0 in each band"
+    sub: "6.0 in each band for permanent residence (186)"
+  std_outcome:
+    title: "186 permanent residence"
+    sub: "After 2 years on 482; TRA MSA needs 3 years' paid work"
+
+charts:
+  - key: care
+    title: "Care pathway: Aged or Disabled Carer & Personal Care Worker"
+    subtitle: "Care stream (no prior paid work required): fastest route to visa readiness"
+    occupation: "Aged or Disabled Carer (4231) · Personal Care Worker (4233)"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Care stream — trainees"
+          sub: "18+, no experience needed; incl. NEET & health graduates"
+        right:
+          title: "Care stream — experienced"
+          sub: "12 months' paid care can replace the qualification"
+      - label: "TRAINING"
+        style: grey
+        title: "CHC33021 Cert III Individual Support"
+        sub: "Includes 120 placement hours in a care facility (~6 months)"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Fully in Indonesia"
+        sub: "Requires a real care facility for 120 placement hours"
+      - label: "SKILLS\nASSESSMENT"
+        kind: split
+        left:
+          title: "CWA A$595 (Aged/Disabled Carer)"
+          sub: "Required when qualification is completed overseas"
+        right:
+          title: "ANMAC A$545 (Personal Care Worker)"
+          sub: "Required when qualification is completed overseas"
+      - label: "ENGLISH"
+        style: grey
+        title: "IELTS 5.0 overall (5.0 S/L, 4.5 R/W)"
+        sub: "5.5 overall for 186 PR; 4.5 for CALD providers"
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Aged Care Labour Agreement — 482 → 186"
+        sub: "Job offer required before arrival; DAMAs possible; A$51,222 floor"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "Police check + NDIS Worker Screening"
+        sub: "First-priority processing (healthcare, MD 121/122)"
+      - label: "OUTCOME"
+        style: outline
+        title: "186 permanent residence"
+        sub: "After 2 years' full-time work in Australia"
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "No paid experience needed — fastest route"
+        sub: "Visa-ready in about 6 months plus English"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "ARRCS · BaptistCare · Opal HealthCare (DPG Services) · Calvary · Lutheran Aged Care Albury"
+    source: "Source: Final Report §2.2.4, §2.3.2–2.3.3, §2.5; CWA & ANMAC fee schedules (Appendix B.2)."
+
+  - key: metal
+    title: "Metal trades pathway: welders, fabricators, fitters & machinists"
+    subtitle: "Trades & hospitality stream: Route B for experienced workers; Route C for welders only"
+    occupation: "Welders (322313), Fabricators (322311), Fitters (323211) & Machinists (323214)"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Route B — experienced workers"
+          sub: "1+ yr paid work for 482 (3+ yrs for PR); all four trades"
+        right:
+          title: "Route C — trainees (welders only)"
+          sub: "MEM31925 full course ~94 wks + 1 yr paid work (~2.8 yrs)"
+      - label: "TRAINING"
+        style: grey
+        title: "Cert III via RPL + weld/practical test"
+        sub: "MEM31925 fabrication · MEM30219 mechanical (apprenticeship-only)"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Mostly in Indonesia"
+        sub: "Pre-departure weld code testing at Talent Hub"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482, On-Hire LA, or Pilbara DAMA"
+        sub: "Job offer before arrival; BMD/ACCIONA DAMA claims [TBC: source]"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "White Card (construction sites only)"
+        sub: "Resources/civil yards; none for workshop roles"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Indonesians exempt from mandatory 482 assessment"
+        sub: "Competitors (Philippines, India, Vietnam) must pass TRA assessment"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "Programmed (on-hire LA) · Civmec (company LA & Pilbara DAMA) · Fitters: [TBC: no employer mapped]"
+    source: "Source: Final Report §2.2.2, §2.2.7, §2.5; IMMI 18/039; Civmec Pilbara DAMA & Programmed LA (Appendix E.2)."
+
+  - key: construction
+    title: "Construction pathway: Carpenters and Painters"
+    subtitle: "Trades & hospitality stream: Route B (experienced) or Route C (trainees, 2.8–3.0 years)"
+    occupation: "Carpenters and Joiners (331212) · Painting Trades Workers (332211)"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Route B — experienced workers"
+          sub: "1+ yr documented paid work (3+ yrs for PR); RPL + gap"
+        right:
+          title: "Route C — SMK graduates"
+          sub: "Full Cert III + 1 yr paid work (2.8–3.0 yrs to visa)"
+      - label: "TRAINING"
+        style: grey
+        title: "CPC30220 Carpentry · CPC30620 Painting"
+        sub: "Experience cannot replace Cert III; timber-framing gap for carpentry"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Mostly in Indonesia"
+        sub: "Australian timber-framing gap training at Talent Hub"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482 (CSOL) or NT DAMA"
+        sub: "Job offer before arrival; MD 121/122 priority [TBC: confirm list]"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "White Card + state requirements"
+        sub: "Obtained on arrival in Australia"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Exempt from 482 assessment; 539k registered workers"
+        sub: "Large Indonesian construction pool to screen for formal payroll"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "Carpenters: BMD Group (NT DAMA) · Painters: [TBC: no employer mapped yet]"
+    source: "Source: Final Report §2.2.8, §2.3.2–2.3.3, §2.5; IMMI 18/039; BMD Group NT DAMA."
+
+  - key: cook
+    title: "Cook pathway (SIT30821)"
+    subtitle: "Trades & hospitality stream: highest Route B suitability and shortest Route C timeline (2.0 yrs)"
+    occupation: "Cook · ANZSCO 351411"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Route B — experienced cooks"
+          sub: "1+ yr documented paid kitchen work; RPL + gap"
+        right:
+          title: "Route C — SMK trainees"
+          sub: "52-wk Cert III + 1 yr paid work (2.0 yrs total)"
+      - label: "TRAINING"
+        style: grey
+        title: "SIT30821 Cert III in Commercial Cookery"
+        sub: "Includes 48 commercial kitchen service periods"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Fully in Indonesia"
+        sub: "Requires an operating commercial kitchen & qualified assessors"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482 (CSOL, with caveats) or DAMA"
+        sub: "Job offer required; regional DAMAs lower salary & English bars"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "None required"
+        sub: "Not first-priority under MD 121/122 (expect longer waits)"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Strongest Indonesian track record (4.4× penetration)"
+        sub: "Exempt from 482 assessment; fast 2.0-year Route C"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "Accor ANZ · Voyages (Ayers Rock Resort) · Minor Hotels · Australian Venue Co. · Sodexo"
+    source: "Source: Final Report §2.2.5, §2.3.2–2.3.3, §2.5; TAFE SA SIT30821; IMMI 18/039."
+
+  - key: chef
+    title: "Chef pathway (SIT40521)"
+    subtitle: "Trades & hospitality stream: #1 ranked occupation overall; Route B (experienced) only"
+    occupation: "Chef · ANZSCO 351311"
+    rows:
+      - label: "RECRUITMENT"
+        style: grey
+        title: "Route B — experienced chefs only"
+        sub: "1+ yr paid work for 482 (3+ yrs for PR); not suited to Route C"
+      - label: "TRAINING"
+        style: grey
+        title: "SIT40521 Cert IV in Kitchen Management"
+        sub: "RPL + gap training (Cert III/IV Commercial Cookery)"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Fully in Indonesia"
+        sub: "Delivered with an operating commercial kitchen"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482 (CSOL) → 186 PR, or DAMA"
+        sub: "Job offer before arrival; #1 Indonesian 482 occupation (268 grants)"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "None required"
+        sub: "Not first-priority under MD 121/122 (expect longer waits)"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Highest penetration (4.5×) & largest 482 volume"
+        sub: "135 Accor hotels in Indonesia can supply documented experience"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "Accor ANZ · Voyages (Ayers Rock Resort) · Minor Hotels · Australian Venue Co. · Sodexo"
+    source: "Source: Final Report §2.2.5, §2.3.2, §2.5; Home Affairs Indonesia profile; IMMI 18/039."
+
+  - key: mechanic
+    title: "Motor mechanics pathway (AUR30620 + EV units)"
+    subtitle: "Trades & hospitality stream: largest trade by 482 grants; Route B preferred by mapped dealers"
+    occupation: "Motor Mechanic (General) 321211 · Diesel Motor Mechanic 321212"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Route B — experienced mechanics"
+          sub: "1+ yr in a brand service centre; RPL + practical check"
+        right:
+          title: "Route C — SMK trainees"
+          sub: "52-wk Cert III + 1 yr paid work (2.0 yrs total)"
+      - label: "TRAINING"
+        style: grey
+        title: "AUR30620 Cert III + EV units (e.g. AURETH101)"
+        sub: "Light vehicle mechanical technology + battery EV depowering"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Mostly in Indonesia"
+        sub: "Working service centre needed [TBC: confirm with RTO]"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482 (CSOL) → 186 PR"
+        sub: "Job offer required; 1,953 grants Jul–Dec 2025; non-resources not P1"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "Employer induction & OEM programs"
+        sub: "Dealer master technician training on arrival"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Capable domestic pool; no 482 TRA assessment"
+        sub: "Indonesia beat the Philippines at Isuzu's world skills (§2.5.1)"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "Hino Australia dealer network · Scania Australia · Komatsu Australia"
+    source: "Source: Final Report §2.2.6, §2.5.1; Home Affairs BP0014; TAFE SA AUR30620; IMMI 18/039."
+
+  - key: painter
+    title: "Painters pathway (CPC30620)"
+    subtitle: "Trades & hospitality stream: Route B (experienced) or Route C (trainees, 2.8 years)"
+    occupation: "Painting Trades Worker · ANZSCO 332211"
+    rows:
+      - label: "RECRUITMENT"
+        kind: split
+        left:
+          title: "Route B — experienced painters"
+          sub: "1+ yr documented paid work (3+ yrs for PR); RPL + gap"
+        right:
+          title: "Route C — SMK trainees"
+          sub: "92-wk Cert III + 1 yr paid work (2.8 yrs total)"
+      - label: "TRAINING"
+        style: grey
+        title: "CPC30620 Cert III Painting and Decorating"
+        sub: "Full course including workplace evidence"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Mostly in Indonesia"
+        sub: "State licensing rules checked on arrival"
+      - label: "SKILLS\nASSESSMENT"
+        use: std_assess
+      - label: "ENGLISH"
+        use: std_english
+      - label: "VISA ROUTE"
+        style: blue
+        title: "Standard 482 (CSOL) → 186 PR"
+        sub: "Job offer before arrival; MD 121/122 priority [TBC: confirm list]"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "White Card + state requirements"
+        sub: "Obtained on arrival in Australia"
+      - label: "OUTCOME"
+        use: std_outcome
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Exempt from 482 assessment; 539k registered workers"
+        sub: "Large Indonesian construction pool to screen for formal payroll"
+    employers_label: "EXAMPLE\nEMPLOYERS"
+    employers: "[TBC: no mapped employers — dedicated search needed via HIA / Master Builders]"
+    source: "Source: Final Report §2.2.8, §2.3.2–2.3.3, §2.5; CRICOS CPC30620; IMMI 18/039."
+
+  - key: arrcs
+    title: "ARRCS case study — Indonesian care workforce model"
+    subtitle: "Live benchmark: offshore Cert III + Jakarta selection trips + Aged Care Labour Agreement"
+    occupation: "Personal Care Workers (4233) · Indonesian nursing graduates"
+    rows:
+      - label: "RECRUITMENT"
+        style: grey
+        title: "Talent Connect × Binawan University, Jakarta"
+        sub: "1,100 applicants for 25 places (cohort 2)"
+      - label: "TRAINING"
+        style: grey
+        title: "CHC33021 Cert III, online, up to 5 months"
+        sub: "UNE Partnerships + 120 placement hours in Indonesia"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Fully in Indonesia"
+        sub: "ARRCS recruiters travel to Jakarta to select candidates"
+      - label: "SKILLS\nASSESSMENT"
+        style: grey
+        title: "ANMAC (A$545)"
+        sub: "Qualification completed overseas, so assessment applies"
+      - label: "ENGLISH"
+        style: grey
+        title: "IELTS 5.0 overall (5.0 S/L, 4.5 R/W)"
+        sub: "5.5 overall for 186 permanent residence"
+      - label: "VISA ROUTE"
+        style: blue
+        title: "482 under Aged Care Industry Labour Agreement"
+        sub: "Job offer before arrival; 186 PR after 2 years' full-time work"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "ARRCS onboarding in remote NT & regional SA"
+        sub: "Police check + NDIS Worker Screening Check"
+      - label: "OUTCOME"
+        style: outline
+        title: "16 hired (cohort 1); ~22 expected (cohort 2)"
+        sub: "Seeded by A$153,500 Katalis grant; later cohorts self-funded"
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "Replicate offshore Cert III & selection trips"
+        sub: "Partner with Talent Connect; use employer-paid funding"
+    employers_label: "EMPLOYER"
+    employers: "ARRCS (Australian Regional and Remote Community Services), with Talent Connect & UNE"
+    source: "Source: Final Report §2.6.1 & Appendix F.1 (ARRCS / Talent Connect case study)."
+
+  - key: programmed
+    title: "Programmed case study — Filipino welding pipeline"
+    subtitle: "Live benchmark: on-hire labour agreement placing welders across host employers"
+    occupation: "Welders and Metal Fabricators (3223) · Philippines benchmark"
+    rows:
+      - label: "RECRUITMENT"
+        style: grey
+        title: "Philippine partners source candidates"
+        sub: "DMW-licensed channel; ~2 years of partner building"
+      - label: "TRAINING"
+        style: grey
+        title: "Experienced welders — no retraining"
+        sub: "Recognition of prior learning + accredited weld test"
+      - label: "CERTIFICATION"
+        style: grey
+        title: "Pre-departure weld test"
+        sub: "Practical verification before employer selection"
+      - label: "SKILLS\nASSESSMENT"
+        style: grey
+        title: "Mandatory TRA assessment for Filipino cohort"
+        sub: "Indonesians are exempt on the 482 (§2.2.2)"
+      - label: "ENGLISH"
+        style: grey
+        title: "About IELTS 5.0 (labour agreement)"
+        sub: "Stronger baseline English in the Philippines (EF EPI 569)"
+      - label: "VISA ROUTE"
+        style: blue
+        title: "482 under an on-hire labour agreement"
+        sub: "Valid Jun 2025 – Jun 2030; visas took 6–8 months"
+      - label: "ONSHORE\nTRAINING"
+        style: grey
+        title: "Programmed induction & pastoral care"
+        sub: "Employed by Programmed, placed with host clients"
+      - label: "OUTCOME"
+        style: outline
+        title: "10 workers placed"
+        sub: "2 started September 2025, 8 in early 2026"
+      - label: "LLV\nADVANTAGE"
+        style: orange
+        title: "LLV can be the Indonesian sourcing partner"
+        sub: "Second source country with no mandatory 482 TRA assessment"
+    employers_label: "EMPLOYER"
+    employers: "Programmed (PERSOL Group, on-hire labour agreement)"
+    source: "Source: Final Report §2.6.1 & Appendix F.2 (Programmed case study); IMMI 18/039."
