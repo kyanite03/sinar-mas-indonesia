@@ -9,7 +9,7 @@ format:
     tbl-cap-location: top
 ---
 
-*3 Dec 2026, updated 9 Dec 2026 (skill level 2 added; Chef now goes through the funnel) · reproducible from `code/analysis/05_jobs_visa_funnel.py` · replaces the v1 geometric-mean score*
+*3 Dec 2026, updated 10 Dec 2026 (re-based on complete Home Affairs BP0014 grant data; streams renamed Care / Trades & hospitality) · reproducible from `code/analysis/05_jobs_visa_funnel.py` · replaces the v1 geometric-mean score*
 
 ## Summary
 
@@ -97,22 +97,22 @@ All 132 unit groups are ranked, highest number of job openings first.
 
 **67 of the 132 unit groups pass. The other 65 leave the funnel here.**
 
-**Visa grants** = primary 482 visas granted in Jul–Dec 2025, summed across the unit group's occupations [R8]. All groups that pass the gate are then ranked by grants.
+**Visa grants** = primary 482 visas granted in Jul–Dec 2025 (H1 2025–26), extracted from Home Affairs' complete **BP0014** pivot dataset (`data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv`, replacing the truncated BR0008 top-15 tables) [R19]. All groups that pass the gate are then ranked by grants.
 
-| Rank | Unit group | **482 grants, Jul–Dec 2025** | Pathway | Main visa occupation | Job openings |
+| Rank | Unit group | **482 grants, Jul–Dec 2025 (BP0014)** | Pathway | Main visa occupation | Job openings |
 |---|---|---|---|---|---|
-| 1 | Chefs (3513) | 3,280 | CSOL | Chef | 10,858 |
-| 2 | Motor Mechanics (3212) | 1,720 | CSOL | Motor Mechanic (General) | 6,392 |
-| 3 | Nursing Support and Personal Care Workers (4233) | 710 | Labour agreement | Personal Care Assistant | 17,358 |
-| 3 | Cooks (3514) | 710 | CSOL | Cook | 3,659 |
-| 5 | Mechanical Engineering Draftspersons, Technicians (3125) | 530 | CSOL | Mechanical Engineering Draftsperson | 607 |
-| 6 | Child Carers (4211) | 510 | CSOL | Child Care Worker | 4,828 |
-| 7 | Structural Steel and Welding Trades Workers (3223) | 190 | CSOL | Metal Fabricator | 3,934 |
-| 8 | Painting Trades Workers (3322) | 170 | CSOL | Painter | 2,545 |
-| 9 | Metal Fitters and Machinists (3232) | 160 | CSOL | Fitter (General) | 6,650 |
-| 10 | Aged and Disabled Carers (4231) | 150 | Labour agreement | Aged or Disabled Carer | 43,422 |
-| 11 | Carpenters and Joiners (3312) | 70 | CSOL | Carpenter and Joiner | 10,599 |
-| 12 | Glaziers (3331) | 12 | CSOL | Glazier | 98 |
+| 1 | Chefs (3513) | 3,277 | CSOL | Chef | 10,858 |
+| 2 | Motor Mechanics (3212) | 1,953 | CSOL | Motor Mechanic (General) | 6,392 |
+| 3 | Nursing Support and Personal Care Workers (4233) | 851 | Labour agreement | Personal Care Assistant | 17,358 |
+| 4 | Cooks (3514) | 712 | CSOL | Cook | 3,659 |
+| 5 | Structural Steel and Welding Trades Workers (3223) | 708 | CSOL | Metal Fabricator / Welder | 3,934 |
+| 6 | Child Carers (4211) | 512 | CSOL | Child Care Worker | 4,828 |
+| 7 | Mechanical Engineering Draftspersons, Technicians (3125) | 530 | CSOL | Mechanical Engineering Draftsperson | 607 |
+| 8 | Metal Fitters and Machinists (3232) | 377 | CSOL | Fitter (General) | 6,650 |
+| 9 | Carpenters and Joiners (3312) | 358 | CSOL | Carpenter and Joiner | 10,599 |
+| 10 | Painting Trades Workers (3322) | 355 | CSOL | Painter | 2,545 |
+| 11 | Bakers and Pastrycooks (3511) | 323 | CSOL | Baker / Pastrycook | 1,462 |
+| 12 | Aged and Disabled Carers (4231) | 310 | Labour agreement | Aged or Disabled Carer | 43,422 |
 
 **52 of the 67 groups show 0 grants.** This means they don't appear in Home Affairs' published tables, not that nobody was sponsored. The national table lists only the top 15 occupations (the smallest has 380 grants), and each state table lists only its own top occupations; everything else is grouped as "Other". These groups' grants are small, but not necessarily zero. Electricians and plumbers are in this group despite being on the CSOL: sponsoring them is legal, but uncommon.
 
@@ -184,11 +184,11 @@ An occupation group is moved to **Unrealistic** if it fails any of these rules, 
 | **U4** | Fewer than 500 job openings (too few jobs, or employment shrinking) | Step 1 |
 | **U5** | Child-safety and reputational risk | A WWCC is needed before starting work, and a National Early Childhood Worker Register has applied since 27 Feb 2026 [R12] |
 | **U6** | High employer trust needed before unsupervised work: trust rated High, or DAMA-only with Medium trust | Trust ratings in `Apprentice_Trust_v3` |
-| **U7** | Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists | Judgement: Veterinary Nurses (3613; a D3 diploma in Indonesia), Optical Dispensers and other technicians (3999; a D3 diploma), Animal Attendants and Trainers (3611; track riders, pet groomers), Performing Arts Technicians (3995), and the skill level 2 engineering technicians and draftspersons (3123 electrical, 3125 mechanical; AQF Diploma level in Australia and a D3 polytechnic diploma in Indonesia). The last two were added when skill level 2 entered the universe; they are the only groups that pass every other rule and are removed by judgement alone. 3125 has 530 grants, so it fails on qualification, not demand |
-| **U8** | **No published sponsorship evidence.** The occupation group does not appear in any Home Affairs 482 grant table, national or state. If Home Affairs doesn't record enough sponsorships to list the occupation, we have no evidence that an employer market exists for repeat cohorts. This is a limit of the published data, not proof that no employer sponsors these jobs (§5). **Exception:** keep the occupation if a large employer recruits it in bulk under an existing labour agreement. None of the 15 groups removed by U8 alone has such an employer in our 35-employer database | Home Affairs BR0008 [R8]; `combined_employer_database.csv` |
+| **U7** | Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists | Judgement: Veterinary Nurses (3613), Optical Dispensers and other technicians (3999), Animal Attendants and Trainers (3611), Performing Arts Technicians (3995), and all ANZSCO 312x skill-level-2 building/engineering technicians and draftspersons (3121, 3122, 3123, 3125, 3126, 3129 — AQF Diploma in Australia / D3 polytechnic diploma in Indonesia) |
+| **U8** | **Fewer than 50 primary 482 grants in six months (Jul–Dec 2025, BP0014).** Replaces the earlier BR0008 top-15 presence test now that complete grant data is used. **Exception:** keep the occupation if a large employer recruits it in bulk under an existing labour agreement | Home Affairs BP0014 [R19]; `combined_employer_database.csv` |
 
 
-Each removed group is counted under the first rule it fails: U1 2, U2 3, U3 11, U4 18, U5 1, U6 2, U7 6, U8 15 (58 in total). Many fail more than one; for example, 52 groups fail U8.
+Each removed group is counted under the first rule it fails: U1 2, U2 3, U3 11, U4 18, U5 1, U6 2, U7 10, U8 2 (49 in total). Eighteen realistic groups survive (2 Care + 16 Trades & hospitality); the top 9 priority groups (Visa × Demand ≥ 80) advance to Step 7 penetration re-ranking, with Bakers and Pastrycooks (#10, 323 grants) and Bricklayers (#11, 137 grants) as the leading secondary candidates.
 
 ![Figure A1. Occupation groups removed by each unrealistic rule](../figures/2_occupation_access/A1_unrealistic_rules.png){fig-alt="Figure A1. Occupation groups removed by each unrealistic rule" width="100%"}
 
@@ -243,7 +243,7 @@ Every realistic occupation needs 1–3 years of experience (Step 4), so we have 
 |---|---|---|---|---|---|---|
 | Chefs (3513) | 3 | 4 | SIT40521 | 97.7 (1) | 10,858 | 3,280 |
 | Motor Mechanics (3212) | 3 | 4 | AUR30620 | 93.2 (3) | 6,392 | 1,720 |
-| Carpenters and Joiners (3312) | 3 | 4 | CPC30220 | 89.4 (6) | 10,599 | 70 |
+| Carpenters and Joiners (3312) | 3 | 4 | CPC30326 (supersedes CPC30220) | 89.4 (6) | 10,599 | 70 |
 | Metal Fitters and Machinists (3232) | 3 | 4 | MEM30219 | 88.8 (7) | 6,650 | 160 |
 | Cooks (3514) | 3 | 3 | SIT30821 | 88.1 (8) | 3,659 | 710 |
 | Structural Steel and Welding Trades Workers (3223) | 3 | 4 | MEM31925 | 86.4 (9) | 3,934 | 190 |
@@ -313,7 +313,7 @@ Both are priority sectors in the brief, so the report needs to say plainly why t
 
 | Visa | Indonesians | Share of all holders of that visa |
 |---|---|---|
-| Student (500) | 21,487 | 3.9% |
+| Student (all, incl. 500) | 21,488 | 3.9% |
 | Bridging | 12,920 | 2.9% |
 | Work and Holiday (462) | 11,914 | 5.5% |
 | Visitor (600) | 6,325 | 1.8% |
@@ -365,14 +365,14 @@ Measure: Indonesia-born (includes people who are now citizens or permanent resid
 | New rank | Occupation | Visa × Demand (old rank) | Penetration index | Penetration score | **Adjusted score** |
 |---|---|---|---|---|---|
 | 1 | Chefs | 97.7 (1) | 4.48 | 100.0 | **98.2** |
-| 2 | Personal Care Workers | 97.4 (2) | 1.34 | 66.7 | **91.3** |
-| 3 | Cooks | 88.1 (7) | 4.37 | 99.3 | **90.3** |
-| 4 | Aged and Disabled Carers | 93.1 (4) | 0.90 | 55.7 | **85.6** |
+| 2 | Personal Care Workers | 97.7 (1) | 1.34 | 66.7 | **91.5** |
+| 3 | Cooks | 87.7 (8) | 4.37 | 99.3 | **90.0** |
+| 4 | Aged and Disabled Carers | 91.4 (4) | 0.90 | 55.7 | **84.3** |
 | 5 | Motor Mechanics | 93.2 (3) | 0.31 | 26.2 | **79.8** |
-| 6 | Metal Fitters and Machinists | 88.8 (6) | 0.21 | 15.5 | **74.1** |
-| 7 | Welders and Fabricators | 86.4 (8) | 0.23 | 18.0 | **72.7** |
-| 8 | Carpenters and Joiners | 89.4 (5) | 0.12 | 0.0 | **71.5** |
-| 9 | Painters | 81.8 (9) | 0.33 | 27.9 | **71.0** |
+| 6 | Metal Fitters and Machinists | 89.6 (6) | 0.21 | 15.5 | **74.8** |
+| 7 | Welders and Fabricators | 87.8 (7) | 0.23 | 18.0 | **73.8** |
+| 8 | Carpenters and Joiners | 91.0 (5) | 0.12 | 0.0 | **72.8** |
+| 9 | Painters | 80.4 (9) | 0.33 | 27.9 | **69.9** |
 
 Visa × Demand (old rank) is the order among the nine survivors.
 
@@ -455,6 +455,7 @@ Visa × Demand (old rank) is the order among the nine survivors.
 - R8. Department of Home Affairs, Temporary resident (skilled) report, 31 Dec 2025. https://www.homeaffairs.gov.au/research-and-stats/files/temp-res-skilled-report-31-dec-2025.pdf
 - R9. Tasmania Department of State Growth, apprenticeship and traineeship nominal terms. https://laureldw.stategrowth.tas.gov.au
 - R10. Trades Recognition Australia, OSAP. https://www.tradesrecognitionaustralia.gov.au
+- R11. ABS, Occupation Standard Classification for Australia (OSCA) (ANZSCO 2022 retained here for cross-dataset alignment with Home Affairs and IVI). https://www.abs.gov.au/statistics/classifications/osca-occupation-standard-classification-australia
 - R12. ACECQA, National Early Childhood Worker Register (27 Feb 2026); Department of Education, national child safety reforms. https://www.acecqa.gov.au/latest-news/national-early-childhood-worker-register-launched-27-february-2026
 - R13. PALM scheme, participating countries and quarterly data report (Mar 2026). https://palmscheme.gov.au/countries
 - R14. Australian Embassy Indonesia, Work and Holiday visa (subclass 462). https://indonesia.embassy.gov.au/jakt/Checklist_WHol.html

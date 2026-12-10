@@ -1,0 +1,306 @@
+unit_group,title,grants_482_h1_2025_26,grants_482_fy_2025_26,grants_482_fy_2025_26_offshore,grants_482_fy_2025_26_indonesia,grants_482_fy_2024_25
+1111,Chief Executives and Managing Directors,128,291,163,0,250
+1112,General Managers,215,451,286,0,488
+1211,Aquaculture Farmers,3,3,1,0,5
+1212,Crop Farmers,5,6,2,0,57
+1213,Livestock Farmers,89,171,56,4,188
+1214,Mixed Crop and Livestock Farmers,1,1,1,0,17
+1215,Broadacre Crop Farmers,2,2,1,0,1
+1216,Horticultural Crop Growers,7,12,5,0,1
+1217,Mixed Production Farmers,3,4,3,0,0
+1311,"Advertising, Public Relations and Sales Managers",440,902,349,5,783
+1321,Corporate Services Managers,113,213,102,1,193
+1322,Finance Managers,160,377,172,6,341
+1323,Human Resource Managers,57,117,38,1,187
+1324,Policy and Planning Managers,22,42,32,1,10
+1325,Research and Development Managers,26,62,33,2,52
+1331,Construction Managers,155,354,166,2,356
+1332,Engineering Managers,175,384,255,6,352
+1333,"Importers, Exporters and Wholesalers",0,0,0,0,1
+1334,Manufacturers,0,0,0,0,13
+1335,Production Managers,135,267,100,5,225
+1336,Supply and Distribution Managers,201,445,164,7,363
+1341,Child Care Centre Managers,4,5,0,0,63
+1342,Health and Welfare Services Managers,13,23,10,0,33
+1343,School Principals,1,2,1,0,1
+1344,Other Education Managers,13,31,10,0,16
+1351,ICT Managers,239,488,263,2,505
+1399,Other Specialist Managers,191,336,131,2,328
+1411,Cafe and Restaurant Managers,383,519,60,11,1683
+1412,Caravan Park and Camping Ground Managers,1,1,1,0,4
+1413,Hotel and Motel Managers,132,325,32,13,267
+1414,Licensed Club Managers,20,31,2,1,3
+1419,Other Accommodation and Hospitality Managers,74,127,13,4,123
+1421,Retail Managers,166,652,95,28,71
+1491,"Amusement, Fitness and Sports Centre Managers",3,6,2,0,16
+1492,Call or Contact Centre and Customer Service Managers,52,81,14,1,274
+1493,Conference and Event Organisers,26,28,5,1,197
+1494,Transport Services Managers,36,79,12,1,73
+1499,"Other Hospitality, Retail and Service Managers",52,119,27,1,90
+2111,"Actors, Dancers and Other Entertainers",1,1,1,0,5
+2112,Music Professionals,1,2,0,0,4
+2113,Photographers,2,6,3,0,17
+2121,"Artistic Directors, and Media Producers and Presenters",1,5,3,0,6
+2122,"Authors, and Book and Script Editors",0,0,0,0,2
+2123,"Film, Television, Radio and Stage Directors",20,39,5,1,49
+2124,Journalists and Other Writers,20,47,19,1,66
+2211,Accountants,710,1724,372,44,1364
+2212,"Auditors, Company Secretaries and Corporate Treasurers",279,687,428,23,555
+2221,Financial Brokers,59,126,29,2,130
+2222,Financial Dealers,30,58,33,0,83
+2223,Financial Investment Advisers and Managers,71,133,49,2,137
+2231,Human Resource Professionals,388,725,88,7,782
+2232,ICT Trainers,0,0,0,0,11
+2233,Training and Development Professionals,9,22,13,0,3
+2241,"Actuaries, Mathematicians and Statisticians",142,301,102,10,213
+2242,"Archivists, Curators and Records Managers",1,1,0,0,25
+2243,Economists,6,7,4,0,24
+2244,Intelligence and Policy Analysts,1,1,1,0,8
+2245,Land Economists and Valuers,19,33,5,1,47
+2246,Librarians,0,0,0,0,1
+2247,Management and Organisation Analysts,545,1221,591,20,926
+2249,Other Information and Organisation Professionals,234,470,119,2,567
+2251,Advertising and Marketing Professionals,719,1617,265,39,1421
+2252,ICT Sales Professionals,283,596,136,5,619
+2253,Public Relations Professionals,49,99,13,1,113
+2254,Technical Sales Representatives,209,491,138,8,328
+2311,Air Transport Professionals,60,115,94,0,103
+2312,Marine Transport Professionals,82,113,55,0,119
+2321,Architects and Landscape Architects,31,57,12,0,45
+2322,Surveyors and Spatial Scientists,55,121,62,4,138
+2323,"Fashion, Industrial and Jewellery Designers",18,26,10,0,84
+2324,"Graphic and Web Designers, and Illustrators",83,162,21,4,232
+2325,Interior Designers,50,74,21,3,71
+2326,Urban and Regional Planners,16,31,6,1,15
+2331,Chemical and Materials Engineers,41,74,27,0,76
+2332,Civil Engineering Professionals,333,700,218,7,787
+2333,Electrical Engineers,206,432,203,2,373
+2334,Electronics Engineers,53,111,49,0,92
+2335,"Industrial, Mechanical and Production Engineers",403,781,266,17,712
+2336,Mining Engineers,73,159,73,15,199
+2339,Other Engineering Professionals,230,492,182,4,490
+2341,Agricultural and Forestry Scientists,7,20,9,0,45
+2341,"Agricultural, Fisheries and Forestry Scientists",11,25,7,1,14
+2342,"Chemists, and Food and Wine Scientists",38,70,17,4,99
+2343,Environmental Scientists,66,123,32,0,121
+2344,"Geologists, Geophysicists and Hydrogeologists",95,212,45,2,280
+2345,Life Scientists,40,124,57,2,116
+2346,Medical Laboratory Scientists,0,1,1,0,17
+2347,Veterinarians,74,159,82,0,116
+2349,Other Natural and Physical Science Professionals,19,40,21,4,48
+2411,Early Childhood (Pre-primary School) Teachers,103,282,45,6,141
+2412,Primary School Teachers,168,341,121,0,327
+2413,Middle School Teachers (Aus) / Intermediate School Teachers (NZ),3,9,3,1,3
+2414,Secondary School Teachers,255,489,273,1,500
+2415,Special Education Teachers,53,101,42,0,81
+2421,University Lecturers and Tutors,171,492,373,5,236
+2422,Vocational Education Teachers (Aus) / Polytechnic Teachers (NZ),5,11,2,0,5
+2491,Education Advisers and Reviewers,1,2,1,0,3
+2492,Private Tutors and Teachers,11,23,4,1,41
+2493,Teachers of English to Speakers of Other Languages,2,2,0,0,14
+2511,Dietitians,7,10,6,0,6
+2512,Medical Imaging Professionals,33,65,34,0,37
+2513,Occupational and Environmental Health Professionals,71,135,22,4,128
+2514,Optometrists and Orthoptists,1,4,2,0,4
+2515,Pharmacists,106,224,69,1,146
+2519,Other Health Diagnostic and Promotion Professionals,14,28,11,0,31
+2521,Chiropractors and Osteopaths,2,3,1,0,2
+2522,Complementary Health Therapists,4,10,1,0,12
+2523,Dental Practitioners,35,78,47,1,61
+2524,Occupational Therapists,123,222,147,2,197
+2525,Physiotherapists,225,480,167,0,366
+2526,Podiatrists,11,37,24,0,17
+2527,Speech Professionals and Audiologists,45,86,48,0,81
+2531,General Practitioners and Resident Medical Officers,2083,3809,2558,5,3417
+2532,Anaesthetists,36,76,52,0,52
+2533,Specialist Physicians,137,339,197,3,297
+2534,Psychiatrists,71,135,102,0,74
+2535,Surgeons,61,150,99,0,111
+2539,Other Medical Practitioners,247,539,332,0,407
+2541,Midwives,26,54,41,0,47
+2542,Nurse Educators and Researchers,3,3,1,0,0
+2543,Nurse Managers,3,5,2,0,1
+2544,Registered Nurses,821,1668,983,0,2151
+2611,ICT Business and Systems Analysts,649,1255,571,13,1532
+2612,Multimedia Specialists and Web Developers,53,134,16,3,179
+2613,Software and Applications Programmers,1387,2503,1175,15,3125
+2621,"Database and Systems Administrators, and ICT Security Specialists",195,355,174,2,382
+2631,Computer Network Professionals,151,275,121,6,333
+2632,ICT Support and Test Engineers,442,677,293,1,1353
+2633,Telecommunications Engineering Professionals,22,45,11,1,69
+2711,Barristers,1,1,0,0,0
+2712,Judicial and Other Legal Professionals,57,113,60,0,137
+2713,Solicitors,53,139,34,0,86
+2721,Counsellors,21,38,6,0,43
+2722,Ministers of Religion,90,153,55,1,138
+2723,Psychologists,47,83,23,0,63
+2724,Social Professionals,4,7,1,0,10
+2725,Social Workers,45,93,19,0,81
+2726,"Welfare, Recreation and Community Arts Workers",8,12,1,0,26
+3111,Agricultural Technicians,3,3,2,0,133
+3111,"Agricultural, Agritech and Aquaculture Technicians",69,137,45,1,24
+3112,Medical Technicians,42,95,29,2,104
+3113,Primary Products Inspectors,74,144,14,16,100
+3114,Science Technicians,51,109,14,8,126
+3121,"Architectural, Building and Surveying Technicians",178,370,80,2,295
+3122,Civil Engineering Draftspersons and Technicians,134,273,50,0,245
+3123,Electrical Engineering Draftspersons and Technicians,138,372,177,8,416
+3124,Electronic Engineering Draftspersons and Technicians,11,32,12,1,14
+3125,Mechanical Engineering Draftspersons and Technicians,555,1162,446,65,1130
+3126,Safety Inspectors,0,1,0,0,25
+3129,Other Building and Engineering Technicians,142,282,95,15,198
+3131,ICT Support Technicians,182,347,78,4,333
+3132,Telecommunications Technical Specialists,75,142,25,1,227
+3211,Automotive Electricians,102,189,100,12,227
+3212,Motor Mechanics,1953,3578,1374,35,3387
+3221,"Metal Casting, Forging and Finishing Trades Workers",16,28,13,0,11
+3222,Sheetmetal Trades Workers,70,117,27,1,127
+3223,Structural Steel and Welding Trades Workers,708,1650,603,12,1671
+3231,Aircraft Maintenance Engineers,194,412,220,4,241
+3232,Metal Fitters and Machinists,377,990,491,24,1161
+3233,Precision Metal Trades Workers,7,18,6,2,15
+3234,Toolmakers and Engineering Patternmakers,6,13,10,0,10
+3241,Panelbeaters,140,301,153,0,344
+3242,Vehicle Body Builders and Trimmers,71,134,100,0,102
+3243,Vehicle Painters,116,293,195,0,216
+3311,Bricklayers and Stonemasons,137,283,132,4,163
+3312,Carpenters and Joiners,358,887,115,0,850
+3321,Floor Finishers,24,88,39,0,62
+3322,Painting Trades Workers,355,721,125,3,646
+3331,Glaziers,88,173,88,2,160
+3332,Plasterers,88,181,75,3,196
+3333,Roof Tilers,22,39,9,0,31
+3334,Wall and Floor Tilers,125,300,117,2,294
+3341,Plumbers,174,442,163,0,466
+3411,Electricians,87,168,76,0,242
+3421,Airconditioning and Refrigeration Mechanics,97,175,73,0,178
+3422,Electrical Distribution Trades Workers,90,309,176,1,120
+3423,Electronics Trades Workers,139,275,94,6,318
+3424,Telecommunications Trades Workers,56,137,22,0,101
+3511,Bakers and Pastrycooks,323,654,168,18,747
+3512,Butchers and Smallgoods Makers,73,171,41,2,152
+3513,Chefs,3277,5794,528,263,6361
+3514,Cooks,712,1658,241,83,1554
+3611,Animal Attendants and Trainers,40,83,27,0,133
+3613,Veterinary Nurses,41,92,16,3,84
+3621,Florists,2,2,0,0,11
+3622,Gardeners,22,31,7,0,233
+3623,Greenkeepers,4,4,0,0,12
+3624,Nurserypersons,10,17,3,0,23
+3625,Arboriculture Workers,19,42,6,0,8
+3627,Landscape Gardeners and Irrigation Technicians,101,195,59,0,64
+3631,"Senior Aquaculture, Crop and Forestry Workers",5,8,2,0,3
+3632,Senior Livestock Farm Workers,1,1,1,0,1
+3911,Hairdressers,261,627,143,1,564
+3921,Print Finishers and Screen Printers,11,14,8,1,12
+3922,Graphic Pre-press Trades Workers,2,7,0,1,1
+3923,Printers,30,48,14,0,33
+3931,Canvas and Leather Goods Makers,1,1,0,0,1
+3932,Clothing Trades Workers,1,1,0,0,7
+3933,Upholsterers,10,22,4,0,28
+3941,Cabinetmakers,64,132,39,1,160
+3942,Wood Machinists and Other Wood Trades Workers,30,68,23,0,46
+3991,Boat Builders and Shipwrights,23,39,7,0,32
+3992,"Chemical, Gas, Petroleum and Power Generation Plant Operators",12,46,32,4,35
+3994,Jewellers,0,0,0,0,14
+3995,Performing Arts Technicians,21,36,7,1,39
+3996,Signwriters,17,33,12,0,43
+3999,Other Miscellaneous Technicians and Trades Workers,53,97,39,2,15
+4111,Ambulance Officers and Paramedics,22,28,17,0,33
+4112,"Dental Hygienists, Technicians and Therapists",51,92,19,0,112
+4113,Diversional Therapists,12,27,2,0,20
+4114,Enrolled and Mothercraft Nurses,94,202,33,0,88
+4116,Massage Therapists,32,95,11,1,97
+4117,Welfare Support Workers,293,540,92,0,547
+4211,Child Carers,512,1053,140,33,430
+4231,Aged and Disabled Carers,310,531,103,2,401
+4232,Dental Assistants,12,14,1,0,11
+4233,Nursing Support and Personal Care Workers,851,1301,178,27,1339
+4311,Bar Attendants and Baristas,22,33,3,5,19
+4312,Cafe Workers,0,2,0,0,1
+4313,Gaming Workers,0,0,0,0,3
+4314,Hotel Service Managers,47,104,16,11,26
+4315,Waiters,18,28,8,0,37
+4319,Other Hospitality Workers,0,0,0,0,3
+4412,Fire and Emergency Workers,1,1,1,1,1
+4422,Security Officers and Guards,4,8,1,0,2
+4511,Beauty Therapists,37,104,24,1,24
+4512,Driving Instructors,0,1,1,0,1
+4513,Funeral Workers,2,2,1,0,0
+4514,"Gallery, Museum and Tour Guides",9,13,5,0,8
+4516,Tourism and Travel Advisers,16,24,3,0,2
+4517,Travel Attendants,0,0,0,0,2
+4518,Other Personal Service Workers,32,51,15,3,62
+4523,"Sports Coaches, Instructors and Officials",65,113,6,1,174
+4524,Sportspersons,1,3,1,0,5
+5111,"Contract, Program and Project Administrators",313,783,141,14,604
+5121,Office Managers,125,360,50,11,26
+5122,Practice Managers,1,3,0,0,2
+5211,Personal Assistants,2,3,1,0,1
+5212,Secretaries,18,41,6,0,10
+5311,General Clerks,7,11,2,0,8
+5421,Receptionists,5,9,1,3,3
+5511,Accounting Clerks,8,10,2,0,6
+5512,Bookkeepers,4,5,3,0,4
+5513,Payroll Clerks,1,1,0,0,0
+5522,Credit and Loans Officers (Aus)/Finance Clerks (NZ),2,2,0,0,3
+5911,Purchasing and Supply Logistics Clerks,1,2,0,0,0
+5991,Conveyancers and Legal Executives,1,2,0,0,0
+5995,Inspectors and Regulatory Officers,1,1,0,0,0
+5996,"Insurance Investigators, Loss Adjusters and Risk Surveyors",18,57,20,0,42
+5999,Other Miscellaneous Clerical and Administrative Workers,3,5,0,1,2
+6112,Insurance Agents,45,81,13,5,48
+6113,Sales Representatives,1,4,1,0,1
+6121,Real Estate Sales Agents,10,13,1,0,32
+6211,Sales Assistants (General),2,3,0,0,1
+6215,Retail Supervisors,44,55,17,3,63
+6392,Retail and Wool Buyers,49,121,25,4,129
+7112,Industrial Spraypainters,0,0,0,0,19
+7115,Plastics and Rubber Production Machine Operators,5,11,6,2,32
+7117,Textile and Footwear Production Machine Operators,0,1,0,0,0
+7119,Other Machine Operators,5,6,2,0,1
+7121,"Crane, Hoist and Lift Operators",1,2,2,0,3
+7122,"Drillers, Miners and Shot Firers",3,9,2,0,19
+7123,Engineering Production Workers,1,1,0,0,2
+7129,Other Stationary Plant Operators,4,8,1,0,5
+7211,"Agricultural, Forestry and Horticultural Plant Operators",25,33,8,1,39
+7212,Earthmoving Plant Operators,16,25,7,0,30
+7213,Forklift Drivers,24,32,12,2,20
+7219,Other Mobile Plant Operators,2,5,0,0,9
+7312,Bus and Coach Drivers,17,19,17,0,29
+7321,Delivery Drivers,6,7,1,0,1
+7331,Truck Drivers,98,161,38,0,71
+7411,Storepersons,9,11,2,2,10
+8111,Car Detailers,2,3,1,0,4
+8112,Commercial Cleaners,12,14,3,1,2
+8114,Housekeepers,7,8,1,0,3
+8116,Other Cleaners,2,2,1,0,0
+8211,Building and Plumbing Labourers,0,1,0,0,0
+8212,Concreters,1,1,0,0,0
+8217,Structural Steel Construction Workers,22,38,16,0,126
+8219,Other Construction and Mining Labourers,2,2,0,0,7
+8311,Food and Drink Factory Workers,4,6,2,0,4
+8312,"Meat Boners and Slicers, and Slaughterers",0,0,0,0,4
+8313,"Meat, Poultry and Seafood Process Workers",10,15,4,6,10
+8321,Packers,5,5,0,0,0
+8393,Product Quality Controllers,0,0,0,0,5
+8411,Aquaculture Workers,1,1,0,0,0
+8412,Crop Farm Workers,3,3,0,0,22
+8415,Livestock Farm Workers,0,0,0,0,2
+8416,Mixed Crop and Livestock Farm Workers,0,0,0,0,1
+8419,"Other Farm, Forestry and Garden Workers",0,0,0,0,14
+8421,Aquaculture Workers,6,8,5,0,0
+8422,Crop Farm Workers,14,19,8,0,6
+8423,Livestock Farm Workers,2,4,0,0,0
+8424,Mixed Production Farm Workers,1,3,1,0,3
+8431,Forestry and Logging Workers,1,1,0,0,0
+8432,Garden Labourers,0,1,0,0,0
+8434,Forestry and Garden Workers,1,1,1,0,0
+8439,Other Forestry and Garden Workers,2,7,3,0,1
+8512,Food Trades Assistants,1,2,0,0,1
+8513,Kitchenhands,2,7,5,0,0
+8992,Deck and Fishing Hands,67,106,72,39,113
+8993,Handypersons,1,1,0,0,3
+8994,Motor Vehicle Parts and Accessories Fitters,18,27,21,0,11
+8999,Other Miscellaneous Labourers,2,6,2,0,6
+,Not Specified,1023,2089,1270,105,1917

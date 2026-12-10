@@ -1,6 +1,6 @@
 """Step 6 - RTO partner ranking, Route B suitability and Route C time to visa-ready.
 
-The school has two streams: unskilled (care) and skilled (chefs, cooks, trades). The skilled stream has two
+The school has two streams: Care stream (no prior paid work required) and Trades & hospitality stream (chefs, cooks, trades). The Trades & hospitality stream has two
 entry routes to the same visa and employers: Route B (experienced workers, RPL) and Route C (trainees plus
 a year of documented paid work).
 
@@ -82,11 +82,11 @@ c["total_years"] = (c.total_weeks / 52).round(1)
 c["suited_to_stream_c"] = c.total_weeks.notna()
 c.to_csv(os.path.join(OUT, "stream_c_time_to_visa.csv"), index=False)
 
-# ---- check against the published figures (updated 9 Dec 2026: nine final occupations, Chef weighted by its rank) ----
+# ---- check against the published figures (updated 10 Dec 2026: BP0014 complete grant re-base, 9 priority occupations) ----
 pub_cov = {"CQUniversity": 16.5, "Holmesglen Institute": 15.5, "University of New England (UNE)": 14.0, "Melbourne Polytechnic": 13.0, "CDU TAFE": 29.0, "TAFE Queensland": 25.0, "The Gordon Institute of TAFE": 3.5, "Box Hill Institute": 16.5, "William Angliss Institute": 16.0, "South Metropolitan TAFE": 22.5, "North Metropolitan TAFE": 22.5, "Kangan Institute": 12.0, "South Regional TAFE": 21.0, "Central Regional TAFE": 0.0, "North Regional TAFE": 0.0}
 for p, v in pub_cov.items():
     assert rto.loc[rto.provider == p, "coverage_score"].item() == v, p
-pub_sb = {"Cooks": 82.7, "Motor Mechanics": 77.4, "Metal Fitters and Machinists": 62.0, "Structural Steel and Welding Trades Workers": 61.4, "Carpenters and Joiners": 60.8, "Painting Trades Workers": 60.5}
+pub_sb = {"Cooks": 82.5, "Motor Mechanics": 77.4, "Metal Fitters and Machinists": 62.4, "Structural Steel and Welding Trades Workers": 61.9, "Carpenters and Joiners": 61.4, "Painting Trades Workers": 60.0}
 for t, v in pub_sb.items():
     assert sb.loc[sb.occupation == t, "suitability"].item() == v, t
 print(rto[["rank", "provider", "tier", "coverage_score"]].to_string(index=False))

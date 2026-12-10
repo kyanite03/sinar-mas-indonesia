@@ -86,19 +86,20 @@ save(fig, "1_opportunity/00c_state_shares.png", "NSW and WA take two-thirds of I
 f35 = pd.read_csv(J("outputs", "ranking", "step3_5_visa_x_demand_categorised.csv"))
 n379 = len(pd.read_csv(J("outputs", "screen", "academy_occupation_scores.csv")))
 n122 = len(pd.read_csv(J("outputs", "ranking", "step1_demand_all_unit_groups.csv")))
-n57 = int(f35.has_pathway.sum()); n8 = int(f35.final_group.isin(["Skilled", "Unskilled"]).sum())
+n57 = int(f35.has_pathway.sum()); n_real = int(f35.final_group.isin(["Trades & hospitality", "Care", "Skilled", "Unskilled"]).sum())
+n_fin = len(pd.read_csv(J("outputs", "ranking", "occupation_rerank_penetration.csv")))
 st = [f"{n379} occupations, skill levels 2–5\n(Step 0: 6-digit ANZSCO)", f"{n122} unit groups\n(Step 0 grouping; Step 1 ranks by demand)",
-      f"{n57} with a visa pathway\n(Step 2; Step 3 scores Visa × Demand)", f"{n8} realistic groups\n(Step 4 sorts; Step 5 rules remove {n57 - n8})",
-      f"{n8} groups re-ranked\n(Step 6 supply check; Step 7 penetration)"]
-v = [n379, n122, n57, n8, n8]
+      f"{n57} with a visa pathway\n(Step 2; Step 3 scores Visa × Demand)", f"{n_real} realistic groups\n(Step 4 sorts; Step 5 rules remove {n57 - n_real})",
+      f"{n_fin} priority groups re-ranked\n(Visa × Demand ≥ 80; Step 6 supply; Step 7 penetration)"]
+v = [n379, n122, n57, n_real, n_fin]
 fig, ax = plt.subplots(figsize=(8, 3.8)); hbar(ax, st, v, [SEQ[2], SEQ[3], SEQ[4], SEQ[5], SEQ[6]])
 ax.set_xticks([])
-save(fig, "2_occupation_access/03_funnel.png", f"Only {n8} of {n379} occupations pass every demand, visa and realism test",
-     "Only steps that remove occupations change the count; Steps 1, 3, 4 and 6 rank or check without removing")
+save(fig, "2_occupation_access/03_funnel.png", f"{n_real} of {n379} occupations pass every test; {n_fin} priority groups lead on scale",
+     "BP0014 complete 482 grants (Jul–Dec 2025). Secondary groups (#10–18, led by Bakers and Bricklayers) sit below the ≥80 priority cut")
 
 # 2 rules
-RULE = {"U4": "U4 fewer than 500 job openings", "U3": "U3 fewer than 5,000 employed", "U8": "U8 no published sponsorship",
-        "U7": "U7 no Indonesian training route", "U2": "U2 DAMA-only, gate failed", "U1": "U1 licence + onshore assessment",
+RULE = {"U4": "U4 fewer than 500 job openings", "U3": "U3 fewer than 5,000 employed", "U8": "U8 fewer than 50 grants (6 mo)",
+        "U7": "U7 diploma/degree or no ID route", "U2": "U2 DAMA-only, gate failed", "U1": "U1 licence + onshore assessment",
         "U6": "U6 high employer trust", "U5": "U5 child safety"}
 first = f35.unrealistic_reason.dropna().str.extract(r"(U\d)")[0].value_counts()
 r = [(RULE[k], int(n)) for k, n in first.sort_values(ascending=False, kind="stable").items()]
@@ -156,18 +157,18 @@ fig, ax = plt.subplots(figsize=(8, 3.6))
 hbar(ax, [a for a, _ in vb], [b for _, b in vb], [ORANGE if "482" in a else SEQ[3] for a, _ in vb], xlabel="Indonesian citizens holding the visa, 30 Sep 2026")
 save(fig, "1_opportunity/01_temp_visas.png", f"Only {n482:,} of {bp_total:,} Indonesian temporary visa holders are sponsored", "Home Affairs BP0019; 482 highlighted")
 
-# 6 SSW
+# 6 SSW (upgraded to ISA June 2026 official primary release: 107,242 Indonesian SSW(i) holders)
 SWL = {"Caregiving": "Caregiving → care workers", "Food and beverage manufacturing": "Food & beverage mfg → (bakers, butchers; removed)",
-       "Agriculture": "Agriculture → (farm work; no route)", "Industrial manufacturing": "Industrial manufacturing → fitters, welders",
+       "Agriculture": "Agriculture → (farm work; no route)", "Industrial product manufacturing": "Industrial manufacturing → fitters, welders",
        "Construction": "Construction → carpenters, painters", "Food service": "Food service → cooks",
-       "Shipbuilding and marine industry": "Shipbuilding → welders, fabricators", "Automobile maintenance": "Automobile maintenance → mechanics"}
-ssw = pd.read_csv(J("international", "japan_ssw_indonesians_jun2025.csv"))
-ssw_total = int(ssw.loc[ssw.ssw_field == "All fields (total)", "indonesian_holders"].item())
-ssw = ssw[ssw.ssw_field != "All fields (total)"].sort_values("indonesian_holders", ascending=False)
-sw = [(SWL[f], int(n)) for f, n in zip(ssw.ssw_field, ssw.indonesian_holders)]
+       "Shipbuilding and ship machinery": "Shipbuilding → welders, fabricators", "Automotive repair and maintenance": "Automobile maintenance → mechanics"}
+ssw = pd.read_csv(J("international", "japan_ssw_indonesians_jun2026.csv"))
+ssw_total = int(ssw.loc[ssw.field_en == "TOTAL", "indonesia_ssw1_jun2026"].item())
+ssw = ssw[ssw.field_en.isin(SWL.keys())].sort_values("indonesia_ssw1_jun2026", ascending=False)
+sw = [(SWL[f], int(n)) for f, n in zip(ssw.field_en, ssw.indonesia_ssw1_jun2026)]
 fig, ax = plt.subplots(figsize=(8.5, 4))
-hbar(ax, [a for a, _ in sw], [b for _, b in sw], [SEQ[2] if "removed" in a or "no route" in a else BLUE for a, _ in sw], xlabel="Indonesian Specified Skilled Workers in Japan, June 2025")
-save(fig, "4_worker_supply/18_ssw_supply.png", f"{ssw_total:,} Indonesians work in Japan's tested skilled-worker scheme", "Proxy for experienced, tested workers in their 20s; pale bars are fields outside our final list")
+hbar(ax, [a for a, _ in sw], [b for _, b in sw], [SEQ[2] if "removed" in a or "no route" in a else BLUE for a, _ in sw], xlabel="Indonesian Specified Skilled Workers in Japan, June 2026")
+save(fig, "4_worker_supply/18_ssw_supply.png", f"{ssw_total:,} Indonesians work in Japan's tested skilled-worker scheme", "Proxy for experienced, tested workers in their 20s (ISA Jun 2026); pale bars are fields outside our final list")
 
 # 7 RTO
 RS = {"Holmesglen Institute": "Holmesglen", "University of New England (UNE)": "UNE", "The Gordon Institute of TAFE": "The Gordon",
@@ -190,12 +191,12 @@ BS = {"Metal Fitters and Machinists": "Metal Fitters", "Structural Steel and Wel
 sbd = pd.read_csv(J("outputs", "rto", "stream_b_suitability.csv")).sort_values("rank")
 sb = [(BS.get(o, o), float(v)) for o, v in zip(sbd.occupation, sbd.suitability)]
 fig, ax = plt.subplots(figsize=(8, 3.2)); hbar(ax, [a for a, _ in sb], [b for _, b in sb], BLUE, fmt="{:.1f}", xlabel="Route B suitability score (0–100)")
-save(fig, "3_delivery_model/05_streamB.png", "Skilled stream, Route B (experienced workers): Cooks and Mechanics fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence")
+save(fig, "3_delivery_model/05_streamB.png", "Trades & hospitality stream, Route B (experienced): Cooks and Mechanics fit best", "50% final occupation score + 25% Indonesian supply evidence + 25% RTO evidence")
 
 # 9 stream C
 scd = pd.read_csv(J("outputs", "rto", "stream_c_time_to_visa.csv"))
 scd = scd[scd.suited_to_stream_c]
-sc = [("Care (unskilled stream) benchmark" if o.startswith("Care") else o, int(a), int(b)) for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
+sc = [("Care stream benchmark" if o.startswith("Care") else o, int(a), int(b)) for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
 fig, ax = plt.subplots(figsize=(8, 3.9)); y = list(range(len(sc)))[::-1]
 cols = ["#9c9c9c" if o.startswith("Care") else BLUE for o, _, _ in sc]
 ax.barh(y, [a for _, a, _ in sc], color=cols, height=0.6, edgecolor="white", lw=2, label="Certificate III course, incl. placement")
@@ -205,7 +206,7 @@ ax.set_yticks(y); ax.set_yticklabels([a for a, _, _ in sc]); ax.tick_params(axis
 ax.set_xticks([]); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, 200)
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=BLUE, label="Certificate III course, incl. placement"), Patch(color=SEQ[1], label="Paid work needed for the 482 (1 year)")], frameon=False, loc="upper center", bbox_to_anchor=(0.5,-0.22), ncol=2, fontsize=8.5)
-save(fig, "3_delivery_model/06_streamC.png", "Skilled stream, Route C (trainees): Cooks and Mechanics fastest, at 2 years", "Grey bar: care (unskilled stream), for comparison. Metal Fitters and Chef excluded (apprenticeship-only; Cert IV)")
+save(fig, "3_delivery_model/06_streamC.png", "Trades & hospitality stream, Route C (trainees): Cooks and Mechanics fastest, at 2 years", "Grey bar: Care stream benchmark, for comparison. Metal Fitters and Chef excluded (apprenticeship-only; Cert IV)")
 
 # 19 migrant worker placements by occupation (BP2MI, Laporan Publikasi Data PMI Januari s.d. Desember 2024, occupation table)
 po = pd.read_csv(J("indonesia", "placements_by_occupation_2024.csv"))
@@ -234,10 +235,11 @@ fig, ax = plt.subplots(figsize=(8, 3.6))
 hbar(ax, [a for a, _ in md], [b for _, b in md], BLUE, xlabel="Indonesian migrant workers placed, 2024")
 save(fig, "4_worker_supply/20_pmi_destinations.png", f"{pmi_total:,} registered placements abroad in 2024, led by East Asia", f"BP2MI placements by destination (Kemnaker Satudata). Australia ({n_aus}) not shown: sources conflict")
 
-# 22 risk matrix (draft ratings, code/analysis/07_risk_register.py)
-rk = pd.read_csv(J("outputs", "risk", "risk_register.csv"))
+# 22 risk matrix (key risks, code/analysis/07_risk_register.py)
+rk_all = pd.read_csv(J("outputs", "risk", "risk_register.csv"))
+rk = rk_all[rk_all.key_risk == True].copy() if "key_risk" in rk_all.columns else rk_all.copy()
 LIK, IMP = ["Low", "Medium", "High"], ["Low", "Low–medium", "Medium", "High"]
-fig = plt.figure(figsize=(11, 5.8)); ax = fig.add_axes([0.1, 0.12, 0.47, 0.7])
+fig = plt.figure(figsize=(11.5, 6.4)); ax = fig.add_axes([0.09, 0.12, 0.45, 0.72])
 for i in range(len(IMP)):
     for j in range(len(LIK)):
         sc = (i + 1) * (j + 1)
@@ -245,20 +247,20 @@ for i in range(len(IMP)):
         ids = rk[(rk.impact == IMP[i]) & (rk.likelihood == LIK[j])].id.tolist()
         dark = sc // 2 >= 4
         for k, rid in enumerate(ids):
-            ax.text(i + 0.18 + (k % 3) * 0.32, j + 0.75 - (k // 3) * 0.26, rid, ha="center", va="center", fontsize=9.5,
+            ax.text(i + 0.18 + (k % 3) * 0.32, j + 0.78 - (k // 3) * 0.24, rid, ha="center", va="center", fontsize=8.8,
                     fontweight="bold", color="white" if dark else INK)
 ax.set_xlim(0, len(IMP)); ax.set_ylim(0, len(LIK))
 ax.set_xticks([i + 0.5 for i in range(len(IMP))]); ax.set_xticklabels(IMP)
 ax.set_yticks([j + 0.5 for j in range(len(LIK))]); ax.set_yticklabels(LIK)
 ax.tick_params(length=0); ax.set_xlabel("Impact"); ax.set_ylabel("Likelihood")
 for sp in ax.spines.values(): sp.set_visible(False)
-key = rk.sort_values(["score", "id"], ascending=[False, True], key=lambda c: c.str[1:].astype(int) if c.name == "id" else c)
-y0 = 0.84
-fig.text(0.6, y0, "Key (highest rated first)", fontsize=10, fontweight="bold", color=INK, va="top")
+key = rk.sort_values(["score", "id"], ascending=[False, True])
+y0 = 0.85
+fig.text(0.57, y0, f"Key risks ({len(rk)} shown; {len(rk_all) - len(rk)} secondary + WS1 in Appendix H)", fontsize=9.5, fontweight="bold", color=INK, va="top")
 for n, (_, r) in enumerate(key.iterrows()):
-    fig.text(0.6, y0 - 0.04 * (n + 1), f"{r.id}  {r.label}", fontsize=8.8, color=INK, va="top")
-save(fig, "5_risks/22_risk_matrix.png", f"Risk matrix: {int(((rk.likelihood == 'High') & (rk.impact == 'High')).sum())} risks rated high likelihood and high impact",
-     "Ratings against the Appendix A.6 definitions (Indonesian side); Australian demand risks still to be added. Details: risk register")
+    fig.text(0.57, y0 - 0.036 * (n + 1), f"{r.id:3s}  {r.label}", fontsize=8.3, color=INK, va="top")
+save(fig, "5_risks/22_risk_matrix.png", f"Key risk matrix: {int(((rk.likelihood == 'High') & (rk.impact == 'High')).sum())} critical high-likelihood, high-impact risks",
+     "20 key WS2 risks plotted against Appendix A.6 scales; 8 secondary WS2 risks and 16 WS1 demand/data risks are in Appendix H")
 
 # 16 provincial unemployment map, February 2026 (needs geopandas)
 # Data:       data/indonesia/04_activity_by_province_2008-2026.csv  (BPS Sakernas, period 2026-02)

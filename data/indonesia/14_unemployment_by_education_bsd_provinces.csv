@@ -1,0 +1,233 @@
+domain,province,var_id,var_title,metric,year,period,education,breakdown,value
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,<= SD,Perkotaan,3.79
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,<= SD,Perkotaan,3.47
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,<= SD,Perdesaan,0.91
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,<= SD,Perdesaan,4.54
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,<= SD,Perkotaan+Perdesaan,2.71
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,<= SD,Perkotaan+Perdesaan,3.84
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMP,Perkotaan,6.78
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMP,Perkotaan,3.67
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMP,Perdesaan,15.45
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMP,Perdesaan,9.05
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMP,Perkotaan+Perdesaan,9.35
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMP,Perkotaan+Perdesaan,5.67
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMA,Perkotaan,8.52
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMA,Perkotaan,7.69
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMA,Perdesaan,18.4
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMA,Perdesaan,18.02
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMA,Perkotaan+Perdesaan,9.34
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMA,Perkotaan+Perdesaan,9.03
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMK,Perkotaan,8.8
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMK,Perkotaan,9.47
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMK,Perdesaan,12.26
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMK,Perdesaan,23.38
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,SMK,Perkotaan+Perdesaan,8.97
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,SMK,Perkotaan+Perdesaan,10.13
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Diploma I/II/III,Perkotaan,2.53
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Diploma I/II/III,Perkotaan,5.08
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Diploma I/II/III,Perdesaan,0
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Diploma I/II/III,Perdesaan,21.67
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Diploma I/II/III,Perkotaan+Perdesaan,2.03
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Diploma I/II/III,Perkotaan+Perdesaan,6.66
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Universitas,Perkotaan,5.48
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Universitas,Perkotaan,5.06
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Universitas,Perdesaan,0
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Universitas,Perdesaan,8.01
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Universitas,Perkotaan+Perdesaan,5.16
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Universitas,Perkotaan+Perdesaan,5.29
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Jumlah,Perkotaan,6.65
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Jumlah,Perkotaan,6.19
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Jumlah,Perdesaan,6.62
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Jumlah,Perdesaan,8.79
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Februari,Jumlah,Perkotaan+Perdesaan,6.64
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2025,Agustus,Jumlah,Perkotaan+Perdesaan,6.69
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,<= SD,Perkotaan,3.79
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,<= SD,Perkotaan,2.49
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,<= SD,Perdesaan,1.57
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,<= SD,Perdesaan,2.72
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,<= SD,Perkotaan+Perdesaan,2.83
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,<= SD,Perkotaan+Perdesaan,2.58
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMP,Perkotaan,5.66
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMP,Perkotaan,6.7
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMP,Perdesaan,13.37
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMP,Perdesaan,8.05
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMP,Perkotaan+Perdesaan,7.73
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMP,Perkotaan+Perdesaan,7.04
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMA,Perkotaan,8.41
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMA,Perkotaan,8.71
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMA,Perdesaan,19.92
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMA,Perdesaan,15.24
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMA,Perkotaan+Perdesaan,9.73
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMA,Perkotaan+Perdesaan,9.61
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMK,Perkotaan,11.92
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMK,Perkotaan,10.75
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMK,Perdesaan,23.65
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMK,Perdesaan,21.79
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,SMK,Perkotaan+Perdesaan,12.85
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,SMK,Perkotaan+Perdesaan,11.58
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Diploma I/II/III,Perkotaan,9.1
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Diploma I/II/III,Perkotaan,3.6
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Diploma I/II/III,Perdesaan,0
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Diploma I/II/III,Perdesaan,0
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Diploma I/II/III,Perkotaan+Perdesaan,8.49
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Diploma I/II/III,Perkotaan+Perdesaan,3.4
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Universitas,Perkotaan,6.23
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Universitas,Perkotaan,5.06
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Universitas,Perdesaan,0
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Universitas,Perdesaan,7.84
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Universitas,Perkotaan+Perdesaan,5.91
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Universitas,Perkotaan+Perdesaan,5.22
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Jumlah,Perkotaan,7.09
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Jumlah,Perkotaan,6.66
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Jumlah,Perdesaan,6.78
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Jumlah,Perdesaan,6.74
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Februari,Jumlah,Perkotaan+Perdesaan,7.02
+3600,Banten,1011,Tingkat Pengangguran Terbuka (TPT) Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,tpt_pct,2024,Agustus,Jumlah,Perkotaan+Perdesaan,6.68
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,<= SD,Perkotaan,46672
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,<= SD,Perkotaan,41682
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,<= SD,Perdesaan,6716
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,<= SD,Perdesaan,28640
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,<= SD,Perkotaan+Perdesaan,53388
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,<= SD,Perkotaan+Perdesaan,70322
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMP,Perkotaan,52846
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMP,Perkotaan,37752
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMP,Perdesaan,50752
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMP,Perdesaan,21611
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMP,Perkotaan+Perdesaan,103598
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMP,Perkotaan+Perdesaan,59363
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMA,Perkotaan,112613
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMA,Perkotaan,100091
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMA,Perdesaan,22167
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMA,Perdesaan,35098
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMA,Perkotaan+Perdesaan,134780
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMA,Perkotaan+Perdesaan,135189
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMK,Perkotaan,80776
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMK,Perkotaan,95483
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMK,Perdesaan,5992
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMK,Perdesaan,11668
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,SMK,Perkotaan+Perdesaan,86768
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,SMK,Perkotaan+Perdesaan,107151
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Diploma I/II/III,Perkotaan,2103
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Diploma I/II/III,Perkotaan,4999
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Diploma I/II/III,Perdesaan,2243
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Diploma I/II/III,Perkotaan+Perdesaan,2103
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Diploma I/II/III,Perkotaan+Perdesaan,7242
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Universitas,Perkotaan,32076
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Universitas,Perkotaan,29245
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Universitas,Perdesaan,3844
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Universitas,Perkotaan+Perdesaan,32076
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Universitas,Perkotaan+Perdesaan,33089
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Jumlah,Perkotaan,327086
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Jumlah,Perkotaan,309252
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Jumlah,Perdesaan,85627
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Jumlah,Perdesaan,103104
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Februari,Jumlah,Perkotaan+Perdesaan,412713
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2025,Agustus,Jumlah,Perkotaan+Perdesaan,412356
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,<= SD,Perkotaan,44846
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,<= SD,Perkotaan,28105
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,<= SD,Perdesaan,13957
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,<= SD,Perdesaan,21357
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,<= SD,Perkotaan+Perdesaan,58803
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,<= SD,Perkotaan+Perdesaan,49462
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMP,Perkotaan,43199
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMP,Perkotaan,55695
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMP,Perdesaan,37398
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMP,Perdesaan,22905
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMP,Perkotaan+Perdesaan,80597
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMP,Perkotaan+Perdesaan,78600
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMA,Perkotaan,95241
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMA,Perkotaan,113702
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMA,Perdesaan,29108
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMA,Perdesaan,31954
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMA,Perkotaan+Perdesaan,124349
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMA,Perkotaan+Perdesaan,145656
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMK,Perkotaan,95987
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMK,Perkotaan,87609
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMK,Perdesaan,16449
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMK,Perdesaan,14436
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,SMK,Perkotaan+Perdesaan,112436
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,SMK,Perkotaan+Perdesaan,102045
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Diploma I/II/III,Perkotaan,8170
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Diploma I/II/III,Perkotaan,3845
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Diploma I/II/III,Perkotaan+Perdesaan,8170
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Diploma I/II/III,Perkotaan+Perdesaan,3845
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Universitas,Perkotaan,40335
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Universitas,Perkotaan,32003
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Universitas,Perdesaan,3143
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Universitas,Perkotaan+Perdesaan,40335
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Universitas,Perkotaan+Perdesaan,35146
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Jumlah,Perkotaan,327778
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Jumlah,Perkotaan,320959
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Jumlah,Perdesaan,96912
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Jumlah,Perdesaan,93795
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Februari,Jumlah,Perkotaan+Perdesaan,424690
+3600,Banten,1003,Pengangguran Menurut Pendidikan Tertinggi yang Ditamatkan dan Klasifikasi Daerah di Provinsi Banten,unemployed_persons,2024,Agustus,Jumlah,Perkotaan+Perdesaan,414754
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,SD ke Bawah,Tidak ada,3.69
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,SD ke Bawah,Tidak ada,3.94
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,SD ke Bawah,Tidak ada,2.8
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,SMP,Tidak ada,6.2
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,SMP,Tidak ada,5.69
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,SMP,Tidak ada,5.69
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,SMA,Tidak ada,8.37
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,SMA,Tidak ada,8.55
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,SMA,Tidak ada,10
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,SMK,Tidak ada,10.96
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,SMK,Tidak ada,10.64
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,SMK,Tidak ada,12.19
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,Diploma I/II/III,Tidak ada,4.14
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,Diploma I/II/III,Tidak ada,5.09
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,Diploma I/II/III,Tidak ada,4.76
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Februari,Universitas,Tidak ada,7.11
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Mei,Universitas,Tidak ada,7.01
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2026,Agustus,Universitas,Tidak ada,5.13
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,SD ke Bawah,Tidak ada,2.39
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,SD ke Bawah,Tidak ada,2.99
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,SD ke Bawah,Tidak ada,2.42
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,SMP,Tidak ada,6.49
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,SMP,Tidak ada,5.8
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,SMP,Tidak ada,5.12
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,SMA,Tidak ada,9.28
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,SMA,Tidak ada,9.87
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,SMA,Tidak ada,9.64
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,SMK,Tidak ada,12.42
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,SMK,Tidak ada,12.81
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,SMK,Tidak ada,12.69
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,Diploma I/II/III,Tidak ada,5.94
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,Diploma I/II/III,Tidak ada,2.94
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,Diploma I/II/III,Tidak ada,3.05
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Februari,Universitas,Tidak ada,9.47
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,Agustus,Universitas,Tidak ada,5.67
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2025,November,Universitas,Tidak ada,8.99
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,SD ke Bawah,Tidak ada,3.33
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,SD ke Bawah,Tidak ada,2.89
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,SMP,Tidak ada,5.97
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,SMP,Tidak ada,6.07
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,SMA,Tidak ada,8.98
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,SMA,Tidak ada,10.19
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,SMK,Tidak ada,12.33
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,SMK,Tidak ada,12.74
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,Diploma I/II/III,Tidak ada,6.25
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,Diploma I/II/III,Tidak ada,5.76
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Februari,Universitas,Tidak ada,8.34
+3200,Jawa Barat,988,Tingkat Pengangguran Terbuka menurut Pendidikan Tertinggi yang Ditamatkan di Provinsi Jawa Barat,tpt_pct,2024,Agustus,Universitas,Tidak ada,5.53
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,≤ SD,Laki-laki,5.32
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,≤ SD,Perempuan,4.6
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,≤ SD,Laki-laki + Perempuan,4.97
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMP,Laki-laki,4.85
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMP,Perempuan,3.11
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMP,Laki-laki + Perempuan,4.15
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Umum,Laki-laki,6.24
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Umum,Perempuan,8.24
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Umum,Laki-laki + Perempuan,6.83
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Kejuruan,Laki-laki,8.2
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Kejuruan,Perempuan,8.96
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,SMA Kejuruan,Laki-laki + Perempuan,8.47
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Diploma I/II/III,Laki-laki,4.97
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Diploma I/II/III,Perempuan,3.89
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Diploma I/II/III,Laki-laki + Perempuan,4.46
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Universitas,Laki-laki,5.17
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Universitas,Perempuan,4.9
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Universitas,Laki-laki + Perempuan,5.05
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Total,Laki-laki,6.23
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Total,Perempuan,6.17
+3100,DKI Jakarta,1282,Tingkat Pengangguran Terbuka menurut Pendidikan dan Jenis Kelamin di Provinsi DKI Jakarta.,tpt_pct,2024,Tahunan,Total,Laki-laki + Perempuan,6.21

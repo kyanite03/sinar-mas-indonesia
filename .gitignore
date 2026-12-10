@@ -1,5 +1,7 @@
 # Internal material - never commit
 zz_ignore/
+.env
+.env.*
 
 # Raw third-party downloads - not published (links in docs/SOURCES.md)
 raw-data/

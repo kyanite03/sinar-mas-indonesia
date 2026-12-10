@@ -9,15 +9,15 @@ Unit groups are used because job ads, projections and employment are all publish
 
 Step 1  DEMAND (jobs)      Job openings = current job ads (JSA IVI, Oct 2026, 3-month avg)
                                          + projected new jobs May 2025 -> May 2030 (JSA projections)
-Step 2  VISA (jobs)        Visa grants = primary 482 grants Jul-Dec 2025, summed over the unit group's 6-digit occupations
-                                         (Home Affairs BR0008 tables 1.18/x.03; occupations below the published
-                                          lists -> 0; suppressed '<5' cells -> 2, an estimate, see extract.py)
+Step 2  VISA (jobs)        Visa grants = primary 482 grants Jul-Dec 2025 (H1 2025-26), from Home Affairs BP0014
+                                         complete pivot dataset (data/australia/home-affairs/bp0014_482_grants_by_unit_group.csv;
+                                         replaces truncated BR0008 top-15 tables, eliminating artificial 0s and lower bounds).
                            Pathway gate = any occupation in the unit group on CSOL, 494 list, a labour agreement
                                           (aged care; Meat Industry LA for 831211/831212) or >= 3 of 13 DAMAs.
                            Unit groups with no pathway leave the funnel here.
 Step 3  VISA x DEMAND      Score = sqrt( pct(job openings) x pct(visa grants) ), percentiles within the pathway set (0-100)
-Step 4  CATEGORIES         Skilled   = ANZSCO skill levels 2-3 (trade or diploma: Cert III/IV or Diploma, 3-4 yr apprenticeship + experience)
-                           Unskilled = skill levels 4-5 (Cert II/III or none; trainable in about 1 year or less)
+Step 4  CATEGORIES         Trades & hospitality = ANZSCO skill levels 2-3 (trade or diploma: Cert III/IV or Diploma, 3-4 yr apprenticeship + experience)
+                           Care                 = skill levels 4-5 (Cert II/III or none; trainable in about 1 year or less)
                            Each category is sorted by Trainability (employment-weighted mean of occupation training scores).
 Step 5  UNREALISTIC        Has a pathway and demand, but flagged unrealistic for the Talent Hub if any rule applies:
                            U1 State licence + compulsory onshore practical assessment (OSAP): Electricians 3411, Plumbers 3341
@@ -26,9 +26,9 @@ Step 5  UNREALISTIC        Has a pathway and demand, but flagged unrealistic for
                            U4 Fewer than 500 job openings (too few jobs, or employment shrinking)
                            U5 Child-safety and reputational risk (Child Carers)
                            U6 High employer trust needed before unsupervised work (ratings from data/outputs/ranking/apprentice_trust_analysis.csv)
-                           U7 Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists
-                           U8 No published sponsorship evidence: not in any Home Affairs 482 grant table (national or state)
-Step 7  RE-RANK            Re-rank the final occupations, factoring in Indonesian penetration (Census 2021).
+                           U7 Needs a university or diploma-level qualification in Indonesia, or no Indonesian training route exists (incl. all 312x diploma technicians)
+                           U8 Fewer than 50 primary 482 grants in six months (Jul-Dec 2025, BP0014)
+Step 7  RE-RANK            Re-rank the top 9 priority groups (Visa x Demand >= 80), factoring in Indonesian penetration (Census 2021).
                            Adjusted score = 0.8 x Visa x Demand + 0.2 x penetration score.
                            Penetration score = min-max scaled log(penetration index) across the final 9 groups (0-100).
 """
@@ -56,16 +56,13 @@ sc["number_of_damas_confirmed"] = sc.number_of_damas_confirmed.fillna(0)
 prof = pd.read_csv(J("australia/jsa/occupation_profile.csv"), dtype={"anzsco_code": str})
 proj = pd.read_csv(J("australia/jsa/employment_projections_occupation.csv"), dtype={"anzsco_code": str})
 ivi = pd.read_csv(J("australia/jsa/ivi_occupation_state_latest.csv"), dtype={"anzsco_code": str}).rename(columns={"vacancies_latest": "current_vacancies"})
-gr = pd.read_csv(J("australia/home-affairs/visa_482_grants_by_occupation.csv"), dtype={"anzsco_code": str})
-
 emp = prof[prof.anzsco_code.str.len() == 4].set_index("anzsco_code").employed
 emp["841"] = prof[(prof.anzsco_code.str.len() == 4) & prof.anzsco_code.str.startswith("841")].employed.sum()
 pj = proj[proj.anzsco_code.str.len().isin([3, 4])].set_index("anzsco_code")
 ads = ivi[(ivi.state == "Australia") & (ivi.anzsco_code.str.len() == 4)].set_index("anzsco_code").current_vacancies
 ads["841"] = ads[ads.index.str.startswith("841")].sum()
-g6 = gr[(gr.state == "Australia") & (gr.anzsco_code.str.len() == 6)].copy()
-g6["ug"] = g6.anzsco_code.str[:4]
-grants = sc.groupby("ug").grants_482_h2_2025.sum()  # screen values (ANZSCO 2022 crosswalk applied in 00_occupation_screen.py)
+bp = pd.read_csv(J("australia/home-affairs/bp0014_482_grants_by_unit_group.csv"), dtype={"unit_group": str})
+grants = bp.set_index("unit_group")["grants_482_h1_2025_26"]  # complete Home Affairs BP0014 primary 482 grants (Jul-Dec 2025)
 
 MILA = {"831211", "831212"}
 def occ_route(r):
@@ -111,13 +108,13 @@ e["pct_visa"] = pct(e.visa_grants).round(1)
 e["visa_x_demand"] = np.sqrt(e.pct_demand * e.pct_visa).round(1)
 e["s3_rank"] = e.visa_x_demand.rank(ascending=False, method="min").astype(int)
 # Step 4
-e["category"] = np.where(e.skill_level <= 3, "Skilled", "Unskilled")
+e["category"] = np.where(e.skill_level <= 3, "Trades & hospitality", "Care")
 # Step 4b CERTIFIABILITY: years of training/experience before recognised as a professional
 #   from_scratch_years  = nominal apprenticeship/traineeship term in Australia (Tasmania State Growth nominal-term list)
 #   experience_years    = ANZSCO: >=3 yrs relevant experience substitutes for a skill level 2 or 3 qualification,
 #                         >=1 yr for skill level 4, none for skill level 5
 QUAL = {"3212": ("AUR30620", 48), "3211": ("AUR30320", 48), "3223": ("MEM31925", 48), "3232": ("MEM30219", 48),
-        "3312": ("CPC30220", 48), "3311": ("CPC33020", 48), "3332": ("CPC31020", 48), "3322": ("CPC30620", 48),
+        "3312": ("CPC30326", 48), "3311": ("CPC33020", 48), "3332": ("CPC31020", 48), "3322": ("CPC30620", 48),
         "3334": ("CPC31320", 48), "3941": ("MSF30322", 48), "3421": ("UEE32225", 48), "3514": ("SIT30821", 36),
         "3511": ("FBP30521", 48), "3512": ("AMP30815", 48), "4211": ("CHC30121", 24), "4231": ("CHC33021", 24),
         "4233": ("CHC33021", 24), "7212": ("RII30820", 36), "7331": ("TLI31222", 24), "3411": ("UEE30820", 48),
@@ -131,8 +128,8 @@ e["certifiability_rank"] = e.experience_years.rank(method="min").astype(int)
 # Step 5
 U5_CHILD = {"4211"}                     # Child Carers: WWCC 'no card, no start', National Early Childhood Worker Register (Feb 2026)
 U6_TRUST = {"7331": "trust High", "7212": "trust Medium + DAMA-only", "8217": "trust High", "7122": "trust Medium-High + DAMA-only"}  # trust ratings: data/outputs/ranking/apprentice_trust_analysis.csv
-U7_STREAM = {"3999", "3611", "3613", "3995", "3123", "3125"}  # needs a degree-level qualification in Indonesia or has no Indonesian training route (vet nurses, optical dispensers, track riders, sound technicians;
-#  skill level 2 electrical and mechanical engineering technicians 3123/3125: assessed against an AQF Diploma, Indonesian route is a D3 polytechnic diploma)
+U7_STREAM = {"3999", "3611", "3613", "3995", "3121", "3122", "3123", "3125", "3126", "3129"}  # needs a degree/diploma-level qualification in Indonesia or has no Indonesian training route (vet nurses, optical dispensers, track riders, sound technicians;
+#  all ANZSCO 312x skill level 2 building/engineering technicians & draftspersons: AQF Diploma in Australia / D3 polytechnic diploma in Indonesia)
 U8_BULK_LA_EXCEPTION = set()  # add a unit group here if a large employer recruits it in bulk under an existing labour agreement
 def flags(r):
     f = []
@@ -143,7 +140,7 @@ def flags(r):
     if r.unit_group in U5_CHILD: f.append("U5 child-safety and reputational risk")
     if r.unit_group in U6_TRUST: f.append("U6 high employer trust needed (" + U6_TRUST[r.unit_group] + ")")
     if r.unit_group in U7_STREAM: f.append("U7 degree-level or no training route in Indonesia")
-    if r.visa_grants == 0 and r.unit_group not in U8_BULK_LA_EXCEPTION: f.append("U8 no published sponsorship evidence")
+    if r.visa_grants < 50 and r.unit_group not in U8_BULK_LA_EXCEPTION: f.append("U8 <50 primary 482 grants in 6 months")
     return "; ".join(f)
 e["unrealistic_reason"] = e.apply(flags, axis=1)
 e["final_group"] = np.where(e.unrealistic_reason != "", "Unrealistic", e.category)

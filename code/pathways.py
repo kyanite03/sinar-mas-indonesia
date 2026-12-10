@@ -82,15 +82,15 @@ def employers(ax, x, y, w, names, h=0.78):
 def care(ax, y):
     occ = box(ax, 58, y["Occupation"], 34, 0.55, "Aged and disabled carers (4231)\nPersonal care workers (4233)", size=11.5, bold=True)
     cert = box(ax, 40, y["Certificate"], 32, 0.55, "Certificate III in Individual Support (CHC33021)")
-    exp = box(ax, 80, y["Certificate"], 30, 0.55, "At least 12 months' full-time work experience in care", wrap=34)
+    exp = box(ax, 80, y["Certificate"], 30, 0.62, "At least 12 months' full-time paid work experience in care (Indonesia or Australia)", wrap=34)
     au = box(ax, 31, y["Completed in"], 14, 0.45, "Australia")
     idn = box(ax, 49, y["Completed in"], 14, 0.45, "Indonesia")
     ass = box(ax, 80, y["Assessment"], 34, 0.7, "Skills assessment (qualification gained overseas):\nCommunity Work Australia (carers)\nANMAC (personal care workers)", size=10)
     eng = box(ax, 58, y["English"], 40, 0.55, "IELTS 5.0 overall (4.5 reading and writing) for the 482;\n5.5 overall for the 186")
     la = box(ax, 40, y["Visa route"], 30, 0.72, "482 under the Aged Care Industry Labour Agreement; 186 PR after 2 years", color=ROUTE["labour"], wrap=30)
     dama = box(ax, 80, y["Visa route"], 26, 0.55, "DAMA (regional areas)", color=ROUTE["dama"])
-    e1 = employers(ax, 40, y["Employers"], 28, ["ARRCS", "BaptistCare", "Calvary", "Opal (DPG Services)"], h=0.85)
-    e2 = employers(ax, 80, y["Employers"], 26, ["ARRCS (NT DAMA)"])
+    e1 = employers(ax, 40, y["Employers"], 30, ["BaptistCare, Estia, Opal", "Calvary, ARRCS, Bupa (Tier 1)"], h=0.85)
+    e2 = employers(ax, 80, y["Employers"], 26, ["ARRCS (NT DAMA)", "Estia & Bupa (SA/FNQ/GSC)"])
     for a, b in [(occ, cert), (occ, exp), (cert, au), (cert, idn), (idn, ass), (exp, ass), (au, eng), (ass, eng),
                  (eng, la), (eng, dama), (la, e1), (dama, e2)]:
         arrow(ax, a, b)
@@ -109,7 +109,8 @@ def metal(ax, y):
     v1 = box(ax, 32, y["Visa route"], 24, 0.72, "Standard sponsorship: 482 Core Skills, then 186 PR", color=ROUTE["standard"], wrap=24)
     v2 = box(ax, 60, y["Visa route"], 24, 0.72, "Regional: 494, then 191 PR, or DAMA concessions", color=ROUTE["dama"], wrap=24)
     v3 = box(ax, 88, y["Visa route"], 20, 0.72, "Labour agreement (on-hire or company-specific)", color=ROUTE["onhire"], wrap=22)
-    es = [employers(ax, 32, y["Employers"], 24, ["Civmec (482 considered)", "Fitters: no employer mapped"]), employers(ax, 60, y["Employers"], 24, ["Civmec (Pilbara DAMA)"]),
+    es = [employers(ax, 32, y["Employers"], 24, ["Civmec (482 considered)", "MinRes (Co. Specific LA)"]),
+          employers(ax, 60, y["Employers"], 24, ["WesTrac, Monadelphous,", "Altrad, Hofmann (DAMAs)"]),
           employers(ax, 88, y["Employers"], 20, ["Programmed (on-hire)", "Civmec (company-specific)"])]
     for a, b in [(occ, c1), (occ, c2), (c1, loc), (c2, loc), (loc, e482), (loc, epr), (epr, ass), (ass, eng), (eng, v1), (eng, v2), (eng, v3),
                  (v1, es[0]), (v2, es[1]), (v3, es[2])]:
@@ -120,7 +121,7 @@ def metal(ax, y):
 # ---------------------------------------------------------------- 12 construction
 def construction(ax, y):
     occ = box(ax, 60, y["Occupation"], 40, 0.55, "Carpenters and joiners (3312)\nPainters (3322)", size=11.5, bold=True)
-    cert = box(ax, 60, y["Certificate"], 50, 0.8, "Certificate III in the trade (CPC30220 Carpentry, CPC30620 Painting): RPL for experienced workers (Route B) or the full course, 2–2.8 years with paid work (Route C); experience cannot replace it", wrap=60)
+    cert = box(ax, 60, y["Certificate"], 50, 0.8, "Certificate III in the trade (CPC30326 Carpentry, CPC30620 Painting): RPL for experienced workers (Route B) or the full course, 2–2.8 years with paid work (Route C); experience cannot replace it", wrap=60)
     loc = box(ax, 60, y["Training location"], 40, 0.5, "Mostly completed in Indonesia\nWhite Card gained in Australia")
     e482 = box(ax, 40, y["Experience"], 26, 0.5, "482: 1 year's paid experience", wrap=26)
     epr = box(ax, 82, y["Experience"], 26, 0.5, "PR or 494: 3 years' paid experience", wrap=26)
@@ -128,8 +129,8 @@ def construction(ax, y):
     eng = box(ax, 60, y["English"], 40, 0.5, "Temporary: IELTS 5.0 in each band\nPR: IELTS 6.0 in each band")
     v1 = box(ax, 40, y["Visa route"], 30, 0.72, "Standard sponsorship: 482 Core Skills, then 186 PR; or regional 494", color=ROUTE["standard"], wrap=32)
     v2 = box(ax, 80, y["Visa route"], 26, 0.55, "DAMA (regional areas)", color=ROUTE["dama"])
-    es = [employers(ax, 40, y["Employers"], 28, ["No employer mapped yet", "(builders search needed)"]),
-          employers(ax, 80, y["Employers"], 26, ["BMD Group (BMD Urban, NT DAMA):", "carpenters; no painter employer"])]
+    es = [employers(ax, 40, y["Employers"], 30, ["Drouin West Timber (CS LA)", "WTD, Dahlsens (Carpenters)"]),
+          employers(ax, 80, y["Employers"], 30, ["BMD Group (NT DAMA: Carpenters)", "Higgins Coatings (Townsville DAMA)", "+ WA/SA DAMA Painters"])]
     for a, b in [(occ, cert), (cert, loc), (loc, e482), (loc, epr), (epr, ass), (e482, eng), (ass, eng), (eng, v1), (eng, v2),
                  (v1, es[0]), (v2, es[1])]:
         arrow(ax, a, b)
@@ -207,13 +208,13 @@ if __name__ == "__main__":
     plt.rcParams["font.family"] = "DejaVu Sans"
     plt.rcParams["svg.hashsalt"] = "bsd"  # deterministic SVG clip-path ids
     rules = "Rules as at November 2026. Sources: docs/SOURCES.md (visa, assessment and English rules: refs 6, 27–30, 33, 56; employers: §3)."
-    diagram("10_pathway_care", "Care pathway", "Unskilled stream: a Certificate III or 12 months' care experience is enough",
+    diagram("10_pathway_care", "Care pathway", "Care stream: a Certificate III or 12 months' care experience is enough",
             ["Occupation", "Certificate", "Completed in", "Assessment", "English", "Visa route", "Employers"], care, rules)
-    diagram("11_pathway_metal_trades", "Metal trades pathway", "Skilled stream: welders, fabricators, fitters and machinists",
+    diagram("11_pathway_metal_trades", "Metal trades pathway", "Trades & hospitality stream: welders, fabricators, fitters and machinists",
             ["Occupation", "Certificate", "Training location", "Experience", "Assessment", "English", "Visa route", "Employers"], metal, rules)
-    diagram("12_pathway_construction", "Construction trades pathway", "Skilled stream: carpenters and painters",
+    diagram("12_pathway_construction", "Construction trades pathway", "Trades & hospitality stream: carpenters and painters",
             ["Occupation", "Certificate", "Training location", "Experience", "Assessment", "English", "Visa route", "Employers"], construction, rules)
-    diagram("13_pathway_chef", "Hospitality pathway", "Skilled stream: chefs and cooks",
+    diagram("13_pathway_chef", "Hospitality pathway", "Trades & hospitality stream: chefs and cooks",
             ["Occupation", "Certificate", "Training location", "Experience", "Assessment", "English", "Visa route", "Employers"], chef, rules)
     diagram("14_pathway_case_arrcs", "Case study: ARRCS", "Indonesian care workforce, with Talent Connect and UNE",
             ["Occupation", "Training", "Recruitment", "Assessment and English", "Visa route", "Employer"], arrcs,
@@ -221,7 +222,7 @@ if __name__ == "__main__":
     diagram("15_pathway_case_programmed", "Case study: Programmed", "Filipino welders through an on-hire labour agreement",
             ["Occupation", "Certificate", "Training period", "Sourcing", "Requirements", "Assessment", "Visa route", "Employer"], programmed,
             "Sources: docs/SOURCES.md §3 (Programmed refs; labour agreement A6); IMMI 18/039 (ref 6).")
-    diagram("21_pathway_motor_mechanics", "Motor mechanics pathway", "Skilled stream: light vehicle and heavy diesel",
+    diagram("21_pathway_motor_mechanics", "Motor mechanics pathway", "Trades & hospitality stream: light vehicle and heavy diesel",
             ["Occupation", "Certificate", "Training location", "Experience", "Assessment", "English", "Visa route", "Employers"], mechanic,
             "Rules as at November 2026. Sources: docs/SOURCES.md (IMMI 18/039: ref 6; AUR30620, AURETH101 and employers: §3 G).")
     print("wrote 7 pathway diagrams to", OUT)
