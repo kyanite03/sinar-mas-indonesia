@@ -58,30 +58,38 @@ def chart_00a_visa_grants(out_dir: Path, variant: str):
     cp = pd.read_csv(D("australia", "home-affairs", "country_profile_indonesia.csv"))
     t2 = cp[cp.table == "2 temporary visa grants"]
     years = list(dict.fromkeys(t2.period))
-    series = [
-        ("Working Holiday Maker", "Working Holiday Maker (462)", st.NAVY),
-        ("Student", "Student (500)", st.BLUE),
-        ("Temporary Resident (Skilled Employment)", "Temporary skilled (incl. family)", st.ORANGE),
-    ]
-    fig, ax = plt.subplots(figsize=(FIG_W, 3.6), dpi=st.DPI)
-    for row, label, col in series:
-        vals = [int(x) for x in t2[t2.row == row].set_index("period").value.reindex(years)]
-        ax.plot(years, vals, color=col, lw=2.2, marker="o", ms=6.5, mec=st.WHITE, mew=1.4, label=label, zorder=3)
-        ax.text(len(years) - 1 + 0.08, vals[-1], f"{vals[-1]:,}", va="center", ha="left",
-                fontsize=8.5, color=col if col == st.ORANGE else st.INK,
-                fontweight="bold" if col == st.ORANGE else "normal")
-    st.style_axes(ax, value_axis="y")
-    ax.set_xlim(-0.2, len(years) - 0.45)
-    ax.set_ylim(0)
-    ax.yaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
-    ax.set_ylabel("Visa grants to Indonesian nationals")
-    ax.legend(loc="upper left", ncol=1)
     sk = t2[t2.row == "Temporary Resident (Skilled Employment)"].set_index("period").value
-    growth = sk[years[-1]] / sk[years[0]] - 1
+    sk0, sk1 = int(sk[years[0]]), int(sk[years[-1]])
+    growth = sk1 / sk0 - 1
+    series = [
+        ("Working Holiday Maker", "Working Holiday Maker (462)", "#7A8CA3", "--", 1.7, 5.0),
+        ("Student", "Student (500)", "#A8B8CC", ":", 1.7, 5.0),
+        ("Temporary Resident (Skilled Employment)", f"Temporary skilled (+{growth:.0%})", st.ORANGE, "-", 2.8, 7.2),
+    ]
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.8), dpi=st.DPI)
+    for row, label, col, ls, lw, ms in series:
+        vals = [int(x) for x in t2[t2.row == row].set_index("period").value.reindex(years)]
+        is_hl = col == st.ORANGE
+        ax.plot(years, vals, color=col, ls=ls, lw=lw, marker="o", ms=ms,
+                mec=st.WHITE, mew=1.4, label=label, zorder=4 if is_hl else 3)
+        ax.text(len(years) - 1 + 0.08, vals[-1], f"{vals[-1]:,}",
+                va="center", ha="left", fontsize=8.2,
+                color=col if is_hl else st.GREY,
+                fontweight="bold" if is_hl else "normal")
+        if is_hl:
+            ax.text(0, vals[0] + 650, f"{vals[0]:,}", va="bottom", ha="center",
+                    fontsize=8.0, color=col, fontweight="bold")
+    st.style_axes(ax, value_axis="y")
+    ax.set_xlim(-0.2, len(years) - 0.35)
+    ax.set_ylim(0, 16500)
+    ax.set_xlabel("Financial year")
+    ax.set_ylabel("Visa grants (incl. family)")
+    ax.legend(frameon=False, loc="upper left", fontsize=8.0)
+    ax.yaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
     bottom, top = st.frame_figure(
         fig, variant,
         f"Skilled visa grants to Indonesians rose {growth:.0%} in three years",
-        f"Temporary visa grants by category, {years[0]} to {years[-1]}",
+        f"Temporary skilled grants (incl. family) grew from {sk0:,} to {sk1:,} ({years[0]} to {years[-1]}); 462 and Student remain larger",
         "Source: Department of Home Affairs, Indonesia country profile (Tables 2–4, updated 12 Oct 2026).",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
@@ -143,15 +151,36 @@ def chart_01_temp_visas(out_dir: Path, variant: str):
     total = int(cat.sum())
     vals.append(total - sum(vals))
     n482 = int(cat["Temporary Resident (Skilled Employment)"])
-    colors = [st.ORANGE if "482" in lab else st.BLUE for lab in labels]
-    return hbar_chart(
-        out_dir, "fig_ws2_temp_visas", variant, labels, vals, colors,
-        f"Indonesian citizens holding the visa, {snap.strftime('%d %b %Y')}",
+    share482 = n482 / total
+    # Pale blue-grey for context bars so ORANGE (lum ~0.30) is clearly darker than context (lum ~0.70) in B&W
+    colors = [st.ORANGE if "482" in lab else st.PALE_BLUE for lab in labels]
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.4), dpi=st.DPI)
+    y = np.arange(len(labels))[::-1]
+    ax.barh(y, vals, color=colors, height=0.62, zorder=3)
+    m = max(vals)
+    for yi, lab, v in zip(y, labels, vals):
+        is_hl = "482" in lab
+        txt = f"{v:,} ({share482:.1%})" if is_hl else f"{v:,}"
+        ax.text(v + m * 0.015, yi, txt, va="center", ha="left", fontsize=8.5,
+                color=st.ORANGE if is_hl else st.INK,
+                fontweight="bold" if is_hl else "normal", zorder=4)
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    for tick_lbl, lab in zip(ax.get_yticklabels(), labels):
+        if "482" in lab:
+            tick_lbl.set_fontweight("bold")
+    st.style_axes(ax, value_axis="x")
+    ax.set_xlim(0, m * 1.18)
+    ax.xaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
+    ax.set_xlabel(f"Indonesian citizens holding the visa, {snap.strftime('%d %b %Y')}")
+    bottom, top = st.frame_figure(
+        fig, variant,
         f"Only {n482:,} of {total:,} Indonesian temporary visa holders are employer-sponsored",
-        "Temporary visa holders in Australia by visa category (482 highlighted)",
+        f"Employer-sponsored 482 holders make up just {share482:.1%} of the Indonesian temporary stock, signalling untapped corridor headroom",
         "Source: Department of Home Affairs BP0019 (snapshot 30 Sep 2026).",
-        height=3.4, xpad=0.18,
     )
+    fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
+    return st.save(fig, out_dir / "fig_ws2_temp_visas")
 
 
 def chart_02_penetration(out_dir: Path, variant: str):
@@ -181,13 +210,13 @@ def chart_02_penetration(out_dir: Path, variant: str):
     ax.set_yticklabels(labels)
     st.style_axes(ax, value_axis="x")
     ax.set_xlim(0, max(max(ind), max(phl)) * 1.15)
-    ax.set_xlabel("Penetration index (share of occupation ÷ share of all employed)")
+    ax.set_xlabel("Indonesian factor (share of occupation ÷ share of all employed)")
     ax.legend(loc="lower right")
     bottom, top = st.frame_figure(
         fig, variant,
         "Indonesians cluster in kitchens; Filipinos also fill care and trades",
-        "Penetration index by occupation (1.0 = same share as total employed workforce)",
-        "Source: ABS Census 2021, employed persons by birthplace.",
+        "Indonesian factor by occupation (1.0 = same share as total employed workforce)",
+        "Source: ABS Census 2021, employed persons by birthplace (0.44% all-employed baseline); report §1.6.",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
     return st.save(fig, out_dir / "fig_ws2_penetration")
@@ -242,12 +271,12 @@ def chart_04_rerank(out_dir: Path, variant: str):
     ax.set_xlim(-0.95, 1.95)
     ax.axis("off")
     ax.text(0, 0.0, "Visa × Demand", ha="center", va="center", fontsize=8.5, fontweight="bold", color=st.NAVY)
-    ax.text(1, 0.0, "With penetration (20%)", ha="center", va="center", fontsize=8.5, fontweight="bold", color=st.NAVY)
+    ax.text(1, 0.0, "With Indonesian factor (20%)", ha="center", va="center", fontsize=8.5, fontweight="bold", color=st.NAVY)
     bottom, top = st.frame_figure(
         fig, variant,
-        "Factoring in Indonesian penetration moves Cooks up, Carpenters down",
-        "Left: Visa × Demand rank; right: rank with 20% Indonesian penetration weight (▲ up, ▼ down)",
-        "Source: report §2.2 & Appendix A.2; ABS Census 2021; Home Affairs BP0014.",
+        "Applying the Indonesian factor moves Cooks up, Carpenters down",
+        "Left: Visa × Demand rank; right: rank with 20% Indonesian factor weight (▲ up, ▼ down)",
+        "Source: report §1.6, §2.2 & Appendix A.2; ABS Census 2021; Home Affairs BP0014.",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
     return st.save(fig, out_dir / "fig_ws2_rerank")
@@ -307,26 +336,41 @@ def chart_06_stream_c(out_dir: Path, variant: str):
     rows = [("Care stream benchmark" if o.startswith("Care") else o, int(a), int(b))
             for o, a, b in zip(scd.occupation, scd.course_weeks, scd.paid_work_after_weeks)]
     y = np.arange(len(rows))[::-1]
-    fig, ax = plt.subplots(figsize=(FIG_W, 3.6), dpi=st.DPI)
-    cols = [st.PALE if o.startswith("Care") else st.BLUE for o, _, _ in rows]
-    ax.barh(y, [a for _, a, _ in rows], color=cols, height=0.6, label="Certificate III course, incl. placement", zorder=3)
-    ax.barh(y, [b for _, _, b in rows], left=[a for _, a, _ in rows], color=st.PALE_BLUE, height=0.6,
-            label="Paid work needed for the 482 (1 year)", zorder=3)
-    for yi, (_, a, b) in zip(y, rows):
-        ax.text(a + b + 3, yi, f"{a + b} wks ({(a + b) / 52:.1f} yrs)", va="center", ha="left", fontsize=8.5, color=st.INK)
+    fig, ax = plt.subplots(figsize=(FIG_W, 3.7), dpi=st.DPI)
+    fastest = {"Cooks", "Motor Mechanics"}
+    course_cols = [
+        st.PALE if o.startswith("Care") else (st.NAVY if o in fastest else "#8FA3B8")
+        for o, _, _ in rows
+    ]
+    work_cols = [
+        st.PALE if o.startswith("Care") else (st.BLUE if o in fastest else "#D4DFEC")
+        for o, _, _ in rows
+    ]
+    ax.barh(y, [a for _, a, _ in rows], color=course_cols, height=0.6, zorder=3)
+    ax.barh(y, [b for _, _, b in rows], left=[a for _, a, _ in rows], color=work_cols, height=0.6, zorder=3)
+    for yi, (o, a, b) in zip(y, rows):
+        is_hl = o in fastest
+        ax.text(a + b + 3, yi, f"{a + b} wks ({(a + b) / 52:.1f} yrs)", va="center", ha="left",
+                fontsize=8.5, color=st.NAVY if is_hl else st.INK,
+                fontweight="bold" if is_hl else "normal")
+        if o == "Cooks":
+            ax.text(a / 2, yi, "Cert III course", va="center", ha="center",
+                    fontsize=7.3, color=st.WHITE, fontweight="bold", zorder=4)
+            ax.text(a + b / 2, yi, "1 yr paid work", va="center", ha="center",
+                    fontsize=7.3, color=st.WHITE, fontweight="bold", zorder=4)
     ax.set_yticks(y)
     ax.set_yticklabels([a for a, _, _ in rows])
+    for tick_lbl, (o, _, _) in zip(ax.get_yticklabels(), rows):
+        if o in fastest:
+            tick_lbl.set_fontweight("bold")
+            tick_lbl.set_color(st.NAVY)
     st.style_axes(ax, value_axis="x")
     ax.set_xlim(0, 200)
     ax.set_xlabel("Weeks to 482 visa eligibility")
-    ax.legend(handles=[
-        Patch(color=st.BLUE, label="Certificate III course, incl. placement"),
-        Patch(color=st.PALE_BLUE, label="Paid work needed for 482 (1 year)"),
-    ], loc="upper right", ncol=1)
     bottom, top = st.frame_figure(
         fig, variant,
         "Route C (trainees): Cooks and Motor Mechanics are fastest at 2.0 years",
-        "Grey bar: Care stream benchmark (0.5 yrs). Metal Fitters (apprenticeship-only) and Chef (Cert IV) excluded",
+        "Dark bars highlight the two fastest trades (52-wk Cert III + 52-wk work); Metal Fitters & Chef excluded",
         "Source: CRICOS course listings & TAFE SA (stream_c_time_to_visa.csv); report §2.3.2.",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
@@ -526,20 +570,21 @@ def chart_22_risk_matrix(out_dir: Path, variant: str):
     rk_all = pd.read_csv(D("outputs", "risk", "risk_register.csv"))
     rk = rk_all[rk_all.key_risk == True].copy() if "key_risk" in rk_all.columns else rk_all.copy()
     lik, imp = ["Low", "Medium", "High"], ["Low", "Low–medium", "Medium", "High"]
-    cell_fills = {1: "#EEF5FD", 2: st.PALE_BLUE, 3: "#7AB3F0", 4: st.BLUE, 6: st.NAVY, 8: st.NAVY, 9: st.NAVY, 12: st.ORANGE}
-    fig = plt.figure(figsize=(11.2 * (FIG_W / 6.7) * 0.72, 4.7), dpi=st.DPI)
-    ax = fig.add_axes([0.10, 0.16, 0.41, 0.66])
+    # Muted pale blues for low/mid cells, deep NAVY for high, ORANGE with dark INK text (6.6:1 contrast) for critical
+    cell_fills = {1: "#F4F7FB", 2: "#DCE7F5", 3: "#B8D0EC", 4: "#8AB4E2", 6: st.NAVY, 8: st.NAVY, 9: st.NAVY, 12: st.ORANGE}
+    fig = plt.figure(figsize=(11.2 * (FIG_W / 6.7) * 0.72, 4.8), dpi=st.DPI)
+    ax = fig.add_axes([0.09, 0.16, 0.42, 0.64])
     for i in range(len(imp)):
         for j in range(len(lik)):
             sc = (i + 1) * (j + 1)
-            fc = cell_fills.get(sc, st.BLUE)
-            dark = fc in (st.BLUE, st.NAVY, st.ORANGE)
+            fc = cell_fills.get(sc, "#B8D0EC")
+            white_txt = fc == st.NAVY
             ax.add_patch(plt.Rectangle((i, j), 1, 1, fc=fc, ec=st.WHITE, lw=2.5))
             ids = rk[(rk.impact == imp[i]) & (rk.likelihood == lik[j])].id.tolist()
             for k, rid in enumerate(ids):
                 ax.text(i + 0.18 + (k % 3) * 0.32, j + 0.78 - (k // 3) * 0.26, rid,
                         ha="center", va="center", fontsize=8, fontweight="bold",
-                        color=st.WHITE if dark else st.INK)
+                        color=st.WHITE if white_txt else st.INK)
     ax.set_xlim(0, len(imp))
     ax.set_ylim(0, len(lik))
     ax.set_xticks([i + 0.5 for i in range(len(imp))])
@@ -548,20 +593,20 @@ def chart_22_risk_matrix(out_dir: Path, variant: str):
     ax.set_yticklabels(lik)
     ax.tick_params(length=0)
     ax.set_xlabel("Impact")
-    ax.set_ylabel("Likelihood")
+    # Horizontal Likelihood header above y-axis (no vertical rotated label)
+    ax.text(-0.04, 3.06, "Likelihood", ha="right", va="bottom", fontsize=8.5, color=st.GREY, fontweight="bold")
     for sp in ax.spines.values():
         sp.set_visible(False)
     key = rk.sort_values(["score", "id"], ascending=[False, True])
     y0 = 0.84
-    fig.text(0.55, y0, f"Key WS2 risks ({len(rk)} shown; {len(rk_all) - len(rk)} secondary in App. H)",
+    fig.text(0.55, y0, f"Key WS2 risks ({len(rk)} plotted)",
              fontsize=8.5, fontweight="bold", color=st.NAVY, va="top")
     for n, (_, r) in enumerate(key.iterrows()):
         fig.text(0.55, y0 - 0.034 * (n + 1), f"{r.id:3s}  {r.label}", fontsize=7.5, color=st.INK, va="top")
-    n_crit = int(((rk.likelihood == "High") & (rk.impact == "High")).sum())
     st.frame_figure(
         fig, variant,
-        f"Key risk matrix: {n_crit} critical high-likelihood, high-impact risks",
-        "20 key WS2 risks plotted on Appendix A.6 scales; secondary WS2 and WS1 risks in Appendix H",
+        "Offshore hiring (M1), English (O1) and pay evidence (O2) are the three critical risks",
+        "20 key WS2 risks plotted on Appendix A.6 likelihood × impact scales (orange = High × High critical cell)",
         "Source: WS2 risk register (data/outputs/risk/risk_register.csv); report §3 & Appendix A.6.",
     )
     return st.save(fig, out_dir / "fig_ws2_risk_matrix")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="618.885685pt" viewBox="0 0 481.889764 618.885685" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="629.383685pt" viewBox="0 0 481.889764 629.383685" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -15,186 +15,150 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 618.885685 
-L 481.889764 618.885685 
+   <path d="M 0 629.383685 
+L 481.889764 629.383685 
 L 481.889764 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
-   <g id="line2d_1">
-    <path d="M 287.716535 77.649921 
-L 287.716535 83.602677 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_2">
-    <path d="M 190.629921 83.602677 
-L 384.80315 83.602677 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
    <g id="patch_2">
-    <path d="M 190.629921 83.602677 
-Q 190.629921 86.579055 190.629921 88.549202 
+    <path d="M 287.716535 77.649921 
+Q 287.716535 83.602677 287.716535 88.549202 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 192.129921 85.549202 
-L 190.629921 88.549202 
-L 189.129921 85.549202 
-L 192.129921 85.549202 
+    <path d="M 289.216535 85.549202 
+L 287.716535 88.549202 
+L 286.216535 85.549202 
+L 289.216535 85.549202 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
-    <path d="M 384.80315 83.602677 
-Q 384.80315 86.579055 384.80315 88.549202 
+    <path d="M 287.716535 135.948378 
+Q 287.716535 141.901134 287.716535 146.847659 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 386.30315 85.549202 
-L 384.80315 88.549202 
-L 383.30315 85.549202 
-L 386.30315 85.549202 
+    <path d="M 289.216535 143.847659 
+L 287.716535 146.847659 
+L 286.216535 143.847659 
+L 289.216535 143.847659 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 287.716535 185.030835 
+Q 287.716535 190.983591 287.716535 195.930116 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 289.216535 192.930116 
+L 287.716535 195.930116 
+L 286.216535 192.930116 
+L 289.216535 192.930116 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 287.716535 234.113291 
+L 287.716535 240.066047 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 190.629921 240.066047 
+L 384.80315 240.066047 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 190.629921 240.066047 
+Q 190.629921 243.042425 190.629921 245.012573 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 192.129921 242.012573 
+L 190.629921 245.012573 
+L 189.129921 242.012573 
+L 192.129921 242.012573 
+z
+" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 384.80315 240.066047 
+Q 384.80315 243.042425 384.80315 245.012573 
+" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 386.30315 242.012573 
+L 384.80315 245.012573 
+L 383.30315 242.012573 
+L 386.30315 242.012573 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
-    <path d="M 190.629921 133.900378 
-L 190.629921 139.853134 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
+    <path d="M 190.629921 300.859748 
+L 190.629921 306.812504 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 384.80315 133.900378 
-L 384.80315 139.853134 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
+    <path d="M 384.80315 300.859748 
+L 384.80315 306.812504 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 190.629921 139.853134 
-L 384.80315 139.853134 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="patch_4">
-    <path d="M 287.716535 139.853134 
-Q 287.716535 142.829512 287.716535 144.799659 
-" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 141.799659 
-L 287.716535 144.799659 
-L 286.216535 141.799659 
-L 289.216535 141.799659 
-z
-" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-   </g>
-   <g id="patch_5">
-    <path d="M 287.716535 182.982835 
-Q 287.716535 188.935591 287.716535 193.882116 
-" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 190.882116 
-L 287.716535 193.882116 
-L 286.216535 190.882116 
-L 289.216535 190.882116 
-z
-" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-   </g>
-   <g id="line2d_6">
-    <path d="M 287.716535 232.065291 
-L 287.716535 238.018047 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_7">
-    <path d="M 190.629921 238.018047 
-L 384.80315 238.018047 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="patch_6">
-    <path d="M 190.629921 238.018047 
-Q 190.629921 240.994425 190.629921 242.964573 
-" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 192.129921 239.964573 
-L 190.629921 242.964573 
-L 189.129921 239.964573 
-L 192.129921 239.964573 
-z
-" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 190.629921 306.812504 
+L 384.80315 306.812504 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
-    <path d="M 384.80315 238.018047 
-Q 384.80315 240.994425 384.80315 242.964573 
+    <path d="M 287.716535 306.812504 
+Q 287.716535 309.788882 287.716535 311.759029 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 386.30315 239.964573 
-L 384.80315 242.964573 
-L 383.30315 239.964573 
-L 386.30315 239.964573 
+    <path d="M 289.216535 308.759029 
+L 287.716535 311.759029 
+L 286.216535 308.759029 
+L 289.216535 308.759029 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
-   <g id="line2d_8">
-    <path d="M 190.629921 298.811748 
-L 190.629921 304.764504 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_9">
-    <path d="M 384.80315 298.811748 
-L 384.80315 304.764504 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_10">
-    <path d="M 190.629921 304.764504 
-L 384.80315 304.764504 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: square"/>
-   </g>
    <g id="patch_8">
-    <path d="M 287.716535 304.764504 
-Q 287.716535 307.740882 287.716535 309.711029 
+    <path d="M 287.716535 349.942205 
+Q 287.716535 355.894961 287.716535 360.841486 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 306.711029 
-L 287.716535 309.711029 
-L 286.216535 306.711029 
-L 289.216535 306.711029 
+    <path d="M 289.216535 357.841486 
+L 287.716535 360.841486 
+L 286.216535 357.841486 
+L 289.216535 357.841486 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="patch_9">
-    <path d="M 287.716535 347.894205 
-Q 287.716535 353.846961 287.716535 358.793486 
+    <path d="M 287.716535 399.024661 
+Q 287.716535 404.977417 287.716535 409.923943 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 355.793486 
-L 287.716535 358.793486 
-L 286.216535 355.793486 
-L 289.216535 355.793486 
+    <path d="M 289.216535 406.923943 
+L 287.716535 409.923943 
+L 286.216535 406.923943 
+L 289.216535 406.923943 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="patch_10">
-    <path d="M 287.716535 396.976661 
-Q 287.716535 402.929417 287.716535 407.875943 
+    <path d="M 287.716535 448.107118 
+Q 287.716535 454.059874 287.716535 459.006399 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 404.875943 
-L 287.716535 407.875943 
-L 286.216535 404.875943 
-L 289.216535 404.875943 
+    <path d="M 289.216535 456.006399 
+L 287.716535 459.006399 
+L 286.216535 456.006399 
+L 289.216535 456.006399 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="patch_11">
-    <path d="M 287.716535 446.059118 
-Q 287.716535 452.011874 287.716535 456.958399 
+    <path d="M 287.716535 497.189575 
+Q 287.716535 503.142331 287.716535 508.088856 
 " style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 453.958399 
-L 287.716535 456.958399 
-L 286.216535 453.958399 
-L 289.216535 453.958399 
+    <path d="M 289.216535 505.088856 
+L 287.716535 508.088856 
+L 286.216535 505.088856 
+L 289.216535 505.088856 
 z
 " style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="patch_12">
-    <path d="M 287.716535 495.141575 
-Q 287.716535 501.094331 287.716535 506.040856 
-" style="fill: none; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 289.216535 503.040856 
-L 287.716535 506.040856 
-L 286.216535 503.040856 
-L 289.216535 503.040856 
-z
-" style="fill: #8c939a; stroke: #8c939a; stroke-width: 0.9; stroke-linecap: round"/>
-   </g>
-   <g id="patch_13">
     <path d="M 103.181102 77.649921 
 L 472.251969 77.649921 
 Q 476.220472 77.649921 476.220472 73.681417 
@@ -205,160 +169,147 @@ Q 99.212598 37.455906 99.212598 41.424409
 L 99.212598 73.681417 
 Q 99.212598 77.649921 103.181102 77.649921 
 z
-" clip-path="url(#pec052543e2)" style="fill: #0e3d7e"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #0e3d7e"/>
    </g>
-   <g id="patch_14">
-    <path d="M 103.181102 133.900378 
-L 278.07874 133.900378 
-Q 282.047244 133.900378 282.047244 129.931874 
-L 282.047244 93.523937 
-Q 282.047244 89.555433 278.07874 89.555433 
-L 103.181102 89.555433 
-Q 99.212598 89.555433 99.212598 93.523937 
-L 99.212598 129.931874 
-Q 99.212598 133.900378 103.181102 133.900378 
-z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
-   </g>
-   <g id="patch_15">
-    <path d="M 297.354331 133.900378 
-L 472.251969 133.900378 
-Q 476.220472 133.900378 476.220472 129.931874 
+   <g id="patch_13">
+    <path d="M 103.181102 135.948378 
+L 472.251969 135.948378 
+Q 476.220472 135.948378 476.220472 131.979874 
 L 476.220472 93.523937 
 Q 476.220472 89.555433 472.251969 89.555433 
-L 297.354331 89.555433 
-Q 293.385827 89.555433 293.385827 93.523937 
-L 293.385827 129.931874 
-Q 293.385827 133.900378 297.354331 133.900378 
+L 103.181102 89.555433 
+Q 99.212598 89.555433 99.212598 93.523937 
+L 99.212598 131.979874 
+Q 99.212598 135.948378 103.181102 135.948378 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 103.181102 185.030835 
+L 472.251969 185.030835 
+Q 476.220472 185.030835 476.220472 181.062331 
+L 476.220472 151.822394 
+Q 476.220472 147.85389 472.251969 147.85389 
+L 103.181102 147.85389 
+Q 99.212598 147.85389 99.212598 151.822394 
+L 99.212598 181.062331 
+Q 99.212598 185.030835 103.181102 185.030835 
+z
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 103.181102 234.113291 
+L 472.251969 234.113291 
+Q 476.220472 234.113291 476.220472 230.144787 
+L 476.220472 200.90485 
+Q 476.220472 196.936346 472.251969 196.936346 
+L 103.181102 196.936346 
+Q 99.212598 196.936346 99.212598 200.90485 
+L 99.212598 230.144787 
+Q 99.212598 234.113291 103.181102 234.113291 
+z
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
-    <path d="M 103.181102 182.982835 
-L 472.251969 182.982835 
-Q 476.220472 182.982835 476.220472 179.014331 
-L 476.220472 149.774394 
-Q 476.220472 145.80589 472.251969 145.80589 
-L 103.181102 145.80589 
-Q 99.212598 145.80589 99.212598 149.774394 
-L 99.212598 179.014331 
-Q 99.212598 182.982835 103.181102 182.982835 
+    <path d="M 103.181102 300.859748 
+L 278.07874 300.859748 
+Q 282.047244 300.859748 282.047244 296.891244 
+L 282.047244 249.987307 
+Q 282.047244 246.018803 278.07874 246.018803 
+L 103.181102 246.018803 
+Q 99.212598 246.018803 99.212598 249.987307 
+L 99.212598 296.891244 
+Q 99.212598 300.859748 103.181102 300.859748 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
-    <path d="M 103.181102 232.065291 
-L 472.251969 232.065291 
-Q 476.220472 232.065291 476.220472 228.096787 
-L 476.220472 198.85685 
-Q 476.220472 194.888346 472.251969 194.888346 
-L 103.181102 194.888346 
-Q 99.212598 194.888346 99.212598 198.85685 
-L 99.212598 228.096787 
-Q 99.212598 232.065291 103.181102 232.065291 
+    <path d="M 297.354331 300.859748 
+L 472.251969 300.859748 
+Q 476.220472 300.859748 476.220472 296.891244 
+L 476.220472 249.987307 
+Q 476.220472 246.018803 472.251969 246.018803 
+L 297.354331 246.018803 
+Q 293.385827 246.018803 293.385827 249.987307 
+L 293.385827 296.891244 
+Q 293.385827 300.859748 297.354331 300.859748 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
-    <path d="M 103.181102 298.811748 
-L 278.07874 298.811748 
-Q 282.047244 298.811748 282.047244 294.843244 
-L 282.047244 247.939307 
-Q 282.047244 243.970803 278.07874 243.970803 
-L 103.181102 243.970803 
-Q 99.212598 243.970803 99.212598 247.939307 
-L 99.212598 294.843244 
-Q 99.212598 298.811748 103.181102 298.811748 
+    <path d="M 103.181102 349.942205 
+L 472.251969 349.942205 
+Q 476.220472 349.942205 476.220472 345.973701 
+L 476.220472 316.733764 
+Q 476.220472 312.76526 472.251969 312.76526 
+L 103.181102 312.76526 
+Q 99.212598 312.76526 99.212598 316.733764 
+L 99.212598 345.973701 
+Q 99.212598 349.942205 103.181102 349.942205 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
-    <path d="M 297.354331 298.811748 
-L 472.251969 298.811748 
-Q 476.220472 298.811748 476.220472 294.843244 
-L 476.220472 247.939307 
-Q 476.220472 243.970803 472.251969 243.970803 
-L 297.354331 243.970803 
-Q 293.385827 243.970803 293.385827 247.939307 
-L 293.385827 294.843244 
-Q 293.385827 298.811748 297.354331 298.811748 
+    <path d="M 103.181102 399.024661 
+L 472.251969 399.024661 
+Q 476.220472 399.024661 476.220472 395.056157 
+L 476.220472 365.81622 
+Q 476.220472 361.847717 472.251969 361.847717 
+L 103.181102 361.847717 
+Q 99.212598 361.847717 99.212598 365.81622 
+L 99.212598 395.056157 
+Q 99.212598 399.024661 103.181102 399.024661 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #257de0"/>
    </g>
    <g id="patch_20">
-    <path d="M 103.181102 347.894205 
-L 472.251969 347.894205 
-Q 476.220472 347.894205 476.220472 343.925701 
-L 476.220472 314.685764 
-Q 476.220472 310.71726 472.251969 310.71726 
-L 103.181102 310.71726 
-Q 99.212598 310.71726 99.212598 314.685764 
-L 99.212598 343.925701 
-Q 99.212598 347.894205 103.181102 347.894205 
+    <path d="M 103.181102 448.107118 
+L 472.251969 448.107118 
+Q 476.220472 448.107118 476.220472 444.138614 
+L 476.220472 414.898677 
+Q 476.220472 410.930173 472.251969 410.930173 
+L 103.181102 410.930173 
+Q 99.212598 410.930173 99.212598 414.898677 
+L 99.212598 444.138614 
+Q 99.212598 448.107118 103.181102 448.107118 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
-    <path d="M 103.181102 396.976661 
-L 472.251969 396.976661 
-Q 476.220472 396.976661 476.220472 393.008157 
-L 476.220472 363.76822 
-Q 476.220472 359.799717 472.251969 359.799717 
-L 103.181102 359.799717 
-Q 99.212598 359.799717 99.212598 363.76822 
-L 99.212598 393.008157 
-Q 99.212598 396.976661 103.181102 396.976661 
+    <path d="M 103.181102 497.189575 
+L 472.251969 497.189575 
+Q 476.220472 497.189575 476.220472 493.221071 
+L 476.220472 463.981134 
+Q 476.220472 460.01263 472.251969 460.01263 
+L 103.181102 460.01263 
+Q 99.212598 460.01263 99.212598 463.981134 
+L 99.212598 493.221071 
+Q 99.212598 497.189575 103.181102 497.189575 
 z
-" clip-path="url(#pec052543e2)" style="fill: #257de0"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f2f2f2; stroke: #0e3d7e; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
-    <path d="M 103.181102 446.059118 
-L 472.251969 446.059118 
-Q 476.220472 446.059118 476.220472 442.090614 
-L 476.220472 412.850677 
-Q 476.220472 408.882173 472.251969 408.882173 
-L 103.181102 408.882173 
-Q 99.212598 408.882173 99.212598 412.850677 
-L 99.212598 442.090614 
-Q 99.212598 446.059118 103.181102 446.059118 
+    <path d="M 103.181102 546.272031 
+L 472.251969 546.272031 
+Q 476.220472 546.272031 476.220472 542.303528 
+L 476.220472 513.063591 
+Q 476.220472 509.095087 472.251969 509.095087 
+L 103.181102 509.095087 
+Q 99.212598 509.095087 99.212598 513.063591 
+L 99.212598 542.303528 
+Q 99.212598 546.272031 103.181102 546.272031 
 z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.4; stroke-linejoin: miter"/>
+" clip-path="url(#p048c3c81ad)" style="fill: #f47230"/>
    </g>
-   <g id="patch_23">
-    <path d="M 103.181102 495.141575 
-L 472.251969 495.141575 
-Q 476.220472 495.141575 476.220472 491.173071 
-L 476.220472 461.933134 
-Q 476.220472 457.96463 472.251969 457.96463 
-L 103.181102 457.96463 
-Q 99.212598 457.96463 99.212598 461.933134 
-L 99.212598 491.173071 
-Q 99.212598 495.141575 103.181102 495.141575 
-z
-" clip-path="url(#pec052543e2)" style="fill: #f2f2f2; stroke: #0e3d7e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   <g id="line2d_6">
+    <path d="M 99.212598 556.193291 
+L 476.220472 556.193291 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
-   <g id="patch_24">
-    <path d="M 103.181102 544.224031 
-L 472.251969 544.224031 
-Q 476.220472 544.224031 476.220472 540.255528 
-L 476.220472 511.015591 
-Q 476.220472 507.047087 472.251969 507.047087 
-L 103.181102 507.047087 
-Q 99.212598 507.047087 99.212598 511.015591 
-L 99.212598 540.255528 
-Q 99.212598 544.224031 103.181102 544.224031 
-z
-" clip-path="url(#pec052543e2)" style="fill: #f47230"/>
-   </g>
-   <g id="line2d_11">
-    <path d="M 99.212598 554.145291 
-L 476.220472 554.145291 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.7; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_12">
-    <path d="M 5.669291 589.175843 
-L 476.220472 589.175843 
-" clip-path="url(#pec052543e2)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   <g id="line2d_7">
+    <path d="M 5.669291 591.223843 
+L 476.220472 591.223843 
+" clip-path="url(#p048c3c81ad)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="fill: #0e3d7e; font: 700 11px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="14.027573" transform="rotate(-0 5.669291 14.027573)">Care pathway: Aged or Disabled Carer &amp; Personal Care Worker</text>
@@ -376,137 +327,131 @@ L 476.220472 589.175843
     <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="59.429288" transform="rotate(-0 5.669291 59.429288)">OCCUPATION</text>
    </g>
    <g id="text_6">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="103.86927" transform="rotate(-0 190.629921 103.86927)">Care stream — trainees</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="104.566864" transform="rotate(-0 287.716535 104.566864)">Care stream intake (qualification pathway)</text>
    </g>
    <g id="text_7">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="115.917603" transform="rotate(-0 190.629921 115.917603)">18+, no experience needed; incl.</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="117.307978" transform="rotate(-0 287.716535 117.307978)">18+, no prior paid experience needed; incl. NEET, health &amp; nursing</text>
    </g>
    <g id="text_8">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="124.621603" transform="rotate(-0 190.629921 124.621603)">NEET &amp; health graduates</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="126.523978" transform="rotate(-0 287.716535 126.523978)">graduates</text>
    </g>
    <g id="text_9">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="103.86927" transform="rotate(-0 384.80315 103.86927)">Care stream — experienced</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="114.628281" transform="rotate(-0 5.669291 114.628281)">RECRUITMENT</text>
    </g>
    <g id="text_10">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="115.917603" transform="rotate(-0 384.80315 115.917603)">12 months' paid care can replace</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="162.900477" transform="rotate(-0 287.716535 162.900477)">CHC33021 Cert III Individual Support*</text>
    </g>
    <g id="text_11">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="124.621603" transform="rotate(-0 384.80315 124.621603)">the qualification</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="175.606435" transform="rotate(-0 287.716535 175.606435)">Includes 120 placement hours in a care facility (~6 months)</text>
    </g>
    <g id="text_12">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="113.604281" transform="rotate(-0 5.669291 113.604281)">RECRUITMENT</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="168.318737" transform="rotate(-0 5.669291 168.318737)">TRAINING</text>
    </g>
    <g id="text_13">
-    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="160.852477" transform="rotate(-0 287.716535 160.852477)">CHC33021 Cert III Individual Support</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="211.947777" transform="rotate(-0 287.716535 211.947777)">Fully in Indonesia</text>
    </g>
    <g id="text_14">
-    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="173.558435" transform="rotate(-0 287.716535 173.558435)">Includes 120 placement hours in a care facility (~6 months)</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="224.688892" transform="rotate(-0 287.716535 224.688892)">Requires a real care facility for 120 placement hours</text>
    </g>
    <g id="text_15">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="166.270737" transform="rotate(-0 5.669291 166.270737)">TRAINING</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="217.401194" transform="rotate(-0 5.669291 217.401194)">CERTIFICATION</text>
    </g>
    <g id="text_16">
-    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="209.899777" transform="rotate(-0 287.716535 209.899777)">Fully in Indonesia</text>
+    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="260.300609" transform="rotate(-0 190.629921 260.300609)">CWA A$595 (Aged/Disabled</text>
    </g>
    <g id="text_17">
-    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="222.640892" transform="rotate(-0 287.716535 222.640892)">Requires a real care facility for 120 placement hours</text>
+    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="270.82864" transform="rotate(-0 190.629921 270.82864)">Carer)</text>
    </g>
    <g id="text_18">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="215.353194" transform="rotate(-0 5.669291 215.353194)">CERTIFICATION</text>
+    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="282.876973" transform="rotate(-0 190.629921 282.876973)">Required when qualification is</text>
    </g>
    <g id="text_19">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="258.252609" transform="rotate(-0 190.629921 258.252609)">CWA A$595 (Aged/Disabled</text>
+    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="291.580973" transform="rotate(-0 190.629921 291.580973)">completed overseas</text>
    </g>
    <g id="text_20">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="268.78064" transform="rotate(-0 190.629921 268.78064)">Carer)</text>
+    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="260.33264" transform="rotate(-0 384.80315 260.33264)">ANMAC A$545 (Personal Care</text>
    </g>
    <g id="text_21">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="280.828973" transform="rotate(-0 190.629921 280.828973)">Required when qualification is</text>
+    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="270.82864" transform="rotate(-0 384.80315 270.82864)">Worker)</text>
    </g>
    <g id="text_22">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="190.629921" y="289.532973" transform="rotate(-0 190.629921 289.532973)">completed overseas</text>
+    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="282.876973" transform="rotate(-0 384.80315 282.876973)">Required when qualification is</text>
    </g>
    <g id="text_23">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="258.28464" transform="rotate(-0 384.80315 258.28464)">ANMAC A$545 (Personal Care</text>
+    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="291.580973" transform="rotate(-0 384.80315 291.580973)">completed overseas</text>
    </g>
    <g id="text_24">
-    <text style="fill: #191919; font: 700 8.2px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="268.78064" transform="rotate(-0 384.80315 268.78064)">Worker)</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 271.508394)">SKILLS</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 279.122907)">ASSESSMENT</text>
    </g>
    <g id="text_25">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="280.828973" transform="rotate(-0 384.80315 280.828973)">Required when qualification is</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="327.811847" transform="rotate(-0 287.716535 327.811847)">IELTS 5.0 overall (5.0 S/L, 4.5 R/W)</text>
    </g>
    <g id="text_26">
-    <text style="fill: #666666; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="384.80315" y="289.532973" transform="rotate(-0 384.80315 289.532973)">completed overseas</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="340.517805" transform="rotate(-0 287.716535 340.517805)">5.5 overall for 186 PR; 4.5 for CALD providers</text>
    </g>
    <g id="text_27">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 269.460394)">SKILLS</text>
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 277.074907)">ASSESSMENT</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="333.230107" transform="rotate(-0 5.669291 333.230107)">ENGLISH</text>
    </g>
    <g id="text_28">
-    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="325.763847" transform="rotate(-0 287.716535 325.763847)">IELTS 5.0 overall (5.0 S/L, 4.5 R/W)</text>
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="376.859147" transform="rotate(-0 287.716535 376.859147)">Aged Care Labour Agreement — 482 → 186</text>
    </g>
    <g id="text_29">
-    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="338.469805" transform="rotate(-0 287.716535 338.469805)">5.5 overall for 186 PR; 4.5 for CALD providers</text>
+    <text style="fill: #dcebfa; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="389.600262" transform="rotate(-0 287.716535 389.600262)">Job offer required before arrival; DAMAs possible; A$51,222 floor</text>
    </g>
    <g id="text_30">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="331.182107" transform="rotate(-0 5.669291 331.182107)">ENGLISH</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="382.312564" transform="rotate(-0 5.669291 382.312564)">VISA ROUTE</text>
    </g>
    <g id="text_31">
-    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="374.811147" transform="rotate(-0 287.716535 374.811147)">Aged Care Labour Agreement — 482 → 186</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="425.941604" transform="rotate(-0 287.716535 425.941604)">Police check or NDIS Worker Screening</text>
    </g>
    <g id="text_32">
-    <text style="fill: #dcebfa; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="387.552262" transform="rotate(-0 287.716535 387.552262)">Job offer required before arrival; DAMAs possible; A$51,222 floor</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="438.682719" transform="rotate(-0 287.716535 438.682719)">First-priority processing (healthcare, MD 121/122)</text>
    </g>
    <g id="text_33">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="380.264564" transform="rotate(-0 5.669291 380.264564)">VISA ROUTE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 427.587764)">ONSHORE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 435.202277)">TRAINING</text>
    </g>
    <g id="text_34">
-    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="423.893604" transform="rotate(-0 287.716535 423.893604)">Police check + NDIS Worker Screening</text>
+    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="475.059217" transform="rotate(-0 287.716535 475.059217)">186 permanent residence</text>
    </g>
    <g id="text_35">
-    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="436.634719" transform="rotate(-0 287.716535 436.634719)">First-priority processing (healthcare, MD 121/122)</text>
+    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="487.765175" transform="rotate(-0 287.716535 487.765175)">After 2 years' full-time work in Australia</text>
    </g>
    <g id="text_36">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 425.539764)">ONSHORE</text>
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 433.154277)">TRAINING</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="480.477477" transform="rotate(-0 5.669291 480.477477)">OUTCOME</text>
    </g>
    <g id="text_37">
-    <text style="fill: #191919; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="473.011217" transform="rotate(-0 287.716535 473.011217)">186 permanent residence</text>
+    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="524.141674" transform="rotate(-0 287.716535 524.141674)">No paid experience needed — fastest route</text>
    </g>
    <g id="text_38">
-    <text style="fill: #666666; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="485.717175" transform="rotate(-0 287.716535 485.717175)">After 2 years' full-time work in Australia</text>
+    <text style="fill: #ffe4d6; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="536.847632" transform="rotate(-0 287.716535 536.847632)">Visa-ready in about 6 months plus English</text>
    </g>
    <g id="text_39">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="478.429477" transform="rotate(-0 5.669291 478.429477)">OUTCOME</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 525.752678)">LLV</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 533.36719)">ADVANTAGE</text>
    </g>
    <g id="text_40">
-    <text style="fill: #ffffff; font: 700 9px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="522.093674" transform="rotate(-0 287.716535 522.093674)">No paid experience needed — fastest route</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 572.486347)">EXAMPLE</text>
+    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 580.10086)">EMPLOYERS</text>
    </g>
    <g id="text_41">
-    <text style="fill: #ffe4d6; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="534.799632" transform="rotate(-0 287.716535 534.799632)">Visa-ready in about 6 months plus English</text>
+    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="571.543978" transform="rotate(-0 287.716535 571.543978)">ARRCS · BaptistCare · Opal HealthCare (DPG Services) · Calvary ·</text>
    </g>
    <g id="text_42">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 523.704678)">LLV</text>
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 531.31919)">ADVANTAGE</text>
+    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="581.263978" transform="rotate(-0 287.716535 581.263978)">Lutheran Aged Care Albury</text>
    </g>
    <g id="text_43">
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 570.438347)">EXAMPLE</text>
-    <text style="fill: #0e3d7e; font: 700 6.8px 'DejaVu Sans'" transform="translate(5.669291 578.05286)">EMPLOYERS</text>
+    <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="600.414795" transform="rotate(-0 5.669291 600.414795)">*12 months' relevant paid care experience (any country) can also substitute for Cert III under ACILA; LLV</text>
    </g>
    <g id="text_44">
-    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="569.495978" transform="rotate(-0 287.716535 569.495978)">ARRCS · BaptistCare · Opal HealthCare (DPG Services) · Calvary ·</text>
-   </g>
-   <g id="text_45">
-    <text style="fill: #191919; font: 7.2px 'DejaVu Sans'; text-anchor: middle" x="287.716535" y="579.215978" transform="rotate(-0 287.716535 579.215978)">Lutheran Aged Care Albury</text>
-   </g>
-   <g id="text_46">
-    <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="598.366795" transform="rotate(-0 5.669291 598.366795)">Source: Final Report §2.2.4, §2.3.2–2.3.3, §2.5; CWA &amp; ANMAC fee schedules (Appendix B.2).</text>
+    <text style="fill: #666666; font: 6.5px 'DejaVu Sans'; text-anchor: start" x="5.669291" y="608.864795" transform="rotate(-0 5.669291 608.864795)">trains via Cert III. Source: §2.2.4, §2.3.2–2.3.3, §2.5; Appendix B.2.</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pec052543e2">
-   <rect x="0" y="0" width="481.889764" height="618.885685"/>
+  <clipPath id="p048c3c81ad">
+   <rect x="0" y="0" width="481.889764" height="629.383685"/>
   </clipPath>
  </defs>
 </svg>

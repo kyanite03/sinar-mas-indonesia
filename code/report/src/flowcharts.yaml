@@ -11,7 +11,7 @@ defaults:
     sub: "6.0 in each band for permanent residence (186)"
   std_outcome:
     title: "186 permanent residence"
-    sub: "After 2 years on 482; TRA MSA needs 3 years' paid work"
+    sub: "186 TRT after 2 yrs on 482 (no TRA assessment); Direct Entry / 494 needs TRA MSA (3 yrs' work)"
 
 charts:
   - key: care
@@ -20,16 +20,12 @@ charts:
     occupation: "Aged or Disabled Carer (4231) · Personal Care Worker (4233)"
     rows:
       - label: "RECRUITMENT"
-        kind: split
-        left:
-          title: "Care stream — trainees"
-          sub: "18+, no experience needed; incl. NEET & health graduates"
-        right:
-          title: "Care stream — experienced"
-          sub: "12 months' paid care can replace the qualification"
+        style: grey
+        title: "Care stream intake (qualification pathway)"
+        sub: "18+, no prior paid experience needed; incl. NEET, health & nursing graduates"
       - label: "TRAINING"
         style: grey
-        title: "CHC33021 Cert III Individual Support"
+        title: "CHC33021 Cert III Individual Support*"
         sub: "Includes 120 placement hours in a care facility (~6 months)"
       - label: "CERTIFICATION"
         style: grey
@@ -53,7 +49,7 @@ charts:
         sub: "Job offer required before arrival; DAMAs possible; A$51,222 floor"
       - label: "ONSHORE\nTRAINING"
         style: grey
-        title: "Police check + NDIS Worker Screening"
+        title: "Police check or NDIS Worker Screening"
         sub: "First-priority processing (healthcare, MD 121/122)"
       - label: "OUTCOME"
         style: outline
@@ -65,7 +61,7 @@ charts:
         sub: "Visa-ready in about 6 months plus English"
     employers_label: "EXAMPLE\nEMPLOYERS"
     employers: "ARRCS · BaptistCare · Opal HealthCare (DPG Services) · Calvary · Lutheran Aged Care Albury"
-    source: "Source: Final Report §2.2.4, §2.3.2–2.3.3, §2.5; CWA & ANMAC fee schedules (Appendix B.2)."
+    source: "*12 months' relevant paid care experience (any country) can also substitute for Cert III under ACILA; LLV trains via Cert III. Source: §2.2.4, §2.3.2–2.3.3, §2.5; Appendix B.2."
 
   - key: metal
     title: "Metal trades pathway: welders, fabricators, fitters & machinists"
@@ -95,7 +91,7 @@ charts:
       - label: "VISA ROUTE"
         style: blue
         title: "Standard 482, On-Hire LA, or Pilbara DAMA"
-        sub: "Job offer before arrival; BMD/ACCIONA DAMA claims [TBC: source]"
+        sub: "Job offer before arrival; Welders & Fabricators (3223) are Priority 1 under MD 121/122"
       - label: "ONSHORE\nTRAINING"
         style: grey
         title: "White Card (construction sites only)"
@@ -107,26 +103,26 @@ charts:
         title: "Indonesians exempt from mandatory 482 assessment"
         sub: "Competitors (Philippines, India, Vietnam) must pass TRA assessment"
     employers_label: "EXAMPLE\nEMPLOYERS"
-    employers: "Programmed (on-hire LA) · Civmec (company LA & Pilbara DAMA) · Fitters: [TBC: no employer mapped]"
+    employers: "Programmed (on-hire LA) · Civmec (company LA & Pilbara DAMA) · 8 fitter sponsors mapped (§2.5)"
     source: "Source: Final Report §2.2.2, §2.2.7, §2.5; IMMI 18/039; Civmec Pilbara DAMA & Programmed LA (Appendix E.2)."
 
   - key: construction
-    title: "Construction pathway: Carpenters and Painters"
-    subtitle: "Trades & hospitality stream: Route B (experienced) or Route C (trainees, 2.8–3.0 years)"
-    occupation: "Carpenters and Joiners (331212) · Painting Trades Workers (332211)"
+    title: "Construction pathway: Carpenters (CPC30326 / CPC30220)"
+    subtitle: "Trades & hospitality stream: Route B (experienced) or Route C (trainees, 3.0 years)"
+    occupation: "Carpenters and Joiners (ANZSCO 331212)"
     rows:
       - label: "RECRUITMENT"
         kind: split
         left:
-          title: "Route B — experienced workers"
-          sub: "1+ yr documented paid work (3+ yrs for PR); RPL + gap"
+          title: "Route B — experienced carpenters"
+          sub: "1+ yr documented paid work (3+ yrs for DE/494); RPL + framing gap"
         right:
           title: "Route C — SMK graduates"
-          sub: "Full Cert III + 1 yr paid work (2.8–3.0 yrs to visa)"
+          sub: "Full Cert III + 1 yr paid work (3.0 yrs to visa)"
       - label: "TRAINING"
         style: grey
-        title: "CPC30220 Carpentry · CPC30620 Painting"
-        sub: "Experience cannot replace Cert III; timber-framing gap for carpentry"
+        title: "CPC30326 Cert III Carpentry (supersedes CPC30220)"
+        sub: "Experience cannot replace Cert III; Australian timber-framing gap required"
       - label: "CERTIFICATION"
         style: grey
         title: "Mostly in Indonesia"
@@ -138,7 +134,7 @@ charts:
       - label: "VISA ROUTE"
         style: blue
         title: "Standard 482 (CSOL) or NT DAMA"
-        sub: "Job offer before arrival; MD 121/122 priority [TBC: confirm list]"
+        sub: "Job offer before arrival; Priority 1 construction under MD 121/122 (Sub-Major Group 33)"
       - label: "ONSHORE\nTRAINING"
         style: grey
         title: "White Card + state requirements"
@@ -150,7 +146,7 @@ charts:
         title: "Exempt from 482 assessment; 539k registered workers"
         sub: "Large Indonesian construction pool to screen for formal payroll"
     employers_label: "EXAMPLE\nEMPLOYERS"
-    employers: "Carpenters: BMD Group (NT DAMA) · Painters: [TBC: no employer mapped yet]"
+    employers: "BMD Group (NT DAMA) · 7 carpentry sponsors mapped (§2.5)"
     source: "Source: Final Report §2.2.8, §2.3.2–2.3.3, §2.5; IMMI 18/039; BMD Group NT DAMA."
 
   - key: cook
@@ -208,7 +204,7 @@ charts:
       - label: "TRAINING"
         style: grey
         title: "SIT40521 Cert IV in Kitchen Management"
-        sub: "RPL + gap training (Cert III/IV Commercial Cookery)"
+        sub: "RPL + gap training (builds on SIT30821 Commercial Cookery)"
       - label: "CERTIFICATION"
         style: grey
         title: "Fully in Indonesia"
@@ -306,7 +302,7 @@ charts:
       - label: "VISA ROUTE"
         style: blue
         title: "Standard 482 (CSOL) → 186 PR"
-        sub: "Job offer before arrival; MD 121/122 priority [TBC: confirm list]"
+        sub: "Job offer before arrival; Priority 1 construction under MD 121/122 (Sub-Major Group 33)"
       - label: "ONSHORE\nTRAINING"
         style: grey
         title: "White Card + state requirements"
@@ -318,7 +314,7 @@ charts:
         title: "Exempt from 482 assessment; 539k registered workers"
         sub: "Large Indonesian construction pool to screen for formal payroll"
     employers_label: "EXAMPLE\nEMPLOYERS"
-    employers: "[TBC: no mapped employers — dedicated search needed via HIA / Master Builders]"
+    employers: "4 DAMA painting sponsors mapped in December 2026 register search (§2.5)"
     source: "Source: Final Report §2.2.8, §2.3.2–2.3.3, §2.5; CRICOS CPC30620; IMMI 18/039."
 
   - key: arrcs
@@ -353,7 +349,7 @@ charts:
       - label: "ONSHORE\nTRAINING"
         style: grey
         title: "ARRCS onboarding in remote NT & regional SA"
-        sub: "Police check + NDIS Worker Screening Check"
+        sub: "Police certificate or NDIS Worker Screening Check"
       - label: "OUTCOME"
         style: outline
         title: "16 hired (cohort 1); ~22 expected (cohort 2)"
