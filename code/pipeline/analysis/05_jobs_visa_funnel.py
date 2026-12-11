@@ -238,6 +238,20 @@ d = d.rename(columns={"s3_rank":"old_rank_visa_x_demand"})
 cols = ["new_rank","unit_group","title","visa_x_demand","old_rank_visa_x_demand","indonesian_grants_fy",
         "grants_482_fy_2025_26","ind_share_pct","ind_index","penetration_score","census_2021_pi","adjusted_score"]
 d[cols].to_csv(OUT / "occupation_rerank_penetration.csv", index=False)
+
+# ---- Invariant checks (U39 / U40)
+_s35 = pd.read_csv(f"{OUT}/step3_5_visa_x_demand_categorised.csv")
+assert int(_s35["has_pathway"].sum()) == 67, f"Expected 67 pathway unit groups, got {int(_s35['has_pathway'].sum())}"
+_real = _s35[_s35["unrealistic_reason"].isna() | (_s35["unrealistic_reason"].astype(str).str.strip() == "")]
+assert len(_real) == 18, f"Expected 18 realistic unit groups, got {len(_real)}"
+EXPECTED_FINAL_NINE = {"3513", "4233", "3514", "4231", "3212", "3232", "3223", "3312", "3322"}
+assert set(d["unit_group"].astype(str)) == EXPECTED_FINAL_NINE, f"Final nine mismatch: {set(d['unit_group'])}"
+assert d.iloc[0]["unit_group"] == "3513", f"Expected Chefs (3513) rank 1, got {d.iloc[0]['unit_group']}"
+for _col in ["pct_demand", "pct_visa", "visa_x_demand"]:
+    assert (_s35[_col].dropna() >= 0).all() and (_s35[_col].dropna() <= 100.0).all(), f"{_col} exceeds [0, 100]"
+for _col in ["penetration_score", "adjusted_score"]:
+    assert (d[_col] >= 0).all() and (d[_col] <= 100.0).all(), f"{_col} exceeds [0, 100]"
+
 print(f"national Indonesian share of 482 grants {100*NAT_IND_SHARE:.2f}%; "
       f"penetration percentiled against {len(ref_idx)} unit groups with >= {MIN_FY_GRANTS} FY grants")
 print(d[["new_rank","title","visa_x_demand","indonesian_grants_fy","ind_share_pct","ind_index","penetration_score","census_2021_pi","adjusted_score"]].to_string(index=False))

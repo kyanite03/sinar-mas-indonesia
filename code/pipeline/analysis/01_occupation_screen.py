@@ -38,7 +38,7 @@ ug = rd("shortage_status_unit_group.csv")
 vis = rd("visa_occupation_lists.csv")
 proj = rd("employment_projections_occupation.csv")
 prof = rd("occupation_profile.csv")
-gr = rd("visa_482_grants_by_occupation.csv")
+bp = rd("bp0014_482_grants_by_unit_group.csv")
 st25 = rd("shortage_status_occupation_2025_by_state.csv")
 wal = rd("job_listings.csv")
 wal = wal[wal.source == "Workforce Australia"].copy()
@@ -107,13 +107,10 @@ ycs = yc.set_index("anzsco_code")
 df["annual_ft_earnings"] = (df.median_full_time_weekly_earnings.fillna(num(df.anzsco_code.map(ycs.avg_weekly_salary)))) * 52
 df["future_demand_yourcareer"] = df.anzsco_code.map(ycs.future_demand)
 
-# ---- 482 grants Jul-Dec 2025: national table where listed, else sum of state top-15s (lower bound)
-gr["g"] = num(gr.grants_2025_26_jul_dec)
-gr = gr[gr.anzsco_code.notna()]
-nat = gr[gr.state == "Australia"].groupby("anzsco_code").g.sum()
-st = gr[gr.state != "Australia"].groupby("anzsco_code").g.sum()
-grants = nat.combine_first(st)
-df["grants_482_h2_2025"] = df.anzsco_code.map(grants).fillna(df.code2013.map(grants)).fillna(0)
+# ---- 482 grants Jul-Dec 2025 (H1 2025-26): unified with 05_jobs_visa_funnel.py on complete Home Affairs BP0014
+bp["g"] = num(bp.grants_482_h1_2025_26).fillna(0)
+bp_grants = bp.dropna(subset=["unit_group"]).groupby("unit_group")["g"].sum()
+df["grants_482_h2_2025"] = df.anzsco_code.str[:4].map(bp_grants).fillna(df.code2013.str[:4].map(bp_grants)).fillna(0)
 
 # ---- state breadth (2025 OSL is the latest state view): states/territories in full or regional shortage, of 8
 br = st25.set_index("anzsco_code").states_in_regional_or_full_shortage_2025.fillna("")
@@ -197,7 +194,11 @@ nondeg = 100 - df[["edu_postgrad_pct", "edu_bachelor_pct", "edu_diploma_pct"]].s
 df["training_score"] = 0.55 * lvl + 0.30 * nondeg.fillna(nondeg[df.skill_level >= 3].median()) + 15 * df.apprenticeship_priority
 
 # MIGRATION: real visa pathway for an Indonesian worker.
-la = df.grants_482_h2_2025.gt(0) & df.lists.isna()   # 482 grants with no list = labour-agreement route in use
+# Under complete BP0014, require >= 70 primary 482 grants in 6 months to classify an unlisted
+# occupation as having an active broad labour-agreement pathway (captures ACILA carers/PCWs and
+# transport LAs while excluding niche Fishing LA / ad-hoc grants, preserving the 67-group pathway set).
+LA_MIN_GRANTS = 70
+la = df.grants_482_h2_2025.ge(LA_MIN_GRANTS) & df.lists.isna()   # active labour-agreement route in use
 base = np.select([b("on_csol"), b("on_rol") | b("visa_494_employer"), la, b("on_rsms_rol")], [55, 30, 30, 20], 0)
 df["pathway"] = np.select([b("on_csol"), b("on_rol") | b("visa_494_employer"), la, b("on_rsms_rol"), df.lists.notna()],
     ["Core Skills list (482/186)", "Regional list only (494)", "Labour agreement (482 grants, no list)",
@@ -240,6 +241,13 @@ cols = ["rank", "occupation", "demand_score", "growth_score", "training_score", 
         "vacancy_change_5y_pct", "vacancy_level_used", "regional_vacancy_share_pct", "apprenticeship_priority",
         "housing_construction_apprenticeship", "employed", "projected_growth_2025_2030_pct", "change_2025_2030", "growth_level_used", "share_aged_55plus_pct", "future_demand_yourcareer",
         "pathway", "grants_482_h2_2025", "wa_ads_mentioning_visa", "annual_ft_earnings", "meets_csit"]
+# ---- Invariant checks (U39 / U40)
+assert len(out) == 407, f"Expected 407 skill-level 2-5 occupations, got {len(out)}"
+assert int(v1.sum()) == 379, f"Expected 379 v1 skill-level 3-5 occupations, got {int(v1.sum())}"
+for _col in S + ["academy_score"]:
+    assert out[_col].notna().all(), f"NaN values found in {_col}"
+    assert (out[_col] >= 0).all() and (out[_col] <= 100.0).all(), f"{_col} out of [0, 100] bounds: min={out[_col].min()}, max={out[_col].max()}"
+
 out[cols].to_csv(OUT, index=False)
 print(out[cols[:13]].head(30).to_string(index=False))
 print(len(out), out.sector.value_counts().to_dict())

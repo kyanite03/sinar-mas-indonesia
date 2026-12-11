@@ -54,7 +54,7 @@ R = [
      "Only 583 of 2,649 ACILA visas went offshore (to early 2025); Indonesian 482 volume far below India/Philippines",
      "High", "High", "Critical (9)", "Secure letters of intent before training starts; begin with proven offshore sponsors.", "LLV", "Existing"),
     ("M2", "Market and employer", True, "Competition from Philippines, India & Nepal",
-     "Rivals dominate sponsored migration; Philippines (569) and Nepal (514) outscore Indonesia (471) on EF EPI",
+     "Rivals dominate sponsored migration; Philippines (565) and Nepal (518) outscore Indonesia (469) on EF EPI 2026",
      "High", "Medium", "High (6)", "Position Indonesia as complementary source; sell IMMI 18/039 exemption and pre-tested cohorts.", "LLV", "Existing"),
     ("M3", "Market and employer", True, "Aged care LA requires union MoU",
      "ACILA requires employer–union MoU",
@@ -97,8 +97,8 @@ R = [
      "Medium", "Medium", "Medium (4)", "Build pre-departure preparation and onshore retention support into program design.", "LLV; employers", "WS1"),
 
     # C. Operational (O1–O8)
-    ("O1", "Operational", True, "English proficiency (EF EPI 471)",
-     "Indonesia scores 471 (low) on EF EPI 2025; IELTS 5.0–6.0 bars apply",
+    ("O1", "Operational", True, "English proficiency (EF EPI 469)",
+     "Indonesia scores 469 (low, #73 of 117) on EF EPI 2026; IELTS 5.0–6.0 bars apply",
      "High", "High", "Critical (9)", "Embed IELTS preparation in all pathways; select at 5.0; lead with care.", "Talent Hub; RTO partner", "Existing"),
     ("O2", "Operational", True, "Lack of formal pay evidence",
      "TRA and visa rules require verifiable formal payroll records; cash-paid work excluded",

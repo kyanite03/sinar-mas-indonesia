@@ -15,13 +15,32 @@ Tier cutoffs:
 """
 
 
+TIER_LABELS = {
+    1: "Tier 1 - contact first",
+    2: "Tier 2 - contact next",
+    3: "Tier 3 - monitor",
+}
+
+# Explicit manual tier overrides reconciled with 04_employers.py (TIER dict):
+# both Curtin Heritage Living (score 71) and Austal Australia (score 79) score in the 70-89 band
+# but are overridden to Tier 3 for structural recruitment barriers documented below.
+TIER_OVERRIDES = {
+    "Curtin Heritage Living": (3, "Onshore hires only reported at 1-yr mark; small Perth footprint"),
+    "Austal Australia": (3, "No AU labour agreement; defence security vetting barrier"),
+}
+
+
 def score_employer(d: int, s: int, c: int, o: int, sea: int) -> int:
-    return 5 * d + 5 * s + 4 * c + 4 * o + 2 * sea
+    sc = 5 * d + 5 * s + 4 * c + 4 * o + 2 * sea
+    assert 20 <= sc <= 100, f"Employer score out of [20, 100]: {sc}"
+    return sc
 
 
-def assign_tier(score: int, override: int | None = None) -> int:
+def assign_tier(score: int, employer: str = "", override: int | None = None) -> int:
     if override is not None:
         return override
+    if employer in TIER_OVERRIDES:
+        return TIER_OVERRIDES[employer][0]
     if score >= 90:
         return 1
     if score >= 70:
@@ -198,23 +217,40 @@ if __name__ == "__main__":
 
     rows = []
     for row in AGED_CARE_SCORED + NEW_TRADES_EMPLOYERS + BP0014_OPTIONAL:
-        sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"]) if "d" in row else ""
-        t = assign_tier(sc, row.get("tier_override")) if "d" in row else ""
+        has_scores = "d" in row
+        sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"]) if has_scores else ""
+        t_num = assign_tier(sc, row["employer"], row.get("tier_override")) if has_scores else ""
+        t_lbl = TIER_LABELS[t_num] if isinstance(t_num, int) else ""
+        ov_reason = TIER_OVERRIDES.get(row["employer"], (None, ""))[1]
         rows.append({
             "employer": row["employer"],
             "occupations": row.get("occupations", row.get("occupation", "")),
             "agreements": row.get("agreements", ""),
+            "demand_score": row.get("d", ""),
+            "sponsorship_readiness_score": row.get("s", ""),
+            "cohort_capacity_score": row.get("c", ""),
+            "occupation_alignment_score": row.get("o", ""),
+            "se_asia_readiness_score": row.get("sea", ""),
+            "talent_hub_readiness_score": sc,
             "score": sc,
-            "tier": t,
+            "tier_num": t_num,
+            "tier": t_lbl,
+            "tier_override_reason": ov_reason,
             "notes": row.get("notes", row.get("note", "")),
         })
+    # Invariant check: Curtin Heritage Living (score 71) must resolve to Tier 3 via documented override
+    _curtin = [r for r in rows if r["employer"] == "Curtin Heritage Living"]
+    assert len(_curtin) == 1 and _curtin[0]["score"] == 71 and _curtin[0]["tier_num"] == 3, "Curtin Tier 3 override invariant failed"
+
     rows.sort(key=lambda r: (-r["score"] if isinstance(r["score"], int) else -10**9, r["employer"]))
+    fieldnames = [
+        "employer", "occupations", "agreements",
+        "demand_score", "sponsorship_readiness_score", "cohort_capacity_score",
+        "occupation_alignment_score", "se_asia_readiness_score",
+        "talent_hub_readiness_score", "score", "tier_num", "tier", "tier_override_reason", "notes",
+    ]
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as fh:
-        writer = csv.DictWriter(
-            fh,
-            fieldnames=["employer", "occupations", "agreements", "score", "tier", "notes"],
-            lineterminator="\n",
-        )
+        writer = csv.DictWriter(fh, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -222,10 +258,11 @@ if __name__ == "__main__":
     print("=== AGED CARE SCORES ===")
     for row in AGED_CARE_SCORED:
         sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"])
-        t = assign_tier(sc, row["tier_override"])
-        print(f"  {sc:3d} (T{t}) | {row['employer']}")
+        t = assign_tier(sc, row["employer"], row["tier_override"])
+        print(f"  {sc:3d} ({TIER_LABELS[t]}) | {row['employer']}")
     print("\n=== NEW TRADES SCORES ===")
     for row in NEW_TRADES_EMPLOYERS:
         sc = score_employer(row["d"], row["s"], row["c"], row["o"], row["sea"])
-        t = assign_tier(sc)
+        t = assign_tier(sc, row["employer"])
+        print(f"  {sc:3d} ({TIER_LABELS[t]}) | {row['employer']}")
         print(f"  {sc:3d} (T{t}) | {row['occupations'][:28]:28s} | {row['employer']}")
