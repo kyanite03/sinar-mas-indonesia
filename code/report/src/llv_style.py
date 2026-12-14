@@ -39,6 +39,12 @@ FILL = "#F2F2F2"        # neutral box fill
 PALE_BLUE = "#BBD5F5"   # pale blue fill / secondary series
 WHITE = "#FFFFFF"
 
+# RTO partner tiers (report 2.3.4), house colours only: Figs 2.9-2.11 and web-apps/RTO_offshore_footprint.html.
+# Checked with the dataviz palette validator: colour-blind and normal-vision separation pass for every pair
+# on white and on the map sea. AQUA and YELLOW are too pale for text, so tier labels use TIER_TEXT.
+TIER = {1: NAVY, 2: BLUE, 3: AQUA, 4: GREY, 5: YELLOW}
+TIER_TEXT = {1: NAVY, 2: BLUE, 3: GREY, 4: GREY, 5: GREY}
+
 PALETTE = dict(NAVY=NAVY, BLUE=BLUE, ORANGE=ORANGE, AQUA=AQUA, YELLOW=YELLOW, INK=INK, GREY=GREY,
                PALE=PALE, BORDER=BORDER, RULE=RULE, FILL=FILL, PALE_BLUE=PALE_BLUE, WHITE=WHITE)
 

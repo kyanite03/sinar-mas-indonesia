@@ -64,7 +64,7 @@ L 132.31941 37.93
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="132.31941" y="199.316133" transform="rotate(-0 132.31941 199.316133)">20000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="132.31941" y="199.316133" transform="rotate(-0 132.31941 199.316133)">20,000</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -79,7 +79,7 @@ L 204.68882 37.93
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="204.68882" y="199.316133" transform="rotate(-0 204.68882 199.316133)">40000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="204.68882" y="199.316133" transform="rotate(-0 204.68882 199.316133)">40,000</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -94,7 +94,7 @@ L 277.058231 37.93
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="277.058231" y="199.316133" transform="rotate(-0 277.058231 199.316133)">60000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="277.058231" y="199.316133" transform="rotate(-0 277.058231 199.316133)">60,000</text>
      </g>
     </g>
     <g id="xtick_5">
@@ -109,7 +109,7 @@ L 349.427641 37.93
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="349.427641" y="199.316133" transform="rotate(-0 349.427641 199.316133)">80000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="349.427641" y="199.316133" transform="rotate(-0 349.427641 199.316133)">80,000</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -124,7 +124,7 @@ L 421.797051 37.93
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="421.797051" y="199.316133" transform="rotate(-0 421.797051 199.316133)">100000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="421.797051" y="199.316133" transform="rotate(-0 421.797051 199.316133)">100,000</text>
      </g>
     </g>
     <g id="text_7">
@@ -270,7 +270,7 @@ L 478.289764 219.79
    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="26.0275" transform="rotate(-0 5.76 26.0275)">Top 7 destinations (Australia recorded 2 registered placements; direct 482 hires bypass BP2MI)</text>
   </g>
   <g id="text_24">
-   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="231.478203" transform="rotate(-0 5.76 231.478203)">Source: Kemnaker Satudata / BP2MI (13_migrant_worker_placements_2024.csv).</text>
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="231.568594" transform="rotate(-0 5.76 231.568594)">Source: Kemnaker Satudata / KP2MI (BP2MI) placement data, 2024.</text>
   </g>
  </g>
  <defs>

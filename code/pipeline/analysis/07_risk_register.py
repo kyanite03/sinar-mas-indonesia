@@ -32,7 +32,7 @@ R = [
      "Medium", "High", "High (6)", "Target pilot arrivals before next election; diversify occupations and routes.", "LLV", "New"),
     ("P4", "Policy and visa", True, "Indonesian assessment exemption removed",
      "IMMI 18/039 may be amended; Home Affairs retains discretion",
-     "Low", "Medium", "Low (2)", "Maintain pre-departure skills testing and MSA-ready documentation.", "Talent Hub", "Existing"),
+     "Medium", "Medium", "Medium (4)", "Maintain pre-departure skills testing and MSA-ready documentation.", "Talent Hub", "Existing"),
     ("P5", "Policy and visa", True, "Offshore Cert III treated as overseas qual",
      "Certificate III completed in Indonesia treated as overseas qualification, requiring CWA (A$595) or ANMAC (A$545) assessment for care",
      "High", "Medium", "High (6)", "Budget assessments and obtain written confirmation from assessors.", "RTO partner", "Existing"),
@@ -121,6 +121,9 @@ R = [
     ("O8", "Operational", True, "Care worker pre-departure screening",
      "Police certificate (or NDIS Worker Screening Check) and visa health examinations add lead time",
      "Medium", "Low", "Low (2)", "Start screening checks early in the training cycle.", "Talent Hub", "New"),
+    ("O9", "Operational", True, "RTO partner not secured",
+     "RTO partner not secured",
+     "Medium", "High", "High (6)", "Shortlist two RTOs per stream; verify scope on training.gov.au and sign a partnership agreement before Wave 1 letters of intent are converted", "LLV", "New"),
 
     # D. Reputational and Ethical (E1–E3)
     ("E1", "Reputational and ethical", True, "Recruitment debt & worker exploitation",

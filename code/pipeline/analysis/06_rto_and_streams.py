@@ -12,9 +12,11 @@ Outputs (data/outputs/rto/):      rto_partner_ranking.csv, stream_b_suitability.
 
 RTO coverage score: each final occupation is weighted by its rank (rank 1 = 9 ... rank 9 = 1).
 Personal Care Workers and Aged Carers share one "care" qualification, so care carries both weights.
-A provider gets the full weight where it is shown to deliver (Y) and half where it is likely (L). Maximum 45.
-Providers are ordered by tier first (1 = ongoing in Indonesia ... 4 = elsewhere, 5 = no offshore delivery
-found — ranked last for completeness rather than ruled out), then by coverage.
+A provider gets the full weight where the qualification is on its Australian scope (Y), half where likely (L),
+and 1.5x where it has verified in-person offshore delivery of that qualification (<occ>_offshore = Y).
+Online-only delivery to offshore students (<occ>_offshore = "online") earns no bonus. Maximum 67.5.
+Providers are ordered by tier first (1 = ongoing in Indonesia, 2 = past Indonesian projects, 3 = Asia-Pacific outside Indonesia,
+4 = elsewhere, 5 = offshore advisory only; providers with no offshore activity are not listed), then by coverage.
 
 Route B suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
   The three criteria are z-standardised across the six scored occupations before weighting, so the
@@ -41,11 +43,16 @@ weights = {"care": w["pcw"] + w["aged"], "cook": w["cook"], "mech": w["mech"], "
            "welder": w["welder"], "carpenter": w["carpenter"], "painter": w["painter"], "chef": w["chef"]}
 assert sum(weights.values()) == 45
 
+OFFSHORE_BONUS = 0.5   # verified offshore delivery of the qualification (◆) earns 1.5x the occupation weight
+
 def coverage(row):
     s = 0.0
     for k, wt in weights.items():
         v = row.get(f"{k}_status")
-        s += wt if v == "Y" else wt / 2 if v == "L" else 0
+        base = wt if v == "Y" else wt / 2 if v == "L" else 0
+        if row.get(f"{k}_offshore") == "Y":
+            base = wt * (1 + OFFSHORE_BONUS)
+        s += base
     return s
 
 rto["coverage_score"] = rto.apply(coverage, axis=1)
@@ -76,7 +83,7 @@ sb = pd.DataFrame(rows)
 # the full 0/50/100. Weighted raw, the 50% occupation term contributed under a quarter of the reachable
 # movement. z-standardise first so 50/25/25 means 50/25/25, then re-express on the occupation-score
 # scale so the published figures stay readable.
-zs = lambda s: (s - s.mean()) / s.std(ddof=0)
+zs = lambda s: (s - s.mean()) / s.std(ddof=0) if s.std(ddof=0) > 0 else s * 0.0   # a criterion equal for every occupation cannot separate them
 blend = 0.50 * zs(sb.final_occupation_score) + 0.25 * zs(sb.supply_score) + 0.25 * zs(sb.rto_score)
 sb["suitability"] = (sb.final_occupation_score.mean() + blend * sb.final_occupation_score.std(ddof=0)).round(1)
 sb = sb.sort_values("suitability", ascending=False)
@@ -94,13 +101,13 @@ c["total_years"] = (c.total_weeks / 52).round(1)
 c["suited_to_stream_c"] = c.total_weeks.notna()
 c.to_csv(os.path.join(OUT, "stream_c_time_to_visa.csv"), index=False)
 
-# ---- check against the published figures (updated 10 Dec 2026: BP0014 complete grant re-base, BP0014
+# ---- check against the published figures (updated 14 Dec 2026: training.gov.au scope check for RTO statuses and A.2 re-rank scores; earlier 10 Dec 2026: BP0014 complete grant re-base, BP0014
 #      Indonesian-grant penetration replacing the Census 2021 index, and z-standardised weighting in
 #      Step 7 and Route B so the declared coefficients match their actual influence) ----
-pub_cov = {"CQUniversity": 19.0, "Holmesglen Institute": 14.5, "University of New England (UNE)": 13.0, "Melbourne Polytechnic": 10.5, "CDU TAFE": 27.5, "TAFE Queensland": 26.0, "The Gordon Institute of TAFE": 2.0, "Box Hill Institute": 17.0, "William Angliss Institute": 13.0, "South Metropolitan TAFE": 22.5, "North Metropolitan TAFE": 22.5, "Kangan Institute": 13.5, "South Regional TAFE": 17.0, "Central Regional TAFE": 0.0, "North Regional TAFE": 0.0}
+pub_cov = {"CQUniversity": 48.0, "Melbourne Polytechnic": 43.5, "Holmesglen Institute": 36.0, "University of New England (UNE)": 14.0, "TAFE Queensland": 62.5, "CDU TAFE": 51.0, "The Gordon Institute of TAFE": 45.0, "TAFE SA": 45.0, "RMIT University (vocational)": 16.0, "TAFE NSW": 45.0, "Chisholm Institute": 44.0, "South West TAFE": 44.0, "Box Hill Institute": 37.0, "William Angliss Institute": 24.0, "South Metropolitan TAFE": 45.0, "North Metropolitan TAFE": 45.0, "Kangan Institute": 45.0, "SuniTAFE": 44.0, "Federation University TAFE": 35.0}
 for p, v in pub_cov.items():
     assert rto.loc[rto.provider == p, "coverage_score"].item() == v, p
-pub_sb = {"Motor Mechanics": 90.9, "Metal Fitters and Machinists": 89.7, "Cooks": 89.4, "Structural Steel and Welding Trades Workers": 88.3, "Carpenters and Joiners": 88.2, "Painting Trades Workers": 85.1}
+pub_sb = {"Cooks": 81.8, "Metal Fitters and Machinists": 77.5, "Structural Steel and Welding Trades Workers": 77.0, "Motor Mechanics": 76.7, "Painting Trades Workers": 75.0, "Carpenters and Joiners": 73.2}
 for t, v in pub_sb.items():
     assert sb.loc[sb.occupation == t, "suitability"].item() == v, t
 print(rto[["rank", "provider", "tier", "coverage_score"]].to_string(index=False))

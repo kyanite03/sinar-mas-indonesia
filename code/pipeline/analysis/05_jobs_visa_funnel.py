@@ -222,16 +222,12 @@ share = d.grants_482_fy_2025_26_indonesia.fillna(0) / d.grants_482_fy_2025_26
 d["ind_share_pct"] = (100 * share).round(2)
 ind_index = share / NAT_IND_SHARE
 d["ind_index"] = ind_index.round(3)
-lo = np.searchsorted(ref_idx, ind_index.to_numpy(), "left")
-hi = np.searchsorted(ref_idx, ind_index.to_numpy(), "right")
-d["penetration_score"] = ((lo + hi) / 2 / len(ref_idx) * 100).round(1)
-
 d = d.merge(pen[["occupation","indonesia_pi"]], left_on="title", right_on="occupation", how="left").rename(
     columns={"indonesia_pi": "census_2021_pi"}).drop(columns="occupation")
 
-z = lambda s: (s - s.mean()) / s.std(ddof=0)
-blend = 0.8 * z(d.visa_x_demand) + 0.2 * z(d.penetration_score)
-d["adjusted_score"] = (d.visa_x_demand.mean() + blend * d.visa_x_demand.std(ddof=0)).round(1)
+_ln = np.log(d.census_2021_pi)
+d["penetration_score"] = (100 * (_ln - _ln.min()) / (_ln.max() - _ln.min())).round(1)  # min-max scaled ln(Indonesian factor)
+d["adjusted_score"] = (0.8 * d.visa_x_demand + 0.2 * d.penetration_score).round(1)  # canonical 20% Indonesian-factor weighting
 d = d.sort_values("adjusted_score", ascending=False)
 d["new_rank"] = range(1, len(d)+1)
 d = d.rename(columns={"s3_rank":"old_rank_visa_x_demand"})

@@ -1,6 +1,6 @@
 # Nine WS2 pathway flowcharts — single source of truth for text, fees, visa rules and employers.
 # Every fact is sourced strictly from full_feasibility.md (§2.2–§2.6, Appendices B, E, F)
-# and repo CSVs. Unverified or missing items are marked [TBC].
+# and repo CSVs. Unverified or missing items are flagged in the notes.
 
 defaults:
   std_assess:
@@ -143,7 +143,7 @@ charts:
         use: std_outcome
       - label: "LLV\nADVANTAGE"
         style: orange
-        title: "Exempt from 482 assessment; 539k registered workers"
+        title: "Exempt from 482 assessment; 539k registered construction workers (all trades)"
         sub: "Large Indonesian construction pool to screen for formal payroll"
     employers_label: "EXAMPLE\nEMPLOYERS"
     employers: "BMD Group (NT DAMA) · 7 carpentry sponsors mapped (§2.5)"
@@ -151,7 +151,7 @@ charts:
 
   - key: cook
     title: "Cook pathway (SIT30821)"
-    subtitle: "Trades & hospitality stream: highest Route B suitability and shortest Route C timeline (2.0 yrs)"
+    subtitle: "Trades & hospitality stream: highest Route B suitability (81.8) and shortest Route C timeline (2.0 yrs)"
     occupation: "Cook · ANZSCO 351411"
     rows:
       - label: "RECRUITMENT"
@@ -186,7 +186,7 @@ charts:
         use: std_outcome
       - label: "LLV\nADVANTAGE"
         style: orange
-        title: "Strongest Indonesian track record (4.4× penetration)"
+        title: "Strongest Indonesian track record (4.4× Indonesian factor)"
         sub: "Exempt from 482 assessment; fast 2.0-year Route C"
     employers_label: "EXAMPLE\nEMPLOYERS"
     employers: "Accor ANZ · Voyages (Ayers Rock Resort) · Minor Hotels · Australian Venue Co. · Sodexo"
@@ -225,7 +225,7 @@ charts:
         use: std_outcome
       - label: "LLV\nADVANTAGE"
         style: orange
-        title: "Highest penetration (4.5×) & largest 482 volume"
+        title: "Highest Indonesian factor (4.5×) & largest 482 volume"
         sub: "135 Accor hotels in Indonesia can supply documented experience"
     employers_label: "EXAMPLE\nEMPLOYERS"
     employers: "Accor ANZ · Voyages (Ayers Rock Resort) · Minor Hotels · Australian Venue Co. · Sodexo"
@@ -251,7 +251,7 @@ charts:
       - label: "CERTIFICATION"
         style: grey
         title: "Mostly in Indonesia"
-        sub: "Working service centre needed [TBC: confirm with RTO]"
+        sub: "Working service centre needed; offshore delivery to be confirmed with RTO"
       - label: "SKILLS\nASSESSMENT"
         use: std_assess
       - label: "ENGLISH"
@@ -269,7 +269,7 @@ charts:
       - label: "LLV\nADVANTAGE"
         style: orange
         title: "Capable domestic pool; no 482 TRA assessment"
-        sub: "Indonesia beat the Philippines at Isuzu's world skills (§2.5.1)"
+        sub: "1,243 Japan SSW mechanics (23.7% share); large OEM dealer pool"
     employers_label: "EXAMPLE\nEMPLOYERS"
     employers: "Hino Australia dealer network · Scania Australia · Komatsu Australia"
     source: "Source: Final Report §2.2.6, §2.5.1; Home Affairs BP0014; TAFE SA AUR30620; IMMI 18/039."
@@ -311,10 +311,10 @@ charts:
         use: std_outcome
       - label: "LLV\nADVANTAGE"
         style: orange
-        title: "Exempt from 482 assessment; 539k registered workers"
+        title: "Exempt from 482 assessment; 539k registered construction workers (all trades)"
         sub: "Large Indonesian construction pool to screen for formal payroll"
     employers_label: "EXAMPLE\nEMPLOYERS"
-    employers: "4 DAMA painting sponsors mapped in December 2026 register search (§2.5)"
+    employers: "Higgins Coatings · Benchmark Painting · Registered Painters · Snyders Painting (+ Programmed Property Services)"
     source: "Source: Final Report §2.2.8, §2.3.2–2.3.3, §2.5; CRICOS CPC30620; IMMI 18/039."
 
   - key: arrcs
@@ -360,7 +360,7 @@ charts:
         sub: "Partner with Talent Connect; use employer-paid funding"
     employers_label: "EMPLOYER"
     employers: "ARRCS (Australian Regional and Remote Community Services), with Talent Connect & UNE"
-    source: "Source: Final Report §2.6.1 & Appendix F.1 (ARRCS / Talent Connect case study)."
+    source: "Source: Final Report §4.2 & Appendix F.1 (ARRCS / Talent Connect case study)."
 
   - key: programmed
     title: "Programmed case study — Filipino welding pipeline"
@@ -386,7 +386,7 @@ charts:
       - label: "ENGLISH"
         style: grey
         title: "About IELTS 5.0 (labour agreement)"
-        sub: "Stronger baseline English in the Philippines (EF EPI 569)"
+        sub: "Stronger baseline English in the Philippines (EF EPI 565)"
       - label: "VISA ROUTE"
         style: blue
         title: "482 under an on-hire labour agreement"
@@ -405,4 +405,4 @@ charts:
         sub: "Second source country with no mandatory 482 TRA assessment"
     employers_label: "EMPLOYER"
     employers: "Programmed (PERSOL Group, on-hire labour agreement)"
-    source: "Source: Final Report §2.6.1 & Appendix F.2 (Programmed case study); IMMI 18/039."
+    source: "Source: Final Report §4.2 & Appendix F.2 (Programmed case study); IMMI 18/039."

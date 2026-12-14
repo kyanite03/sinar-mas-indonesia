@@ -33,10 +33,11 @@ def main():
     st.setup()
     world = gpd.read_file(SHP)
     sites = pd.read_csv(SITES_CSV)
+    sites = sites[sites["tier"].astype(int) <= 4]   # Tier 5 = no accredited offshore delivery, so no offshore site to map
     on_map = sites[(sites["off_map"].fillna(0) != 1) & (sites["site_lon"] > 90)].copy()
 
-    fig = plt.figure(figsize=(st.TEXT_WIDTH_MM * st.MM, 4.9), dpi=st.DPI)
-    ax = fig.add_axes([0.02, 0.14, 0.96, 0.72])
+    fig = plt.figure(figsize=(st.TEXT_WIDTH_MM * st.MM, 5.3), dpi=st.DPI)
+    ax = fig.add_axes([0.02, 0.20, 0.96, 0.67])
     ax.set_facecolor("#F2F6FA")
 
     # Basemap: land, Indonesia highlighted, Australia subtle
@@ -46,10 +47,10 @@ def main():
 
     # B&W-distinct tier styles: shape + luminance + colour
     tier_cfg = {
-        1: dict(color=st.NAVY, marker="o", ms=6.8, lw=1.1, ls="-", alpha=0.80, label="Tier 1: ongoing in Indonesia"),
-        2: dict(color=st.BLUE, marker="s", ms=5.8, lw=0.9, ls="--", alpha=0.70, label="Tier 2: Indonesian projects / Pacific"),
-        3: dict(color="#6D4C9E", marker="D", ms=5.6, lw=0.8, ls=":", alpha=0.65, label="Tier 3: SE Asia only (Singapore, Vietnam)"),
-        4: dict(color=st.GREY, marker="^", ms=5.4, lw=0.7, ls=":", alpha=0.55, label="Tier 4: knowledge partner / elsewhere"),
+        1: dict(color=st.TIER[1], marker="o", ms=6.8, lw=1.1, ls="-", alpha=0.80, label="Tier 1: ongoing in Indonesia"),
+        2: dict(color=st.TIER[2], marker="s", ms=5.8, lw=0.9, ls="--", alpha=0.70, label="Tier 2: past Indonesian projects"),
+        3: dict(color=st.TIER[3], marker="D", ms=5.6, lw=0.8, ls=":", alpha=0.65, label="Tier 3: Asia-Pacific, not Indonesia"),
+        4: dict(color=st.TIER[4], marker="^", ms=5.4, lw=0.7, ls=":", alpha=0.55, label="Tier 4: elsewhere"),
     }
 
     # Draw arcs from home campus to offshore site
@@ -63,7 +64,7 @@ def main():
     for _, r in on_map.iterrows():
         t = int(r["tier"])
         cfg = tier_cfg[t]
-        is_hist = pd.notna(r["historical"]) and str(r["historical"]).strip() == "1"
+        is_hist = pd.notna(r["historical"]) and float(r["historical"]) == 1  # read as float (1.0)
         fc = st.WHITE if is_hist else cfg["color"]
         ax.plot(r["site_lon"], r["site_lat"], marker=cfg["marker"], ms=cfg["ms"],
                 mfc=fc, mec=st.WHITE if not is_hist else cfg["color"], mew=1.1, zorder=5)
@@ -74,7 +75,10 @@ def main():
         ("Rockhampton", 150.51, -23.38, (6, 2), "left"),
         ("Brisbane", 153.03, -27.47, (6, -2), "left"),
         ("Armidale", 151.67, -30.50, (6, -3), "left"),
-        ("Melbourne & Geelong (6)", 144.96, -37.81, (6, -2), "left"),
+        ("Melbourne & Geelong (7)", 144.96, -37.81, (6, -2), "left"),
+        ("Warrnambool", 142.48, -38.38, (-6, -4), "right"),
+        ("Sydney", 151.21, -33.87, (8, -6), "left"),
+        ("Adelaide", 138.60, -34.93, (-6, 0), "right"),
         ("Perth (2)", 115.86, -31.95, (6, 0), "left"),
     ]
     for name, lon, lat, (dx, dy), ha in homes:
@@ -94,29 +98,31 @@ def main():
 
     # Direct RTO labels for key sites
     site_labels = [
-        ("CQU\n(Balikpapan)", 116.83, -1.27, (117.8, 3.6), "left", st.NAVY),
-        ("Melbourne Poly\n(Bali)", 115.22, -8.65, (116.8, -14.8), "left", st.NAVY),
-        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.8, -1.8), "right", st.BLUE),
-        ("CDU TAFE\n(Timor-Leste)", 125.57, -8.56, (126.2, -3.5), "left", st.BLUE),
-        ("TAFE QLD / APTC\n(Pacific: PNG, Fiji, Sol., Van.)", 159.95, -9.43, (157.0, -3.5), "center", st.BLUE),
-        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (95.2, 5.2), "left", "#6D4C9E"),
-        ("William Angliss\n(Da Nang)", 108.22, 16.05, (111.5, 16.0), "left", "#6D4C9E"),
-        ("Kangan\n(Phnom Penh)", 104.92, 11.56, (95.2, 12.2), "left", st.GREY),
+        ("CQU\n(Balikpapan)", 116.83, -1.27, (117.2, 5.2), "left", st.TIER[1]),
+        ("Melbourne Poly\n(Bali)", 115.22, -8.65, (116.8, -14.8), "left", st.TIER[1]),
+        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.8, -1.8), "right", st.TIER[2]),
+        ("CDU TAFE\n(Timor-Leste)", 125.57, -8.56, (134.5, -7.2), "left", st.TIER[2]),
+        ("TAFE QLD / APTC\n(Pacific: PNG, Fiji, Sol., Van.)", 159.95, -9.43, (157.0, -3.5), "center", st.TIER[2]),
+        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (95.2, 5.2), "left", st.TIER[3]),
+        ("William Angliss\n(Da Nang)", 108.22, 16.05, (110.2, 17.6), "left", st.TIER[3]),
+        ("TAFE NSW\n(Manila)", 120.98, 14.60, (125.5, 11.8), "left", st.TIER[3]),
+        ("TAFE NSW\n(Malaysia)", 101.87, 2.81, (95.2, 10.0), "left", st.TIER[3]),
+        ("Chisholm\n(Kiribati)", 172.98, 1.45, (166.0, 6.5), "center", st.TIER[3]),
     ]
+    text_col = {st.TIER[k]: st.TIER_TEXT[k] for k in st.TIER}  # AQUA is too pale for text
     for lbl, x, y, (tx, ty), ha, col in site_labels:
-        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=6.4, color=col,
+        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=6.4, color=text_col[col],
                     fontweight="bold", ha=ha, va="center",
+                    bbox=dict(boxstyle="round,pad=0.16", fc=st.WHITE, ec="none", alpha=1.0),
                     arrowprops=dict(arrowstyle="-", color=col, lw=0.6, alpha=0.7),
-                    zorder=8)
+                    zorder=10)
 
     # High-contrast country/region labels (dark charcoal, >= 4.5:1 on map background)
     ax.text(133.5, -25.0, "AUSTRALIA", fontsize=8.0, color="#334155", fontweight="bold", ha="center", zorder=4)
-    ax.text(122.0, -0.5, "INDONESIA", fontsize=7.5, color="#7C4A1E", fontweight="bold", ha="center", zorder=4)
+    ax.text(120.9, 1.3, "INDONESIA", fontsize=7.2, color="#7C4A1E", fontweight="bold", ha="center", zorder=4)
     ax.text(171.0, -7.5, "PACIFIC", fontsize=7.5, color="#334155", fontweight="bold", ha="center", zorder=4)
 
-    # Off-map notes
-    ax.text(95.5, -36.5, "Off-map: South & North Metro TAFE → Mauritius; Kangan → India, China",
-            fontsize=6.4, color="#334155", style="italic", ha="left", zorder=7)
+    # Off-map sites are listed in the source line
 
     ax.set_xlim(94, 180)
     ax.set_ylim(-41, 20)
@@ -130,10 +136,11 @@ def main():
 
     # Compact legend strip beneath map
     handles = [
-        Line2D([0], [0], marker="o", color=st.NAVY, ls="-", lw=1.1, ms=5.5, label="Tier 1: ongoing in Indonesia"),
-        Line2D([0], [0], marker="s", color=st.BLUE, ls="--", lw=0.9, ms=5.0, label="Tier 2: Indonesia projects / Pacific"),
-        Line2D([0], [0], marker="D", color="#6D4C9E", ls=":", lw=0.8, ms=4.8, label="Tier 3: SE Asia only"),
-        Line2D([0], [0], marker="^", color=st.GREY, ls=":", lw=0.7, ms=4.8, label="Tier 4: elsewhere"),
+        Line2D([0], [0], marker="o", color=st.TIER[1], ls="-", lw=1.1, ms=5.5, label="Tier 1: ongoing in Indonesia"),
+        Line2D([0], [0], marker="s", color=st.TIER[2], ls="--", lw=0.9, ms=5.0, label="Tier 2: past Indonesian projects"),
+        Line2D([0], [0], marker="D", color=st.TIER[3], ls=":", lw=0.8, ms=4.8, label="Tier 3: Asia-Pacific, not Indonesia"),
+        Line2D([0], [0], marker="^", color=st.TIER[4], ls=":", lw=0.7, ms=4.8, label="Tier 4: elsewhere"),
+        Line2D([0], [0], marker="o", color="none", mfc=st.WHITE, mec=st.GREY, mew=1.1, ms=5.5, label="Hollow: concluded"),
         Line2D([0], [0], marker="*", color="none", mfc=st.ORANGE, mec=st.INK, ms=8.5, label="BSD City (proposed)"),
     ]
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.01),
@@ -141,9 +148,9 @@ def main():
 
     st.frame_figure(
         fig, "report",
-        "Four Australian RTOs already operate ongoing campuses in Indonesia",
+        "Four Australian RTOs already operate ongoing delivery in Indonesia",
         "Australian home campuses linked to verified offshore sites by RTO tier (shape + line style distinguish tiers in B&W)",
-        "Source: data/market/rto_offshore_sites.csv; report §2.3.4.",
+        "Off-map: South & North Metro TAFE → Mauritius; TAFE NSW → China, Nepal, India; Chisholm → China, Sri Lanka, Vietnam; South West TAFE → China; Angliss, TAFE SA → Sri Lanka.\nSource: ASQA / training.gov.au; RTO offshore disclosures; report §2.3.4.",
     )
     st.save(fig, OUT_BASE, svg=False)
     print(f"Saved {OUT_BASE}.png")

@@ -16,6 +16,7 @@ Run: .venv/bin/python code/report/src/gen_ws1_charts.py
 """
 from __future__ import annotations
 
+import csv
 import sys
 from pathlib import Path
 import matplotlib
@@ -73,40 +74,67 @@ def _frame_existing_png(
 # Figure 1.1: Priority industries bubble chart (§1.3)
 # ---------------------------------------------------------------------------
 def fig_ws1_industries():
-    names = ["Healthcare and aged care", "Construction", "Manufacturing", "Hospitality"]
-    emp = [2.20, 1.37, 0.868, 0.967]
-    gr = [9.9, 6.9, 4.9, 3.5]
-    nj = [61_100, 93_500, 43_000, 33_400]
-    cols = [st.ORANGE, st.NAVY, st.BLUE, st.PALE_BLUE]
-    edge_cols = [st.WHITE, st.WHITE, st.WHITE, st.NAVY]
+    import pandas as pd
 
-    fig, ax = plt.subplots(figsize=(7.4, 4.3), dpi=st.DPI)
+    ov = pd.read_csv(ROOT / "data" / "reference" / "industry_overview.csv").set_index("industry")
+    pr = pd.read_csv(ROOT / "data" / "reference" / "employment_projections_industry.csv")
+    pr_div = pr[pr["anzsic_level"] == 1].set_index("anzsic_code")
+
+    specs = [
+        ("Health Care & Social Assistance", "Health Care and Social Assistance", "Q", st.ORANGE, st.WHITE),
+        ("Construction", "Construction", "E", st.NAVY, st.WHITE),
+        ("Manufacturing", "Manufacturing", "C", st.BLUE, st.WHITE),
+        ("Hospitality (Accom. & Food)", "Accommodation and Food Services", "H", st.PALE_BLUE, st.NAVY),
+    ]
+
+    names = [s[0] for s in specs]
+    emp = [float(ov.loc[s[1], "employed"]) / 1e6 for s in specs]
+    gr = [float(pr_div.loc[s[2], "projected_growth_2025_2030_pct"]) for s in specs]
+    nj = [int(round(float(pr_div.loc[s[2], "change_2025_2030"]), -2)) for s in specs]
+    cols = [s[3] for s in specs]
+    edge_cols = [s[4] for s in specs]
+
+    all_ind_25 = float(pr_div["employment_2025"].sum())
+    all_ind_30 = float(pr_div["employment_2030"].sum())
+    all_ind_gr = 100.0 * (all_ind_30 / all_ind_25 - 1.0)
+
+    hc_gr = gr[0]
+    hc_nj = nj[0]
+
+    fig, ax = plt.subplots(figsize=(7.4, 4.4), dpi=st.DPI)
     bottom, top = st.frame_figure(
         fig, "report",
-        "Healthcare leads growth (+9.9%); construction adds the most new jobs (93,500)",
-        "Four priority industries: Feb 2026 employment (x), 5-year projected growth (y), and new jobs to 2030 (bubble area)",
-        "Source: JSA Labour Force Trending (Feb 2026) & Employment Projections (May 2025–2035); team analysis. Healthcare = ANZSIC 84–86 & 879 (blue-collar growth/new jobs).",
+        f"Healthcare leads growth (+{hc_gr + 1e-9:.1f}%) and new jobs ({hc_nj:,}; 61,100 blue-collar)",
+        "Four priority ANZSIC divisions: Feb 2026 employment (x), 5-year projected growth (y), and new jobs to 2030 (bubble area)",
+        "Source: ABS/JSA Labour Force Trending (Feb 2026) & Employment Projections (May 2025–2030), whole-industry ANZSIC divisions (C, E, H, Q). Blue-collar care subset (ANZSIC 84–86 & 879) = 61,100 new jobs.",
     )
 
+    offsets = {
+        "Health Care & Social Assistance": (-0.19, 0.70, "right", st.ORANGE, "bold"),
+        "Construction": (0.14, 1.05, "left", st.NAVY, "bold"),
+        "Manufacturing": (-0.11, -0.25, "right", st.INK, "normal"),
+        "Hospitality (Accom. & Food)": (0.11, -0.55, "left", st.INK, "normal"),
+    }
+
     for x, y, n, c, ec, lab in zip(emp, gr, nj, cols, edge_cols, names):
-        ax.scatter(x, y, s=n / 36, color=c, alpha=0.90, edgecolor=ec, linewidth=1.6, zorder=3)
-        offsets = {
-            "Healthcare and aged care": (-0.11, 1.35, "right", st.ORANGE, "bold"),
-            "Construction": (0.16, 0.85, "left", st.NAVY, "bold"),
-            "Manufacturing": (-0.12, 0.95, "right", st.INK, "normal"),
-            "Hospitality": (0.13, -0.55, "left", st.INK, "normal"),
-        }
+        ax.scatter(x, y, s=n / 100, color=c, alpha=0.90, edgecolor=ec, linewidth=1.6, zorder=3)
         dx, dy, ha, tc, fw = offsets[lab]
-        ax.text(x + dx, y + dy, f"{lab}\n{n:,} new jobs", ha=ha, va="center",
-                fontsize=8.2, color=tc, fontweight=fw)
+        if lab == "Health Care & Social Assistance":
+            txt = f"{lab}\n{n:,} new jobs\n(61,100 blue-collar)"
+        else:
+            txt = f"{lab}\n{n:,} new jobs"
+        ax.text(x + dx, y + dy, txt, ha=ha, va="center",
+                fontsize=8.2, color=tc, fontweight=fw, linespacing=1.25)
 
-    ax.axhline(6.5, color=st.GREY, lw=1.0, ls="--", zorder=1)
-    ax.text(2.55, 6.75, "All industries: +6.5%", ha="right", va="bottom", fontsize=7.6, color=st.GREY)
+    ax.axhline(all_ind_gr, color=st.GREY, lw=1.0, ls="--", zorder=1)
+    ax.text(2.70, all_ind_gr + 0.25, f"All industries: +{all_ind_gr:.1f}%",
+            ha="right", va="bottom", fontsize=7.6, color=st.GREY)
 
-    ax.set_xlim(0.40, 2.60)
-    ax.set_ylim(0, 12.8)
+    ax.set_xlim(0.35, 2.75)
+    ax.set_ylim(0, 15.5)
     ax.set_xlabel("Employed, February 2026 (millions)", fontsize=8.2, color=st.GREY)
     ax.set_ylabel("Projected growth, May 2025–May 2030", fontsize=8.2, color=st.GREY)
+    ax.yaxis.set_major_locator(mtick.MultipleLocator(3))
     ax.yaxis.set_major_formatter(mtick.FuncFormatter(lambda v, _: f"{int(v)}%"))
     st.style_axes(ax, "y")
     ax.xaxis.grid(True)
@@ -153,10 +181,12 @@ def fig_ws1_carer_trend():
     gv = [y for _, y in growth]
     a2.plot(gy, gv, color=st.BLUE, lw=2.0, marker="o", markersize=4.8, markeredgecolor=st.WHITE, markeredgewidth=1.0, zorder=3)
     for x, y in growth:
-        if x in (2017, 2021, 2026):
+        if x in (2017, 2021):
             a2.text(x, y + 0.75, f"{y:.1f}%", ha="center", fontsize=8.0, fontweight="bold", color=st.NAVY)
+        elif x == 2026:
+            a2.text(x, y + 0.85, f"{y:.1f}%", ha="center", fontsize=8.0, fontweight="bold", color=st.NAVY)
     a2.axvspan(2026.2, 2030.2, color=st.FILL, zorder=0)
-    a2.plot([2026, 2030], [proj_ann, proj_ann], color=st.ORANGE, lw=2.2, ls="--", zorder=3)
+    a2.plot([2026.25, 2030.0], [proj_ann, proj_ann], color=st.ORANGE, lw=2.2, ls="--", zorder=3)
     a2.text(2028.1, proj_ann + 0.9, "JSA projection:\n~2.1% / yr to 2030", ha="center", fontsize=7.8, fontweight="bold", color=st.ORANGE)
     a2.set_ylim(0, 14.5)
     a2.set_xlim(2016.5, 2030.5)
@@ -247,7 +277,7 @@ def fig_ws1_construction_employment():
 
     ax.axvspan(t[-1], 2035.6, color=st.FILL, zorder=0)
     ax.plot(t, actual, color=st.NAVY, lw=2.2, label="Actual employment (trend)", zorder=3)
-    ax.plot(pt, pv, color=st.ORANGE, lw=2.2, ls="--", label="Projected employment", zorder=3)
+    ax.plot([t[-1], pt[1], pt[2]], [actual[-1], pv[1], pv[2]], color=st.ORANGE, lw=2.2, ls="--", label="Projected employment", zorder=3)
     ax.scatter([t[0], t[-1]], [actual[0], actual[-1]], color=st.NAVY, s=28, zorder=4)
     ax.scatter(pt[1:], pv[1:], color=st.ORANGE, s=28, zorder=4)
 
@@ -277,10 +307,10 @@ def fig_ws1_construction_employment():
 def fig_ws1_construction_top4_trades():
     # Sorted by 2035 employment; ORANGE highlights the two licence-free pilot trades
     trades = [
-        ("Electricians (licensed)", 195, 218, False),
-        ("Carpenters & Joiners (licence-free)", 149, 166, True),
-        ("Plumbers (licensed)", 104, 114, False),
-        ("Painting Trades Workers (licence-free)", 54, 58, True),
+        ("Electricians (licensed)", 195, 218, False, 12),
+        ("Carpenters & Joiners (licence-free)", 149, 166, True, 11),
+        ("Plumbers (licensed)", 104, 114, False, 10),
+        ("Painting Trades Workers (licence-free)", 54, 58, True, 8),
     ]
     labels = [t[0] for t in trades]
     v25 = [t[1] for t in trades]
@@ -291,7 +321,7 @@ def fig_ws1_construction_top4_trades():
     bottom, top = st.frame_figure(
         fig, "report",
         "All four core construction trades grow 8–12% to 2035; two are licence-free",
-        "Employment in 2025 (pale) vs 2035 projected (dark); orange = licence-free pilot trades (Carpenters & Painters)",
+        "Employment in 2025 (pale) vs 2035 projected (dark), thousands; growth labels use JSA unrounded projections; orange = licence-free pilot trades",
         "Source: JSA 2025 Employment Projections (Victoria University), Table 6. Electricians and plumbers require state licensing (excluded from 2027–28 pilot under Rule U1).",
     )
 
@@ -300,8 +330,7 @@ def fig_ws1_construction_top4_trades():
     ax.barh(y - h / 2, v25, height=h, color=[st.PALE_BLUE if not p else "#FCD4BC" for p in pilot], label="2025 baseline")
     ax.barh(y + h / 2, v35, height=h, color=[st.NAVY if not p else st.ORANGE for p in pilot], label="2035 projected")
 
-    for i, (a, b, p) in enumerate(zip(v25, v35, pilot)):
-        pct = (b / a - 1) * 100
+    for i, (a, b, p, pct) in enumerate(zip(v25, v35, pilot, [t[4] for t in trades])):
         tc = st.ORANGE if p else st.NAVY
         ax.text(a + 3, i - h / 2, f"{a}k", va="center", ha="left", fontsize=7.8, color=st.GREY)
         ax.text(b + 3, i + h / 2, f"{b}k (+{pct:.0f}%)", va="center", ha="left", fontsize=8.0, fontweight="bold", color=tc)
@@ -618,6 +647,237 @@ def fig_ws1_hospitality_training_costs():
     st.save(fig, OUT / "fig_ws1_hospitality_training_costs")
 
 
+def _au_state_geometries():
+    """Return {state_code: shapely_geometry} for the 8 Australian states/territories."""
+    import geopandas as gpd
+    from shapely.geometry import Polygon, box
+
+    shp = ROOT / ".venv" / "lib" / "python3.15" / "site-packages" / "pyogrio" / "tests" / "fixtures" / "naturalearth_lowres" / "naturalearth_lowres.shp"
+    world = gpd.read_file(shp)
+    au = world[world["name"] == "Australia"].geometry.iloc[0]
+    parts = sorted(au.geoms, key=lambda g: g.area, reverse=True)
+    mainland, tas = parts[0], parts[1]
+
+    wa = mainland.intersection(box(110, -40, 129.0, -10))
+    nt = mainland.intersection(box(129.0, -26.0, 138.0, -10))
+    sa = mainland.intersection(box(129.0, -40.0, 141.0, -26.0))
+
+    qld_mask = Polygon([
+        (138.0, -10.0), (156.0, -10.0), (156.0, -28.16),
+        (153.55, -28.16), (152.5, -28.35), (151.8, -28.9), (150.5, -28.6),
+        (149.0, -29.0), (141.0, -29.0), (141.0, -26.0), (138.0, -26.0),
+    ])
+    qld = mainland.intersection(qld_mask)
+
+    vic_mask = Polygon([
+        (141.0, -40.0), (141.0, -34.02), (142.1, -34.2), (143.6, -35.3),
+        (144.8, -36.05), (146.9, -36.08), (148.2, -36.8), (149.98, -37.51),
+        (151.0, -40.0),
+    ])
+    vic = mainland.intersection(vic_mask)
+
+    act = Polygon([
+        (148.78, -35.12), (149.38, -35.12), (149.38, -35.92), (148.78, -35.92),
+    ])
+    nsw = mainland.difference(wa).difference(nt).difference(sa).difference(qld).difference(vic).difference(act)
+
+    return {
+        "WA": wa, "NT": nt, "SA": sa, "QLD": qld,
+        "NSW": nsw, "VIC": vic, "TAS": tas, "ACT": act,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Figure 1.9: 2x2 Australian state growth choropleth across all 4 sectors (§1.5)
+# ---------------------------------------------------------------------------
+def fig_ws1_state_growth_map():
+    import geopandas as gpd
+    from matplotlib.colors import LinearSegmentedColormap, Normalize
+    from matplotlib.cm import ScalarMappable
+
+    states = _au_state_geometries()
+
+    # JSA 2025 Employment Projections, Table 2 (matches Table G.16b)
+    panels = [
+        ("Health Care & Social Assistance", 23,
+         {"NSW": 20, "VIC": 26, "QLD": 25, "SA": 16, "WA": 27, "TAS": 12, "NT": 18, "ACT": 23}),
+        ("Construction", 12,
+         {"NSW": 13, "VIC": 15, "QLD": 11, "SA": 10, "WA": 6, "TAS": 10, "NT": 5, "ACT": 12}),
+        ("Manufacturing", 12,
+         {"NSW": 12, "VIC": 12, "QLD": 11, "SA": 9, "WA": 12, "TAS": 9, "NT": 3, "ACT": 11}),
+        ("Accommodation & Food Services", 10,
+         {"NSW": 9, "VIC": 11, "QLD": 10, "SA": 8, "WA": 10, "TAS": 6, "NT": 8, "ACT": 10}),
+    ]
+
+    cmap = LinearSegmentedColormap.from_list(
+        "llv_blues", ["#EAF2FB", "#B7D5F4", "#6CAEE8", "#257DE0", "#0E3D7E"]
+    )
+    norm = Normalize(vmin=0, vmax=28)
+
+    # Interior label coordinates (lon, lat) and callout configs for small states
+    interior = {
+        "WA": (121.6, -25.2),
+        "NT": (133.5, -19.8),
+        "SA": (135.7, -30.0),
+        "QLD": (144.6, -22.2),
+        "NSW": (146.6, -32.3),
+    }
+    callouts = {
+        "VIC": ((144.6, -36.9), (140.5, -40.8), "right"),
+        "ACT": ((149.1, -35.5), (154.2, -36.3), "left"),
+        "TAS": ((146.6, -42.1), (151.0, -42.5), "left"),
+    }
+
+    fig, axes = plt.subplots(2, 2, figsize=(7.4, 6.4), dpi=st.DPI)
+    bottom, top = st.frame_figure(
+        fig, "report",
+        "Healthcare leads growth in every state; trades and hospitality vary by region",
+        "Projected 10-year employment growth by state and territory, May 2025 to May 2035 (all occupations in each division)",
+        "Source: Jobs and Skills Australia, 2025 Employment Projections, Table 2 (full data in Table G.16b). Shared colour scale across all four panels.",
+    )
+
+    for ax, (title, aus_val, vals) in zip(axes.flat, panels):
+        gdf = gpd.GeoDataFrame(
+            {"state": list(states.keys()), "val": [vals[k] for k in states.keys()]},
+            geometry=list(states.values()),
+        )
+        gdf.plot(
+            ax=ax, column="val", cmap=cmap, norm=norm,
+            edgecolor="#FFFFFF", linewidth=0.75, zorder=2,
+        )
+        ax.set_title(f"{title} (AUS +{aus_val}%)", fontsize=8.0, fontweight="bold",
+                     color=st.NAVY, loc="left", pad=3)
+
+        for code, (lx, ly) in interior.items():
+            v = vals[code]
+            tc = "#FFFFFF" if v >= 16 else st.INK
+            ax.text(lx, ly, f"{code}\n+{v}%", ha="center", va="center",
+                    fontsize=7.0, fontweight="bold", color=tc, linespacing=1.15, zorder=4)
+
+        for code, (xy, xytext, ha) in callouts.items():
+            v = vals[code]
+            ax.annotate(
+                f"{code} +{v}%", xy=xy, xytext=xytext, ha=ha, va="center",
+                fontsize=6.8, fontweight="bold", color=st.INK,
+                arrowprops=dict(arrowstyle="-", color=st.GREY, lw=0.65),
+                zorder=5,
+            )
+
+        ax.set_xlim(112.0, 159.5)
+        ax.set_ylim(-44.6, -9.8)
+        ax.set_aspect("equal")
+        ax.axis("off")
+
+    fig.subplots_adjust(left=0.02, right=0.98, top=top - 0.03, bottom=bottom + 0.12,
+                        wspace=0.04, hspace=0.14)
+
+    cax = fig.add_axes([0.24, bottom + 0.062, 0.52, 0.018])
+    sm = ScalarMappable(cmap=cmap, norm=norm)
+    sm.set_array([])
+    cb = fig.colorbar(sm, cax=cax, orientation="horizontal")
+    cb.set_ticks([0, 5, 10, 15, 20, 25])
+    cb.set_ticklabels(["0%", "5%", "10%", "15%", "20%", "25%+"])
+    cb.ax.tick_params(labelsize=7.2, length=2.5, color=st.GREY, labelcolor=st.INK)
+    cb.outline.set_edgecolor(st.BORDER)
+    cb.outline.set_linewidth(0.5)
+    cb.set_label("Projected 10-year employment growth (%)", fontsize=7.5, color=st.GREY, labelpad=2)
+
+    st.save(fig, OUT / "fig_ws1_state_growth_map", svg=False)
+
+
+# ---------------------------------------------------------------------------
+# Figure G.3: Manufacturing 10-year state growth map (Appendix G)
+# ---------------------------------------------------------------------------
+def fig_ws1_mfg_state_growth():
+    import geopandas as gpd
+    import pandas as pd
+    from matplotlib.colors import LinearSegmentedColormap, Normalize
+    from matplotlib.cm import ScalarMappable
+
+    states = _au_state_geometries()
+    proj = pd.read_csv(ROOT / "data" / "reference" / "employment_projections_state.csv")
+    all_ind = dict(zip(proj["state"], proj["projected_growth_2025_2035_pct"]))
+
+    # JSA 2025/2026 Employment Projections, Table 2: Manufacturing 10-year growth (May 2025 to May 2035)
+    mfg_vals = {
+        "NSW": 12.5, "VIC": 12.4, "WA": 11.5, "QLD": 10.7,
+        "ACT": 10.7, "SA": 9.4, "TAS": 9.0, "NT": 2.6,
+    }
+
+    cmap = LinearSegmentedColormap.from_list(
+        "llv_blues", ["#EAF2FB", "#B7D5F4", "#6CAEE8", "#257DE0", "#0E3D7E"]
+    )
+    norm = Normalize(vmin=0, vmax=14)
+
+    interior = {
+        "WA": (121.6, -25.2),
+        "NT": (133.5, -19.8),
+        "SA": (135.7, -29.4),
+        "QLD": (144.6, -22.2),
+        "NSW": (146.4, -32.2),
+    }
+    callouts = {
+        "VIC": ((144.6, -37.0), (140.4, -41.2), "right"),
+        "ACT": ((149.1, -35.5), (153.8, -36.3), "left"),
+        "TAS": ((146.6, -42.1), (151.2, -42.6), "left"),
+    }
+
+    fig, ax = plt.subplots(figsize=(6.8, 5.2), dpi=st.DPI)
+    bottom, top = st.frame_figure(
+        fig, "report",
+        "NSW (+12.5%), VIC (+12.4%) and WA (+11.5%) lead 10-year manufacturing growth",
+        "Projected manufacturing employment growth by state and territory, May 2025 to May 2035 (Australia: +11.7%, 874,300 to 976,300)",
+        "Source: JSA 2026, Employment Projections: Outlook for states and territories, Table 2. All-industry 10-year growth shown in parentheses.",
+    )
+
+    gdf = gpd.GeoDataFrame(
+        {"state": list(states.keys()), "val": [mfg_vals[k] for k in states.keys()]},
+        geometry=list(states.values()),
+    )
+    gdf.plot(ax=ax, column="val", cmap=cmap, norm=norm, edgecolor="#FFFFFF", linewidth=0.85, zorder=2)
+
+    for code, (lx, ly) in interior.items():
+        v = mfg_vals[code]
+        dark = v >= 8.5
+        tc = "#FFFFFF" if dark else st.INK
+        sc = "#E6F0FA" if dark else st.GREY
+        ax.text(lx, ly + 0.1, f"{code}\n+{v:.1f}%", ha="center", va="bottom",
+                fontsize=8.0, fontweight="bold", color=tc, linespacing=1.15, zorder=4)
+        ax.text(lx, ly - 0.35, f"(all industries {all_ind[code]:.1f}%)", ha="center", va="top",
+                fontsize=5.6, color=sc, zorder=4)
+
+    for code, (xy, (tx, ty), ha) in callouts.items():
+        v = mfg_vals[code]
+        arrow_start = (tx + 0.5, ty + 0.1) if ha == "right" else (tx - 0.5, ty - 0.1)
+        ax.annotate("", xy=xy, xytext=arrow_start,
+                    arrowprops=dict(arrowstyle="-", color=st.GREY, lw=0.75), zorder=5)
+        ax.text(tx, ty + 0.05, f"{code} +{v:.1f}%", ha=ha, va="bottom",
+                fontsize=7.8, fontweight="bold", color=st.INK, zorder=5)
+        ax.text(tx, ty - 0.3, f"(all industries {all_ind[code]:.1f}%)", ha=ha, va="top",
+                fontsize=5.8, color=st.GREY, zorder=5)
+
+    ax.set_xlim(112.0, 163.5)
+    ax.set_ylim(-45.5, -9.8)
+    ax.set_aspect("equal")
+    ax.axis("off")
+
+    fig.subplots_adjust(left=0.02, right=0.98, top=top - 0.02, bottom=bottom + 0.13)
+
+    cax = fig.add_axes([0.24, bottom + 0.068, 0.52, 0.022])
+    sm = ScalarMappable(cmap=cmap, norm=norm)
+    sm.set_array([])
+    cb = fig.colorbar(sm, cax=cax, orientation="horizontal")
+    cb.set_ticks([0, 2, 4, 6, 8, 10, 12, 14])
+    cb.set_ticklabels(["0%", "2%", "4%", "6%", "8%", "10%", "12%", "14%"])
+    cb.ax.tick_params(labelsize=7.4, length=2.5, color=st.GREY, labelcolor=st.INK)
+    cb.outline.set_edgecolor(st.BORDER)
+    cb.outline.set_linewidth(0.5)
+    cb.set_label("Projected 10-year manufacturing employment growth (%)  |  Australia: +11.7%",
+                 fontsize=7.5, color=st.GREY, labelpad=3)
+
+    st.save(fig, OUT / "fig_ws1_mfg_state_growth", svg=False)
+
+
 # ---------------------------------------------------------------------------
 # Figure 1.10: Indonesian factor by priority sector (§1.6)
 # ---------------------------------------------------------------------------
@@ -667,23 +927,187 @@ def fig_ws1_indonesian_factor():
 
 
 # ---------------------------------------------------------------------------
+# Figure 1.5: Manufacturing focus-trade job ads (§1.4.3)
+# ---------------------------------------------------------------------------
+def fig_ws1_mfg_job_ads():
+    """Plot online job ads (3-month moving average) for the 4 focus manufacturing occupations."""
+    target_codes = {
+        3232: ("Metal Fitters & Machinists (3232)", st.NAVY),
+        3223: ("Structural Steel & Welding (3223)", st.BLUE),
+        3511: ("Bakers & Pastrycooks (3511)", st.ORANGE),
+        3941: ("Cabinetmakers (3941)", st.AQUA),
+    }
+    series: dict[int, list[tuple[float, float]]] = {code: [] for code in target_codes}
+    csv_path = ROOT / "data" / "reference" / "ivi_occupation_state_timeseries.csv"
+    with csv_path.open("r", encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["state"] != "Australia":
+                continue
+            code = int(row["anzsco_code"])
+            if code not in target_codes:
+                continue
+            m_str = row["month"]
+            if not ("2021-10-01" <= m_str <= "2026-10-01"):
+                continue
+            yr, mo, _ = map(int, m_str.split("-"))
+            x_val = yr + (mo - 1) / 12.0
+            series[code].append((x_val, float(row["vacancies_3mma"])))
+
+    fig, ax = plt.subplots(figsize=(7.4, 4.3), dpi=st.DPI)
+    bottom, top = st.frame_figure(
+        fig, "report",
+        "Metal fitter (3,007) and welder (1,669) ads anchor manufacturing demand",
+        "Online job ads for the four focus manufacturing occupations, October 2021 to October 2026 (3-month moving average)",
+        "Source: JSA 2026, Internet Vacancy Index, ANZSCO 4-digit occupations, Australia (3-month moving average, October 2026).",
+    )
+
+    for code, (label, col) in target_codes.items():
+        pts = sorted(series[code])
+        xs = [p[0] for p in pts]
+        ys = [p[1] for p in pts]
+        ax.plot(xs, ys, color=col, lw=2.0, label=label, zorder=3)
+        ax.scatter([xs[-1]], [ys[-1]], color=col, s=24, zorder=4)
+        end_lbl = f"{int(round(ys[-1])):,}"
+        if code == 3511:
+            ax.annotate(
+                end_lbl, xy=(xs[-1], ys[-1]), xytext=(xs[-1] + 0.14, ys[-1] + 185),
+                fontsize=8.2, fontweight="bold", color=col, va="center", ha="left",
+                arrowprops=dict(arrowstyle="-", color=col, lw=0.75, shrinkA=0, shrinkB=2),
+                zorder=5,
+            )
+        elif code == 3941:
+            ax.annotate(
+                end_lbl, xy=(xs[-1], ys[-1]), xytext=(xs[-1] + 0.14, ys[-1] - 115),
+                fontsize=8.2, fontweight="bold", color=col, va="center", ha="left",
+                arrowprops=dict(arrowstyle="-", color=col, lw=0.75, shrinkA=0, shrinkB=2),
+                zorder=5,
+            )
+        else:
+            ax.text(xs[-1] + 0.08, ys[-1], end_lbl, fontsize=8.2, fontweight="bold", color=col, va="center", ha="left")
+
+    ax.set_xlim(2021.70, 2027.22)
+    ax.set_ylim(0, 4550)
+    ax.set_xticks([2021.75, 2022.75, 2023.75, 2024.75, 2025.75, 2026.75])
+    ax.set_xticklabels(["Oct\n2021", "Oct\n2022", "Oct\n2023", "Oct\n2024", "Oct\n2025", "Oct\n2026"])
+    ax.yaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
+    ax.set_ylabel("Online job ads (3-month average)", fontsize=8.2, color=st.GREY)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.48, -0.15), ncol=2, fontsize=8.0)
+    st.style_axes(ax, "y")
+
+    fig.subplots_adjust(left=0.10, right=0.96, top=top - 0.02, bottom=bottom + 0.19)
+    st.save(fig, OUT / "fig_ws1_mfg_job_ads")
+
+
+# ---------------------------------------------------------------------------
+# Figure G.5: Manufacturing 482 holders + overseas-born share (Appendix G)
+# ---------------------------------------------------------------------------
+def fig_ws1_mfg_overseas_workers():
+    """Plot 2-panel manufacturing 482 visa holders (2016-2026) and overseas-born workforce share."""
+    years = np.arange(2016, 2027)
+    x_lbls = [f"{y % 100:02d}" for y in years]
+
+    # Panel (a): 30 Sep primary 482 visa holders with a manufacturing sponsor.
+    # 2016-2025 extracted from backup chart; 2026 pinned to audited Home Affairs BP0014 values (sum = 14,233).
+    nsw = np.array([1616, 1524, 1616, 1593, 1501, 1363, 1340, 1983, 2902, 3706, 4193], dtype=float)
+    vic = np.array([1286, 1241, 1149, 1149, 1080, 1011, 1080, 1700, 2182, 2711, 3170], dtype=float)
+    qld = np.array([735, 689, 758, 781, 781, 735, 758, 1126, 2091, 2895, 3464], dtype=float)
+    wa = np.array([965, 781, 689, 689, 666, 597, 666, 965, 1746, 2091, 2401], dtype=float)
+    other = np.array([368, 345, 276, 276, 253, 253, 230, 345, 620, 804, 1005], dtype=float)
+    # Indonesians (right axis); 2022 = 29, 2026 = 150 pinned.
+    idn = np.array([32, 34, 29, 29, 27, 19, 29, 51, 79, 113, 150], dtype=float)
+
+    # Panel (b): Overseas-born share of manufacturing workers, year to August (%).
+    # 2016-2025 extracted from backup chart; 2026 (and AUS 2016) pinned to audited ABS LFS values.
+    rp_series = [
+        ("WA",   st.NAVY,   "-",  [39.9, 44.6, 45.5, 41.5, 43.9, 42.3, 45.5, 44.1, 45.6, 47.1, 48.0]),
+        ("VIC",  st.BLUE,   "-",  [36.2, 38.0, 38.6, 40.7, 40.4, 40.4, 39.8, 43.8, 42.5, 45.2, 44.3]),
+        ("NSW",  "#2E75B6", "-",  [38.4, 39.3, 39.5, 39.6, 38.1, 42.8, 40.0, 37.0, 43.8, 43.5, 41.1]),
+        ("AUS",  st.ORANGE, "--", [34.2, 35.6, 36.5, 36.3, 36.0, 38.4, 37.0, 37.9, 39.7, 40.3, 39.8]),
+        ("QLD",  "#8FAADC", "-",  [30.3, 29.5, 30.0, 29.4, 28.9, 33.0, 30.7, 32.7, 33.4, 31.9, 32.9]),
+        ("SA",   st.PALE,   "-",  [22.5, 26.2, 28.9, 26.7, 27.8, 30.0, 27.9, 28.8, 32.0, 28.5, 29.7]),
+    ]
+
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.8, 4.2), dpi=st.DPI, gridspec_kw={"width_ratios": [1.05, 1.0]})
+    bottom, top = st.frame_figure(
+        fig, "report",
+        "Manufacturing 482 holders tripled since 2021; WA relies most on overseas workers (48%)",
+        "(a) Primary 482 visa holders with a manufacturing sponsor & Indonesians (right axis); (b) overseas-born workforce share, 2016–2026",
+        "Source: (a) Home Affairs 2026, BP0014 primary holders (30 Sep); (b) ABS Labour Force Survey via TableBuilder (years to Aug; TAS/NT/ACT samples too small).",
+    )
+
+    # Panel (a) stacked bars
+    w = 0.72
+    b_vic = nsw
+    b_qld = b_vic + vic
+    b_wa = b_qld + qld
+    b_oth = b_wa + wa
+    a1.bar(years, nsw, width=w, color=st.NAVY, label="NSW", zorder=2)
+    a1.bar(years, vic, width=w, bottom=b_vic, color=st.BLUE, label="VIC", zorder=2)
+    a1.bar(years, qld, width=w, bottom=b_qld, color="#7AA6DE", label="QLD", zorder=2)
+    a1.bar(years, wa, width=w, bottom=b_wa, color=st.PALE_BLUE, label="WA", zorder=2)
+    a1.bar(years, other, width=w, bottom=b_oth, color=st.RULE, label="Other states", zorder=2)
+
+    a1.set_ylim(0, 16000)
+    a1.set_yticks(range(0, 16001, 2000))
+    a1.yaxis.set_major_formatter(mtick.FuncFormatter(st.thousands))
+    a1.set_xticks(years)
+    a1.set_xticklabels(x_lbls)
+    a1.set_ylabel("Primary visa holders", fontsize=8.0, color=st.GREY)
+    a1.set_title("(a) 482 visa holders with a manufacturing sponsor,\n30 Sep", loc="left", fontsize=8.0, fontweight="bold", color=st.NAVY, pad=6)
+    st.style_axes(a1, "y")
+
+    # Panel (a) right axis: Indonesians
+    a1r = a1.twinx()
+    line_idn = a1r.plot(
+        years, idn, color=st.ORANGE, lw=1.9, marker="o", markersize=3.6,
+        label="Indonesians (right axis)", zorder=5,
+    )
+    a1r.text(2026 - 0.15, 150 + 6, "150", ha="right", va="bottom", fontsize=7.6, fontweight="bold", color=st.ORANGE, zorder=6)
+    a1r.set_ylim(0, 200)
+    a1r.set_yticks(range(0, 201, 25))
+    a1r.tick_params(axis="y", colors=st.ORANGE, labelsize=7.5, length=3, width=0.6)
+    for s in ("top", "left", "bottom"):
+        a1r.spines[s].set_visible(False)
+    a1r.spines["right"].set_visible(True)
+    a1r.spines["right"].set_color(st.ORANGE)
+    a1r.spines["right"].set_linewidth(0.8)
+
+    h1, l1 = a1.get_legend_handles_labels()
+    h2, l2 = a1r.get_legend_handles_labels()
+    a1.legend(h1 + h2, l1 + l2, frameon=False, loc="upper left", fontsize=7.0, handlelength=1.4, labelspacing=0.3)
+
+    # Panel (b) overseas-born share lines
+    for name, col, ls, vals in rp_series:
+        lw = 1.8 if name in ("WA", "AUS") else 1.5
+        a2.plot(years, vals, color=col, lw=lw, ls=ls, zorder=4 if name == "WA" else 3)
+        y_end = vals[-1]
+        y_off = 0.0
+        if name == "NSW":
+            y_off = 0.25
+        elif name == "AUS":
+            y_off = -0.35
+        a2.text(2026.25, y_end + y_off, f"{name} {y_end:.1f}%", va="center", ha="left", fontsize=7.4, fontweight="bold" if name in ("WA", "AUS") else "normal", color=col)
+
+    a2.set_xlim(2015.6, 2028.7)
+    a2.set_ylim(18, 52)
+    a2.set_yticks(range(20, 51, 5))
+    a2.set_xticks(years)
+    a2.set_xticklabels(x_lbls)
+    a2.set_ylabel("%", fontsize=8.0, color=st.GREY)
+    a2.set_title("(b) Overseas-born share of manufacturing\nworkers, year to August", loc="left", fontsize=8.0, fontweight="bold", color=st.NAVY, pad=6)
+    st.style_axes(a2, "y")
+
+    fig.subplots_adjust(left=0.09, right=0.97, top=top - 0.09, bottom=bottom + 0.08, wspace=0.28)
+    st.save(fig, OUT / "fig_ws1_mfg_overseas_workers")
+
+
+# ---------------------------------------------------------------------------
 # Framed high-res maps & Manufacturing workbook PNGs (consistent LLV framing)
 # ---------------------------------------------------------------------------
 def frame_maps_and_mfg_series():
     if not SCRATCH.exists():
         print("Scratch archive not present; skipping framed map/mfg regeneration.")
         return
-
-    # Figure 1.5: Manufacturing focus-trade job ads (Image 2 — crop bottom 'Image 2.' caption)
-    _frame_existing_png(
-        SCRATCH / "Manufacturing Sector Graphics/Image 2.png",
-        "fig_ws1_mfg_job_ads",
-        "Metal fitter (3,007) and welder (1,669) ads anchor manufacturing demand",
-        "Online job ads for the four focus manufacturing occupations, October 2021 to October 2026 (3-month moving average)",
-        "Source: JSA 2026, Internet Vacancy Index, ANZSCO 4-digit occupations, Australia (3-month moving average, October 2026).",
-        crop_bottom=0.14,
-        figsize=(7.4, 4.5),
-    )
 
     # Figure G.2: Construction 10-year state growth map (ppt_media/image4.png)
     _frame_existing_png(
@@ -706,28 +1130,6 @@ def frame_maps_and_mfg_series():
         figsize=(7.4, 4.1),
     )
 
-    # Figure G.4: Manufacturing state growth map (Image 4 — crop bottom 'Image 4.' caption)
-    _frame_existing_png(
-        SCRATCH / "Manufacturing Sector Graphics/Image 4.png",
-        "fig_ws1_mfg_state_growth",
-        "NSW (+12.5%), VIC (+12.4%) and WA (+11.5%) lead 10-year manufacturing growth",
-        "Projected growth in manufacturing employment by state and territory, May 2025 to May 2035 (Australia: +11.7%)",
-        "Source: JSA 2026, Employment Projections: Outlook for states and territories, Table 2.",
-        crop_bottom=0.12,
-        figsize=(6.8, 5.0),
-    )
-
-    # Figure G.6: Manufacturing 482 holders + overseas-born share (Image 6 — crop bottom 'Image 6.' caption)
-    _frame_existing_png(
-        SCRATCH / "Manufacturing Sector Graphics/Image 6.png",
-        "fig_ws1_mfg_overseas_workers",
-        "Manufacturing 482 holders tripled since 2021; WA relies most on overseas workers (48%)",
-        "(a) Primary 482 visa holders with a manufacturing sponsor & Indonesians (right axis); (b) overseas-born workforce share, 2016–2026",
-        "Source: (a) Home Affairs 2026, BP0014 primary holders (30 Sep); (b) ABS Labour Force Survey via TableBuilder (years to Aug; TAS/NT/ACT samples too small).",
-        crop_bottom=0.25,
-        figsize=(7.6, 4.1),
-    )
-
     # Figure G.8: Hospitality state growth map (Picture4.png — crop top black title & bottom source)
     _frame_existing_png(
         SCRATCH / "Hospitality Sector Graphics/Picture4.png",
@@ -747,12 +1149,16 @@ if __name__ == "__main__":
     fig_ws1_healthcare_workforce()
     fig_ws1_construction_employment()
     fig_ws1_construction_top4_trades()
+    fig_ws1_mfg_job_ads()
     fig_ws1_mfg_subdivision_growth()
     fig_ws1_mfg_482_grants()
+    fig_ws1_mfg_overseas_workers()
     fig_ws1_hospitality_employment()
     fig_ws1_hospitality_kitchen_ads()
     fig_ws1_hospitality_state_vacancies()
     fig_ws1_hospitality_training_costs()
+    fig_ws1_state_growth_map()
+    fig_ws1_mfg_state_growth()
     fig_ws1_indonesian_factor()
     frame_maps_and_mfg_series()
     print("Generated all unified LLV-style WS1 figures in", OUT)

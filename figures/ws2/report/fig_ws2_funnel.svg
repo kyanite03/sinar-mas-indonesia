@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="259.2pt" viewBox="0 0 481.889764 259.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="266.4pt" viewBox="0 0 481.889764 266.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -15,8 +15,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 259.2 
-L 481.889764 259.2 
+   <path d="M 0 266.4 
+L 481.889764 266.4 
 L 481.889764 0 
 L 0 0 
 z
@@ -24,19 +24,19 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 148.3225 208.338008 
-L 478.739764 208.338008 
-L 478.739764 37.93 
-L 148.3225 37.93 
+    <path d="M 148.3225 215.538008 
+L 478.739764 215.538008 
+L 478.739764 65.902 
+L 148.3225 65.902 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 148.3225 208.338008 
-L 148.3225 37.93 
-" clip-path="url(#p7b5d8923e9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 148.3225 215.538008 
+L 148.3225 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
@@ -45,193 +45,236 @@ L 0 3
 " style="stroke: #d9d9d9; stroke-width: 0.6"/>
       </defs>
       <g>
-       <use xlink:href="#m01d6f3c900" x="148.3225" y="208.338008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+       <use xlink:href="#m01d6f3c900" x="148.3225" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="148.3225" y="220.916133" transform="rotate(-0 148.3225 220.916133)">0</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="148.3225" y="228.116133" transform="rotate(-0 148.3225 228.116133)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 219.536187 208.338008 
-L 219.536187 37.93 
-" clip-path="url(#p7b5d8923e9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 192.237607 215.538008 
+L 192.237607 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m01d6f3c900" x="219.536187" y="208.338008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+       <use xlink:href="#m01d6f3c900" x="192.237607" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="219.536187" y="220.916133" transform="rotate(-0 219.536187 220.916133)">100</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="192.237607" y="228.116133" transform="rotate(-0 192.237607 228.116133)">20</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 290.749873 208.338008 
-L 290.749873 37.93 
-" clip-path="url(#p7b5d8923e9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 236.152714 215.538008 
+L 236.152714 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m01d6f3c900" x="290.749873" y="208.338008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+       <use xlink:href="#m01d6f3c900" x="236.152714" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="290.749873" y="220.916133" transform="rotate(-0 290.749873 220.916133)">200</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="236.152714" y="228.116133" transform="rotate(-0 236.152714 228.116133)">40</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 361.96356 208.338008 
-L 361.96356 37.93 
-" clip-path="url(#p7b5d8923e9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 280.06782 215.538008 
+L 280.06782 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m01d6f3c900" x="361.96356" y="208.338008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+       <use xlink:href="#m01d6f3c900" x="280.06782" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="361.96356" y="220.916133" transform="rotate(-0 361.96356 220.916133)">300</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="280.06782" y="228.116133" transform="rotate(-0 280.06782 228.116133)">60</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 433.177247 208.338008 
-L 433.177247 37.93 
-" clip-path="url(#p7b5d8923e9)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 323.982927 215.538008 
+L 323.982927 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m01d6f3c900" x="433.177247" y="208.338008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+       <use xlink:href="#m01d6f3c900" x="323.982927" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="433.177247" y="220.916133" transform="rotate(-0 433.177247 220.916133)">400</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="323.982927" y="228.116133" transform="rotate(-0 323.982927 228.116133)">80</text>
      </g>
     </g>
-    <g id="text_6">
-     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="313.531132" y="233.29668" transform="rotate(-0 313.531132 233.29668)">Count of occupations / ANZSCO 4-digit unit groups</text>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 367.898034 215.538008 
+L 367.898034 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="367.898034" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="367.898034" y="228.116133" transform="rotate(-0 367.898034 228.116133)">100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 411.813141 215.538008 
+L 411.813141 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="411.813141" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="411.813141" y="228.116133" transform="rotate(-0 411.813141 228.116133)">120</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 455.728248 215.538008 
+L 455.728248 65.902 
+" clip-path="url(#p47233aefaa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m01d6f3c900" x="455.728248" y="215.538008" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="455.728248" y="228.116133" transform="rotate(-0 455.728248 228.116133)">140</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="313.531132" y="240.49668" transform="rotate(-0 313.531132 240.49668)">Count of ANZSCO 4-digit unit groups</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_11"/>
-     <g id="text_7">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(7.198906 54.624229)">407 occupations, skill levels 2–5</text>
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(71.6475 64.826553)">(6-digit ANZSCO)</text>
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.112734 82.593287)">132 unit groups</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(24.597344 92.795611)">(Step 1: ranked by demand)</text>
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_12"/>
-     <g id="text_8">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.112734 88.155911)">132 unit groups</text>
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(24.597344 98.358235)">(Step 1: ranked by demand)</text>
+     <g id="line2d_18"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(45.915078 120.380157)">67 with a visa pathway</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(24.376875 130.582482)">(Steps 2–3: Visa × Demand)</text>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_13"/>
-     <g id="text_9">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(45.915078 121.687593)">67 with a visa pathway</text>
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(24.376875 131.889917)">(Steps 2–3: Visa × Demand)</text>
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(65.724062 158.167028)">18 realistic groups</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(21.176094 168.369352)">(Steps 4–5: rules remove 49)</text>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_14"/>
-     <g id="text_10">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(65.724062 155.219275)">18 realistic groups</text>
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(21.176094 165.421599)">(Steps 4–5: rules remove 49)</text>
-     </g>
-    </g>
-    <g id="ytick_5">
-     <g id="line2d_15"/>
-     <g id="text_11">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(30.083828 188.750957)">9 priority groups re-ranked</text>
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(1.035078 198.953281)">(Visa × Demand ≥ 80; Steps 6–7)</text>
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(30.083828 195.953899)">9 priority groups re-ranked</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(1.035078 206.156223)">(Visa × Demand ≥ 80; Steps 6–7)</text>
      </g>
     </g>
    </g>
    <g id="patch_3">
-    <path d="M 148.3225 208.338008 
-L 478.739764 208.338008 
+    <path d="M 148.3225 215.538008 
+L 478.739764 215.538008 
 " style="fill: none; stroke: #d9d9d9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 148.3225 66.465461 
-L 438.162205 66.465461 
-L 438.162205 45.675819 
-L 148.3225 45.675819 
+    <path d="M 148.3225 95.375759 
+L 438.162205 95.375759 
+L 438.162205 72.703637 
+L 148.3225 72.703637 
 z
-" clip-path="url(#p7b5d8923e9)" style="fill: #bbd5f5"/>
+" clip-path="url(#p47233aefaa)" style="fill: #bbd5f5"/>
    </g>
    <g id="patch_5">
-    <path d="M 148.3225 99.997143 
-L 242.324567 99.997143 
-L 242.324567 79.207501 
-L 148.3225 79.207501 
+    <path d="M 148.3225 133.16263 
+L 295.438108 133.16263 
+L 295.438108 110.490507 
+L 148.3225 110.490507 
 z
-" clip-path="url(#p7b5d8923e9)" style="fill: #257de0"/>
+" clip-path="url(#p47233aefaa)" style="fill: #257de0"/>
    </g>
    <g id="patch_6">
-    <path d="M 148.3225 133.528825 
-L 196.03567 133.528825 
-L 196.03567 112.739182 
-L 148.3225 112.739182 
+    <path d="M 148.3225 170.9495 
+L 187.846096 170.9495 
+L 187.846096 148.277378 
+L 148.3225 148.277378 
 z
-" clip-path="url(#p7b5d8923e9)" style="fill: #257de0"/>
+" clip-path="url(#p47233aefaa)" style="fill: #0e3d7e"/>
    </g>
    <g id="patch_7">
-    <path d="M 148.3225 167.060507 
-L 161.140964 167.060507 
-L 161.140964 146.270864 
-L 148.3225 146.270864 
+    <path d="M 148.3225 208.736371 
+L 168.084298 208.736371 
+L 168.084298 186.064249 
+L 148.3225 186.064249 
 z
-" clip-path="url(#p7b5d8923e9)" style="fill: #0e3d7e"/>
-   </g>
-   <g id="patch_8">
-    <path d="M 148.3225 200.592189 
-L 154.731732 200.592189 
-L 154.731732 179.802546 
-L 148.3225 179.802546 
-z
-" clip-path="url(#p7b5d8923e9)" style="fill: #f47230"/>
-   </g>
-   <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="442.509801" y="58.278648" transform="rotate(-0 442.509801 58.278648)">407</text>
-   </g>
-   <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="246.672162" y="91.81033" transform="rotate(-0 246.672162 91.81033)">132</text>
+" clip-path="url(#p47233aefaa)" style="fill: #f47230"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="200.383266" y="125.342012" transform="rotate(-0 200.383266 125.342012)">67</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="443.37932" y="86.247706" transform="rotate(-0 443.37932 86.247706)">132</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="165.488559" y="158.873694" transform="rotate(-0 165.488559 158.873694)">18</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="300.655223" y="124.034576" transform="rotate(-0 300.655223 124.034576)">67</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="159.079327" y="192.405376" transform="rotate(-0 159.079327 192.405376)">9</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="193.063211" y="161.821447" transform="rotate(-0 193.063211 161.821447)">18</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="173.301413" y="199.608318" transform="rotate(-0 173.301413 199.608318)">9</text>
    </g>
   </g>
-  <g id="line2d_16">
-   <path d="M 5.76 241.39 
-L 478.289764 241.39 
+  <g id="line2d_21">
+   <path d="M 5.76 248.59 
+L 478.289764 248.59 
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
   </g>
-  <g id="text_17">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0e3d7e" x="5.76" y="14.187344" transform="rotate(-0 5.76 14.187344)">18 of 407 occupations pass every test; 9 priority groups lead on scale</text>
-  </g>
   <g id="text_18">
-   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="26.0275" transform="rotate(-0 5.76 26.0275)">Seven-step occupation funnel from 6-digit ANZSCO screen to the final nine</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0e3d7e" x="5.76" y="14.187344" transform="rotate(-0 5.76 14.187344)">18 of 132 unit groups pass every test; 9 priority groups lead on scale</text>
   </g>
   <g id="text_19">
-   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="253.168594" transform="rotate(-0 5.76 253.168594)">Source: Home Affairs BP0014 (Jul–Dec 2025), JSA IVI (Oct 2026), report §2.2 &amp; Appendix A.1.</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="26.0275" transform="rotate(-0 5.76 26.0275)">Seven-step occupation elimination funnel across 4-digit ANZSCO unit groups (skill levels 2–5)</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="260.368594" transform="rotate(-0 5.76 260.368594)">Source: Home Affairs BP0014 (Jul–Dec 2025), JSA IVI (Oct 2026), report §2.2 &amp; Appendix A.1.</text>
+  </g>
+  <g id="text_21">
+   <g id="patch_8">
+    <path d="M 10.578898 49.846641 
+L 312.180023 49.846641 
+Q 315.050023 49.846641 315.050023 46.976641 
+L 315.050023 38.776 
+Q 315.050023 35.906 312.180023 35.906 
+L 10.578898 35.906 
+Q 7.708898 35.906 7.708898 38.776 
+L 7.708898 46.976641 
+Q 7.708898 49.846641 10.578898 49.846641 
+z
+" style="fill: #f2f2f2; stroke: #d9d9d9; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0e3d7e" x="10.578898" y="45.006719" transform="rotate(-0 10.578898 45.006719)">407 six-digit occupations grouped into 132 four-digit unit groups</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p7b5d8923e9">
-   <rect x="148.3225" y="37.93" width="330.417264" height="170.408008"/>
+  <clipPath id="p47233aefaa">
+   <rect x="148.3225" y="65.902" width="330.417264" height="149.636008"/>
   </clipPath>
  </defs>
 </svg>

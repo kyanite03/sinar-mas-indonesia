@@ -17,3 +17,4 @@ __pycache__/
 # OS junk
 .DS_Store
 *:Zone.Identifier
+_backup_figures_pre_v3/

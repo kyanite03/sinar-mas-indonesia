@@ -135,7 +135,7 @@ L 451.250244 52.23
     <g id="ytick_1">
      <g id="line2d_13"/>
      <g id="text_8">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="66.941677" transform="rotate(-0 103.63125 66.941677)">Motor Mechanics</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="66.941677" transform="rotate(-0 103.63125 66.941677)">Cooks</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -147,25 +147,25 @@ L 451.250244 52.23
     <g id="ytick_3">
      <g id="line2d_15"/>
      <g id="text_10">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="105.799007" transform="rotate(-0 103.63125 105.799007)">Cooks</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="105.799007" transform="rotate(-0 103.63125 105.799007)">Welders and Fabricators</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_16"/>
      <g id="text_11">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="125.227672" transform="rotate(-0 103.63125 125.227672)">Welders and Fabricators</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="125.227672" transform="rotate(-0 103.63125 125.227672)">Motor Mechanics</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_17"/>
      <g id="text_12">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="144.656006" transform="rotate(-0 103.63125 144.656006)">Carpenters</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="144.656338" transform="rotate(-0 103.63125 144.656338)">Painters</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_18"/>
      <g id="text_13">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="164.085003" transform="rotate(-0 103.63125 164.085003)">Painters</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="103.63125" y="164.084671" transform="rotate(-0 103.63125 164.084671)">Carpenters</text>
      </g>
     </g>
    </g>
@@ -176,69 +176,69 @@ L 478.739764 172.338008
    </g>
    <g id="patch_4">
     <path d="M 107.63125 69.735227 
-L 419.980916 69.735227 
-L 419.980916 57.689455 
+L 388.711587 69.735227 
+L 388.711587 57.689455 
 L 107.63125 57.689455 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #0e3d7e"/>
    </g>
    <g id="patch_5">
     <path d="M 107.63125 89.163892 
-L 415.857488 89.163892 
-L 415.857488 77.11812 
+L 373.935971 89.163892 
+L 373.935971 77.11812 
 L 107.63125 77.11812 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #257de0"/>
    </g>
    <g id="patch_6">
     <path d="M 107.63125 108.592558 
-L 414.826631 108.592558 
-L 414.826631 96.546785 
+L 372.217876 108.592558 
+L 372.217876 96.546785 
 L 107.63125 96.546785 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #257de0"/>
    </g>
    <g id="patch_7">
     <path d="M 107.63125 128.021223 
-L 411.046822 128.021223 
-L 411.046822 115.97545 
+L 371.187019 128.021223 
+L 371.187019 115.97545 
 L 107.63125 115.97545 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #257de0"/>
    </g>
    <g id="patch_8">
     <path d="M 107.63125 147.449888 
-L 410.703203 147.449888 
-L 410.703203 135.404115 
+L 365.345496 147.449888 
+L 365.345496 135.404115 
 L 107.63125 135.404115 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #257de0"/>
    </g>
    <g id="patch_9">
     <path d="M 107.63125 166.878553 
-L 400.051014 166.878553 
-L 400.051014 154.832781 
+L 359.160354 166.878553 
+L 359.160354 154.832781 
 L 107.63125 154.832781 
 z
 " clip-path="url(#p7b7e183a77)" style="fill: #257de0"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="425.135201" y="65.920349" transform="rotate(-0 425.135201 65.920349)">90.9</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="393.865872" y="65.920349" transform="rotate(-0 393.865872 65.920349)">81.8</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="421.011773" y="85.349014" transform="rotate(-0 421.011773 85.349014)">89.7</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="379.090255" y="85.349014" transform="rotate(-0 379.090255 85.349014)">77.5</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="419.980916" y="104.777679" transform="rotate(-0 419.980916 104.777679)">89.4</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="377.37216" y="104.777679" transform="rotate(-0 377.37216 104.777679)">77.0</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="416.201107" y="124.206344" transform="rotate(-0 416.201107 124.206344)">88.3</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="376.341303" y="124.206344" transform="rotate(-0 376.341303 124.206344)">76.7</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="415.857488" y="143.635009" transform="rotate(-0 415.857488 143.635009)">88.2</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="370.499781" y="143.635009" transform="rotate(-0 370.499781 143.635009)">75.0</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="405.205299" y="163.063675" transform="rotate(-0 405.205299 163.063675)">85.1</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="364.314639" y="163.063675" transform="rotate(-0 364.314639 163.063675)">73.2</text>
    </g>
   </g>
   <g id="line2d_19">
@@ -247,14 +247,14 @@ L 478.289764 205.39
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
   </g>
   <g id="text_20">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; fill: #0e3d7e" transform="translate(5.76 14.187344)">Trades &amp; hospitality Route B (experienced): Cooks and Mechanics fit</text>
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; fill: #0e3d7e" transform="translate(5.76 29.045938)">best</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; fill: #0e3d7e" transform="translate(5.76 14.187344)">Trades &amp; hospitality Route B (experienced): Cooks fit Route B best;</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; fill: #0e3d7e" transform="translate(5.76 29.045938)">metal trades and mechanics cluster close behind</text>
   </g>
   <g id="text_21">
    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="40.3275" transform="rotate(-0 5.76 40.3275)">Weighted score: 50% final occupation score + 25% Indonesian supply + 25% RTO evidence</text>
   </g>
   <g id="text_22">
-   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="217.168594" transform="rotate(-0 5.76 217.168594)">Source: report §2.3.2 &amp; Appendix A.4; Chef excluded (Cert IV, Route B only).</text>
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.76" y="217.168594" transform="rotate(-0 5.76 217.168594)">Source: report §2.3.2 &amp; Appendix A.4; Chef evaluated separately as a Cert IV supervisory tier.</text>
   </g>
  </g>
  <defs>

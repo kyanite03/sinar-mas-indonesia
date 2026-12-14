@@ -452,10 +452,10 @@ z
     <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0e3d7e" x="366.794119" y="74.150732" transform="rotate(-0 366.794119 74.150732)">12.1%</text>
    </g>
    <g id="text_36">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0e3d7e" x="453.104583" y="126.975204" transform="rotate(-0 453.104583 126.975204)">7.8%</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0e3d7e" x="453.104583" y="125.753894" transform="rotate(-0 453.104583 125.753894)">7.8%</text>
    </g>
    <g id="line2d_50">
-    <path d="M 453.104583 205.836396 
+    <path d="M 457.420106 205.836396 
 L 522.152954 205.836396 
 " clip-path="url(#p7909d6106c)" style="fill: none; stroke-dasharray: 8.14,3.52; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 2.2"/>
    </g>
