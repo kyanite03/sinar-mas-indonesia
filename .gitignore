@@ -15,3 +15,6 @@ __pycache__/
 .DS_Store
 *:Zone.Identifier
 _backup_figures_pre_v3/
+
+# Local-only build helper
+make_handoff.sh
