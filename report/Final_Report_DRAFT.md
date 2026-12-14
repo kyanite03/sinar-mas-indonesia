@@ -747,7 +747,7 @@ The pools map onto the two streams and their entry routes as follows.
 | Indonesians with care or domestic experience abroad | Care stream | Formal institutional caregivers (Taiwan/Japan) may document prior work; informal household workers (Hong Kong, Singapore, Taiwan home care) need full Cert III training as household employment rarely meets ANMAC or Community Work Australia rules |
 | SMK graduates | Trades & hospitality, Route C | Need the full Cert III plus at least 1 year of documented paid work |
 
-**Data gap & ILOSTAT proxy.** Public BPS tables report occupation at the 1-digit level only, and the team elected **not** to submit a paid BPS SILASTIK microdata tabulation. As the best free public alternative derived directly from BPS Sakernas, **ILOSTAT 2024 ISCO-08 2-digit** tables (`data/indonesia/public_api_pull_2026-12-10/idn_emp_sex_isco2.csv`) count **5.54 million** Personal Service Workers (ISCO `51`, incl. cooks/chefs), **636,000** Personal Care Workers (`53`), **3.39 million** Building Trades Workers (`71`, incl. carpenters/painters), and **2.47 million** Metal & Machinery Trades Workers (`72`, incl. welders, fitters and mechanics) out of 143.3 million total employed<sup><a id="cite-306"></a>[[306]](#ref-306)</sup> (caveat: 2-digit groups combine related trades and do not cross age × formal payroll status; Appendix A.5)<sup><a id="cite-228"></a>[[228]](#ref-228)</sup>.
+**Data gap & ILOSTAT proxy.** Public BPS tables report occupation at the 1-digit level only. As the best free public alternative derived from the same BPS labour force survey, **ILOSTAT 2024 ISCO-08 2-digit** tables (`data/indonesia/public_api_pull_2026-12-10/idn_emp_sex_isco2.csv`) count **5.54 million** Personal Service Workers (ISCO `51`, incl. cooks/chefs), **636,000** Personal Care Workers (`53`), **3.39 million** Building Trades Workers (`71`, incl. carpenters/painters), and **2.47 million** Metal & Machinery Trades Workers (`72`, incl. welders, fitters and mechanics) out of 143.3 million total employed<sup><a id="cite-306"></a>[[306]](#ref-306)</sup> (caveat: 2-digit groups combine related trades and do not cross age × formal payroll status; Appendix A.5)<sup><a id="cite-228"></a>[[228]](#ref-228)</sup>.
 
 *Takeaway:* supply is ample; documented experience and English are scarce. The remaining question is whether Australian employers will hire these workers.
 
@@ -877,7 +877,7 @@ Twenty key risks on the Indonesian delivery and migration side are summarised be
 | **O3** | P3MI licence capital and deposit | Obtaining a P3MI licence directly requires Rp6.5bn capital and deposit plus recruitment permits<sup>[[216]](#ref-216)[[234]](#ref-234)</sup> | High | Medium | High (6) | Partner with an existing licensed P3MI rather than applying directly | Talent Hub operator |
 | **O4** | D-HUB 100% foreign ownership unconfirmed | Government guidance ties 100% SEZ education ownership to QS Top-100 universities; VET applicability untested<sup>[[343]](#ref-343)[[147]](#ref-147)[[231]](#ref-231)</sup> | Medium | Medium | Medium (4) | Confirm with Indonesian legal counsel; keep 67% IA-CEPA joint venture as fallback | Developer; Indonesian counsel |
 | **O5** | Carpentry skills mismatch | Australian residential framing is timber vs Indonesian masonry; industry calls for bridging training<sup>[[250]](#ref-250)</sup> | High | Medium | High (6) | Introduce framing-specific bridging training; Route B experienced carpenters only | RTO partner |
-| **O11** | Evidence and data gaps | Trade-level Pool B sizing requires Sakernas microdata; WS1 present and projected demand rankings in Appendix I (Tables I.19–I.20)<sup>[[228]](#ref-228)</sup> | Medium | Medium | Medium (4) | Submit BPS SILASTIK microdata request; reconcile all WS1/WS2 figures before launch | WS1 / WS2 |
+| **O11** | Evidence and data gaps | Trade-level Pool B sizing is limited by 1-digit public occupation data; WS1 present and projected demand rankings in Appendix I (Tables I.19–I.20)<sup>[[228]](#ref-228)</sup> | Medium | Medium | Medium (4) | Size Pool B from the ILOSTAT 2-digit proxy and SSW counts; reconcile all WS1/WS2 figures before launch | WS1 / WS2 |
 
 #### D. Reputational and Ethical Risks (Key)
 
@@ -1084,9 +1084,9 @@ Providers are ranked in strict tiers (Indonesian presence first, then offshore e
 - **Route B suitability** = 0.5 × final occupation score + 0.25 × Indonesian supply score + 0.25 × RTO evidence score.
 - **Route C time to visa-ready** = nominal Cert III duration delivered with placement + 1 year of documented paid work. Occupations whose Cert III is apprenticeship-only (Metal Fitter) or that need a Cert IV (Chef) are excluded<sup>[[272]](#ref-272)</sup>.
 
-#### A.5 Sizing Pool B with Sakernas microdata
+#### A.5 Sizing Pool B: data limits
 
-Request a custom tabulation or microdata from BPS (silastik.bps.go.id) for *Sakernas Agustus 2025*: employed persons aged 15+ by **KBJI 2014 four-digit occupation** × age group × employment status × province, with education (SMA and SMK separate) and years in the current job if available, as weighted counts with relative standard errors. The occupation codes are 5321, 5322, 5120, 3434, 7231, 7233, 7223, 7212, 7214, 7115 and 7131. Private-sector buyers need an NPWP (tax number), a usage abstract and a data use agreement<sup>[[228]](#ref-228)<a id="cite-229"></a>[[229]](#ref-229)</sup>.
+Public BPS tables report occupation at the 1-digit level only and never cross occupation with age, so trade-level counts of experienced Indonesian workers cannot be taken from public data. Pool B is therefore sized from the ILOSTAT ISCO-08 2-digit proxy (§1.4) and Japan SSW holder counts.
 
 #### A.6 Risk ratings
 
@@ -1407,7 +1407,7 @@ The cleaned Indonesian datasets (files 00–13) are in the repository's [data/in
 | BNSP-certified workers, Q1–Q3 | about 1.05 million | 2026<sup>[[218]](#ref-218)</sup> |
 | Migrant worker placements (care-related) | 297,434 (about 60,000) | 2024<sup>[[221]](#ref-221)</sup> |
 
-*Limits:* public BPS tables give occupation at the 1-digit level only and do not cross age × education × occupation; trade-level counts need Sakernas microdata (Appendix A.5).
+*Limits:* public BPS tables give occupation at the 1-digit level only and do not cross age × education × occupation; trade-level counts are not available from public data (Appendix A.5).
 
 ### Appendix H: Full Risk Register (Workstream 1 and Workstream 2)
 

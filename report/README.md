@@ -2,9 +2,8 @@
 
 This folder holds the draft final report as **one generated file** plus the **section files it is built from**.
 
-- **Read the report:** [Final_Report_DRAFT.md](Final_Report_DRAFT.md) — the single rendered document on GitHub, and the file to upload to Kimi/Gamma.
+- **Read the report:** [Final_Report_DRAFT.md](Final_Report_DRAFT.md) — the single rendered document on GitHub.
 - **Edit the report:** edit the section files in [`sections/`](sections/), then run [`build.sh`](build.sh).
-- **Figures for the Kimi/Gamma handoff:** see [FIGURES.md](FIGURES.md) — every figure, its source CSV, and the native chart type to rebuild it with.
 
 ## Section map
 
@@ -30,19 +29,11 @@ This folder holds the draft final report as **one generated file** plus the **se
 - Each section file holds exactly one top-level `##` section. `00-header.md` holds the `#` title and the Contents.
 - Cross-section links and citations use the existing `#anchor` form (e.g. `(#ref-73)`). They resolve in the built `Final_Report_DRAFT.md`; a section file viewed standalone may not resolve them — check against the built file.
 - Rename, add or remove a section? Update the Contents in `sections/00-header.md` and the table above.
-- Figures carry no hand-edited numbers. Every figure's data lives in `data/` and is traced in [`../docs/DATA_MAP.md`](../docs/DATA_MAP.md) and [FIGURES.md](FIGURES.md). Rebuild figures via `code/report/figures.py` and `code/report/pathways.py`.
+- Figures carry no hand-edited numbers. Every figure's data lives in `data/` and is traced in [`../docs/DATA_MAP.md`](../docs/DATA_MAP.md). Rebuild figures via `code/report/figures.py` and `code/report/pathways.py`.
 - After editing any section, run `./build.sh` and commit the section changes together with the regenerated `Final_Report_DRAFT.md`.
 
 ## Build
 
 ```bash
 ./build.sh   # concatenates sections/ in filename order -> Final_Report_DRAFT.md
-```
-
-## Kimi/Gamma handoff
-
-```bash
-../make_handoff.sh                     # lean zip: built doc + FIGURES.md + the CSVs they cite + DATA_MAP/SOURCES
-../make_handoff.sh --with-figs         #   ...plus the 25 PNGs as style reference
-../make_handoff.sh --with-code --with-sections --full-data   # everything, if you ever want it
 ```

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild report/Final_Report_DRAFT.md by concatenating the section files in
 # sections/ in filename order. The section files are the edit units; this file
-# is the single rendered document (also the upload source for Kimi/Gamma).
+# is the single rendered document.
 set -euo pipefail
 cd "$(dirname "$0")"
 

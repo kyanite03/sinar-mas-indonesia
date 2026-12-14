@@ -41,9 +41,9 @@ Providers are ranked in strict tiers (Indonesian presence first, then offshore e
 - **Route B suitability** = 0.5 × final occupation score + 0.25 × Indonesian supply score + 0.25 × RTO evidence score.
 - **Route C time to visa-ready** = nominal Cert III duration delivered with placement + 1 year of documented paid work. Occupations whose Cert III is apprenticeship-only (Metal Fitter) or that need a Cert IV (Chef) are excluded<sup>[[272]](#ref-272)</sup>.
 
-#### A.5 Sizing Pool B with Sakernas microdata
+#### A.5 Sizing Pool B: data limits
 
-Request a custom tabulation or microdata from BPS (silastik.bps.go.id) for *Sakernas Agustus 2025*: employed persons aged 15+ by **KBJI 2014 four-digit occupation** × age group × employment status × province, with education (SMA and SMK separate) and years in the current job if available, as weighted counts with relative standard errors. The occupation codes are 5321, 5322, 5120, 3434, 7231, 7233, 7223, 7212, 7214, 7115 and 7131. Private-sector buyers need an NPWP (tax number), a usage abstract and a data use agreement<sup>[[228]](#ref-228)<a id="cite-229"></a>[[229]](#ref-229)</sup>.
+Public BPS tables report occupation at the 1-digit level only and never cross occupation with age, so trade-level counts of experienced Indonesian workers cannot be taken from public data. Pool B is therefore sized from the ILOSTAT ISCO-08 2-digit proxy (§1.4) and Japan SSW holder counts.
 
 #### A.6 Risk ratings
 
@@ -364,7 +364,7 @@ The cleaned Indonesian datasets (files 00–13) are in the repository's [data/in
 | BNSP-certified workers, Q1–Q3 | about 1.05 million | 2026<sup>[[218]](#ref-218)</sup> |
 | Migrant worker placements (care-related) | 297,434 (about 60,000) | 2024<sup>[[221]](#ref-221)</sup> |
 
-*Limits:* public BPS tables give occupation at the 1-digit level only and do not cross age × education × occupation; trade-level counts need Sakernas microdata (Appendix A.5).
+*Limits:* public BPS tables give occupation at the 1-digit level only and do not cross age × education × occupation; trade-level counts are not available from public data (Appendix A.5).
 
 ### Appendix H: Full Risk Register (Workstream 1 and Workstream 2)
 

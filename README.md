@@ -24,7 +24,7 @@ Can Australian vocational qualifications be delivered in BSD City (Banten, Indon
 
 | Folder | Contents |
 |---|---|
-| `report/` | The draft final report (`Final_Report_DRAFT.md`, unfinished): built from `sections/` by `build.sh`; `FIGURES.md` maps every figure to its source data for the Kimi/Gamma handoff |
+| `report/` | The draft final report (`Final_Report_DRAFT.md`, unfinished): built from `sections/` by `build.sh` |
 | `figures/` | Every chart, map and diagram, in one folder per report section: `1_opportunity/`, `2_occupation_access/`, `3_delivery_model/`, `4_worker_supply/`, `5_risks/` |
 | `web-apps/` | Interactive map of Australian RTOs' offshore delivery sites |
 | `data/` | `australia/`, `indonesia/`, `international/` (government statistics); `market/` (job listings, RTO evidence); `outputs/` (analysis results); `reference/` (extracted but unused) |
@@ -48,7 +48,7 @@ Raw downloads are not published. Their sources are listed in `docs/SOURCES.md`, 
 - **Every figure traces to a source.** Each data file names its source; tables entered by hand cite the publication in each row; the course-duration and skills-assessment tables have per-row sources in their `_sourced` companions. The Japan SSW, PALM, BP0019 and Indonesian files 04 and 13 were checked against the originals on 8 December 2026 (see `docs/DATA_MAP.md`).
 - **Labour agreements** were checked against the official Home Affairs list (current at 30 September 2026) on 8 December 2026; the list is saved in `data/australia/home-affairs/`. Agreements change, so recheck before contacting an employer.
 - **Different time frames:** vacancies are 3-month averages to October 2026, Australian employment is a 4-quarter average to February 2026, state shortage ratings are from 2025, and Indonesian labour data runs to February 2026.
-- **Indonesian occupation detail is coarse.** Public BPS tables have 1-digit occupation groups only, so trade-level worker counts would need Sakernas microdata.
+- **Indonesian occupation detail is coarse.** Public BPS tables have 1-digit occupation groups only, so trade-level worker counts are not available from public tables.
 - More caveats for each data folder are in `docs/DATA_MAP.md`.
 
 This is research material, not migration or legal advice.

@@ -199,7 +199,7 @@ Each removed group is counted under the first rule it fails: U1 2, U2 3, U3 11, 
 
 Every realistic occupation needs 1–3 years of experience (Step 4), so we have to show that a pool of **experienced Indonesian workers, ideally under 30**, already exists.
 
-**What the data allows.** BPS's public Sakernas tables [R16] give occupation only at the broadest level (10 groups), and **never cross occupation with age**. An exact count of under-30 workers by trade needs Sakernas microdata from BPS SILASTIK (about Rp 12 million, roughly A$1,100). **We recommend buying it.** The cross-tab to request is KBJI 2014 4-digit occupation × age group × employment status, plus years in the current job if it is available.
+**What the data allows.** BPS's public Sakernas tables [R16] give occupation only at the broadest level (10 groups), and **never cross occupation with age**. An exact count of under-30 workers by trade is therefore not available from public data.
 
 **What we can show now:**
 - **Broad groups (BPS, 2025–26):** 43.2 million Indonesians work in production, transport and labouring jobs, and 8.7 million in services. 24.2% of all employed Indonesians are aged 15–29. If the trades have the same age profile, that gives **about 10.5 million under-30 production workers and 2.1 million under-30 service workers**. This is an assumption, not a measured figure. Data: `data/indonesia/` files 01 and 08.

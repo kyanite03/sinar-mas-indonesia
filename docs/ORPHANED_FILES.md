@@ -42,7 +42,7 @@ done
 
 | Location | Size | Notes |
 |---|---|---|
-| `data/reference/` (23 files) | 24 MB | Extracted but intentionally unused; `docs/DATA_MAP.md` says so. Already excluded from the handoff zip. Delete or archive out of the repo. |
+| `data/reference/` (23 files) | 24 MB | Extracted but intentionally unused; `docs/DATA_MAP.md` says so. Delete or archive out of the repo. |
 
 ## Disposal commands
 
