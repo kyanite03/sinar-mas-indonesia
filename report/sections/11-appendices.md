@@ -225,7 +225,7 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 | 14 | **Cooks (3514)** | 6 | 16 | 88.5 | Kitchen |
 | 15 | **Bakers and Pastrycooks (3511)** | 14 | 14 | 88.0 | Kitchen |
 
-*Note: The other feasible occupations rank lower: Nursing Support and Personal Care Workers 21st (80.4), Carpenters and Joiners 31st (76.2), Painting Trades Workers 53rd (68.5). Strong demand does not guarantee a visa pathway: electricians, draftspersons and jewellers (24th, no visa pathway) rank highly but fail the access screen (§2.2).*
+*Note: The other feasible occupations rank lower: Nursing Support and Personal Care Workers 21st (80.4), Carpenters and Joiners 31st (76.2), Painting Trades Workers 53rd (68.5). Strong demand does not guarantee a visa pathway: electricians, draftspersons and jewellers (24th, no visa pathway) rank highly but fail the access screen (§2.2); Indigenous health workers (4115; ROL/494-only, ~1,200 nationally) and paramedics (4111) sit outside the offshore blue-collar funnel due to First Nations community and clinical registration requirements.*
 
 *Source: Section 1 demand model (Appendix A.7); JSA and ABS series as in A.7<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
