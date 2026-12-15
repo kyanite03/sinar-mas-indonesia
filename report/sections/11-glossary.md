@@ -1,3 +1,45 @@
+## List of figures
+
+| Figure | Title | Section |
+| --- | --- | --- |
+| Figure 1.1 | Size, growth and new jobs in the four priority industries | 1.2 |
+| Figure 1.2 | Aged and disabled carer employment and growth, 2016–2030 | 1.2.1 |
+| Figure 1.3 | Australian construction employment, 2006–2035 | 1.2.2 |
+| Figure 1.4 | Top four shortage construction trades, 2025 vs 2035 | 1.2.2 |
+| Figure 1.5 | Job ads for the four focus manufacturing occupations, 2021–2026 | 1.2.3 |
+| Figure 1.6 | Projected manufacturing employment change by subdivision, 2025–2030 | 1.2.3 |
+| Figure 1.7 | Hospitality employment in Australia, 2006–2035 | 1.2.4 |
+| Figure 1.8 | Kitchen job ads rising while overall ads fall, 2025–2026 | 1.2.4 |
+| Figure 1.9 | Projected 10-year employment growth by state, priority industries | 1.3 |
+| Figure 1.10 | Indonesia-born workforce representation in the four priority sectors | 1.4 |
+| Figure 2.1 | Indonesian visa grants by category, 2021–22 to 2024–25 | 2.1.1 |
+| Figure 2.2 | English proficiency versus sponsored volume, Indonesia and rivals | 2.1.3 |
+| Figure 2.3 | Indonesia's share down the visa pipeline, and where candidates drop out | 2.1.4 |
+| Figure 2.4 | From 407 occupations to the nine that meet every threshold (+ Bakers) | 2.2 |
+| Figure 2.5 | Access scorecard for the ten priority occupations | 2.2.1 |
+| Figure 2.6 | Experienced-worker pathway suitability by occupation | 2.3.2 |
+| Figure 2.7 | Trainee pathway time to visa-ready | 2.3.2 |
+| Figure 2.8 | RTO partner ranking | 2.3.4 |
+| Figure 2.9 | Offshore footprint of Australian RTOs in Indonesia and the Pacific | 2.3.4 |
+| Figure 2.10 | RTO sites near BSD City, with the Fuji Academy benchmark | 2.3.4 |
+| Figure 2.11 | Unemployment by province, February 2026 | 2.4.1 |
+| Figure 2.12 | Senior high-school graduate unemployment by province | 2.4.1 |
+| Figure 2.13 | Indonesian SSW workers in Japan by field, June 2026 | 2.4.3 |
+| Figure 2.14 | Overseas Indonesian corridors: informal care vs formal industrial pools | 2.4.4 |
+| Figure 3.1 | Combined risk matrix: likelihood × impact of all 36 risks | 3 |
+| Figure 4.1 | Roadmap, 2026–2029: employer waves, staged checks, pilot and scale-up | 4.3 |
+| Figure 4.2 | Published-fee costs and indicative all-in landed payback | 4.5 |
+| Figure A.1 | Occupations removed by each rule | App. A.1 |
+| Figure A.2 | Effect of the Indonesian factor re-rank | App. A.2 |
+| Figure B.1 | Blue-collar healthcare workforce by occupation, February 2026 | App. B.1 |
+| Figure B.2 | Primary 482 grants to manufacturing sponsors by citizenship, 2025–26 | App. B.2 |
+| Figure B.3 | Indonesian migrant worker placements by occupation, 2024 | App. B.3 |
+| Figure B.4 | Indonesian migrant worker placements by destination, 2024 | App. B.3 |
+| Figure C.1 | Top Indonesian occupations, primary temporary skilled grants, 2024–25 | App. C.7 |
+| Figure C.2 | Share of Indonesian primary grants by state, 2024–25 | App. C.7 |
+| Figure C.3 | Indonesian temporary visa holders by visa, 30 September 2026 | App. C.7 |
+| Figures I.1–I.3 | Master pathway flowcharts (care trainee; experienced worker; trainee to skilled) | App. I |
+
 ## Glossary
 
 | Term | Meaning |

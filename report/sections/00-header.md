@@ -9,7 +9,6 @@
 ## Contents
 
 - [Executive summary](#executive-summary)
-- [Glossary](#glossary)
 - [1. Australian labour market and workforce demand](#1-australian-labour-market-and-workforce-demand)
   - [1.1 Australian labour market overview](#11-australian-labour-market-overview)
   - [1.2 Priority industries](#12-priority-industries)
@@ -31,7 +30,7 @@
   - [4.5 Indicative volumes and employer economics](#45-indicative-volumes-and-employer-economics)
   - [4.6 Strategic fit with BSD City and D-HUB](#46-strategic-fit-with-bsd-city-and-d-hub)
 - [Appendices](#appendices)
-  - [Guide to the Appendices and Companion Data Pack](#guide-to-the-appendices-and-companion-data-pack)
+  - [Guide to the Appendices and Companion Data Pack](#guide-to-the-appendices-and-excel-data-pack)
   - [Appendix A: Data and methodology](#appendix-a-data-and-methodology)
   - [Appendix B: Supporting labour market summary](#appendix-b-supporting-labour-market-summary)
   - [Appendix C: Visa and skills assessment reference](#appendix-c-visa-and-skills-assessment-reference)
@@ -41,7 +40,34 @@
   - [Appendix G: Data and methodological limitations](#appendix-g-data-and-methodological-limitations)
   - [Appendix H: Full risk register](#appendix-h-full-risk-register)
   - [Appendix I: Master pathway flowcharts](#appendix-i-master-pathway-flowcharts)
+- [List of figures](#list-of-figures)
+- [Glossary](#glossary)
 - [References](#references)
+- [Project Team](#project-team)
+
+### Key visualisations
+
+- Figure 2.3: Indonesia's share down the visa pipeline, and where candidates drop out (§2.1.4)
+- Figure 2.4: From 407 occupations to the nine that meet every threshold (+ Bakers) (§2.2)
+- Figure 2.5: Access scorecard for the ten priority occupations (§2.2.1)
+- Figure 2.13: Indonesian SSW workers in Japan by field, June 2026 (§2.4.3)
+- Figure 2.14: Overseas Indonesian corridors: informal care vs formal industrial pools (§2.4.4)
+- Figure 3.1: Combined risk matrix: likelihood × impact of all 36 risks (§3)
+- Figure 4.1: Roadmap, 2026–2029: employer waves, staged checks, pilot and scale-up (§4.3)
+- Figure 4.2: Published-fee costs and indicative all-in landed payback (§4.5)
+
+### Key abbreviations
+
+| Abbreviation | Term | Abbreviation | Term |
+| --- | --- | --- | --- |
+| ACILA | Aged Care Industry Labour Agreement | VET | Vocational education and training |
+| CSOL | Core Skills Occupation List (subclass 482 Core Skills stream) | P3MI | Licensed Indonesian migrant worker placement company |
+| DAMA | Designated Area Migration Agreement | RPL | Recognition of prior learning |
+| D-HUB / SEZ | BSD City's digital and education Special Economic Zone | RTO | Registered training organisation (Australian VET provider) |
+| EPS | Employment Permit System (South Korea) | SSW | Specified Skilled Worker (Japan's skilled work visa) |
+| IELTS | International English Language Testing System | TRA | Trades Recognition Australia |
+
+*Selected recurring acronyms. The full [List of figures](#list-of-figures) and all 115 terms in the [Glossary](#glossary) are at the back of this report.*
 
 ---
 
