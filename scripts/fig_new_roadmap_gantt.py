@@ -85,11 +85,11 @@ def main() -> None:
         ("Wave 1–3 Employer\nOutreach", 5.0, 6.0),
         ("RTO / P3MI /\nBank Signing", 4.0, 5.0),
         ("Three Staged\nChecks (2027)", 3.0, 4.0),
-        ("2027 Cohort 1 Enrolment\n(50 trainees)", 2.0, 3.0),
-        ("12-Mo Formal Payroll\nTrack (Trades)", 1.0, 2.0),
+        ("2027 Cohort 1 Enrolment\n(50 places)", 2.0, 3.0),
+        ("2028 Trainee-Pathway\nTrack (Optional)", 1.0, 2.0),
         ("First Arrivals →\n2029 Scale-Up", 0.0, 1.0),
     ]
-    ax.set_ylim(0.0, 6.72)
+    ax.set_ylim(0.0, 6.46)
 
     # Alternating lane shading & horizontal dividers
     for idx, (label, y0, y1) in enumerate(lanes):
@@ -98,7 +98,7 @@ def main() -> None:
         ax.plot([0, 37], [y0, y0], color=RULE, lw=0.8, zorder=1)
     ax.plot([0, 37], [6.0, 6.0], color=BORDER, lw=0.9, zorder=2)
 
-    # Top year bands (y = 6.32 to 6.68), leaving [6.00, 6.30] as a clean header strip for Gate callout
+    # Top year bands (y = 6.06 to 6.42)
     year_bands = [
         (0, 1, "'26", PALE_BLUE, NAVY),
         (1, 13, "2027", NAVY, WHITE),
@@ -106,9 +106,9 @@ def main() -> None:
         (25, 37, "2029", NAVY, WHITE),
     ]
     for x0, x1, ytxt, fcol, tcol in year_bands:
-        rect = mpatches.Rectangle((x0, 6.32), x1 - x0, 0.36, facecolor=fcol, edgecolor=WHITE, linewidth=1.0, zorder=3)
+        rect = mpatches.Rectangle((x0, 6.06), x1 - x0, 0.36, facecolor=fcol, edgecolor=WHITE, linewidth=1.0, zorder=3)
         ax.add_patch(rect)
-        ax.text((x0 + x1) / 2, 6.50, ytxt, color=tcol, fontsize=8.8, fontweight="bold",
+        ax.text((x0 + x1) / 2, 6.24, ytxt, color=tcol, fontsize=8.8, fontweight="bold",
                 ha="center", va="center", zorder=4, parse_math=False)
 
     # Quarterly vertical gridlines (Q1 '27 .. Q4 '29)
@@ -119,15 +119,12 @@ def main() -> None:
                 lw=0.9 if is_year else 0.65, ls="-" if is_year else ":", zorder=1)
 
     # Vertical Check 3 line at Aug '27 (x = 8.5) — behind bars (zorder=4) and labels (zorder=6)
-    ax.plot([8.5, 8.5], [0.0, 6.15], color=ORANGE, lw=1.4, ls="--", zorder=2)
-    ax.text(8.5, 6.16, "Check 3: Pilot funding confirmation (Aug '27)", color=ORANGE, fontsize=7.6, fontweight="bold",
-            ha="center", va="center",
-            bbox=dict(boxstyle="round,pad=0.18", facecolor="#FFF7ED", edgecolor=ORANGE, linewidth=0.8),
-            zorder=7, parse_math=False)
+    ax.plot([8.5, 8.5], [0.0, 6.0], color=ORANGE, lw=1.4, ls="--", zorder=2)
 
     def draw_bar(x0: float, x1: float, y: float, h: float, color: str,
                  label: str = "", label_pos: str = "right", text_color: str = INK,
-                 lane_bg: str = WHITE, edge: str = WHITE, lw: float = 0.6, fontsize: float = 7.9) -> None:
+                 lane_bg: str = WHITE, edge: str = WHITE, lw: float = 0.6, fontsize: float = 7.9,
+                 label_x: float | None = None) -> None:
         rect = mpatches.FancyBboxPatch(
             (x0, y - h / 2), x1 - x0, h,
             boxstyle="round,pad=0.0,rounding_size=0.05",
@@ -140,7 +137,8 @@ def main() -> None:
             ax.text((x0 + x1) / 2, y, label, color=text_color, fontsize=fontsize, fontweight="bold",
                     ha="center", va="center", linespacing=1.12, zorder=6, parse_math=False)
         elif label_pos == "right":
-            ax.text(x1 + 0.35, y, label, color=text_color, fontsize=fontsize, fontweight="bold",
+            lx = label_x if label_x is not None else (x1 + 0.35)
+            ax.text(lx, y, label, color=text_color, fontsize=fontsize, fontweight="bold",
                     ha="left", va="center", linespacing=1.12,
                     bbox=dict(boxstyle="round,pad=0.14", facecolor=lane_bg, edgecolor="none", alpha=1.0),
                     zorder=6, parse_math=False)
@@ -153,67 +151,69 @@ def main() -> None:
     draw_bar(9, 20, 5.21, 0.20, LIGHT_BLUE, "Wave 3 (OEM Mechanics & DAMAs, Sep '27–Jul '28)",
              label_pos="right", text_color=INK, lane_bg=STRIPE, fontsize=7.7)
 
-    # Lane 2 (y: 4.0..5.0, bg=WHITE): RTO / P3MI / Bank Signing (2 sub-rows)
+    # Lane 2 (y: 4.0..5.0, bg=WHITE): RTO / P3MI / Bank Signing (2 sub-rows; labels start cleanly right of x=8.5 Check 3 line)
     draw_bar(1, 7.5, 4.68, 0.26, NAVY, "RTO Commercial & D-HUB Legal (Jan–Jul '27)",
-             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
+             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9, label_x=8.85)
     draw_bar(2, 7.5, 4.32, 0.26, SLATE, "P3MI 6-Pt DD & Bank Setup (Feb–Jul '27)",
-             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
+             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9, label_x=8.85)
 
     # Lane 3 (y: 3.0..4.0, bg=STRIPE): three staged checks
     ax.plot([0.5, 36.5], [3.50, 3.50], color=BORDER, lw=1.0, ls="--", zorder=2)
     ax.plot([0.5, 8.5], [3.50, 3.50], color=ORANGE, lw=1.3, ls="--", zorder=3)
 
-    gates = [
+    checks = [
         (4.5, 3.50, 95),
         (7.5, 3.50, 95),
         (8.5, 3.50, 120),
     ]
-    for gx, gy, gs in gates:
-        ax.scatter([gx], [gy], marker="D", s=gs, facecolor=ORANGE, edgecolor=WHITE, linewidth=1.4, zorder=6)
+    for cx, cy, cs in checks:
+        ax.scatter([cx], [cy], marker="D", s=cs, facecolor=ORANGE, edgecolor=WHITE, linewidth=1.4, zorder=6)
 
-    # Staggered check callouts with zero overlap
-    # Check 1 above-left
+    # Staggered check callouts: Check 1 & 2 stay well left of the x=8.5 vertical dashed line;
+    # single Check 3 callout sits cleanly to the right of x=8.5.
     ax.annotate(
-        "Check 1 (Apr '27): Employer commitment",
-        xy=(4.5, 3.57), xytext=(0.35, 3.80),
-        ha="left", va="center", fontsize=7.6, fontweight="bold", color=NAVY,
-        bbox=dict(boxstyle="round,pad=0.20", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
-        arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=-0.12"),
+        "Check 1 (Apr '27):\nEmployer commitment",
+        xy=(4.5, 3.57), xytext=(0.25, 3.76),
+        ha="left", va="center", fontsize=7.4, fontweight="bold", color=NAVY, linespacing=1.10,
+        bbox=dict(boxstyle="round,pad=0.18", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
+        arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=-0.10"),
         zorder=7,
     )
-    # Check 2 below-left
     ax.annotate(
-        "Check 2 (Jul '27): Delivery partners",
-        xy=(7.5, 3.43), xytext=(0.35, 3.20),
-        ha="left", va="center", fontsize=7.6, fontweight="bold", color=NAVY,
-        bbox=dict(boxstyle="round,pad=0.20", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
-        arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=0.12"),
+        "Check 2 (Jul '27):\nDelivery partners",
+        xy=(7.5, 3.43), xytext=(2.60, 3.24),
+        ha="left", va="center", fontsize=7.4, fontweight="bold", color=NAVY, linespacing=1.10,
+        bbox=dict(boxstyle="round,pad=0.18", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
+        arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=0.10"),
         zorder=7,
     )
-    # Check 3 cleanly to the right of x=8.5
     ax.annotate(
         "Check 3 (Aug '27): Pilot funding confirmation",
-        xy=(8.72, 3.50), xytext=(9.5, 3.50),
+        xy=(8.75, 3.50), xytext=(9.40, 3.50),
         ha="left", va="center", fontsize=7.9, fontweight="bold", color=ORANGE,
-        bbox=dict(boxstyle="round,pad=0.24", facecolor=WHITE, edgecolor=ORANGE, linewidth=1.0),
+        bbox=dict(boxstyle="round,pad=0.24", facecolor="#FFF7ED", edgecolor=ORANGE, linewidth=1.0),
         arrowprops=dict(arrowstyle="->", color=ORANGE, lw=1.1),
         zorder=7,
     )
 
-    # Lane 4 (y: 2.0..3.0, bg=WHITE): 2027 Cohort 1 Enrolment (50 trainees)
-    draw_bar(8.5, 14.5, 2.68, 0.26, TEAL, "Care (20): CHC33021 + 120h + IELTS (Sep '27–Feb '28)",
-             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
-    draw_bar(8.5, 17.5, 2.32, 0.26, BLUE, "Kitchen (15) & Welding (15): Cert III / RPL + IELTS (Sep '27–May '28)",
-             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
+    # Lane 4 (y: 2.0..3.0, bg=WHITE): 2027 Cohort 1 Enrolment (50 places)
+    draw_bar(9.0, 15.0, 2.68, 0.26, TEAL, "Care (20): CHC33021 + 120h + IELTS (Sep '27–Feb '28)",
+             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.7)
+    draw_bar(9.0, 18.0, 2.32, 0.26, BLUE, "Kitchen (15) & Welding (15, Experienced): Cert III / RPL + IELTS (Sep '27–May '28)",
+             label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.5)
 
-    # Lane 5 (y: 1.0..2.0, bg=STRIPE): 12-Mo Formal Payroll Track (Trades)
-    draw_bar(12, 24, 1.50, 0.38, AMBER, "Partner Local Employer Sites\n(12-mo payroll + BPJS, Dec '27–Dec '28)",
-             label_pos="inside", text_color=WHITE, lane_bg=STRIPE, fontsize=7.8)
+    # Lane 5 (y: 1.0..2.0, bg=STRIPE): 2028 Trainee-Pathway Track (Optional)
+    draw_bar(13.0, 25.0, 1.50, 0.40, AMBER, "Partner Local Sites (12-mo payroll + BPJS)\nJan–Dec '28; feeds 2029+ arrivals",
+             label_pos="inside", text_color=WHITE, lane_bg=STRIPE, fontsize=7.5)
 
-    # Lane 6 (y: 0.0..1.0, bg=WHITE): First Arrivals -> 2029 Scale-Up
-    draw_bar(13, 25, 0.70, 0.28, NAVY, "First Arrivals (Care early '28; Trades/Kitchen late '28)",
-             label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=7.7)
-    draw_bar(25, 37, 0.28, 0.30, ORANGE, "2029 Scale-Up: 80–304/yr (Base 155)",
+    # Lane 6 (y: 0.0..1.0, bg=WHITE): First Arrivals (Q2–Q4 '28 after ~3-mo assessment & visa) -> 2029 Scale-Up
+    draw_bar(17.5, 25.0, 0.70, 0.28, NAVY, "First Arrivals (Q2–Q4 '28)",
+             label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=7.5)
+    ax.text(25.35, 0.70, "Care May/Jun '28; Exp. Kitchen & Welding Q3–Q4 '28",
+            color=INK, fontsize=7.4, fontweight="bold", ha="left", va="center",
+            bbox=dict(boxstyle="round,pad=0.14", facecolor=WHITE, edgecolor="none", alpha=1.0),
+            zorder=6, parse_math=False)
+    draw_bar(25.0, 37.0, 0.28, 0.30, ORANGE, "2029 Scale-Up: 80–304/yr (Base 155)",
              label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=8.0)
 
     # Y-axis lane labels

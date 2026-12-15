@@ -126,6 +126,21 @@ def load_scorecard_data(root: Path) -> dict[str, Any]:
     with data_path.open("r", encoding="utf-8") as fh:
         data = json.load(fh)
 
+    # Clean plain-English title (avoid "gate" / "unlock" jargon)
+    data["title"] = (
+        "Care is fastest to qualify; trades are TRA-exempt on 482\n"
+        "but require 1-year paid work"
+    )
+
+    # Align Row 7 (Welders & Fabricators) Priority 1 Queue cell with §2.2.3, §2.2.6, §4.2:
+    # Priority 1 applies only when sponsored in construction or resources (amber, matching Metal Fitters).
+    for strm in data.get("streams", []):
+        for row in strm.get("rows", []):
+            if "welders" in str(row.get("occ", "")).lower():
+                cells = row.get("cells")
+                if isinstance(cells, list) and len(cells) > 5:
+                    cells[5] = {"text": "Constr. /\nRes. Only", "tone": "amber"}
+
     bakers_row = _normalize_row({
         "stream": "Kitchen",
         "occ": "10. Bakers &\n    Pastrycooks (76.5)",
@@ -249,7 +264,7 @@ def build_figure(root: Path, out_path: Path) -> None:
     ax.plot([left_margin, right_margin], [rule_y, rule_y], color=RULE, linewidth=1.0, zorder=2)
 
     # --- Column Geometry (8 columns summing to 1.000 of table_w) ---
-    col_fracs = [0.258, 0.112, 0.108, 0.090, 0.090, 0.118, 0.112, 0.112]
+    col_fracs = [0.242, 0.116, 0.108, 0.090, 0.090, 0.114, 0.112, 0.128]
     col_widths = [f * table_w for f in col_fracs]
     col_lefts = [left_margin]
     for w in col_widths[:-1]:

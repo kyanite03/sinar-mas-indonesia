@@ -147,13 +147,13 @@ L 450.298789 3.15
     <g id="ytick_3">
      <g id="line2d_15"/>
      <g id="text_10">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="75.243359" transform="rotate(-0 23.07 75.243359)">Vic</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="75.243027" transform="rotate(-0 23.07 75.243027)">VIC</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_16"/>
      <g id="text_11">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="101.31834" transform="rotate(-0 23.07 101.31834)">Qld</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="101.318008" transform="rotate(-0 23.07 101.318008)">QLD</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -171,7 +171,7 @@ L 450.298789 3.15
     <g id="ytick_7">
      <g id="line2d_19"/>
      <g id="text_14">
-      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="179.542949" transform="rotate(-0 23.07 179.542949)">Tas</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="23.07" y="179.542949" transform="rotate(-0 23.07 179.542949)">TAS</text>
      </g>
     </g>
    </g>

@@ -12,28 +12,28 @@ Care leads, followed by Kitchen (cooks and chefs) and Trades (welding), ranked b
 
 **1. Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.** Care is the only stream with proven Indonesian hires, no paid-experience requirement, the lowest English bar and first-priority visa processing (Sections 4.2–4.3). Partner with ARRCS (through Talent Connect) and a second aged care labour agreement holder, agreeing the Hub operator's role alongside Talent Connect and ARRCS before outreach. Because employer appetite is the main limit (Risk M1), volume grows by adding employers in waves rather than by enlarging cohorts (Section 4.4).
 
-**2. Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.** Only an Australian RTO can issue the qualification. Shortlist ranks 1–6 hold the nine funnel-selected occupations' qualifications on scope, TAFE Queensland or William Angliss could add Baking and Patisserie<sup>[[63]](#ref-63) [[68]](#ref-68)</sup>, and WA leads welder vacancies (Section 2.3.4). Offer anchor-tenant space in D-HUB (Option A, Section 4.6) and confirm that 100% foreign ownership applies to vocational training there (Section 2.3.5; Risks O4, O9).
+**2. Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.** Only an Australian RTO can issue the qualification. Shortlist ranks 1–6 hold the nine funnel-selected occupations' qualifications on scope, TAFE Queensland or William Angliss could add Baking and Patisserie<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>, and WA leads welder vacancies (Section 2.3.4). Offer anchor-tenant space in D-HUB (Option A, Section 4.6) and confirm that 100% foreign ownership applies to vocational training there (Section 2.3.5; Risks O4, O9).
 
-**3. Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.** Every cook and tradesperson needs 12 months of formal, full-time paid work in the nominated occupation, with at least two pay-evidence types per period; cash-paid work and training stipends do not count (Section 2.3.10; Risk O2).<sup>[[93]](#ref-93) [[98]](#ref-98)</sup> Indonesian and Australian law both put placement and sponsorship costs on the employer, never the worker.<sup>[[256]](#ref-256) [[252]](#ref-252) [[120]](#ref-120)</sup> Partner with one or two P3MIs from the screened shortlist of seven (Appendix D.3; Risks E1, E3), and use the employer-side financing options in Section 2.3.9 to cover the A$19.8k–49.2k landed cost without worker debt (Section 4.5; Risk M6).
+**3. Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.** Every cook and tradesperson needs 12 months of formal, full-time paid work in the nominated occupation, with at least two pay-evidence types per period; cash-paid work and training stipends do not count (Section 2.3.10; Risk O2).<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> Indonesian and Australian law both put placement and sponsorship costs on the employer, never the worker.<sup>[[217]](#ref-217) [[213]](#ref-213) [[108]](#ref-108)</sup> Partner with one or two P3MIs from the screened shortlist of seven (Appendix D.3; Risks E1, E3), and use the employer-side financing options in Section 2.3.9 to cover the A$19.8k–49.2k landed cost without worker debt (Section 4.5; Risk M6).
 
-The occupation mix is worth revisiting before each intake. Bakers and Pastrycooks join the Kitchen stream from 2028, or earlier if employers commit (Section 2.2.5).<sup>[[85]](#ref-85) [[115]](#ref-115) [[18]](#ref-18)</sup>
+The occupation mix is worth revisiting before each intake. Bakers and Pastrycooks join the Kitchen stream from 2028, or earlier if employers commit (Section 2.2.5).<sup>[[77]](#ref-77) [[103]](#ref-103) [[15]](#ref-15)</sup>
 
 ### 4.2 Lead stream and 2027 pilot cohort
 
 > **Key finding:** Care leads on visa speed, English threshold and proven Indonesian hires; a 2027 cohort of ~50 enrolled trainees (~40 arriving in 2028) is feasible across Care (20), Kitchen (15) and Trades (15).
 
-**Benchmarks.** Two live pipelines show offshore training and placement work (Appendix F): copy ARRCS / Talent Connect's offshore UNE Cert III (up to 5 months plus 120 placement hours, Jakarta selection; 16 hired in cohort 1 and ~22 projected in cohort 2)<sup>[[359]](#ref-359) [[358]](#ref-358) <a id="cite-372"></a>[[372]](#ref-372)</sup> and Programmed's on-hire weld-tested model (10 Filipino welders placed; visas 6–8 months)<sup>[[340]](#ref-340) [[18]](#ref-18)</sup>. Avoid worker-paid fees<sup>[[359]](#ref-359) [[358]](#ref-358)</sup>, competing for the same nurse pool, and underestimating partner lead time.
+**Benchmarks.** Two live pipelines show offshore training and placement work (Appendix F): copy ARRCS / Talent Connect's offshore UNE Cert III (up to 5 months plus 120 placement hours, Jakarta selection; 16 hired in cohort 1 and ~22 projected in cohort 2)<sup>[[311]](#ref-311) [[310]](#ref-310) <a id="cite-323"></a>[[323]](#ref-323)</sup> and Programmed's on-hire weld-tested model (10 Filipino welders placed; visas 6–8 months)<sup>[[292]](#ref-292) [[15]](#ref-15)</sup>. Avoid worker-paid fees<sup>[[311]](#ref-311) [[310]](#ref-310)</sup>, competing for the same nurse pool, and underestimating partner lead time.
 
 **Stream comparison.** Only occupations with mapped, willing employers can anchor a 2027 pilot (Section 2.5):
 
 | Factor | Care (aged care labour agreement) | Trades: welding & fabrication (standard 482) | Kitchen: cooks and chefs |
 | --- | --- | --- | --- |
-| Training route | Cert III Individual Support; up to 5 months for nursing graduates<sup>[[41]](#ref-41) [[359]](#ref-359)</sup> | Cert III is apprenticeship-length; only RPL of experienced welders works<sup>[[65]](#ref-65)</sup> | Cert III Commercial Cookery (SIT30821) for cooks, Cert IV Kitchen Management (SIT40521) for chefs; needs a commercial kitchen<sup>[[67]](#ref-67)</sup> |
-| 12 months' paid experience needed? | No<sup>[[300]](#ref-300)</sup> | Yes<sup>[[24]](#ref-24)</sup> | Yes<sup>[[24]](#ref-24)</sup> |
-| National primary 482 grants, FY2024–25 | Personal care assistants ~1,000;<sup><a id="cite-72"></a>[[72]](#ref-72)</sup> ACILA offshore only 583 cumulative to early 2025<sup>[[361]](#ref-361)</sup> | Welder First Class ~850; metal fabricators 450+<sup>[[27]](#ref-27)</sup> | Chef ~6,360; Cook ~1,560<sup>[[27]](#ref-27)</sup> |
-| Indonesian track record | ARRCS: 16 confirmed (cohort 1), ~22 projected (cohort 2)<sup>[[358]](#ref-358)</sup> | None yet; Programmed placed 10 Filipinos in ~2 years<sup>[[340]](#ref-340)</sup> | Chef is the top Indonesian 482 occupation (268)<sup>[[14]](#ref-14)</sup> |
-| Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[300]](#ref-300)</sup> | A$79,423<sup>[[21]](#ref-21)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[21]](#ref-21) [[9]](#ref-9)</sup> |
-| Processing priority (MD 121/122) | First priority (healthcare)<sup>[[34]](#ref-34)</sup> | First priority only when sponsored in construction or resources (Section 2.2.3)<sup>[[34]](#ref-34)</sup> | Not first priority<sup>[[34]](#ref-34)</sup> |
+| Training route | Cert III Individual Support; up to 5 months for nursing graduates<sup>[[37]](#ref-37) [[311]](#ref-311)</sup> | Cert III is apprenticeship-length; only RPL of experienced welders works<sup>[[61]](#ref-61)</sup> | Cert III Commercial Cookery (SIT30821) for cooks, Cert IV Kitchen Management (SIT40521) for chefs; needs a commercial kitchen<sup>[[62]](#ref-62)</sup> |
+| 12 months' paid experience needed? | No<sup>[[256]](#ref-256)</sup> | Yes<sup>[[21]](#ref-21)</sup> | Yes<sup>[[21]](#ref-21)</sup> |
+| National primary 482 grants, FY2024–25 | Personal care assistants ~1,000;<sup><a id="cite-67"></a>[[67]](#ref-67)</sup> ACILA offshore only 583 cumulative to early 2025<sup>[[313]](#ref-313)</sup> | Welder First Class ~850; metal fabricators 450+<sup>[[24]](#ref-24)</sup> | Chef ~6,360; Cook ~1,560<sup>[[24]](#ref-24)</sup> |
+| Indonesian track record | ARRCS: 16 confirmed (cohort 1), ~22 projected (cohort 2)<sup>[[310]](#ref-310)</sup> | None yet; Programmed placed 10 Filipinos in ~2 years<sup>[[292]](#ref-292)</sup> | Chef is the top Indonesian 482 occupation (268)<sup>[[11]](#ref-11)</sup> |
+| Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[256]](#ref-256)</sup> | A$79,423<sup>[[18]](#ref-18)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[18]](#ref-18) [[7]](#ref-7)</sup> |
+| Processing priority (MD 121/122) | First priority (healthcare)<sup>[[30]](#ref-30)</sup> | First priority only when sponsored in construction or resources (Section 2.2.3)<sup>[[30]](#ref-30)</sup> | Not first priority<sup>[[30]](#ref-30)</sup> |
 | Local partner link | Limited; needs a partner aged care facility | Possible: ongoing fitter/welder roles at APP and SMART mills | Possible: the BSD City developer hotel kitchens |
 | Main risk | ABF sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
 
@@ -41,7 +41,7 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 
 **Verdict: Care leads.** It is the only stream with proven Indonesian hires, no paid-experience requirement, the lowest English bar and first-priority processing. This verdict would shift if Programmed and Civmec commit to 20+ welders a year alongside welders with verified payroll records from Group sites (Trades leads), if no second aged care agreement holder commits during Wave 1 outreach (Care drops), or if ACILA terms tighten. Carpentry and painting remain strong on demand (Section 1.2.2) but lack proven offshore sponsors, so they follow in Waves 2–3.
 
-**2027 pilot cohort.** Because comparable pipelines take up to two years to reach first arrivals (Risks O6, O7), 2027 is the enrolment target and arrivals fall in 2028:
+**Illustrative 2027 pilot cohort scenario.** Because comparable pipelines take up to two years to reach first arrivals (Risks O6, O7), 2027 is the enrolment target and arrivals fall in 2028. For 2027, the Kitchen (15) and Trades/Welding (15) pilot places recruit **experienced workers** who already hold 12 months of formal payroll (enabling 2028 arrivals), whereas the 2–3 year trainee pathway via operating-division placements feeds later cohorts from 2028 onward (employer seat splits below are illustrative, pending Wave 1 letters of intent):
 
 | Stream | Enrolled | Wave 1 employers | Visa route | Condition |
 | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | Trades (welding) | 15 | Programmed 10; Civmec 5 | On-hire labour agreement; standard 482 | LOI; experienced welders with payroll history |
 | Trades (motor mechanics) | 0 in 2027 | Hino dealers, Scania, Komatsu (2028 cohort) | Standard 482 | LOI; experienced mechanics with documented pay |
 
-*Source: Project team analysis of employer shortlist (Section 2.5); Voyages DAMA status from ILSC sale announcement and Home Affairs list<sup><a id="cite-157"></a>[[157]](#ref-157) [[18]](#ref-18)</sup>.*
+*Source: Project team analysis of employer shortlist (Section 2.5); Voyages DAMA status from ILSC sale announcement and Home Affairs list<sup><a id="cite-141"></a>[[141]](#ref-141) [[15]](#ref-15)</sup>.*
 
 ### 4.3 Roadmap and staged decision points
 
@@ -89,22 +89,22 @@ The offer to employers is pre-trained, English-ready cohorts with documented wor
 
 | Stream | 2027 cohort (enrolled) | Indicative 2029 Low / Base / Upside | Basis for indicative 2029 range |
 | --- | --- | --- | --- |
-| Care | 20 | 32 / 60 / 125 | 2–5 aged care employers × 16–25/yr (Low = two ARRCS-sized cohorts of 16)<sup>[[358]](#ref-358)</sup> |
+| Care | 20 | 32 / 60 / 125 | 2–5 aged care employers × 16–25/yr (Low = two ARRCS-sized cohorts of 16)<sup>[[310]](#ref-310)</sup> |
 | Kitchen (incl. bakers from 2028) | 15 | 28 / 50 / 99 | Cooks/chefs: 3–5 employers × 8–15/yr (24/40/75); bakers: 1–3 employers × 4–8/yr (+4/+10/+24) |
 | Trades (welding) | 15 | 20 / 45 / 80 | 2–4 employers × 10–20/yr |
 | **Total** | **50** | **80 / 155 / 304** | Three streams (mechanics, fitters, carpenters, painters are additional upside) |
 
-*Scenarios, not forecasts. Source: Project team analysis of employer intake evidence (Section 2.5); ARRCS cohort size<sup>[[358]](#ref-358)</sup>.*
+*Scenarios, not forecasts. Source: Project team analysis of employer intake evidence (Section 2.5); ARRCS cohort size<sup>[[310]](#ref-310)</sup>.*
 
-Care Upside (125) would represent roughly 43% of the national offshore ACILA run-rate (583 visas to early 2025)<sup>[[361]](#ref-361)</sup>; Appendix G.2 cross-checks national 482 grants.
+Care Upside (125) would represent roughly 43% of the national offshore ACILA run-rate (583 visas to early 2025)<sup>[[313]](#ref-313)</sup>; Appendix G.2 cross-checks national 482 grants.
 
-**All-in landed cost per worker.** On public data and with no hub fee, placing one worker costs **A$19.8k–49.2k** across streams and scenarios: Australian RTO, assessment and 482 charges, plus Indonesian delivery, English, P3MI and attrition costs (full build: Appendix A.8). Training in Indonesia saves on tuition (Section 1.5), not on total landed cost, which still carries Australian visa and placement charges. Any placement fee charged by the hub would add to the employer's outlay.
+**All-in landed cost per worker.** On public data and with no hub fee, placing one worker costs **A$19.8k–49.2k** across streams and scenarios: Australian RTO, assessment and 482 charges, plus Indonesian delivery, English, P3MI and attrition costs (full build: Appendix A.8). Training in Indonesia saves on tuition (Section 1.5), not on total landed cost, which still carries Australian visa and placement charges. Any placement fee charged by the hub would add to the employer's outlay. As a simple sensitivity, each A$3,000 of employer cost-recovery fee (if Option B is used to recover Hub running costs, not as a profit target) would add about 1.1–1.7 months to Base-case gross payback.
 
 ![Figure 4.2: Published-fee costs and indicative all-in landed payback (~13–15 months gross, ~16–19 months retained in Base case)](../figures/fig_new_cost_payback.png)
 
 *Source: Published RTO fees, Home Affairs 482 charges, ANMAC/CWA/IELTS fees and the Fuji Academy benchmark (Rp 45m at Rp 12,200/A$1).*
 
-**Employer payback.** Each worker replaces agency or labour-hire backfill. Aged care providers spend A$3 million a day nationally on agency staff<sup><a id="cite-362"></a>[[362]](#ref-362)</sup>, who cost a 20–45% markup on the ~A$71,800 Award (Base 30% ≈ A$1,795 a month)<sup>[[154]](#ref-154) <a id="cite-301"></a>[[301]](#ref-301)</sup>. Trades and Kitchen use a modelled 25–55% labour-hire premium on the A$79,423 CSIT (Base 40% ≈ A$2,647 a month). On these savings, Base-case gross payback is **~13–15 months**, and **~16–19 months per retained worker** after visa refusals, no-shows and early leavers (method: Appendix A.8):
+**Employer payback.** Each worker replaces agency or labour-hire backfill. Aged care providers spend A$3 million a day nationally on agency staff<sup><a id="cite-314"></a>[[314]](#ref-314)</sup>, who cost a 20–45% markup on the ~A$71,800 Award (Base 30% ≈ A$1,795 a month)<sup>[[138]](#ref-138) <a id="cite-257"></a>[[257]](#ref-257)</sup>. Trades and Kitchen use a modelled 25–55% labour-hire premium on the A$79,423 CSIT (Base 40% ≈ A$2,647 a month). On these savings, Base-case gross payback is **~13–15 months**, and **~16–19 months per retained worker** after visa refusals, no-shows and early leavers (method: Appendix A.8):
 
 | Stream | All-in landed cost (Opt / Base / Cons) | Monthly backfill saving | Gross payback (before refusals) | Payback per retained worker |
 | --- | ---: | ---: | ---: | ---: |
@@ -112,9 +112,9 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 | **Welding (RPL)** | A$24.3k / A$33.1k / A$41.8k | A$3,640 / A$2,647 / A$1,655 | **6.7 / 12.5 / 25.3 mo** | **7.5 / 15.7 / 37.2 mo** |
 | **Cook** | A$26.8k / A$36.8k / A$49.2k | A$3,640 / A$2,647 / A$1,655 | **7.4 / 13.9 / 29.8 mo** | **8.3 / 17.5 / 43.9 mo** |
 
-*Source: Project team financial sensitivity using published Award/CSIT rates<sup>[[154]](#ref-154) [[301]](#ref-301) [[21]](#ref-21)</sup> and agency spend<sup>[[362]](#ref-362)</sup>. Optimistic–Conservative gross payback spans ~7–30 months.*
+*Source: Project team financial sensitivity using published Award/CSIT rates<sup>[[138]](#ref-138) [[257]](#ref-257) [[18]](#ref-18)</sup> and agency spend<sup>[[314]](#ref-314)</sup>. Optimistic–Conservative gross payback spans ~7–30 months.*
 
-**Conservative caveat.** In the Conservative case, retained-worker payback runs **37–44 months** (39.6 / 37.2 / 43.9 mo), past the 24-month pre-PR window, and Cook's 48-month net benefit is marginal at +A$2.9k (+A$2,882). Employers in that range would rely on lower negotiated RTO fees or lawful pre-recruitment tuition co-funding such as KUR PMI concessional credit (up to Rp 100 million at 6% p.a.<sup><a id="cite-251"></a>[[251]](#ref-251)</sup>) or IA-CEPA Katalis grants.
+**Conservative caveat.** In the Conservative case, retained-worker payback runs **37–44 months** (39.6 / 37.2 / 43.9 mo), past the 24-month pre-PR window, and Cook's 48-month net benefit is marginal at +A$2.9k (+A$2,882). Employers in that range would rely on lower negotiated RTO fees or lawful pre-recruitment tuition co-funding such as KUR PMI concessional credit (up to Rp 100 million at 6% p.a.<sup><a id="cite-212"></a>[[212]](#ref-212)</sup>; strictly pre-selection, tuition-only and subject to legal sign-off, §2.3.9) or IA-CEPA Katalis grants.
 
 ### 4.6 Strategic fit with BSD City and D-HUB
 
@@ -122,17 +122,17 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 
 **Possible structures.** Three structures are available, from lightest to most involved. They can be combined.
 
-- **Option A — Campus tenancy (suggested starting point):** one or two Australian training providers (RTOs) lease space in D-HUB and fund their own campus fit-out, as Fuji Academy, a Japanese caregiver school, has done since November 2025.
+- **Option A — Campus tenancy (suggested starting point):** one or two Australian training providers (RTOs) lease space in D-HUB and fund their own campus fit-out, as Fuji Academy, a Japanese caregiver school, has done since November 2025; an anchor provider could begin in modest or shared D-HUB space for the 2027 pilot before committing to a larger campus as employer cohorts scale.
 - **Option B — Staged employer placement fee (can be added to A):** employers pay in three stages (40% at enrolment, 30% at visa grant, 30% after six months in the job, with a replacement guarantee) to cover Hub running costs.
 - **Option C — Joint venture (later, optional):** shared ownership of training facilities or dormitories, considered only once employer demand and worker retention are proven.
 
 **How the Hub connects to existing assets.**
 
-- **D-HUB:** if Indonesian counsel confirms that 100% foreign ownership applies to vocational training (Section 2.3.5), Australian providers could fully own their BSD campus.<sup><a id="cite-387"></a>[[387]](#ref-387)</sup>
+- **D-HUB:** if Indonesian counsel confirms that 100% foreign ownership applies to vocational training (Section 2.3.5), Australian providers could fully own their BSD campus.<sup><a id="cite-338"></a>[[338]](#ref-338)</sup>
 - **affiliated industrial and hospitality businesses businesses:** partner local hotels, mills and workshops could offer the year of documented paid work that Kitchen and Trades workers need (Section 2.3.10), if the businesses agree.
 - **Government links:** IA-CEPA Katalis and Austrade could provide introductions and co-funding.
 
-**What success could look like by 2029.** These are suggested targets, for the Hub operator to adjust:
+**What success could look like by 2029.** Suggested KPI targets (for the Hub operator to adjust, not forecasts):
 
 - **Placements:** a 2027 pilot cohort followed by about 155 placements a year (range 80–304).
 - **Retention:** at least 85% of workers still employed after 24 months, and at least 70% of eligible workers gaining permanent residence.

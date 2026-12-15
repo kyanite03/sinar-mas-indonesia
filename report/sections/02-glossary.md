@@ -40,6 +40,7 @@
 | ESD | Employment for Skill Development (*Ikusei Shuro*): Japan's trainee work visa program launching April 2027 |
 | EV | Electric vehicle |
 | Experience gap | A shortage driver where applicants exist but lack the experience employers require; JSA calls it the *suitability gap* (see Shortage drivers) |
+| Experienced-worker pathway | Kitchen and Trades stream entry route for experienced workers (RPL + gap training + verified pay evidence) |
 | FDH | Foreign domestic helper (Hong Kong Immigration Department classification for live-in household workers) |
 | FOI | Freedom of Information: statutory mechanism under which Home Affairs releases unpublished visa refusal and grant statistics |
 | GDP | Gross domestic product |
@@ -55,6 +56,7 @@
 | KBJI | Klasifikasi Baku Jabatan Indonesia: Indonesia's standard occupation classification |
 | KBLI | Klasifikasi Baku Lapangan Usaha Indonesia: Indonesia's standard business classification, used for licensing |
 | KEK | Kawasan Ekonomi Khusus: Indonesian special economic zone |
+| Kitchen and Trades streams | Talent Hub streams for chefs, cooks, bakers/pastrycooks and trades (requires Cert III/IV plus 1+ year of documented paid work; entry via experienced-worker pathway or trainee pathway) |
 | KP2MI | Kementerian Pelindungan Pekerja Migran Indonesia: Ministry for the Protection of Indonesian Migrant Workers (formerly BP2MI) |
 | Labour Account | ABS dataset of filled jobs and vacancies by industry and state. It counts jobs rather than people, so a person with two jobs is counted twice |
 | Labour agreement | An agreement between an employer or industry and the Australian Government that allows sponsorship outside the standard occupation lists |
@@ -84,8 +86,6 @@
 | PCA | Personal Care Assistant (ANZSCO 423313): direct care worker in aged care and health settings |
 | PR | Permanent residence (e.g. Subclass 186 Employer Nomination Scheme permanent visa) |
 | Retention gap | A shortage driver where qualified workers leave their occupation (see Shortage drivers) |
-| experienced-worker pathway | Trades & hospitality stream entry route for experienced workers (RPL + gap training + verified pay evidence) |
-| trainee pathway | Trades & hospitality stream entry route for trainees (full Cert III + at least 1 year of documented paid work) |
 | RPL | Recognition of prior learning |
 | RTO | Registered training organisation: an Australian VET provider |
 | SAF | Skilling Australians Fund levy, paid by sponsoring employers |
@@ -108,15 +108,15 @@
 | TNV | Total New Vacancies: Jobs and Skills Australia's estimate of monthly total new job vacancies at the 2-digit ANZSCO level (§1.4; Appendix A.7) |
 | TPT | Tingkat Pengangguran Terbuka: open unemployment rate |
 | TRA | Trades Recognition Australia: assesses overseas trade qualifications |
-| TRT | Temporary Residence Transition: Subclass 186 permanent residence stream for Subclass 482 holders after 2 years' sponsored work in Australia |
-| Trades & hospitality stream | Talent Hub stream for chefs, cooks and trades (requires Cert III/IV plus 1+ year of documented paid work; entry via experienced-worker pathway or trainee pathway) |
+| Trainee pathway | Kitchen and Trades stream entry route for trainees (full Cert III + at least 1 year of documented paid work) |
 | Training gap | A shortage driver where too few people start and complete the relevant qualification (see Shortage drivers) |
+| TRT | Temporary Residence Transition: Subclass 186 permanent residence stream for Subclass 482 holders after 2 years' sponsored work in Australia |
 | TSMIT | Temporary Skilled Migration Income Threshold: minimum salary threshold for Subclass 494 regional nominations (A$79,423 from 1 July 2026, aligned with the CSIT for Subclass 482) |
 | Unit group | The 4-digit level of ANZSCO (e.g. Aged and Disabled Carers, 4231), used as the standard occupation level in this report |
 | VET | Vocational education and training |
 | VOC | Verification of competency: on-site operator check |
 | VRQA | Victorian Registration and Qualifications Authority |
-| White Card | Mandatory Australian construction safety induction<sup><a id="cite-188"></a>[[188]](#ref-188)</sup> |
+| White Card | Mandatory Australian construction safety induction<sup><a id="cite-161"></a>[[161]](#ref-161)</sup> |
 
 ---
 

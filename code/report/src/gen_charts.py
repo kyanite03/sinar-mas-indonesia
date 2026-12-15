@@ -350,7 +350,7 @@ def chart_04_rerank(out_dir: Path, variant: str):
         fig, variant,
         "Applying the Indonesian factor moves Cooks up, Carpenters down",
         "Left: Visa × Demand rank; right: rank with 20% Indonesian factor weight (▲ up, ▼ down)",
-        "Source: report §1.6, §2.2 & Appendix A.2; ABS Census 2021; Home Affairs BP0014.",
+        "Source: report §1.4, §2.2 & Appendix A.2; ABS Census 2021; Home Affairs BP0014.",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
     return st.save(fig, out_dir / "fig_ws2_rerank")
@@ -696,8 +696,8 @@ def chart_22_risk_matrix(out_dir: Path, variant: str):
     st.frame_figure(
         fig, variant,
         f"{n_crit} of {len(rk)} risks are Critical: offshore hiring (M1), English (O1), pay evidence (O2) and recruitment debt (E1)",
-        f"All {len(rk)} Workstream 1 and Workstream 2 risks on the Appendix A.6 likelihood × impact scales; orange = Critical (8–12), navy = High (6)",
-        "Source: project risk register (Section 3; Appendix J).",
+        f"All {len(rk)} Section 1 and Section 2 project risks on the Appendix A.6 likelihood × impact scales; orange = Critical (8–12), navy = High (6)",
+        "Source: project risk register (Section 3; Appendix H).",
     )
     return st.save(fig, out_dir / "fig_ws2_risk_matrix")
 
