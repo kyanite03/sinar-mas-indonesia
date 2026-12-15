@@ -757,7 +757,7 @@ Key to the last column, "Our 9 occupations": **✔** = evidence found that the p
 
 ## Indonesian Nationals Working Overseas: Employment & Occupation Breakdown (Top Destinations)
 
-*Prepared: 10 December 2026 | Supporting analysis for Sinar Mas / LLV Talent Hub (WS2 §2.4.4)*  
+*Prepared: 10 December 2026 | Supporting analysis for BSD City Talent Hub (WS2 §2.4.4)*  
 *Scope: Global occupation breakdown of Indonesian Migrant Workers (PMI) plus country-by-country employment profiles for the top 5 overseas destinations outside Australia and Japan (**Taiwan, Hong Kong, Malaysia, Singapore, South Korea**), with **Saudi Arabia** included as #6/Middle East context.*
 
 ---
@@ -876,12 +876,12 @@ Sources: BP2MI/Kemnaker Satudata 2024 (`13_migrant_worker_placements_2024.csv`),
 
 ---
 
-### 4. Strategic Implications for Sinar Mas / LLV Talent Hub
+### 4. Strategic Implications for the BSD City Talent Hub
 
 1. **Two structurally distinct overseas pools:**
    * **Informal Household Pool (Hong Kong, Singapore, Taiwan home-care, Malaysia domestic):** Massive scale (~60% of official PMI flows), overwhelmingly female, but household employment is poorly documented and rarely satisfies Australian skills-assessor evidence rules (ANMAC, Community Work Australia, TRA). Best treated as a **Cert III aged-care retraining / entry pool** (leveraging overseas resilience and English exposure in Hong Kong and Singapore), not direct experienced hires.
    * **Formal Industrial & Trade Pool (South Korea EPS, Japan SSW, Taiwan Manufacturing/Institutional Care, Malaysia Formal):** Smaller share of total placements, **but far higher transferability into Australia's Skilled Route B** — workers hold verifiable corporate contracts, formal payroll records, and hands-on industrial/metal/shipbuilding/institutional-care experience.
-2. **South Korea EPS returnees parallel Japan SSW returnees:** Alongside Japan's SSW (i) 5-year cap (already profiled in report §2.4.5), South Korea's E-9 EPS produces a recurring cohort of formally documented Indonesian manufacturing, metalworking, and shipbuilding returnees in their late 20s and early 30s — directly relevant to LLV's metal-trades and construction pipelines.
+2. **South Korea EPS returnees parallel Japan SSW returnees:** Alongside Japan's SSW (i) 5-year cap (already profiled in report §2.4.5), South Korea's E-9 EPS produces a recurring cohort of formally documented Indonesian manufacturing, metalworking, and shipbuilding returnees in their late 20s and early 30s — directly relevant to the Talent Hub's metal-trades and construction pipelines.
 3. **Taiwan is Australia's primary competitor for Indonesian aged-care supply:** With ~185k–200k Indonesian caregivers already in-country and an active *Intermediate Skilled Manpower* retention pathway removing stay limits, Taiwan absorbs the largest share of Indonesia's caregiving pipeline today.
 4. **The "skilled-visa bypass" repeats across advanced destinations:** Just as direct Subclass 482 hires to Australia (2,696 primary holders) bypass BP2MI (which logged only 2 Australian placements in 2024), skilled Indonesian workers in **Singapore** (S Pass / Employment Pass) and **Hong Kong** (GEP) similarly bypass KP2MI's migrant-worker channel.
 

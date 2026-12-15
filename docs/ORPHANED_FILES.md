@@ -4,7 +4,7 @@
 
 ## What "orphaned" means here
 
-A file is listed as orphaned when its **basename appears nowhere else in the repository** — not in `report/`, `docs/`, `code/`, `figures/`, `web-apps/`, README, or the internal `zz_ignore/` materials. The file's own contents are excluded, so a script that only mentions itself does not count as referenced.
+A file is listed as orphaned when its **basename appears nowhere else in the repository** — not in `report/`, `docs/`, `code/`, `figures/`, `web-apps/`, or `README.md`. The file's own contents are excluded, so a script that only mentions itself does not count as referenced.
 
 The scan does **not** treat these as references:
 
@@ -22,13 +22,13 @@ for f in $(find data figures code docs -type f \( -name '*.csv' -o -name '*.json
 done
 ```
 
-`--no-ignore` matters: ripgrep skips `zz_ignore/` by default, which would wrongly flag the WS2 figures used by the internal report.
+`--no-ignore` matters: ripgrep skips ignored directories by default.
 
 ## Findings (65 files, ~17 MB)
 
 | Category | Count | Location | Reason | Action |
 |---|---|---|---|---|
-| SVG figure exports | 60 | `figures/ws2/deck/`, `figures/ws2/report/`, `figures/3_delivery_model/`, `figures/4_worker_supply/` | Figure scripts write SVG next to PNG; only the PNGs are embedded anywhere | Delete (regenerable) — or keep `figures/ws2/report/*.svg` if the LLV deck may want vector versions |
+| SVG figure exports | 60 | `figures/ws2/deck/`, `figures/ws2/report/`, `figures/3_delivery_model/`, `figures/4_worker_supply/` | Figure scripts write SVG next to PNG; only the PNGs are embedded anywhere | Delete (regenerable) — or keep `figures/ws2/report/*.svg` if vector versions are needed |
 | Unused PNGs | 2 | `figures/ws2/deck/fig_ws2_pmi_formal_informal.png`, `figures/ws2/report/fig_ws2_pmi_formal_informal.png` | Generated but never embedded in any document | Delete |
 | Superseded script | 1 | `code/legacy/07_risk_register_merged.py` | Replaced by `code/pipeline/analysis/07_risk_register.py` | Delete |
 | Pending-merge notes | 2 | `docs/WS2_Employer_Scoring_and_Missing_Trades_2026-12-10.md`, `docs/WS2_FactChecks_Citations_and_Code_Updates_2026-12-10.md` | "Ready to merge" working notes, referenced by nothing | Verify the merges landed, then delete |

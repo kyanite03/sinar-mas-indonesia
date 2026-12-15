@@ -1,6 +1,6 @@
 # Data map: figures and reports → data → code
 
-*Updated 8 December 2026. Paths are relative to the repository root.*
+*Updated 15 December 2026. Paths are relative to the repository root.*
 
 Every chart, map and results table in this repository can be traced to a CSV in `data/` and the script that made it. This page lists them, then describes each data folder.
 
@@ -13,8 +13,12 @@ code/
     analysis/01-07_*.py   the analysis pipeline, run in number order -> data/outputs
     indonesia_workbook/   rebuilds the Indonesian labour data workbook
   report/
-    figures.py            every chart and map -> figures/
+    figures.py            legacy chart and map runner -> figures/
     pathways.py           pathway diagrams 10-15, 21 -> figures/3_delivery_model/
+    src/gen_ws1_charts.py WS1 report figures -> figures/ws1/
+    src/gen_charts.py     WS2 report & deck figures -> figures/ws2/report/
+scripts/
+  fig_new_*.py            v4 executive figures -> figures/fig_new_*.png
   acquisition/            raw-download helpers (BPS API checks, BP0014 and external-source extracts)
   legacy/                 superseded scripts
 data/
