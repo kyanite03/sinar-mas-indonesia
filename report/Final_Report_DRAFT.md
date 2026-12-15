@@ -67,7 +67,7 @@
 | EPS | Employment Permit System (South Korea) | SSW | Specified Skilled Worker (Japan's skilled work visa) |
 | IELTS | International English Language Testing System | TRA | Trades Recognition Australia |
 
-*Selected recurring acronyms. The full [List of figures](#list-of-figures) and all 115 terms in the [Glossary](#glossary) are at the back of this report.*
+*Selected recurring acronyms. The full [List of figures](#list-of-figures) and all 100 terms in the [Glossary](#glossary) are at the back of this report.*
 
 ---
 
@@ -77,7 +77,7 @@
 <div class="verdict-main"><p><strong>FEASIBLE, SUBJECT TO THREE CONDITIONS</strong></p><p>A Talent Hub in the D-HUB Special Economic Zone (SEZ) can attract Australian training providers, employers and trainees into BSD City through a staged model with low up-front capital. A small 2027 pilot cohort is viable once employers commit, delivery partners are signed, and a decision to proceed with the pilot is taken.</p></div>
 </div>
 
-**BSD City and the D-HUB SEZ aim to attract outside investment, foreign training tenants and employer activity.** The Talent Hub serves that aim directly. Indonesian workers would train in BSD for Australian employers facing lasting shortages in care, kitchen and trades roles, with Australian training providers (RTOs) running their own campuses inside D-HUB as rent-paying tenants. Australian employers would fly in for selection weeks, and placement agencies, testing centres and service providers would follow them. Fuji Academy, a Japanese caregiver school that opened in D-HUB in November 2025, shows that a foreign-run training tenant can operate there; its operator had sent more than 600 trainees to Japan before the campus opened. Australia would become a second destination country. The Hub's main value would lie in the investment, tenants and activity it brings to BSD City, rather than in margin per placement.
+**BSD City and the D-HUB SEZ aim to attract outside investment, foreign training tenants and employer activity.** The Talent Hub serves that aim directly. Indonesian workers would train in BSD for Australian employers facing lasting shortages in care, kitchen and trades roles, with Australian registered training organisations (RTOs) running their own campuses inside D-HUB as rent-paying tenants. Australian employers would fly in for selection weeks, and placement agencies, testing centres and service providers would follow them. Fuji Academy, a Japanese caregiver school that opened in D-HUB in November 2025, shows that a foreign-run training tenant can operate there; its operator had sent more than 600 trainees to Japan before the campus opened. Australia would become a second destination country. The Hub's main value would lie in the investment, tenants and activity it brings to BSD City, rather than in margin per placement.
 
 <div class="kpi-grid">
 <div class="kpi"><div class="kpi-label">Priority Scope</div><div class="kpi-stat">10 occupations</div><div class="kpi-note">9 meeting every threshold across Care, Kitchen and Trades, plus Bakers &amp; Pastrycooks as #10 from 2028</div></div>
@@ -92,7 +92,7 @@
 <ul>
 <li><strong>Foreign training tenants:</strong> one or two anchor Australian RTOs fit out and lease space in D-HUB as rent-paying campuses.</li>
 <li><strong>Employer and city activity:</strong> selection weeks bring Australian employers to BSD City, service providers set up nearby, and trainees live, study and spend locally.</li>
-<li><strong>Links to Group assets and government:</strong> Group hotels and industrial sites could host documented paid work if the businesses agree, and IA-CEPA Katalis and Austrade links can add support and co-funding.</li>
+<li><strong>Links to Group assets and government:</strong> Group hotels and industrial sites could host documented paid work if the businesses agree, and the Indonesia–Australia Katalis program and Austrade links can add support and co-funding.</li>
 </ul>
 </div>
 <div class="col">
@@ -111,7 +111,7 @@
 
 **Option A — D-HUB campus tenancy (suggested starting point):** one or two anchor Australian RTOs lease D-HUB space, following the Fuji Academy precedent, and fund their own campuses; the return to BSD City is occupancy, tenant investment and activity. **Option B — Staged employer placement fee (can be added to Option A):** employers pay a placement fee in three stages (**40% at enrolment, 30% at visa grant, 30% after six months' retention**) to recover Hub operating costs, rather than as a profit target. **Option C — Joint venture (optional, later):** shared ownership of training facilities or dormitories, considered only after employer demand and worker retention are proven.
 
-**The employer case.** On public data, the all-in landed cost per worker is A$19.8k–49.2k (with no hub fee). Base-case employer payback is ~13–15 months gross (before refusals) and ~16–19 months per retained worker. In the Conservative case, retained-worker payback runs 37–44 months, past the 24-month pre-PR window, so signed employer commitment before enrolment is the real test (§4.5). From a 2027 pilot enrolling ~50 trainees (~40 expected arrivals in 2028 across Care trainees plus experienced Kitchen and Welding workers), indicative 2029 placements reach 155 a year in the Base case (Low 80 / Upside 304).
+**The employer case.** On public data, the all-in landed cost per worker is A$19.8k–49.2k (with no hub fee). Base-case employer payback is ~13–15 months gross (before refusals) and ~16–19 months per retained worker. In the Conservative case, retained-worker payback runs 37–44 months, past the 24-month window before permanent residence, so signed employer commitment before enrolment is the real test (§4.5). From a 2027 pilot enrolling ~50 trainees (~40 expected arrivals in 2028 across Care trainees plus experienced Kitchen and Welding workers), indicative 2029 placements reach 155 a year in the Base case (Low 80 / Upside 304).
 
 **What could still stop it.** Australian employers hiring offshore remain few, trades and kitchen workers need documented formal paid work before a visa, Indonesian English scores trail rival source countries, and every worker must arrive free of recruitment debt. Each risk has a suggested role and a check before enrolment (§3 and Appendix H).
 
@@ -127,7 +127,7 @@
 
 ## 1. Australian labour market and workforce demand
 
-This section identifies where Australian blue-collar shortages are large, lasting and reachable: the labour market (1.1), four priority industries (1.2), states (1.3), ranked occupations (1.4) and qualifications (1.5). Section 2 tests whether Indonesian workers can reach these jobs. Scope and data sources are in Appendix A.0.
+This section identifies where Australian blue-collar shortages are large, lasting and reachable: the labour market (1.1), four priority industries (1.2), states (1.3), ranked occupations (1.4) and qualifications (1.5). Section 2 tests whether Indonesian workers can reach these jobs. Scope and data sources are in Appendix A.0; occupations follow the Australian and New Zealand Standard Classification of Occupations (ANZSCO).
 
 ### 1.1 Australian labour market overview
 
@@ -136,15 +136,15 @@ This section identifies where Australian blue-collar shortages are large, lastin
 | Indicator | Value |
 |---|---|
 | Unemployment rate, October 2026 (seasonally adjusted) | 4.9%, highest since October 2021 (employment −43,500; participation 66.6%) |
-| ABS job vacancies, August 2026 | 325,000, 31.2% below the May 2022 peak |
+| Australian Bureau of Statistics (ABS) job vacancies, August 2026 | 325,000, 31.2% below the May 2022 peak |
 | Online job ads, October 2026 | 220,012 (−0.6% on October 2025) |
-| Occupations in national shortage, 2026 OSL | 279 (about 27% of 1,021 assessed), down from 36% in 2023 |
+| Occupations in national shortage, 2026 Occupation Shortage List (OSL) | 279 (about 27% of 1,021 assessed), down from 36% in 2023 |
 | Vacancy fill rate, shortage vs other occupations, 2026 | 57% vs 78% |
-| Old-age dependency ratio (2023 IGR) | 26.6, rising to about 38 by 2062–63 |
+| Old-age dependency ratio, 2023 Intergenerational Report (IGR) | 26.6, rising to about 38 by 2062–63 |
 | Primary 482 visa grants to Indonesian citizens | 685 (2023–24) to 1,311 (2025–26) |
 | Indonesia-born population, 30 June | 92,720 (2021) to 128,140 (2025) |
 
-*Source: ABS, Labour Force, Australia, October 2026; ABS, Job Vacancies, Australia, August 2026; JSA, Internet Vacancy Index, October 2026; JSA, 2026 Occupation Shortage List and Shortage Drivers Report; Commonwealth of Australia, 2023 Intergenerational Report; Department of Home Affairs, BP0014; ABS, Australia's Population by Country of Birth<sup><a id="cite-98"></a>[[98]](#ref-98) <a id="cite-95"></a>[[95]](#ref-95) <a id="cite-73"></a>[[73]](#ref-73) <a id="cite-77"></a>[[77]](#ref-77) <a id="cite-68"></a>[[68]](#ref-68) <a id="cite-128"></a>[[128]](#ref-128) <a id="cite-3"></a>[[3]](#ref-3) <a id="cite-93"></a>[[93]](#ref-93)</sup>.*
+*Source: ABS, Labour Force, Australia, October 2026; ABS, Job Vacancies, Australia, August 2026; Jobs and Skills Australia (JSA), Internet Vacancy Index (IVI), October 2026; JSA, 2026 OSL and Shortage Drivers Report; Commonwealth of Australia, 2023 IGR; Department of Home Affairs, BP0014; ABS, Australia's Population by Country of Birth<sup><a id="cite-98"></a>[[98]](#ref-98) <a id="cite-95"></a>[[95]](#ref-95) <a id="cite-73"></a>[[73]](#ref-73) <a id="cite-77"></a>[[77]](#ref-77) <a id="cite-68"></a>[[68]](#ref-68) <a id="cite-128"></a>[[128]](#ref-128) <a id="cite-3"></a>[[3]](#ref-3) <a id="cite-93"></a>[[93]](#ref-93)</sup>.*
 
 **Shortages are structural.** 127 occupations have been in shortage on every list from 2021 to 2026, and 54% of them are technicians and trades workers. JSA identifies three causes<sup>[[68]](#ref-68)</sup>:
 - **Training gap:** too few people complete the qualification, the main driver for carpenters (74%) and plumbers (79%).
@@ -157,7 +157,7 @@ Shortage-occupation employers report more recruitment difficulty (54% against 36
 
 **Employers already rely on overseas-born workers.** About 51% of residential aged care employees were born overseas<sup><a id="cite-123"></a>[[123]](#ref-123)</sup>, and 99% of 2025–26 carer 482 visas went through labour agreements<sup>[[3]](#ref-3)</sup>. In manufacturing, 39.8% of workers were born overseas (34.2% in 2016), and employers held 14,233 sponsored 482 workers in September 2026, 3.5 times the 2022 level<sup><a id="cite-97"></a>[[97]](#ref-97) <a id="cite-235"></a>[[235]](#ref-235) [[3]](#ref-3)</sup>.
 
-**Demand will intensify.** CEDA estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>, and the population aged 70 and over will rise by about 2.3 million (67.8%) between 2024 and 2044<sup><a id="cite-234"></a>[[234]](#ref-234)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
+**Demand will intensify.** The Committee for Economic Development of Australia (CEDA) estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>, and the population aged 70 and over will rise by about 2.3 million (67.8%) between 2024 and 2044<sup><a id="cite-234"></a>[[234]](#ref-234)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
 
 **Domestic supply cannot close the gap quickly.** Only 59.4% of 2019 construction apprentices finished within six years, and numbers in training fell 6.7% in 2025<sup><a id="cite-143"></a>[[143]](#ref-143) <a id="cite-144"></a>[[144]](#ref-144)</sup>. Training gaps can be filled directly by experienced overseas workers who meet Australian standards; experience gaps require candidates with several years of experience (§2.2.3).
 
@@ -173,29 +173,29 @@ Six candidate industries were screened on four criteria:
 
 | Industry | Workforce scale | Outlook | Sponsored pathway for Indonesians | Talent Hub fit | Result |
 |---|---|---|---|---|---|
-| Healthcare and aged care | Strong: ~639,000 blue-collar | Strong: +9.9% to 2030 | Strong: Aged Care Industry Labour Agreement | Strong: Cert III in 6–12 months | **Lead industry** |
-| Construction | Strong: 1.37 million | Strong: +6.9% to 2030; +11.9% to 2035 | Strong: standard 482; TRA OSAP/MSA for PR | Partial: licensing limits electricians and plumbers | **Strong, phased** |
-| Manufacturing | Strong: ~463,000 blue-collar | Partial: +4.9% to 2030; +11.7% to 2035 | Strong: standard 482; TRA MSA for PR | Strong: RPL and pre-departure weld testing | **Go, focused scope** |
-| Hospitality | Strong: 967,200 | Partial: +3.5% to 2030; +10% to 2035 | Strong: standard 482 for chefs and cooks; DAMA concessions | Strong: 1-year Cert III or experienced-worker pathway for chefs | **Moderate** |
-| Meat processing | Weak: ~35,000 | Weak: flat or shrinking | Partial: Meat Industry Labour Agreement (2 years' experience); PALM supplies ~1/3 | Partial: mainly process roles | Excluded |
-| Agriculture and horticulture | Partial: 245,900 (4.8% below 3-year average) | Weak: hours falling | Weak: 462 visa dominates; narrow Horticulture LA | Weak: seasonal work | Excluded |
+| Healthcare and aged care | Strong: ~639,000 blue-collar | Strong: +9.9% to 2030 | Strong: Aged Care Industry Labour Agreement (ACILA) | Strong: Cert III in 6–12 months | **Lead industry** |
+| Construction | Strong: 1.37 million | Strong: +6.9% to 2030; +11.9% to 2035 | Strong: standard 482; Trades Recognition Australia (TRA) Offshore Skills Assessment Program (OSAP) or Migration Skills Assessment (MSA) for permanent residence (PR) | Partial: licensing limits electricians and plumbers | **Strong, phased** |
+| Manufacturing | Strong: ~463,000 blue-collar | Partial: +4.9% to 2030; +11.7% to 2035 | Strong: standard 482; TRA MSA for PR | Strong: recognition of prior learning (RPL) and pre-departure weld testing | **Go, focused scope** |
+| Hospitality | Strong: 967,200 | Partial: +3.5% to 2030; +10% to 2035 | Strong: standard 482 for chefs and cooks; Designated Area Migration Agreement (DAMA) concessions | Strong: 1-year Cert III or experienced-worker pathway for chefs | **Moderate** |
+| Meat processing | Weak: ~35,000 | Weak: flat or shrinking | Partial: Meat Industry Labour Agreement (MILA), 2 years' experience; Pacific Australia Labour Mobility (PALM) scheme supplies ~1/3 | Partial: mainly process roles | Excluded |
+| Agriculture and horticulture | Partial: 245,900 (4.8% below 3-year average) | Weak: hours falling | Weak: 462 visa dominates; narrow Horticulture labour agreement | Weak: seasonal work | Excluded |
 
-*Source: JSA, Labour Force Trending (February 2026); JSA, Employment Projections (May 2025–May 2035); DAFF/ABARES, Australian Agricultural Labour Factsheet (July 2026); IBISWorld, Meat Processing in Australia (C1111, 2025); Oxford Economics Australia for AMPC (2026); Home Affairs; team screening<sup>[[74]](#ref-74) <a id="cite-72"></a>[[72]](#ref-72) <a id="cite-129"></a>[[129]](#ref-129) <a id="cite-277"></a>[[277]](#ref-277) <a id="cite-255"></a>[[255]](#ref-255)</sup>. Healthcare covers ANZSIC 84, 85, 86 and 879, excluding child care. Standard 482 carries no mandatory skills assessment for Indonesians.*
+*Source: JSA, Labour Force Trending (February 2026); JSA, Employment Projections (May 2025–May 2035); DAFF/ABARES, Australian Agricultural Labour Factsheet (July 2026); IBISWorld, Meat Processing in Australia (C1111, 2025); Oxford Economics Australia for AMPC (2026); Home Affairs; team screening<sup>[[74]](#ref-74) <a id="cite-72"></a>[[72]](#ref-72) <a id="cite-129"></a>[[129]](#ref-129) <a id="cite-277"></a>[[277]](#ref-277) <a id="cite-255"></a>[[255]](#ref-255)</sup>. Healthcare covers Australian and New Zealand Standard Industrial Classification (ANZSIC) 84, 85, 86 and 879, excluding child care. Standard 482 carries no mandatory skills assessment for Indonesians.*
 
 **Why not meat processing or agriculture?** Meat processing employment is projected to fall 5–6% to 2030<sup>[[72]](#ref-72)</sup> and slaughterers are not in shortage, though industry modelling points to replacement demand<sup>[[277]](#ref-277) [[255]](#ref-255)</sup>. In agriculture, hours have eased as farms automate<sup>[[129]](#ref-129)</sup> and entry-level work is mostly seasonal (§2.2.8).
 
 #### 1.2.1 Healthcare
 
-> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Carers are in shortage, and the lead recommendation is aged and disabled carers through the Aged Care Industry Labour Agreement.
+> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Carers are in shortage, and the lead recommendation is aged and disabled carers through the ACILA.
 
 ![Figure 1.2: Aged and disabled carer employment and annual growth, 2016 to 2030](../figures/ws1/fig_ws1_carer_trend.png)
 
 *Note: Figure 1.2 plots all-industry carer employment (376,300); the 326,700 healthcare-sector count applies the 86.8% working in healthcare.*
 
-- **Size:** A$265.2 billion in gross value added in 2025–26 (9.0% of GDP)<sup><a id="cite-92"></a>[[92]](#ref-92)</sup>. Of about 639,000 blue-collar workers (573,700 direct care, 65,400 indirect support; a cross-check gives 597,000), carers are over half<sup>[[94]](#ref-94) [[74]](#ref-74)</sup>.
+- **Size:** A$265.2 billion in gross value added in 2025–26, 9.0% of gross domestic product (GDP)<sup><a id="cite-92"></a>[[92]](#ref-92)</sup>. Of about 639,000 blue-collar workers (573,700 direct care, 65,400 indirect support; a cross-check gives 597,000), carers are over half<sup>[[94]](#ref-94) [[74]](#ref-74)</sup>.
 - **Demand:** 54,300 ABS vacancies in August 2026 (−1.8% year on year) and about 10,000 direct-care ads<sup>[[95]](#ref-95) [[73]](#ref-73)</sup>, which understate demand: aged care providers alone reported about 43,000 vacancies in March 2023<sup>[[123]](#ref-123)</sup>.
 - **Shortages:** three of the four carer roles are in national shortage ("on balance"); nursing support and personal care workers are not, so their case rests on growth and care-minutes rules<sup>[[77]](#ref-77)</sup>.
-- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the NDIS rollout ends and NDIS cost growth is capped at 8% a year<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
+- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the National Disability Insurance Scheme (NDIS) rollout ends and NDIS cost growth is capped at 8% a year<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
 - **Regions:** NSW (187,900), Victoria (152,400) and Queensland (146,200) hold three-quarters of the workforce and new jobs; growth to 2035 is fastest in WA, Victoria and Queensland (Figure 1.9).
 
 | Occupation (ANZSCO) | Online ads, Oct 2026 | Shortage rating (2026 OSL) | JSA growth to May 2030 | New healthcare jobs to May 2030 |
@@ -207,7 +207,7 @@ Six candidate industries were screened on four criteria:
 | Indirect support roles (10 unit groups) | 10,681 | Mostly not rated | +2.1% | 1,300 |
 | **Total, 21 unit groups** | **20,697** | | **+9.9%** | **61,100** |
 
-*Source: JSA, Internet Vacancy Index, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion Excel Data Pack (the companion data pack, Tab 2, AU Demand Table 15).*
+*Source: JSA, IVI, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion Excel Data Pack (the companion data pack, Tab 2, AU Demand Table 15).*
 
 - **Qualifications and costs:** the entry qualification is the Certificate III in Individual Support (CHC33021), typically 6 to 12 months including a 120-hour placement<sup><a id="cite-37"></a>[[37]](#ref-37)</sup>. International fees run A$5,200 to A$13,455 (mean A$9,156, about Rp 112 million)<sup><a id="cite-188"></a>[[188]](#ref-188)</sup>; Indonesian delivery fees will differ.
 
@@ -217,14 +217,14 @@ Six candidate industries were screened on four criteria:
 | --- | --- | --- |
 | Work visa application<sup><a id="cite-21"></a>[[21]](#ref-21)</sup> | 4,015 | 4,015 |
 | Employer nomination<sup><a id="cite-248"></a>[[248]](#ref-248)</sup> | 330 | 330 |
-| Skilling Australians Fund levy (A$1,200 or A$1,800 a year by turnover)<sup>[[248]](#ref-248)</sup> | 2,400–3,600 | 4,800–7,200 |
-| Skills assessment: A$595 CWA (carers) or A$545 ANMAC (nursing support)<sup><a id="cite-228"></a>[[228]](#ref-228) <a id="cite-226"></a>[[226]](#ref-226)</sup> | 545–595 | 545–595 |
+| Skilling Australians Fund (SAF) levy (A$1,200 or A$1,800 a year by turnover)<sup>[[248]](#ref-248)</sup> | 2,400–3,600 | 4,800–7,200 |
+| Skills assessment: A$595 Community Work Australia (CWA) for carers or A$545 Australian Nursing and Midwifery Accreditation Council (ANMAC) for nursing support<sup><a id="cite-228"></a>[[228]](#ref-228) <a id="cite-226"></a>[[226]](#ref-226)</sup> | 545–595 | 545–595 |
 | **Total** | **7,290–8,540** | **9,690–12,140** |
 
 *Source: Home Affairs charges; skills-assessor fee schedules. Excludes tuition<sup>[[188]](#ref-188)</sup>, English testing (~A$350), medical and police checks, health cover and travel; labour agreements cost nothing to request<sup>[[248]](#ref-248)</sup>.*
 
 - **Indonesian workforce:** Indonesia-born workers are about 0.44% of the healthcare blue-collar workforce (2,794 of 639,042 in the February 2026 estimate; 0.45% at the 2021 Census); WA stands out at about 0.95%<sup>[[94]](#ref-94)</sup>. Indonesians receive under 0.5% of healthcare-sponsored 482 visas, against 11.1% for the Philippines (§2.1.3).
-- **Verdict: lead industry.** Lead with aged and disabled carers through the Aged Care Industry Labour Agreement (§2.2.4), benchmark against the Philippines on English and placement support, and plan for demand beyond 2030.
+- **Verdict: lead industry.** Lead with aged and disabled carers through the ACILA (§2.2.4), benchmark against the Philippines on English and placement support, and plan for demand beyond 2030.
 
 #### 1.2.2 Construction
 
@@ -270,9 +270,9 @@ Six candidate industries were screened on four criteria:
 | Online ads, Oct 2026 (change on Oct 2025) | 3,007 (+1.6%) | 1,669 (+13.4%) | 449 (+7.7%) | 297 (−10.6%) |
 | Fit for Indonesian workers | Strong | Strong | Good | Moderate |
 
-*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, Internet Vacancy Index, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries.*
+*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, IVI, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries.*
 
-- **Qualifications and costs:** the Australian Certificate III costs about A$15,400 to A$26,800 (§1.5), but Talent Hub graduates with an Australian RTO-issued Certificate III (and Indonesian passport holders under IMMI 18/039) pay A$0 for a Subclass 482 skills assessment and the 482 → 186 TRT pathway; the A$795 TRA Migration Skills Assessment applies only to Direct Entry 186 or Subclass 494 (Appendix C).
+- **Qualifications and costs:** the Australian Certificate III costs about A$15,400 to A$26,800 (§1.5), but Talent Hub graduates with a Certificate III from an Australian registered training organisation (RTO), and Indonesian passport holders generally (not listed in the Home Affairs instrument IMMI 18/039), pay A$0 for a Subclass 482 skills assessment and the 482 → 186 Temporary Residence Transition (TRT) pathway; the A$795 TRA MSA applies only to Direct Entry 186 or Subclass 494 (Appendix C).
 - **Indonesian workforce:** the largest foothold is baking, with 383 Indonesia-born bakers and pastrycooks at the 2021 Census, an Indonesian factor of 3.31×<sup>[[94]](#ref-94)</sup>. In sponsored migration the Philippines dominates (63.9% of welder visas, 29.6% of manufacturing visas) against 1.4% for Indonesia (§2.1.3).
 - **Verdict: go, with a focused scope.** Fitters and welders in Queensland and WA, bakers in NSW and Victoria, trained and certified before departure; avoid general factory work, which is not in shortage and has weak visa pathways.
 
@@ -297,9 +297,9 @@ Six candidate industries were screened on four criteria:
 | Cooks (3514) | 30,700 | 1,302 (+12.3%) | 4.2 | Clear (3) |
 | Bakers and Pastrycooks (3511) | 34,238 | 449 (+7.7%) | 1.3 | Clear (3) |
 
-*Source: JSA occupation profiles, February 2026; JSA, Internet Vacancy Index, October 2026; JSA, 2026 OSL<sup>[[75]](#ref-75) [[73]](#ref-73) [[77]](#ref-77)</sup>. Ads per 100 employed uses the October 2026 three-month average. About 46.5% of pastrycooks work in manufacturing (§1.2.3).*
+*Source: JSA occupation profiles, February 2026; JSA, IVI, October 2026; JSA, 2026 OSL<sup>[[75]](#ref-75) [[73]](#ref-73) [[77]](#ref-77)</sup>. Ads per 100 employed uses the October 2026 three-month average. About 46.5% of pastrycooks work in manufacturing (§1.2.3).*
 
-- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.5 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. TAFE International WA charges A$16,890 plus materials for commercial cookery<sup><a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
+- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.5 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. Western Australia's public Technical and Further Education (TAFE) provider, TAFE International WA, charges A$16,890 plus materials for commercial cookery<sup><a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
 - **Indonesian workforce:** 16% of employed Indonesia-born people work in accommodation and food services, against the industry's 6.5% share of all employment, though they are only about 1% of its workforce<sup>[[94]](#ref-94)</sup>. Kitchens are Indonesia's largest sponsored corridor: 268 chef and 52 cook visas in 2024–25 (§2.1.1)<sup>[[11]](#ref-11)</sup>.
 - **Verdict: moderate.** Prioritise cooks, chefs (skill level 2 and the largest kitchen occupation; §2.2.5) and pastrycooks in Queensland, WA and Victoria, using the Indonesian presence to ease settlement and offshore delivery to control training costs.
 
@@ -318,10 +318,10 @@ Six candidate industries were screened on four criteria:
 | Manufacturing | QLD, WA (metal); NSW, VIC (food and furniture) | QLD and WA hold 55% of focus-trade ads but 29% of jobs; WA has 13% of all ads but 31% of welder and 28% of metal fitter ads |
 | Hospitality | QLD, WA, VIC | 66.1% of national hospitality vacancies with 56.8% of jobs |
 
-*Source: §1.2; JSA, Internet Vacancy Index, October 2026<sup>[[73]](#ref-73)</sup>; state tables in Appendix B and the Data Pack. For cooks and chefs WA's share of ads (12–13%) matches its share of all ads; for aged and personal carers it is lower (6–8%, against 12.8% across all 21 blue-collar healthcare groups).*
+*Source: §1.2; JSA, IVI, October 2026<sup>[[73]](#ref-73)</sup>; state tables in Appendix B and the Data Pack. For cooks and chefs WA's share of ads (12–13%) matches its share of all ads; for aged and personal carers it is lower (6–8%, against 12.8% across all 21 blue-collar healthcare groups).*
 
 - **Shortage ratings are national only.** The 2026 list has no state ratings<sup>[[77]](#ref-77)</sup>, so state demand is read from employment, ads, vacancies and growth.
-- **Regional and DAMA areas.** Aged or Disabled Carer appears on 12 of 13 Designated Area Migration Agreements, and regional DAMAs lower the salary and English requirements for cooks<sup><a id="cite-333"></a>[[333]](#ref-333)</sup> (§2.2.4–2.2.5). Regional areas also need over half the extra housing workers<sup>[[127]](#ref-127)</sup>.
+- **Regional and DAMA areas.** Aged or Disabled Carer appears on 12 of 13 DAMAs, and regional DAMAs lower the salary and English requirements for cooks<sup><a id="cite-333"></a>[[333]](#ref-333)</sup> (§2.2.4–2.2.5). Regional areas also need over half the extra housing workers<sup>[[127]](#ref-127)</sup>.
 
 ### 1.4 In-demand blue-collar occupations
 
@@ -346,7 +346,7 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 
 *Note: S = in national shortage (2026 OSL), clear or on balance. Combined score = 0.5 × (Present ÷ 66.333 × 100) + 0.5 × (Projected ÷ 64.178 × 100), computed from unrounded Present and Projected scores. Visa pathway indicates presence on a skilled occupation list, DAMA or industry labour agreement before Section 2's eligibility, licensing and Indonesian-access screening. Full Top-25 present, five-year and combined tables are in Appendix B and the companion Excel Data Pack (the companion data pack, Tab 2).*
 
-*Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, Internet Vacancy Index; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
+*Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, IVI; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
 - **Present demand favours engineering and kitchens;** construction trades sit lower (plumbers 19th, carpenters 33rd, painters 47th) and carers lower still (15th) because ad-to-workforce ratios are modest.
 - **Five-year demand favours structural growth.** Chefs move to first and carers from 15th to second, while cooks fall from sixth to 16th and sheetmetal workers from first to sixth.
@@ -379,7 +379,7 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 
 *Source: training.gov.au; provider fee schedules, 2026; team analysis<sup>[[37]](#ref-37) <a id="cite-35"></a>[[35]](#ref-35) <a id="cite-36"></a>[[36]](#ref-36) <a id="cite-60"></a>[[60]](#ref-60) <a id="cite-61"></a>[[61]](#ref-61) <a id="cite-59"></a>[[59]](#ref-59) [[62]](#ref-62) [[64]](#ref-64) [[191]](#ref-191) [[187]](#ref-187) [[188]](#ref-188) [[192]](#ref-192)</sup>. None of these occupations needs a licence. Charles Darwin University offers the engineering trades to international students by apprenticeship only. At Rp 12,200 per A$1 (1–3 December 2026), costs range from about Rp 112 million (care) to Rp 400 million (chefs).*
 
-Licensed later-wave trades cost more: Certificate III in Electrotechnology (A$19,000 to A$34,000, 3.5 to 4 years) or Plumbing (A$19,000 to A$36,000, 4 years) at The Gordon / TAFE Gippsland. Qualifying in Australia thus costs about A$5,200 to A$36,000 (Diploma-level chef packages reach A$51,200), whereas workers trained in Indonesia need only skills recognition, at a few thousand dollars at most (§2.2.2; Appendix C). Under IA-CEPA, Australian providers can own up to 67% of a vocational training business in Indonesia<sup><a id="cite-136"></a>[[136]](#ref-136)</sup>, which makes training to Australian standards before departure practical (§2.3).
+Licensed later-wave trades cost more: Certificate III in Electrotechnology (A$19,000 to A$34,000, 3.5 to 4 years) or Plumbing (A$19,000 to A$36,000, 4 years) at The Gordon / TAFE Gippsland. Qualifying in Australia thus costs about A$5,200 to A$36,000 (Diploma-level chef packages reach A$51,200), whereas workers trained in Indonesia need only skills recognition, at a few thousand dollars at most (§2.2.2; Appendix C). Under the Indonesia–Australia Comprehensive Economic Partnership Agreement (IA-CEPA), Australian providers can own up to 67% of a vocational training business in Indonesia<sup><a id="cite-136"></a>[[136]](#ref-136)</sup>, which makes training to Australian standards before departure practical (§2.3).
 
 ## 2. Indonesian workforce opportunities and employer mapping
 
@@ -393,13 +393,13 @@ This section tests whether Indonesian workers can realistically fill those short
 
 #### 2.1.1 The existing Indonesian corridor
 
-> **Key finding:** Indonesian temporary skilled grants rose 149% in three years, but Indonesia's share of Australia's pipeline shrinks at every step towards permanent residence.
+> **Key finding:** Indonesian temporary skilled grants rose 149% in three years, but Indonesia's share of Australia's pipeline shrinks at every step towards PR.
 
 - **Growth:** Indonesian temporary skilled grants (all applicants, a wider series than the primary 482 counts used elsewhere) rose from 779 (2021–22) to 1,939 (2024–25), +149%.<sup>[[11]](#ref-11)</sup>
 - **Still small:** Indonesians are only about 1.7% of primary temporary skilled visa holders.<sup><a id="cite-25"></a>[[25]](#ref-25)</sup>
 - **Future pool:** Indonesian students and Temporary Graduate visa holders feed later skilled pathways.<sup><a id="cite-131"></a>[[131]](#ref-131) <a id="cite-22"></a>[[22]](#ref-22)</sup>
 - **Fit with this report:** the top Indonesian occupations and strongest states (NSW, WA) already match the hospitality and trade sectors assessed here (Figures C.1–C.2, Appendix C.7).<sup>[[11]](#ref-11) <a id="cite-24"></a>[[24]](#ref-24)</sup>
-- **Permanent residence:** Indonesians take 1.07% of all PRs (1,979 in 2024–25) and 0.75% of Employer-Sponsored PRs (330 of 44,000). The Philippines receives 11.6× and India 38.7× Indonesia's employer-sponsored PRs.<sup><a id="cite-16"></a>[[16]](#ref-16)</sup> A Talent Hub placing about 155 workers a year by 2029 (80–304 across scenarios) through its Care, Kitchen and Trades pilot streams, before any later expansion, would equal about half of today's Indonesian employer-sponsored PR intake (330).
+- **PR:** Indonesians take 1.07% of all PRs (1,979 in 2024–25) and 0.75% of Employer-Sponsored PRs (330 of 44,000). The Philippines receives 11.6× and India 38.7× Indonesia's employer-sponsored PRs.<sup><a id="cite-16"></a>[[16]](#ref-16)</sup> A Talent Hub placing about 155 workers a year by 2029 (80–304 across scenarios) through its Care, Kitchen and Trades pilot streams, before any later expansion, would equal about half of today's Indonesian employer-sponsored PR intake (330).
 
 ![Figure 2.1: Indonesian visa grants by category, 2021–22 to 2024–25](../figures/ws2/report/fig_ws2_visa_grants.png)
 
@@ -412,7 +412,7 @@ This section tests whether Indonesian workers can realistically fill those short
 
 #### 2.1.3 Competition from other source countries
 
-> **Key finding:** three rival countries supply most sponsored care and trade workers, and two (the Philippines and Nepal) have stronger English. Indonesia starts behind on volume and has the lowest EF EPI score of the four.
+> **Key finding:** three rival countries supply most sponsored care and trade workers, and two (the Philippines and Nepal) have stronger English. Indonesia starts behind on volume and has the lowest EF English Proficiency Index (EF EPI) score of the four.
 
 ![Figure 2.2: English proficiency versus sponsored volume, Indonesia and rival source countries](../figures/fig_new_competitor_quadrant.png)
 
@@ -430,7 +430,7 @@ This section tests whether Indonesian workers can realistically fill those short
 
 ![Figure 2.3: Indonesia's share narrows down the pipeline, and where candidates drop out](../figures/fig_new_corridor_waterfall.png)
 
-*Note: Pre-nomination filters, not visa refusals, constrain the Indonesian corridor. Source: Department of Home Affairs (Permanent Migration Program 2024–25; temporary visa holders, September 2026; ACILA data; FOI 482 refusal release, March 2024–March 2025); Talent Connect and ARRCS program reports.*
+*Note: Pre-nomination filters, not visa refusals, constrain the Indonesian corridor. Source: Department of Home Affairs (Permanent Migration Program 2024–25; temporary visa holders, September 2026; ACILA data; Freedom of Information (FOI) release of 482 refusals, March 2024–March 2025); Talent Connect and ARRCS program reports.*
 
 - **Selection is the steepest filter:** Talent Connect cohort 2 offered 25 places to about 1,100 applicants, yet 16 of cohort 1's 20 trainees were hired by ARRCS.<sup><a id="cite-308"></a>[[308]](#ref-308) <a id="cite-310"></a>[[310]](#ref-310)</sup>
 - **Employer willingness is the next:** only 583 of 2,649 aged care labour agreement visas went offshore (to early 2025).<sup><a id="cite-313"></a>[[313]](#ref-313)</sup>
@@ -441,7 +441,7 @@ This section tests whether Indonesian workers can realistically fill those short
 
 > **Key finding:** Japan is the closest benchmark, with the same source workforce and a Japanese-run caregiver school already operating in BSD City. Its recruitment, training, language and employer-matching model could transfer; qualifications, English, licensing and sponsor rules would need adapting (§2.2, §2.3).
 
-Fuji Academy, a caregiver training centre (LPK) run by Japan Caresupport Indonesia, opened in D-HUB in November 2025.<sup> <a id="cite-330"></a>[[330]](#ref-330)</sup> Its operator had sent more than 600 trainees to Japan by October 2025, before the D-HUB campus opened.<sup>[[330]](#ref-330)</sup> The program is a 6-month intensive course (about 9–12 months end to end) costing each student about Rp 45 million, as reported by the operator.<sup><a id="cite-332"></a>[[332]](#ref-332) <a id="cite-329"></a>[[329]](#ref-329)</sup> Ownership and placement rates are unverified.<sup><a id="cite-328"></a>[[328]](#ref-328)</sup> Fuji Academy is marked on Figure 2.10.
+Fuji Academy, a caregiver job training institute (LPK) run by Japan Caresupport Indonesia, opened in D-HUB, BSD City's Special Economic Zone (SEZ), in November 2025.<sup> <a id="cite-330"></a>[[330]](#ref-330)</sup> Its operator had sent more than 600 trainees to Japan by October 2025, before the D-HUB campus opened.<sup>[[330]](#ref-330)</sup> The program is a 6-month intensive course (about 9–12 months end to end) costing each student about Rp 45 million, as reported by the operator.<sup><a id="cite-332"></a>[[332]](#ref-332) <a id="cite-329"></a>[[329]](#ref-329)</sup> Ownership and placement rates are unverified.<sup><a id="cite-328"></a>[[328]](#ref-328)</sup> Fuji Academy is marked on Figure 2.10.
 
 - **Transfers:** the school, the bundled employer-matching model and the short integrated program.
 - **Does not transfer:** worker-funded placement costs. Australian sponsors may not recover recruitment, sponsorship or migration costs from workers (§2.3.6; Appendix D.3), so employers would need to fund what the Rp 45 million covers in Japan. Any pre-recruitment tuition financing would need ring-fencing and legal sign-off (§2.3.9).
@@ -450,7 +450,7 @@ Fuji Academy, a caregiver training centre (LPK) run by Japan Caresupport Indones
 
 ### 2.2 Access: which occupations Indonesians can reach
 
-> **Key finding:** for most of the ten priority occupations, the visa route is not the main limit. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at IELTS 5.0. The ten fall into three streams. **Care** is easiest to qualify for but depends on the few employers holding aged care labour agreements; **Kitchen** (cooks, chefs, bakers and pastrycooks) and **Trades** (mechanics, metal trades, carpenters and painters) use the standard 482, where Indonesians need no mandatory skills assessment. Licensed trades, plant operators and meat processing are not recommended for 2027. Barriers are consolidated in the risk register (Section 3).
+> **Key finding:** for most of the ten priority occupations, the visa route is not the main limit. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at International English Language Testing System (IELTS) 5.0. The ten fall into three streams. **Care** is easiest to qualify for but depends on the few employers holding aged care labour agreements; **Kitchen** (cooks, chefs, bakers and pastrycooks) and **Trades** (mechanics, metal trades, carpenters and painters) use the standard 482, where Indonesians need no mandatory skills assessment. Licensed trades, plant operators and meat processing are not recommended for 2027. Barriers are consolidated in the risk register (Section 3).
 
 **How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand screens, which leave the 278 occupations in 107 groups ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-335"></a>[[335]](#ref-335)</sup> Demand and access diverge: electricians (5th on demand) and plumbers (17th combined) are excluded for mandatory licensing and jewellers (24th) have no visa pathway, while carpenters (31st) and painters (53rd) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
 
@@ -483,7 +483,7 @@ Fuji Academy, a caregiver training centre (LPK) run by Japan Caresupport Indones
 
 ![Figure 2.5: Access scorecard for the ten priority occupations (nine that meet every threshold plus Bakers and Pastrycooks)](../figures/fig_new_access_scorecard.png)
 
-*Note: Rows follow the 20% Indonesian-factor rank order; star = 2027 pilot stream. Source: Department of Home Affairs (CSOL, ACILA, IMMI 18/039, MD 121/122)<sup><a id="cite-20"></a>[[20]](#ref-20) [[21]](#ref-21) <a id="cite-8"></a>[[8]](#ref-8) <a id="cite-256"></a>[[256]](#ref-256) [[103]](#ref-103)</sup>; TRA MSA Guidelines<sup><a id="cite-83"></a>[[83]](#ref-83)</sup>; CWA and ANMAC fee schedules<sup>[[228]](#ref-228) [[226]](#ref-226)</sup>.*
+*Note: Rows follow the 20% Indonesian-factor rank order; star = 2027 pilot stream. Source: Department of Home Affairs: Core Skills Occupation List (CSOL), ACILA, IMMI 18/039 and MD 121/122<sup><a id="cite-20"></a>[[20]](#ref-20) [[21]](#ref-21) <a id="cite-8"></a>[[8]](#ref-8) <a id="cite-256"></a>[[256]](#ref-256) [[103]](#ref-103)</sup>; TRA MSA Guidelines<sup><a id="cite-83"></a>[[83]](#ref-83)</sup>; CWA and ANMAC fee schedules<sup>[[228]](#ref-228) [[226]](#ref-226)</sup>.*
 
 Two rules shape everything that follows: one in Indonesia's favour (§2.2.2), one against (§2.2.3).
 
@@ -491,10 +491,10 @@ Two rules shape everything that follows: one in Indonesia's favour (§2.2.2), on
 
 > **Key finding:** Indonesian passport holders need no mandatory skills assessment for a 482 in any of the 23 TRA-assessed kitchen and trade occupations in IMMI 18/039.<sup>[[103]](#ref-103) <a id="cite-258"></a>[[258]](#ref-258)</sup>
 
-- **Limits:** Home Affairs can still request an assessment; everyone needs one for the 494 and permanent residence; the country list can be amended.<sup><a id="cite-84"></a>[[84]](#ref-84) <a id="cite-82"></a>[[82]](#ref-82) [[103]](#ref-103) <a id="cite-23"></a>[[23]](#ref-23) [[8]](#ref-8)</sup>
+- **Limits:** Home Affairs can still request an assessment; everyone needs one for the 494 and PR; the country list can be amended.<sup><a id="cite-84"></a>[[84]](#ref-84) <a id="cite-82"></a>[[82]](#ref-82) [[103]](#ref-103) <a id="cite-23"></a>[[23]](#ref-23) [[8]](#ref-8)</sup>
 - **Disadvantages:** evidence (2 verifiable pay sources per year worked)<sup>[[83]](#ref-83)</sup> and employer familiarity (580 Indonesian primary 482 grants in July–December 2025, a primary-only series narrower than the §2.1.1 count, against 6,220 for India and 4,710 for the Philippines).<sup>[[3]](#ref-3)</sup>
-- **Kitchen and trades (TRA):** Talent Hub graduates with an **Australian RTO-issued AQF Certificate III** pay **A$0** for a 482 assessment and **A$0** for the 482 to 186 Temporary Residence Transition (TRT) route. The documents-only Migration Skills Assessment (**A$795**) applies only to Direct Entry 186 or the 494. The **A$3,120–5,590** OSAP benchmark applies **only** to non-AQF overseas qualifications.<sup><a id="cite-85"></a>[[85]](#ref-85) [[187]](#ref-187)</sup>
-- **Care:** Community Work Australia (CWA, A$595) for carers; ANMAC (A$545) for nursing support workers (Risk P5).
+- **Kitchen and trades (TRA):** Talent Hub graduates with an **Australian Qualifications Framework (AQF) Certificate III issued by an Australian RTO** pay **A$0** for a 482 assessment and **A$0** for the 482 to 186 TRT route. The documents-only Migration Skills Assessment (**A$795**) applies only to Direct Entry 186 or the 494. The **A$3,120–5,590** OSAP benchmark applies **only** to non-AQF overseas qualifications.<sup><a id="cite-85"></a>[[85]](#ref-85) [[187]](#ref-187)</sup>
+- **Care:** CWA (A$595) for carers; ANMAC (A$545) for nursing support workers (Risk P5).
 - **Construction:** OSAP awards carpenters and painters an Australian Cert III; electricians and plumbers receive only provisional licences and are excluded (Rule U1, §2.2.8).<sup><a id="cite-86"></a>[[86]](#ref-86)</sup> From 1 December 2026 six construction occupations move to OSAP; Indonesia is not on the country list.<sup><a id="cite-79"></a>[[79]](#ref-79)</sup>
 
 *Country lists and changes to monitor: Appendix C.4. OSAP: Appendix C.3. Fees and processing times: Appendices C.2 and C.8.*
@@ -508,7 +508,7 @@ Two rules shape everything that follows: one in Indonesia's favour (§2.2.2), on
 | Paid experience | At least 1 year full-time in the last 5 years, met when the visa is lodged<sup><a id="cite-111"></a>[[111]](#ref-111) [[21]](#ref-21)</sup> | None after the qualification<sup>[[256]](#ref-256)</sup> |
 | Skills assessment | Not mandatory for Indonesian passport holders<sup>[[103]](#ref-103)</sup> | Needed if the qualification was completed overseas: CWA (A$595)<sup>[[228]](#ref-228) <a id="cite-227"></a>[[227]](#ref-227)</sup> |
 | English requirement | IELTS 5.0 each band | IELTS 5.0 overall (5.0 speaking and listening, 4.5 reading and writing); 5.5 overall for the 186 |
-| Permanent residence | 186 TRT after 2 years on a 482, with no TRA assessment<sup>[[8]](#ref-8)</sup>; Direct Entry, 494 or points-tested PR: TRA MSA (A$795) with 3 years' paid work, including 12 months in the last 3<sup>[[83]](#ref-83) <a id="cite-9"></a>[[9]](#ref-9)</sup> | 186 after 2 years' full-time work in Australia<sup>[[256]](#ref-256)</sup> |
+| PR | 186 TRT after 2 years on a 482, with no TRA assessment<sup>[[8]](#ref-8)</sup>; Direct Entry, 494 or points-tested PR: TRA MSA (A$795) with 3 years' paid work, including 12 months in the last 3<sup>[[83]](#ref-83) <a id="cite-9"></a>[[9]](#ref-9)</sup> | 186 after 2 years' full-time work in Australia<sup>[[256]](#ref-256)</sup> |
 | Salary floor | Core Skills Income Threshold (CSIT) A$79,423 for nominations from 1 July 2026, or market rate<sup><a id="cite-18"></a>[[18]](#ref-18)</sup> | A$51,222 or market rate (Aged Care Award MA000018 Level 3 base is about A$71,800 a year in 2026)<sup>[[256]](#ref-256)</sup> |
 | Processing priority | Set by occupation and sector under Ministerial Directions 121 and 122 (from 19 September 2026): construction and resources are first priority; cooks, chefs, bakers and pastrycooks, and non-resources mechanics and fitters are not, and offshore applicants rank below onshore<sup><a id="cite-30"></a>[[30]](#ref-30) <a id="cite-252"></a>[[252]](#ref-252)</sup> | Healthcare occupations are first priority<sup>[[30]](#ref-30)</sup> |
 
@@ -518,13 +518,13 @@ Two rules shape everything that follows: one in Indonesia's favour (§2.2.2), on
 
 - A Cert III gained in Indonesia is treated as completed overseas, so care graduates need a CWA or ANMAC assessment (confirm with both assessors before enrolment).
 - A Cert III alone is not enough for kitchen and trade roles: graduates also need 1 year of documented paid work. The experienced-worker and trainee pathways in §2.3.2 are designed around this.
-- **Care demand:** three of four carer roles are in shortage on the 2026 Occupation Shortage List; Nursing Support Worker and Personal Care Assistant are not, so their case rests on projected growth, the care-minutes mandate and labour agreement access (§1.2.1).<sup>[[335]](#ref-335) <a id="cite-69"></a>[[69]](#ref-69) <a id="cite-76"></a>[[76]](#ref-76)</sup>
+- **Care demand:** three of four carer roles are in shortage on the 2026 OSL; Nursing Support Worker and Personal Care Assistant are not, so their case rests on projected growth, the care-minutes mandate and labour agreement access (§1.2.1).<sup>[[335]](#ref-335) <a id="cite-69"></a>[[69]](#ref-69) <a id="cite-76"></a>[[76]](#ref-76)</sup>
 
 The ten occupations are taken below in three streams: Care, Kitchen and Trades.
 
 #### 2.2.4 Care stream: carers, nursing support and personal care workers
 
-> **Main limit and action:** access depends on employer appetite, not agreement ceilings. Carers are not on the CSOL, so they can be sponsored only by employers holding an Aged Care Industry Labour Agreement (ACILA) or a regional DAMA; only 583 of 2,649 ACILA visas went offshore (to early 2025).<sup>[[313]](#ref-313)</sup> Rules: Cert III Individual Support (120 placement hours) or 12 months' paid care work; IELTS 5.0 overall (4.5 reading and writing), 5.5 for the 186; salary floor A$51,222 or market rate; 482 to 186 after 2 years; first-priority processing.<sup><a id="cite-138"></a>[[138]](#ref-138) [[30]](#ref-30)</sup> An offshore Cert III needs CWA (A$595) or ANMAC (A$545) assessment. **Action:** target the 11 Tier 1–2 care employers and have union MoUs (ANMF, HSU/HWU, UWU) in place before lodgement.<sup><a id="cite-237"></a>[[237]](#ref-237)</sup>
+> **Main limit and action:** access depends on employer appetite, not agreement ceilings. Carers are not on the CSOL, so they can be sponsored only by employers holding an ACILA or a regional DAMA; only 583 of 2,649 ACILA visas went offshore (to early 2025).<sup>[[313]](#ref-313)</sup> Rules: Cert III Individual Support (120 placement hours) or 12 months' paid care work; IELTS 5.0 overall (4.5 reading and writing), 5.5 for the 186; salary floor A$51,222 or market rate; 482 to 186 after 2 years; first-priority processing.<sup><a id="cite-138"></a>[[138]](#ref-138) [[30]](#ref-30)</sup> An offshore Cert III needs CWA (A$595) or ANMAC (A$545) assessment. **Action:** target the 11 Tier 1–2 care employers and have a tripartite Memorandum of Understanding (MoU) with the relevant union (Australian Nursing and Midwifery Federation, Health Services Union / Health Workers Union, or United Workers Union) in place before lodgement.<sup><a id="cite-237"></a>[[237]](#ref-237)</sup>
 
 #### 2.2.5 Kitchen stream: cooks, chefs, bakers and pastrycooks
 
@@ -541,7 +541,7 @@ The ten occupations are taken below in three streams: Care, Kitchen and Trades.
 
 #### 2.2.6 Trades stream: mechanics, fitters, machinists, welders and fabricators
 
-> **Main limit and action:** training length. Motor Mechanic (321211) and Diesel Motor Mechanic (321212) are the largest trade by 482 use (3,578 grants in 2025–26).<sup>[[3]](#ref-3) [[73]](#ref-73)</sup> All are on the CSOL (standard 482 to 186; welders also 494 to 191) with no mandatory 482 assessment for Indonesians; the MSA (A$795) is needed only for the 494 and Direct Entry PR.<sup><a id="cite-107"></a>[[107]](#ref-107) <a id="cite-17"></a>[[17]](#ref-17) [[103]](#ref-103) [[82]](#ref-82)</sup> The Cert III equivalents (AUR30620 mechanics<sup>[[35]](#ref-35)</sup>, MEM30219 fitters, MEM31925 welders) are apprenticeship-length, so the Talent Hub cannot train these trades from scratch quickly. The workable model is recognition of prior learning, plus a weld test for welders, with 12 months of payroll evidence.<sup>[[61]](#ref-61) <a id="cite-230"></a>[[230]](#ref-230)</sup> Welders, fitters and mechanics are first priority only when sponsored in construction or resources (§2.2.3).<sup>[[30]](#ref-30)</sup> Programmed placed only 10 Filipino welders after about two years, and there is no Indonesian track record yet.<sup>[[292]](#ref-292)</sup> **Action:** source experienced workers (for example from brand service centres or affiliated industrial and hospitality businesses sites, if the businesses agree) and use on-hire agreements to reach many host employers.<sup>[[15]](#ref-15)</sup>
+> **Main limit and action:** training length. Motor Mechanic (321211) and Diesel Motor Mechanic (321212) are the largest trade by 482 use (3,578 grants in 2025–26).<sup>[[3]](#ref-3) [[73]](#ref-73)</sup> All are on the CSOL (standard 482 to 186; welders also 494 to 191) with no mandatory 482 assessment for Indonesians; the MSA (A$795) is needed only for the 494 and Direct Entry PR.<sup><a id="cite-107"></a>[[107]](#ref-107) <a id="cite-17"></a>[[17]](#ref-17) [[103]](#ref-103) [[82]](#ref-82)</sup> The Cert III equivalents (AUR30620 mechanics<sup>[[35]](#ref-35)</sup>, MEM30219 fitters, MEM31925 welders) are apprenticeship-length, so the Talent Hub cannot train these trades from scratch quickly. The workable model is RPL, plus a weld test for welders, with 12 months of payroll evidence.<sup>[[61]](#ref-61) <a id="cite-230"></a>[[230]](#ref-230)</sup> Welders, fitters and mechanics are first priority only when sponsored in construction or resources (§2.2.3).<sup>[[30]](#ref-30)</sup> Programmed placed only 10 Filipino welders after about two years, and there is no Indonesian track record yet.<sup>[[292]](#ref-292)</sup> **Action:** source experienced workers (for example from brand service centres or affiliated industrial and hospitality businesses sites, if the businesses agree) and use on-hire agreements to reach many host employers.<sup>[[15]](#ref-15)</sup>
 
 #### 2.2.7 Trades stream: carpenters and painters
 
@@ -555,7 +555,7 @@ Each fails on licensing that can only be completed in Australia, on the lack of 
 
 ### 2.3 The delivery model: producing eligible, placeable workers
 
-> **Key finding:** A placeable graduate needs an AQF Cert III, IELTS 5.0 and, in Kitchen and Trades, one documented year of paid work. The Hub operator could run training, testing and English, but would need an Australian RTO, a licensed P3MI and employer sponsors, who pay visa and placement costs.
+> **Key finding:** A placeable graduate needs an AQF Cert III, IELTS 5.0 and, in Kitchen and Trades, one documented year of paid work. The Hub operator could run training, testing and English, but would need an Australian RTO, a licensed Indonesian migrant worker placement company (P3MI) and employer sponsors, who pay visa and placement costs.
 
 #### 2.3.1 What a placeable graduate must hold
 
@@ -591,7 +591,7 @@ Each fails on licensing that can only be completed in Australia, on the lack of 
 
 > **Key finding:** Only an Australian RTO can issue the qualifications. Care and cookery can be delivered fully in Indonesia; mechanics, carpentry and painting mostly so; welding and fitting rely on RPL.
 
-The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158]](#ref-158)</sup>, hold the qualification on scope<sup><a id="cite-116"></a>[[116]](#ref-116)</sup>, notify ASQA of the Indonesian site<sup><a id="cite-118"></a>[[118]](#ref-118)</sup> and any third-party agreement<sup><a id="cite-101"></a>[[101]](#ref-101)</sup>, and hold CRICOS registration for any onshore student-visa component<sup><a id="cite-100"></a>[[100]](#ref-100) <a id="cite-117"></a>[[117]](#ref-117)</sup>. Full rules: Appendix D.1.
+The RTO must be registered with the Australian Skills Quality Authority (ASQA), the Victorian Registration and Qualifications Authority (VRQA) or the Training Accreditation Council (TAC)<sup><a id="cite-158"></a>[[158]](#ref-158)</sup>, hold the qualification on scope<sup><a id="cite-116"></a>[[116]](#ref-116)</sup>, notify ASQA of the Indonesian site<sup><a id="cite-118"></a>[[118]](#ref-118)</sup> and any third-party agreement<sup><a id="cite-101"></a>[[101]](#ref-101)</sup>, and hold Commonwealth Register of Institutions and Courses for Overseas Students (CRICOS) registration for any onshore student-visa component<sup><a id="cite-100"></a>[[100]](#ref-100) <a id="cite-117"></a>[[117]](#ref-117)</sup>. Full rules: Appendix D.1.
 
 - **Fully in Indonesia:** CHC33021 with a real care facility for 120 placement hours<sup>[[37]](#ref-37) <a id="cite-38"></a>[[38]](#ref-38)</sup>; SIT30821 with an operating commercial kitchen (48 service periods)<sup>[[62]](#ref-62) <a id="cite-65"></a>[[65]](#ref-65)</sup>.
 - **To confirm with the RTO:** FBP30521 Baking (19 units) and SIT31021 Patisserie (21 units), both 1-year courses onshore<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>.
@@ -610,7 +610,7 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 | 2 | Melbourne Polytechnic (Bali)<sup><a id="cite-155"></a>[[155]](#ref-155)</sup> | 1 | In person in Indonesia: cookery | Care, Kitchen, Trades (no mechanics) |
 | 3 | Holmesglen (East Jakarta)<sup><a id="cite-178"></a>[[178]](#ref-178)</sup> | 1 | Indonesian presence; offshore delivery of these courses unverified | Care, Kitchen, Trades (no mechanics or fitters) |
 | 4 | UNE Partnerships (online, Binawan)<sup>[[308]](#ref-308) <a id="cite-311"></a>[[311]](#ref-311)</sup> | 1 | Online only: care (Talent Connect) | Care |
-| 5 | TAFE Queensland (past Indonesia; APTC Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
+| 5 | TAFE Queensland (past Indonesia; Australia Pacific Training Coalition (APTC) in the Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
 | 6 | CDU TAFE (Timor-Leste; past Katalis)<sup><a id="cite-170"></a>[[170]](#ref-170) <a id="cite-169"></a>[[169]](#ref-169)</sup> | 2 | In person offshore: care | Care, Kitchen, Trades (no painting) |
 
 *In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Coverage weights all 10 priority occupations by final rank (rank 1 = 9 … rank 10, Bakers and Pastrycooks = 0; all 10 on scope = 45), so Bakers' scope does not change any score or the top-6 shortlist. Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
@@ -623,10 +623,10 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 
 #### 2.3.5 Ownership in Indonesia and the D-HUB advantage
 
-> **Key finding:** IA-CEPA allows 67% Australian ownership of a training provider. The D-HUB special economic zone may allow 100%, letting an Australian RTO own its BSD campus as a D-HUB tenant, subject to Indonesian legal advice.
+> **Key finding:** IA-CEPA allows 67% Australian ownership of a training provider. The D-HUB SEZ may allow 100%, letting an Australian RTO own its BSD campus as a D-HUB tenant, subject to Indonesian legal advice.
 
-- **IA-CEPA:** up to 67%, usually a joint venture<sup><a id="cite-135"></a>[[135]](#ref-135) [[136]](#ref-136)</sup>; Indonesian law may allow 100% with Rp 2.5bn paid-up capital<sup><a id="cite-283"></a>[[283]](#ref-283)</sup>. OSS and Ministry of Manpower licences are needed<sup><a id="cite-205"></a>[[205]](#ref-205)</sup>; the cap is unchanged<sup><a id="cite-134"></a>[[134]](#ref-134)</sup>.
-- **D-HUB (BSD City SEZ, about 60 ha; GR 38/2024):** lists 100% foreign ownership among non-fiscal facilities under GR 40/2021<sup>[[328]](#ref-328)</sup>.
+- **IA-CEPA:** up to 67%, usually a joint venture<sup><a id="cite-135"></a>[[135]](#ref-135) [[136]](#ref-136)</sup>; Indonesian law may allow 100% with Rp 2.5bn paid-up capital<sup><a id="cite-283"></a>[[283]](#ref-283)</sup>. Online Single Submission (OSS) and Ministry of Manpower licences are needed<sup><a id="cite-205"></a>[[205]](#ref-205)</sup>; the cap is unchanged<sup><a id="cite-134"></a>[[134]](#ref-134)</sup>.
+- **D-HUB (BSD City SEZ, about 60 ha; Government Regulation 38/2024):** lists 100% foreign ownership among non-fiscal facilities under Government Regulation 40/2021<sup>[[328]](#ref-328)</sup>.
 
 If confirmed, this supports Option A, a D-HUB campus tenancy (§4.6): one or two anchor Australian RTOs would lease D-HUB space, as Fuji Academy does (§2.1.5), bringing tenant investment and activity to BSD City. Detail: Appendix D.2.
 
@@ -634,9 +634,9 @@ If confirmed, this supports Option A, a D-HUB campus tenancy (§4.6): one or two
 
 > **Key finding:** Without its own P3MI licence, the Hub would partner with one or two vetted P3MIs in the pilot, avoiding Rp 6.5bn of locked capital (Risk O3).
 
-- **Lawful channels:** KP2MI/BP2MI, a licensed P3MI, or a company placing its own workers; the employer pays placement costs<sup><a id="cite-217"></a>[[217]](#ref-217) <a id="cite-195"></a>[[195]](#ref-195) <a id="cite-211"></a>[[211]](#ref-211) <a id="cite-213"></a>[[213]](#ref-213)</sup>.
+- **Lawful channels:** the Ministry for the Protection of Indonesian Migrant Workers (KP2MI), formerly the Indonesian Migrant Workers Protection Agency (BP2MI); a licensed P3MI; or a company placing its own workers; the employer pays placement costs<sup><a id="cite-217"></a>[[217]](#ref-217) <a id="cite-195"></a>[[195]](#ref-195) <a id="cite-211"></a>[[211]](#ref-211) <a id="cite-213"></a>[[213]](#ref-213)</sup>.
 - **Own licence:** Rp 5bn paid-up capital plus Rp 1.5bn state-bank deposit, a three-year plan and a permit per recruitment round<sup>[[217]](#ref-217) <a id="cite-219"></a>[[219]](#ref-219) <a id="cite-216"></a>[[216]](#ref-216)</sup>; worth considering at about 150+ placements a year.
-- **Compliance:** each P3MI needs an active SIP3MI licence and per-cohort SIP2MI permit<sup><a id="cite-210"></a>[[210]](#ref-210)</sup>, a clean 36-month record, a binding employer-pays clause<sup><a id="cite-108"></a>[[108]](#ref-108)</sup>, audited open-book fees<sup><a id="cite-1"></a>[[1]](#ref-1)</sup>, BPJS for every worker<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> and intake through one official portal (Risk E1)<sup><a id="cite-322"></a>[[322]](#ref-322)</sup>. Checklist and shortlist: Appendix D.3.
+- **Compliance:** each P3MI needs an active placement company licence (SIP3MI) and a per-cohort recruitment permit (SIP2MI)<sup><a id="cite-210"></a>[[210]](#ref-210)</sup>, a clean 36-month record, a binding employer-pays clause<sup><a id="cite-108"></a>[[108]](#ref-108)</sup>, audited open-book fees<sup><a id="cite-1"></a>[[1]](#ref-1)</sup>, enrolment with Indonesia's mandatory social-security agency (BPJS) for every worker<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> and intake through one official portal (Risk E1)<sup><a id="cite-322"></a>[[322]](#ref-322)</sup>. Checklist and shortlist: Appendix D.3.
 
 #### 2.3.7 Employer costs and obligations (Australia)
 
@@ -654,7 +654,7 @@ Indonesian rules make the work visa an employer cost by default<sup>[[213]](#ref
 
 1. **Employer milestone credit:** staged B2B working capital (e.g. 40% at selection, 30% at visa grant, 30% at 6-month retention) from Australian-licensed banks and potentially Indonesian partner banks, with no recourse to the worker<sup>[[108]](#ref-108)</sup>.
 2. **P3MI deposit and treasury:** a state bank (Mandiri, BRI, BNI or BTN) must hold the Art. 54 deposit<sup>[[217]](#ref-217) [[216]](#ref-216)</sup>; Indonesian partner banks could run the Hub's treasury.
-3. **Pre-recruitment tuition finance:** OJK-licensed lenders or KUR PMI (up to Rp 100m at 6% p.a.)<sup><a id="cite-204"></a>[[204]](#ref-204)</sup>, signed before employer selection and limited to portable vocational and English tuition<sup>[[213]](#ref-213) <a id="cite-209"></a>[[209]](#ref-209)</sup>, subject to counsel approval.
+3. **Pre-recruitment tuition finance:** lenders licensed by Indonesia's Financial Services Authority, or Kredit Usaha Rakyat for migrant workers (KUR PMI), Indonesia's subsidised people's business credit (up to Rp 100m at 6% p.a.)<sup><a id="cite-204"></a>[[204]](#ref-204)</sup>, signed before employer selection and limited to portable vocational and English tuition<sup>[[213]](#ref-213) <a id="cite-209"></a>[[209]](#ref-209)</sup>, subject to counsel approval.
 4. **Payroll and remittance rails:** Indonesian partner banks payroll and remittance services, if offered,<sup> [[196]](#ref-196)</sup> would give the two pay-evidence types TRA expects (Risk O2)<sup>[[83]](#ref-83) <a id="cite-88"></a>[[88]](#ref-88)</sup>.
 
 Workers can never be guarantors or face clawbacks for sponsorship, assessment or P3MI fees<sup>[[21]](#ref-21) [[248]](#ref-248)</sup>.
@@ -683,7 +683,7 @@ Before trainee-pathway places are offered to Wave 2 employers, each participatin
 > **Key finding:** Labour pools are large, but payroll, skill and English filters require a **28×–42× applicant funnel** (about 1,350–2,050 applicants for 50 pilot placements). Indonesia has 5.03 million unemployed aged 15–29 (August 2025) and 43.2 million production, transport and labouring workers (February 2026); ARRCS / Talent Connect converted only 2.3% of applicants to seats (25 of 1,100)<sup>[[308]](#ref-308) [[247]](#ref-247)</sup>.
 
 Two candidate pools feed the three streams:
-- **Pool A:** unemployed or NEET high-school graduates under 30, for Care and the trainee pathway.
+- **Pool A:** high-school graduates under 30 who are unemployed or not in employment, education or training (NEET), for Care and the trainee pathway.
 - **Pool B:** employed under-30s with trade or kitchen experience, for the experienced-worker pathway.
 
 The under-30 cut is a sizing assumption: the 482 has no age limit, and the 494 and 186 require applicants under 45 (with exemptions).
@@ -692,7 +692,7 @@ Youth unemployment was 12.4% in August 2025, and 63% of unemployed under-30s hav
 
 #### 2.4.1 Where Pool A is concentrated
 
-> **Key finding:** SMK graduate unemployment is highest around BSD City: **10.13%** in Banten and **12.81%** in Jawa Barat (Aug 2025), against 8.6% nationally<sup>[[198]](#ref-198)</sup>.
+> **Key finding:** Unemployment among vocational senior high school (SMK) graduates is highest around BSD City: **10.13%** in Banten and **12.81%** in Jawa Barat (Aug 2025), against 8.6% nationally<sup>[[198]](#ref-198)</sup>.
 
 Jawa Barat's SMK rate was still 12.19% in August 2026; DKI Jakarta recorded 8.47% (2024) (Figure 2.12).
 
@@ -706,15 +706,15 @@ Among SMK health and social work graduates (2021), 24% work, 38% study and only 
 
 > **Key finding:** Size is not the issue; proof of paid work is. Assessors and Home Affairs accept different evidence, and cash-paid work is a high refusal risk<sup>[[88]](#ref-88) [[83]](#ref-83) [[228]](#ref-228) [[227]](#ref-227) [[21]](#ref-21)</sup>.
 
-- **Size:** 43.2 million in production, transport and labouring jobs (18.3 million SMA/SMK graduates) and 8.7 million in services (3.4 million SMA/SMK), Feb 2026<sup>[[198]](#ref-198)</sup>.
-- **Documented experience:** 49.6% of SMA/SMK graduates are employees, the group most likely to hold pay records<sup>[[198]](#ref-198)</sup>. BNSP certified about 1.05 million workers in the first three quarters of 2026 (provisional); only 539,000 construction workers (about 6%) are registered with the Ministry of Public Works<sup><a id="cite-208"></a>[[208]](#ref-208) <a id="cite-207"></a>[[207]](#ref-207)</sup>.
+- **Size:** 43.2 million in production, transport and labouring jobs, 18.3 million of them graduates of general senior high school (SMA) or SMK, and 8.7 million in services (3.4 million SMA/SMK), Feb 2026<sup>[[198]](#ref-198)</sup>.
+- **Documented experience:** 49.6% of SMA/SMK graduates are employees, the group most likely to hold pay records<sup>[[198]](#ref-198)</sup>. Indonesia's national professional certification agency (BNSP) certified about 1.05 million workers in the first three quarters of 2026 (provisional); only 539,000 construction workers (about 6%) are registered with the Ministry of Public Works<sup><a id="cite-208"></a>[[208]](#ref-208) <a id="cite-207"></a>[[207]](#ref-207)</sup>.
 - **Pay:** employees averaged Rp 3.29 million net a month in Feb 2026; casual non-farm workers Rp 1.92 million<sup><a id="cite-201"></a>[[201]](#ref-201)</sup>.
 
-> **Evidence of paid work.** Payslips, bank statements, tax or BPJS records and a signed employer reference are accepted in combination; a statutory declaration alone is not. Most cash-paid tradespeople could not prove experience, hence the documented placements in §2.3.2. Full comparison across Home Affairs, TRA, Community Work Australia and ANMAC: Appendix C.9.
+> **Evidence of paid work.** Payslips, bank statements, tax or BPJS records and a signed employer reference are accepted in combination; a statutory declaration alone is not. Most cash-paid tradespeople could not prove experience, hence the documented placements in §2.3.2. Full comparison across Home Affairs, TRA, CWA and ANMAC: Appendix C.9.
 
 #### 2.4.3 Evidence that experienced Indonesians exist
 
-> **Key finding:** Indonesian data cannot count experienced workers by trade, but Japan's SSW (i) scheme employed **107,242 Indonesians in June 2026**, 25.18% of all holders (second to Vietnam), plus 1,125 SSW (ii)<sup>[[221]](#ref-221)</sup>. Care (26,433 caregivers) and metal trades (12,592 manufacturing, 2,661 shipbuilding) are verified; other trades are partial.
+> **Key finding:** Indonesian data cannot count experienced workers by trade, but Japan's Specified Skilled Worker (SSW) scheme employed **107,242 Indonesians in June 2026** in SSW (i), 25.18% of all holders (second to Vietnam), plus 1,125 in SSW (ii)<sup>[[221]](#ref-221)</sup>. Care (26,433 caregivers) and metal trades (12,592 manufacturing, 2,661 shipbuilding) are verified; other trades are partial.
 
 ![Figure 2.13: Indonesian SSW workers in Japan by field, June 2026](../figures/ws2/report/fig_ws2_ssw_supply.png)
 
@@ -737,7 +737,7 @@ Among SMK health and social work graduates (2021), 24% work, 38% study and only 
 
 - **Care:** unemployed or NEET high-school and health graduates (18+), plus Indonesians with care experience abroad; a Cert III with no work experience is enough.
 - **Kitchen:** working cooks, hotel pastry staff and commercial bakers with payroll records, SSW returnees from Japan, and SMK culinary (Tata Boga) graduates through the trainee pathway.
-- **Trades:** experienced tradespeople via employers and brand service centres, and EPS returnees from South Korea (99.8% formal, with verifiable payroll).<sup>[[208]](#ref-208)</sup>
+- **Trades:** experienced tradespeople via employers and brand service centres, and returnees from South Korea's Employment Permit System (EPS), 99.8% formal with verifiable payroll.<sup>[[208]](#ref-208)</sup>
 
 The funnel is sized for 50 placements. The 2027 pilot enrols about 50 trainees (§4.2), so it would place about 40 unless employers select candidates before training ends. Stream-by-stream pools and the screening arithmetic: Appendix B.3.
 
@@ -759,7 +759,7 @@ Fifteen employers, five per stream, are shortlisted from the 54 mapped sponsors:
 | --- | --- | --- | --- | --- |
 | **ARRCS** (91, Tier 1) | Care: Aged and Disabled Carers; Personal Care Workers | ACILA 2026–31; NT DAMA 2022–27 (verify renewal) | Only shortlisted provider with proven Indonesian offshore carer hires: 16 in cohort 1, ~22 projected in cohort 2<sup>[[310]](#ref-310)</sup> | Wave 1 anchor (10 places) |
 | **BaptistCare** (94, Tier 1) | Care: Aged and Disabled Carers | ACILA NSW/ACT 2024–29; WA 2025–30 | 12,000+ staff; lists Indonesian and Filipino staff in its workforce disclosures<sup><a id="cite-120"></a>[[120]](#ref-120) <a id="cite-264"></a>[[264]](#ref-264)</sup> | Wave 1 co-anchor (10 places) |
-| **Accor ANZ** (94, Tier 1) | Kitchen: Chefs; Cooks | Chef 482; FNQ DAMA 2024–29; South West DAMA to May 2029 | ~135 hotels in Indonesia can supply documented kitchen experience; advertises 482 chef sponsorship<sup><a id="cite-273"></a>[[273]](#ref-273) <a id="cite-261"></a>[[261]](#ref-261)</sup>; takes trainees | Wave 1 (15 hospitality places shared with Voyages) |
+| **Accor ANZ** (94, Tier 1) | Kitchen: Chefs; Cooks | Chef 482; Far North Queensland (FNQ) DAMA 2024–29; South West DAMA to May 2029 | ~135 hotels in Indonesia can supply documented kitchen experience; advertises 482 chef sponsorship<sup><a id="cite-273"></a>[[273]](#ref-273) <a id="cite-261"></a>[[261]](#ref-261)</sup>; takes trainees | Wave 1 (15 hospitality places shared with Voyages) |
 | **Voyages / Ayers Rock Resort** (91, Tier 1) | Kitchen: Chefs; Cooks | NT DAMA 2024–29 and 2026–31; Chef 482 (confirm continuity after sale) | 163 Fijian PALM workers on site with staff village and academy support<sup><a id="cite-146"></a>[[146]](#ref-146) <a id="cite-305"></a>[[305]](#ref-305)</sup>; takes trainees | Wave 1 (shared with Accor) |
 | **Programmed** (96, Tier 1) | Trades: Welders and Fabricators | On-hire labour agreement 2025–30 | Placed 10 Filipino welders through offshore testing and pastoral care; Indonesians need no TRA assessment for a 482 (IMMI 18/039, A$0)<sup>[[292]](#ref-292) [[103]](#ref-103)</sup>; takes trainees | Wave 1 anchor (10 places) |
 | **Civmec** (92, Tier 1) | Trades: Welders and Fabricators | Company labour agreement and Pilbara DAMA (both 2026–31) | In-house RTO and international trades call-outs<sup><a id="cite-270"></a>[[270]](#ref-270)</sup>; avoid defence units (citizenship vetting); takes trainees | Wave 1 (5 places) |
@@ -773,7 +773,7 @@ Fifteen employers, five per stream, are shortlisted from the 54 mapped sponsors:
 - **Hino and dealers** (Prestige, Sci-Fleet, CMI, WA Hino, Wagga Trucks, Adtrans): 20 Filipino technicians from late 2019, second round under way<sup><a id="cite-326"></a>[[326]](#ref-326) <a id="cite-275"></a>[[275]](#ref-275)</sup>.
 - **Scania:** 15 Filipino technicians (AUR31116) in Melbourne, Sydney, Adelaide after managers' selection trips<sup><a id="cite-327"></a>[[327]](#ref-327)</sup>.
 - **Komatsu:** approved sponsor advertising to experienced plant mechanics abroad for WA<sup><a id="cite-284"></a>[[284]](#ref-284)</sup>.
-- **AADA** represents almost 3,800 dealers and backs skilled migration; individual dealer sponsorship unverified<sup><a id="cite-236"></a>[[236]](#ref-236)</sup>.
+- **Australian Automotive Dealer Association (AADA)** represents almost 3,800 dealers and backs skilled migration; individual dealer sponsorship unverified<sup><a id="cite-236"></a>[[236]](#ref-236)</sup>.
 - **Intermediaries (Philippines):** Talyer Auto Academy (VACC member; 5+ years' experience, practical tests; an intermediary benchmark, not an employer)<sup><a id="cite-304"></a>[[304]](#ref-304)</sup> and Peloton WorkReady (12,000+ Filipino placements in 20 years)<sup><a id="cite-319"></a>[[319]](#ref-319)</sup>.
 - **Indonesian quality signal:** Japan SSW employs **1,243 Indonesian automotive repair workers** (23.7% of 5,235 foreign; §2.4.3)<sup>[[221]](#ref-221)</sup>; OEM dealership networks (Toyota/Astra, Mitsubishi, Hino, Scania) give verifiable payroll<sup>[[275]](#ref-275) [[327]](#ref-327)</sup>; and IMMI 18/039 exempts Indonesians from mandatory TRA assessment (A$0)<sup>[[103]](#ref-103)</sup>.
 
@@ -783,7 +783,7 @@ Fifteen employers, five per stream, are shortlisted from the 54 mapped sponsors:
 
 - **RTO embedded with an employer:** CQUniversity has trained 1,600+ Cert III apprentices for Thiess in Balikpapan since 1992<sup>[[176]](#ref-176)</sup>; the model can extend to Thiess Australia.
 - **RTO linked to selection:** UNE delivers Cert III online for Talent Connect; ARRCS selects from each Jakarta cohort<sup>[[308]](#ref-308) [[310]](#ref-310)</sup>.
-- **Industry-association RTO:** MTA NSW trains dealer apprentices on site<sup><a id="cite-320"></a>[[320]](#ref-320)</sup>; MTA South Australia's group scheme was the state's largest automotive apprentice employer in 2019<sup><a id="cite-240"></a>[[240]](#ref-240)</sup>.
+- **Industry-association RTO:** NSW's motor trades association (MTA NSW) trains dealer apprentices on site<sup><a id="cite-320"></a>[[320]](#ref-320)</sup>; MTA South Australia's group scheme was the state's largest automotive apprentice employer in 2019<sup><a id="cite-240"></a>[[240]](#ref-240)</sup>.
 - **Employer-run training:** Hino and Scania induct recruits themselves<sup>[[326]](#ref-326) [[327]](#ref-327)</sup>, reducing pre-arrival training needs.
 
 ## 3. Risks
@@ -800,7 +800,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 | --- | --- | --- | --- | --- | --- |
 | 1 | **M1** | Employer demand unproven | High × High = Critical (9) | Secure letters of intent during Wave 1 outreach, before training starts; begin with proven offshore sponsors | the Hub operator Employer Partnerships Lead |
 | 2 | **O1** | English proficiency | High × High = Critical (9) | Embed IELTS preparation in all pathways; select at 5.0; lead with care | Program Director (to be appointed); RTO partner academic lead |
-| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 2.3.10) before application | Program Director (to be appointed); host-employer HR leads; External Migration Counsel |
+| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 2.3.10) before application | Program Director (to be appointed); host-employer human resources leads; External Migration Counsel |
 | 4 | **M6** | Funding gap: employers may not cover upfront costs | High × Medium = High (6) | Prioritise financially stronger providers; explore IA-CEPA Katalis co-funding for the pilot; confirm funding at pilot funding confirmation (Section 4.3) | the Hub operator Project Lead; the Hub operator finance contact |
 | 5 | **P3** | Migration policy change | Medium × High = High (6) | Build policy-change contingency across multiple visa streams and occupations | External Migration Counsel; the Hub operator Project Lead |
 | 6 | **M4** | Single care-partner dependence | Medium × High = High (6) | Secure a second aged care labour-agreement holder during Wave 1 employer outreach | the Hub operator Employer Partnerships Lead |
@@ -813,7 +813,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 
 - on-hire labour agreement sponsorship;
 - staged employer payments (for example 40/30/30) with a 6–12 month pro-rata replacement guarantee;
-- regional housing, pastoral care and a clear two-year path to permanent residence (Subclass 186 TRT).
+- regional housing, pastoral care and a clear two-year path to PR (Subclass 186 TRT).
 
 Detail: Appendix H.
 
@@ -858,7 +858,7 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[256]](#ref-256)</sup> | A$79,423<sup>[[18]](#ref-18)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[18]](#ref-18) [[7]](#ref-7)</sup> |
 | Processing priority (MD 121/122) | First priority (healthcare)<sup>[[30]](#ref-30)</sup> | First priority only when sponsored in construction or resources (Section 2.2.3)<sup>[[30]](#ref-30)</sup> | Not first priority<sup>[[30]](#ref-30)</sup> |
 | Local partner link | Limited; needs a partner aged care facility | Possible: ongoing fitter/welder roles at partner local mills | Possible: the BSD City developer hotel kitchens |
-| Main risk | ABF sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
+| Main risk | Australian Border Force (ABF) sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
 
 *Source: Department of Home Affairs visa, grant and processing data; training package, employer and case-study sources.*
 
@@ -870,9 +870,9 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | --- | --- | --- | --- | --- |
 | Care | 20 | ARRCS 10; BaptistCare 10 (or Opal / Calvary) | Aged care labour agreement | Second employer commits during Wave 1 |
 | Kitchen (cooks and chefs) | 15 | Accor and Voyages (15 combined) | Standard 482 / NT DAMA (2026–31) | Letters of intent |
-| Kitchen (bakers and pastrycooks) | 0 in 2027 | Ferguson Plarre, Davies Bakery (2028 cohort; 2027 if early LOI) | Company Specific labour agreement | Experienced bakers with documented pay |
-| Trades (welding) | 15 | Programmed 10; Civmec 5 | On-hire labour agreement; standard 482 | LOI; experienced welders with payroll history |
-| Trades (motor mechanics) | 0 in 2027 | Hino dealers, Scania, Komatsu (2028 cohort) | Standard 482 | LOI; experienced mechanics with documented pay |
+| Kitchen (bakers and pastrycooks) | 0 in 2027 | Ferguson Plarre, Davies Bakery (2028 cohort; 2027 if an early letter of intent) | Company Specific labour agreement | Experienced bakers with documented pay |
+| Trades (welding) | 15 | Programmed 10; Civmec 5 | On-hire labour agreement; standard 482 | Letter of intent; experienced welders with payroll history |
+| Trades (motor mechanics) | 0 in 2027 | Hino dealers, Scania, Komatsu (2028 cohort) | Standard 482 | Letter of intent; experienced mechanics with documented pay |
 
 *Source: Project team analysis of employer shortlist (Section 2.5); Voyages DAMA status from ILSC sale announcement and Home Affairs list<sup><a id="cite-141"></a>[[141]](#ref-141) [[15]](#ref-15)</sup>.*
 
@@ -898,7 +898,7 @@ Pilot enrolment would proceed once three staged checks are satisfied in sequence
 | --- | --- | --- | --- | --- |
 | 1 | ARRCS (with Talent Connect), BaptistCare, Accor, Voyages, Programmed, Civmec | Letter of intent for 2027 pilot places; join a BSD City selection week | Direct to talent acquisition leads; Austrade Jakarta and IA-CEPA Katalis introductions | Feb–Apr 2027 |
 | 2 | **Care:** Opal, Calvary, Estia Health and others. **Kitchen:** Minor Hotels, Ferguson Plarre, Davies Bakery and regional DAMA bakeries. **Trades:** WesTrac, Monadelphous, Higgins Coatings and carpentry sponsors | 2028 cohort places; Minor and Accor to host Indonesian experience placements | Direct to talent acquisition and operations leads; industry bodies (Ageing Australia, AHA, Master Builders) | From mid-2027 |
-| 3 | Hino Australia (with dealers), Scania Australia, Komatsu Australia and remaining Tier 2 DAMA sponsors | Letters of intent for experienced mechanics, fitters, carpenters and painters for 2028–29 cohorts | Direct to aftersales, workshop and HR leads; AADA, MTA and regional DAMA representatives | H2 2027 onward |
+| 3 | Hino Australia (with dealers), Scania Australia, Komatsu Australia and remaining Tier 2 DAMA sponsors | Letters of intent for experienced mechanics, fitters, carpenters and painters for 2028–29 cohorts | Direct to aftersales, workshop and human resources leads; AADA, MTA and regional DAMA representatives | H2 2027 onward |
 
 *Full Wave 2–3 employer lists and DAMA renewal checks: Appendix E and Data Pack Tab 1. Source: Project team analysis of the employer shortlist (Section 2.5).*
 
@@ -941,7 +941,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 
 ### 4.6 Strategic fit with BSD City and D-HUB
 
-> **Key finding:** The Talent Hub fits BSD City's aim of attracting foreign tenants, investment and activity to the D-HUB Special Economic Zone. It can start with low up-front capital and grow only as employer demand is proven.
+> **Key finding:** The Talent Hub fits BSD City's aim of attracting foreign tenants, investment and activity to the D-HUB SEZ. It can start with low up-front capital and grow only as employer demand is proven.
 
 **Possible structures.** Three structures are available, from lightest to most involved. They can be combined.
 
@@ -958,7 +958,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 **What success could look like by 2029.** Suggested KPI targets (for the Hub operator to adjust, not forecasts):
 
 - **Placements:** a 2027 pilot cohort followed by about 155 placements a year (range 80–304).
-- **Retention:** at least 85% of workers still employed after 24 months, and at least 70% of eligible workers gaining permanent residence.
+- **Retention:** at least 85% of workers still employed after 24 months, and at least 70% of eligible workers gaining PR.
 - **Ethics:** no worker carrying recruitment or placement debt.
 - **BSD City activity:** at least one Australian training provider operating in D-HUB, plus regular employer selection weeks and testing or English-assessment services in BSD City.
 
@@ -995,13 +995,13 @@ This appendix sets out reference dates (A.0), the occupation funnel and Indonesi
 
 - **Demand (Section 1):** JSA shortage ratings, employment projections and online job ads; ABS labour force, vacancy, national accounts and 2021 Census data; a weighted demand model across 107 blue-collar occupation groups (A.7; summary in Appendix B).
 - **Access and pathways (Sections 2.1–2.2):** Home Affairs visa grant data (BP0014) and labour agreement registers, screened through an occupation funnel from 407 occupations to ten feasible occupations in three streams: Care, Kitchen and Trades (A.1–A.2; Appendix C).
-- **Delivery and supply (Sections 2.3–2.4):** RTO scope on training.gov.au, Indonesian law and regulation, BPS Sakernas data and benchmark programs (Appendices B, D and F).
+- **Delivery and supply (Sections 2.3–2.4):** RTO scope on training.gov.au, Indonesian law and regulation, Statistics Indonesia (BPS) Sakernas data and benchmark programs (Appendices B, D and F).
 - **Employers (Section 2.5):** a 20–100 scoring rubric applied to employers with evidence of overseas recruitment (Appendix E).
 - **Benchmarking:** published press and operator disclosures for Fuji Academy, BSD City (opened November 2025).
 
 #### A.1 Occupation funnel (407 occupations to ten feasible occupations)
 
-The screen starts from 407 six-digit occupations at ANZSCO 2022 skill levels 2–5, grouped into 132 four-digit unit groups so that visa and job-ad data line up<sup>[[335]](#ref-335)</sup>. It is separate from an earlier initial screen of 379 blue-collar occupations used for scoping.<sup><a id="cite-336"></a>[[336]](#ref-336)</sup> Step 1 ranks all 132 groups by job openings (current job ads plus projected new jobs to May 2030). ANZSCO 2022 is retained, rather than the new OSCA classification, so that the data align with Home Affairs visa lists and JSA's Internet Vacancy Index<sup><a id="cite-99"></a>[[99]](#ref-99) [[20]](#ref-20) [[73]](#ref-73)</sup>. Skill level 2 is included so that Chef goes through the same tests as every other occupation. 67 unit groups have a visa pathway. Eight rules then remove unrealistic occupations; each occupation is counted against the first rule it fails:
+The screen starts from 407 six-digit occupations at ANZSCO 2022 skill levels 2–5, grouped into 132 four-digit unit groups so that visa and job-ad data line up<sup>[[335]](#ref-335)</sup>. It is separate from an earlier initial screen of 379 blue-collar occupations used for scoping.<sup><a id="cite-336"></a>[[336]](#ref-336)</sup> Step 1 ranks all 132 groups by job openings (current job ads plus projected new jobs to May 2030). ANZSCO 2022 is retained, rather than the new Occupation Standard Classification for Australia (OSCA), so that the data align with Home Affairs visa lists and JSA's IVI<sup><a id="cite-99"></a>[[99]](#ref-99) [[20]](#ref-20) [[73]](#ref-73)</sup>. Skill level 2 is included so that Chef goes through the same tests as every other occupation. 67 unit groups have a visa pathway. Eight rules then remove unrealistic occupations; each occupation is counted against the first rule it fails:
 
 | Rule | Removes | Occupations removed |
 | --- | --- | --- |
@@ -1093,7 +1093,7 @@ A risk is scored as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = 
 #### A.7 Section 1 sector analysis: definitions and metrics
 
 - **Universe:** blue-collar occupations in ANZSCO 2022 major groups 3, 4, 7 and 8 at **skill levels 2 to 5**, nurses excluded (including Enrolled Nurses, 4114). Industries follow ANZSIC 2006: construction (Division E), manufacturing (C), accommodation and food services (H), and healthcare and aged care (subdivisions 84, 85 and 86, plus group 879; child care, 871, excluded).
-- **Focus occupations:** the largest blue-collar occupations by employment and online job ads that are in national shortage on the 2026 Occupation Shortage List. In healthcare, 21 unit groups were mapped from OSCA 2024 roles and classed as direct care or indirect support.
+- **Focus occupations:** the largest blue-collar occupations by employment and online job ads that are in national shortage on the 2026 OSL. In healthcare, 21 unit groups were mapped from OSCA 2024 roles and classed as direct care or indirect support.
 - **Demand ranking (§1.4):** a cross-occupation model ranks occupations on **Australian labour-market demand only**, with no visa-pathway filter (visa access is applied in §2.2). Occupations rated "no shortage, clear" are removed<sup>[[77]](#ref-77)</sup>, as are out-of-scope roles (e.g. tyre fitters, truck drivers, hairdressers) and occupations without usable data, leaving **278 occupations in 107 unit groups**. Each group is scored on eight measures, normalised to 0–100 and weighted (table below), once for present demand and once for five-year demand. The combined ranking is `0.5 × [Present ÷ 66.333 × 100] + 0.5 × [Projected ÷ 64.178 × 100]`, computed from unrounded scores and normalising by the top present score (Sheetmetal Workers) and top projected score (Chefs). Top results are summarised in Appendix B.2; the full top-25 tables are in the Data Pack (Guide to the Appendices).
 
 | Metric | What it measures | Present weight | 5-year weight |
@@ -1107,7 +1107,7 @@ A risk is scored as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = 
 | Trend growth | Fitted employment trend, February 2022 to February 2026, compounded to five years | 7.5% | 15% |
 | Vacancy volume | Log-scaled max of online ads and estimated total new vacancies (floor of 200) | 5% | 5% |
 
-*Source: JSA, 2026 Occupation Shortage List<sup>[[77]](#ref-77)</sup>; JSA, Internet Vacancy Index<sup>[[73]](#ref-73) [[74]](#ref-74)</sup>; JSA, Total New Vacancies<sup><a id="cite-78"></a>[[78]](#ref-78)</sup>; JSA, Employment Projections, May 2025 to May 2030<sup>[[72]](#ref-72)</sup>.*
+*Source: JSA, 2026 OSL<sup>[[77]](#ref-77)</sup>; JSA, IVI<sup>[[73]](#ref-73) [[74]](#ref-74)</sup>; JSA, Total New Vacancies<sup><a id="cite-78"></a>[[78]](#ref-78)</sup>; JSA, Employment Projections, May 2025 to May 2030<sup>[[72]](#ref-72)</sup>.*
 
 **Key formulas (X = employment in persons).**
 
@@ -1139,12 +1139,12 @@ This section gives the cost build behind the Section 4.5 payback figures. All fi
 | **B. Indonesian delivery, admin & attrition** | | | | |
 | BSD vocational delivery, consumables & board | 2,400 / 3,200 / 4,200 | 2,800 / 3,800 / 5,000 | 3,200 / 4,400 / 5,800 | Anchored to Fuji Academy Rp 45m (~A$3.7k) + consumables |
 | Intensive English (469 → IELTS 5.0) + re-sit | 900 / 1,400 / 2,000 | 1,200 / 1,800 / 2,600 | 1,200 / 1,800 / 2,600 | Care: 5.0 overall (4.5 R/W); Trades/Kitchen: 5.0 each band<sup>[[247]](#ref-247) [[279]](#ref-279)</sup> |
-| P3MI, medical/SKCK/BPJS PMI, flight & MARA | 2,800 / 4,000 / 5,600 | 2,800 / 4,000 / 5,600 | 2,800 / 4,000 / 5,600 | P3MI, IME/SKCK/BPJS, airfare, cohort MARA admin<sup>[[213]](#ref-213) [[217]](#ref-217)</sup> |
+| P3MI, medical, police clearance, BPJS, flight & migration agent | 2,800 / 4,000 / 5,600 | 2,800 / 4,000 / 5,600 | 2,800 / 4,000 / 5,600 | P3MI, medical exam, police clearance certificate, BPJS, airfare, cohort registered migration agent fee<sup>[[213]](#ref-213) [[217]](#ref-217)</sup> |
 | Pre-selection attrition buffer (15% / 20% / 25%) | 495 / 920 / 1,550 | 600 / 1,120 / 1,900 | 660 / 1,240 / 2,100 | Applied to Indonesian training + English |
-| **Subtotal B** | **6,595 / 9,520 / 13,350** | **7,400 / 10,720 / 15,100** | **7,860 / 11,440 / 16,100** | Excludes one-off A$420 SBS levy & A$795 TRA MSA |
+| **Subtotal B** | **6,595 / 9,520 / 13,350** | **7,400 / 10,720 / 15,100** | **7,860 / 11,440 / 16,100** | Excludes one-off A$420 Standard Business Sponsorship (SBS) levy & A$795 TRA MSA |
 | **All-in landed cost** | **19,785 / 26,460 / 32,140** | **24,345 / 33,115 / 41,795** | **26,805 / 36,835 / 49,227** | **Overall range: A$19.8k–49.2k (no hub fee)** |
 
-*Note: Reference FX rate Rp 12,200/A$1 (RBA 2 Dec 2026: Rp 12,204/A$1; Section 1.5; Appendix G.0<sup><a id="cite-125"></a>[[125]](#ref-125)</sup>). Any placement fee charged by the hub would add to the employer's outlay. Recruitment, placement, MARA, SAF and 482 charges cannot be recovered from workers under Australian and Indonesian law (Appendix D.3–D.4).*
+*Note: Reference FX rate Rp 12,200/A$1 (RBA 2 Dec 2026: Rp 12,204/A$1; Section 1.5; Appendix G.0<sup><a id="cite-125"></a>[[125]](#ref-125)</sup>). Any placement fee charged by the hub would add to the employer's outlay. Recruitment, placement, migration agent, SAF and 482 charges cannot be recovered from workers under Australian and Indonesian law (Appendix D.3–D.4).*
 
 **Payback assumptions.** Against Australian backfill costs—A$3 million per day nationally in aged care agency spend<sup>[[314]](#ref-314)</sup> (20–45% markup on the ~A$71,800/yr Award<sup>[[138]](#ref-138) [[257]](#ref-257)</sup>, or A$1,197–2,693/mo; Base 30% ≈ A$1,795/mo), and a modelled 25–55% labour-hire premium on the A$79,423 CSIT (A$1,655–3,640/mo; Base 40% ≈ A$2,647/mo) for Trades and Kitchen—all-in landed outlays yield Base-case gross payback of **~13–15 months** and **~16–19 months per retained worker** (after 5%/10%/15% visa/no-show loss at 60% sunk and 8%/15%/25% pre-PR attrition). Stream results are in the payback table in Section 4.5.
 
@@ -1163,7 +1163,7 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 | Manufacturing | 868,000 employed (Feb 2026; −1.6% over five years) | 5,420 focus-trade ads; 14,233 482 visa holders (Sep 2026) | +12% | 0.75× | Trades (metal) |
 | Construction | 1.35 million employed (May 2025) | 20,000 vacancies (Aug 2026); licence-free trade ads falling | +12% | 0.23× | Trades (carpentry, painting) |
 
-*Source: JSA, Labour Force Trending, February 2026; JSA, Internet Vacancy Index, October 2026; JSA, Employment Projections, Tables 1–2; ABS, Labour Account, June quarter 2026; ABS, Job Vacancies, August 2026; ABS Census 2021; Home Affairs BP0014<sup>[[74]](#ref-74) [[73]](#ref-73) [[72]](#ref-72) [[96]](#ref-96) [[95]](#ref-95) [[94]](#ref-94) [[3]](#ref-3)</sup>.*
+*Source: JSA, Labour Force Trending, February 2026; JSA, IVI, October 2026; JSA, Employment Projections, Tables 1–2; ABS, Labour Account, June quarter 2026; ABS, Job Vacancies, August 2026; ABS Census 2021; Home Affairs BP0014<sup>[[74]](#ref-74) [[73]](#ref-73) [[72]](#ref-72) [[96]](#ref-96) [[95]](#ref-95) [[94]](#ref-94) [[3]](#ref-3)</sup>.*
 
 ![Figure B.1: Blue-collar healthcare workforce by occupation, February 2026](../figures/ws1/fig_ws1_healthcare_workforce.png)
 
@@ -1286,8 +1286,8 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 | Carpenter (331212) / Painting Trades Worker (332211) | TRA | 795 (MSA)<sup>[[82]](#ref-82)</sup> | As above; White Card obtained in Australia<sup>[[148]](#ref-148) [[57]](#ref-57)</sup> |
 | Cook (351411) / Chef (351311) | TRA | 795 (MSA)<sup>[[82]](#ref-82)</sup> | As above |
 | Baker (351111) / Pastrycook (351112) | TRA | 795 (MSA); review 610<sup>[[82]](#ref-82)</sup> | As above; VETASSESS no longer takes new Pastrycook applications (C.4)<sup>[[103]](#ref-103) [[83]](#ref-83)</sup> |
-| Aged or Disabled Carer | Community Work Australia | 595<sup>[[228]](#ref-228)</sup> | Police certificate or NDIS Worker Screening Check is a separate requirement<sup><a id="cite-132"></a>[[132]](#ref-132)</sup> |
-| Nursing Support Worker / PCA | ANMAC | 545<sup>[[226]](#ref-226)</sup> | — |
+| Aged or Disabled Carer | CWA | 595<sup>[[228]](#ref-228)</sup> | Police certificate or NDIS Worker Screening Check is a separate requirement<sup><a id="cite-132"></a>[[132]](#ref-132)</sup> |
+| Nursing Support Worker / Personal Care Assistant | ANMAC | 545<sup>[[226]](#ref-226)</sup> | — |
 
 *Note: TRA paused new OSAP and TSS registrations from 14 March 2026 and resumed on 30 March 2026<sup><a id="cite-89"></a>[[89]](#ref-89) <a id="cite-90"></a>[[90]](#ref-90)</sup>. Indonesian passport holders are exempt from the mandatory 482 assessment for all 23 TRA-assessed trade and hospitality occupations (§2.2.2). William Angliss Institute is an example of a TRA-approved hospitality assessment RTO<sup><a id="cite-193"></a>[[193]](#ref-193)</sup>. 482 refusal rates are in §2.1.4.*
 
@@ -1295,7 +1295,7 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 
 #### C.3 Fallback benchmark for non-AQF overseas trade qualifications (TRA OSAP Pathway 1)
 
-Talent Hub graduates holding an Australian RTO-issued AQF Certificate III pay **A$0** for a 482 skills assessment and **A$0** for the 482 → 186 Temporary Residence Transition (TRT) route; the A$795 TRA MSA applies only to Direct Entry 186 or the 494. The higher figures below apply **only** where a candidate holds non-AQF overseas qualifications and no Australian Cert III<sup>[[85]](#ref-85) <a id="cite-139"></a>[[139]](#ref-139) [[187]](#ref-187) [[125]](#ref-125)</sup>.
+Talent Hub graduates holding an Australian RTO-issued AQF Certificate III pay **A$0** for a 482 skills assessment and **A$0** for the 482 → 186 TRT route; the A$795 TRA MSA applies only to Direct Entry 186 or the 494. The higher figures below apply **only** where a candidate holds non-AQF overseas qualifications and no Australian Cert III<sup>[[85]](#ref-85) <a id="cite-139"></a>[[139]](#ref-139) [[187]](#ref-187) [[125]](#ref-125)</sup>.
 
 | Occupation | TRA assessment (Pathway 1) | Occupation-specific certificate | Cost per worker (A$) | Cost per worker (Rp million) | Australian course fee (comparison) |
 |---|---|---|---|---|---|
@@ -1306,7 +1306,7 @@ Talent Hub graduates holding an Australian RTO-issued AQF Certificate III pay **
 
 *Note: Engineering trades are apprenticeship-only for international students, so the domestic full fee is shown. Visa, travel and English test costs are excluded.*
 
-*Source: Trades Recognition Australia fee schedule; TAFE Queensland and Charles Darwin University course pages, checked 3 December 2026; Bank Indonesia rate, 1 December 2026 (Rp 12,192 per A$1)<sup>[[85]](#ref-85) [[187]](#ref-187) <a id="cite-171"></a>[[171]](#ref-171) [[125]](#ref-125)</sup>.*
+*Source: TRA fee schedule; TAFE Queensland and Charles Darwin University course pages, checked 3 December 2026; Bank Indonesia rate, 1 December 2026 (Rp 12,192 per A$1)<sup>[[85]](#ref-85) [[187]](#ref-187) <a id="cite-171"></a>[[171]](#ref-171) [[125]](#ref-125)</sup>.*
 
 #### C.4 Country lists, recognition routes and changes to monitor
 
@@ -1332,7 +1332,7 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 | Carpenters and joiners; painting trades workers | Australian Cert III awarded | 3 yrs (5 without formal training) | Qualified tradesperson |
 | Electricians; plumbers | Offshore Technical Skills Record | 4 yrs (6 without formal training) | Provisional licence; supervised work and gap training |
 
-*Source: Trades Recognition Australia, OSAP Guidelines, July 2026<sup>[[86]](#ref-86)</sup>. Electricians and plumbers are excluded from the 2027–28 pilot (Rule U1).*
+*Source: TRA, OSAP Guidelines, July 2026<sup>[[86]](#ref-86)</sup>. Electricians and plumbers are excluded from the 2027–28 pilot (Rule U1).*
 
 **Changes to monitor.** From 1 December 2026, listed-passport applicants in six construction occupations (including carpenter and, for six passports, Welder First Class) must use OSAP; **Indonesia is not listed**<sup>[[79]](#ref-79)</sup>. VETASSESS stopped accepting new Fitter-Welder (323213) and Pastrycook (351112) applications from 30 March 2026<sup>[[231]](#ref-231)</sup>; both remain on TRA's OSAP list, so TRA-approved RTOs (e.g. William Angliss Institute) are the route. Indonesian applicants are unaffected on the 482 and use the TRA MSA for the 494 or Direct Entry; they could still choose OSAP voluntarily<sup>[[87]](#ref-87) [[85]](#ref-85)</sup> (Risk P6). The 2026–27 Federal Budget committed A$85.2 million to faster trade assessments<sup><a id="cite-121"></a>[[121]](#ref-121)</sup>.
 
@@ -1353,7 +1353,7 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 *Note: Primary 482 grants, all nationalities, from Home Affairs' complete BP0014 dataset. Totals for the ten: 9,224 grants, 20,235 job ads and 4,830 Indonesia-born workers. Carpenters had no Indonesian 482 grants in FY 2025–26 (of 887 to all nationalities). Electricians, plumbers, bricklayers, tilers, plant operators, meat workers and agricultural roles were assessed and are not recommended (§2.2.8): state licensing blocks electricians and plumbers<sup><a id="cite-159"></a>[[159]](#ref-159)</sup>; High Risk Work and heavy-vehicle licences can only be obtained in Australia<sup><a id="cite-147"></a>[[147]](#ref-147) <a id="cite-157"></a>[[157]](#ref-157)</sup>; plant operators are DAMA-only<sup><a id="cite-232"></a>[[232]](#ref-232)</sup>; and meat work needs two years' abattoir experience<sup>[[242]](#ref-242)</sup>.*
 
-*Source: §1.4; Department of Home Affairs, BP0014; JSA, Internet Vacancy Index; ABS Census 2021; JSA occupation profiles<sup>[[3]](#ref-3) [[73]](#ref-73) [[94]](#ref-94) [[75]](#ref-75)</sup>.*
+*Source: §1.4; Department of Home Affairs, BP0014; JSA, IVI; ABS Census 2021; JSA occupation profiles<sup>[[3]](#ref-3) [[73]](#ref-73) [[94]](#ref-94) [[75]](#ref-75)</sup>.*
 
 **Overview by occupation**
 
@@ -1363,7 +1363,7 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 | Personal care worker | Aged care labour agreement (482 → 186); DAMAs (not on CSOL) | 5.0 overall (R/W 4.5) / 5.5 overall | Cert III Individual Support with 120 placement hours | ANMAC A$545 | Fully, with a care facility | Strong |
 | Cook | Standard 482 (CSOL, with caveats); DAMAs for concessions | 5.0 each band / 6.0 each band | Cert III Commercial Cookery (SIT30821); 1 yr / 3 yrs | As for Chef | Fully | Good in regional areas |
 | Aged or disabled carer | Aged care labour agreement (482 → 186); DAMAs (not on CSOL) | 5.0 overall (R/W 4.5) / 5.5 overall | Cert III Individual Support | CWA A$595 | Fully, with a care facility | Easiest to qualify; needs an agreement-holding employer |
-| Motor mechanic | Standard 482 → 186 | 5.0 each band / 6.0 each band | Cert III Light Vehicle (AUR30620) equivalent; 1 yr / 3 yrs | None for 482; MSA for PR | Partly; recognition of prior learning for experienced mechanics | Largest trade by 482 grants |
+| Motor mechanic | Standard 482 → 186 | 5.0 each band / 6.0 each band | Cert III Light Vehicle (AUR30620) equivalent; 1 yr / 3 yrs | None for 482; MSA for PR | Partly; RPL for experienced mechanics | Largest trade by 482 grants |
 | Metal fitter & machinist | Standard 482 → 186 | 5.0 each band / 6.0 each band | Cert III Engineering – Mechanical (MEM30219) equivalent | None for 482; MSA for PR | Experienced fitters only (apprenticeship-only course) | Experienced workers only |
 | Welder & fabricator | Standard 482 → 186; on-hire labour agreements | 5.0 each band / 6.0 each band | Cert III Engineering – Fabrication equivalent | None for 482 or 186 TRT; MSA for 494/Direct Entry | Experienced welders (recognition + weld test) | Strong; edge over the Philippines |
 | Carpenter | Standard 482 / 494 | 5.0 each band / 6.0 each band | Cert III Carpentry (CPC30326, replacing CPC30220) | None for 482; MSA for PR | Mostly; White Card in Australia | Viable; timber-framing gap |
@@ -1374,7 +1374,7 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 #### C.6 Occupation access notes by stream
 
-**Care.** Carer roles are not on the CSOL. Workers can be sponsored only by employers holding an Aged Care Industry Labour Agreement (ACILA) or a regional DAMA: a 482 (up to 4 years), then a 186 after 2 years' full-time work. The salary floor is A$51,222 or market rate; in practice a Cert III personal care worker earns ~A$71,800 a year under the Aged Care Award<sup>[[138]](#ref-138)</sup>. Employers must sign a tripartite MoU with the relevant union (ANMF, HSU/HWU or UWU) before lodgement<sup>[[237]](#ref-237)</sup>. Cert III in Individual Support (CHC33021, 120 placement hours) is assessed by CWA (A$595) or ANMAC (A$545); the Talent Hub uses the qualification route, so no prior paid experience is needed. Healthcare is a first-priority processing sector under Ministerial Directions 121 and 122. **Constraint:** only 583 of 2,649 ACILA visas had gone to offshore applicants (to early 2025)<sup>[[313]](#ref-313)</sup>, although agreements could admit up to 22,000 workers over 5 years<sup><a id="cite-31"></a>[[31]](#ref-31)</sup>; employer appetite for offshore hiring, not ceilings, is the limit. Labour agreement grants for direct care rose to 1,740 in 2024–25<sup>[[67]](#ref-67)</sup>, and 99% of 2025–26 carer 482s came through labour agreements<sup>[[3]](#ref-3)</sup>. Personal care workers are not rated in shortage, so their demand case rests on projected growth (+13.8% to 2030), care minutes and provider-reported vacancies<sup>[[69]](#ref-69) [[76]](#ref-76)</sup>; HumanAbility's workforce planning confirms structural growth under the new Aged Care Act<sup><a id="cite-140"></a>[[140]](#ref-140)</sup>.
+**Care.** Carer roles are not on the CSOL. Workers can be sponsored only by employers holding an ACILA or a regional DAMA: a 482 (up to 4 years), then a 186 after 2 years' full-time work. The salary floor is A$51,222 or market rate; in practice a Cert III personal care worker earns ~A$71,800 a year under the Aged Care Award<sup>[[138]](#ref-138)</sup>. Employers must sign a tripartite MoU with the relevant union (Australian Nursing and Midwifery Federation, Health Services Union / Health Workers Union, or United Workers Union) before lodgement<sup>[[237]](#ref-237)</sup>. Cert III in Individual Support (CHC33021, 120 placement hours) is assessed by CWA (A$595) or ANMAC (A$545); the Talent Hub uses the qualification route, so no prior paid experience is needed. Healthcare is a first-priority processing sector under Ministerial Directions 121 and 122. **Constraint:** only 583 of 2,649 ACILA visas had gone to offshore applicants (to early 2025)<sup>[[313]](#ref-313)</sup>, although agreements could admit up to 22,000 workers over 5 years<sup><a id="cite-31"></a>[[31]](#ref-31)</sup>; employer appetite for offshore hiring, not ceilings, is the limit. Labour agreement grants for direct care rose to 1,740 in 2024–25<sup>[[67]](#ref-67)</sup>, and 99% of 2025–26 carer 482s came through labour agreements<sup>[[3]](#ref-3)</sup>. Personal care workers are not rated in shortage, so their demand case rests on projected growth (+13.8% to 2030), care minutes and provider-reported vacancies<sup>[[69]](#ref-69) [[76]](#ref-76)</sup>; HumanAbility's workforce planning confirms structural growth under the new Aged Care Act<sup><a id="cite-140"></a>[[140]](#ref-140)</sup>.
 
 **Kitchen.**
 
@@ -1383,12 +1383,12 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 **Trades.**
 
-- **Motor mechanics** (321211, 321212): CSOL, standard 482 → 186; 1,953 primary 482 grants in Jul–Dec 2025 and 3,427 job ads<sup>[[3]](#ref-3) [[73]](#ref-73)</sup>. Cert III AUR30620 equivalent plus 1 year's paid work<sup>[[35]](#ref-35)</sup>; EV units can be added<sup>[[36]](#ref-36)</sup>. 1,243 Indonesians work in automotive repair under Japan's SSW scheme<sup>[[221]](#ref-221)</sup>. Not first-priority for processing<sup>[[30]](#ref-30)</sup>.
+- **Motor mechanics** (321211, 321212): CSOL, standard 482 → 186; 1,953 primary 482 grants in Jul–Dec 2025 and 3,427 job ads<sup>[[3]](#ref-3) [[73]](#ref-73)</sup>. Cert III AUR30620 equivalent plus 1 year's paid work<sup>[[35]](#ref-35)</sup>; electric vehicle (EV) units can be added<sup>[[36]](#ref-36)</sup>. 1,243 Indonesians work in automotive repair under Japan's SSW scheme<sup>[[221]](#ref-221)</sup>. Not first-priority for processing<sup>[[30]](#ref-30)</sup>.
 - **Metal fitters and machinists** (323211, 323214): CSOL; 377 grants in Jul–Dec 2025 and 3,007 ads<sup>[[3]](#ref-3) [[73]](#ref-73)</sup>. MEM30219 is apprenticeship-only, so fitters use the experienced-worker pathway (recognition plus a practical check). 12,592 Indonesians work in Japanese industrial manufacturing under SSW<sup>[[221]](#ref-221)</sup>.
 - **Welders and fabricators** (322313, 322311): CSOL, standard 482 → 186 or 494 → 191<sup>[[107]](#ref-107) <a id="cite-106"></a>[[106]](#ref-106) <a id="cite-105"></a>[[105]](#ref-105) [[17]](#ref-17)</sup>. Indonesians need no 482 assessment, unlike Philippine, Indian and Vietnamese applicants<sup>[[103]](#ref-103) [[258]](#ref-258)</sup>. MEM31925 is apprenticeship-length<sup>[[171]](#ref-171) [[61]](#ref-61)</sup>, so the workable model is recognition plus weld testing with 12 months' payroll evidence<sup>[[82]](#ref-82) [[230]](#ref-230)</sup>. On-hire labour agreements let one sponsor place workers with many hosts<sup>[[15]](#ref-15)</sup>. The sector needs +91,300 skilled manufacturing workers by 2035<sup>[[142]](#ref-142)</sup>.
 - **Carpenters and painters:** CSOL, no 482 assessment for Indonesians, and first-priority processing as construction trades<sup>[[30]](#ref-30)</sup>. There is no general construction labour agreement<sup>[[14]](#ref-14) [[13]](#ref-13)</sup>, and overseas workers cannot enter as apprentices<sup>[[70]](#ref-70)</sup>. White Card is obtained in Australia; state licensing must be checked before recruitment<sup>[[148]](#ref-148) [[57]](#ref-57) [[81]](#ref-81)</sup>. Australian timber framing differs from Indonesian masonry (Risk O5).
 
-#### C.7 Indonesian visa grants, permanent residence and competition
+#### C.7 Indonesian visa grants, PR and competition
 
 | Indonesian visa grants | 2021–22 | 2022–23 | 2023–24 | 2024–25 |
 | --- | --- | --- | --- | --- |
@@ -1399,7 +1399,7 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 *Source: Department of Home Affairs, Indonesia country profile<sup>[[11]](#ref-11)</sup>.*
 
-Indonesians received 1.07% of Australian permanent residence grants in 2024–25 (1,979) and 0.75% of employer-sponsored grants (330 of 44,000), against 3,834 for the Philippines and 12,762 for India<sup>[[16]](#ref-16)</sup>. The largest Indonesian primary temporary skilled occupations in 2024–25 were Chef (268), Café/Restaurant Manager (72), Cook (52), Metal Fitter (47) and Baker/Pastrycook (33)<sup>[[24]](#ref-24)</sup>. NSW (46%) and WA (20%) take the most Indonesian primary grants<sup>[[11]](#ref-11)</sup>. A Base case of 155 placements a year by 2029 would materially enlarge this corridor.
+Indonesians received 1.07% of Australian PR grants in 2024–25 (1,979) and 0.75% of employer-sponsored grants (330 of 44,000), against 3,834 for the Philippines and 12,762 for India<sup>[[16]](#ref-16)</sup>. The largest Indonesian primary temporary skilled occupations in 2024–25 were Chef (268), Café/Restaurant Manager (72), Cook (52), Metal Fitter (47) and Baker/Pastrycook (33)<sup>[[24]](#ref-24)</sup>. NSW (46%) and WA (20%) take the most Indonesian primary grants<sup>[[11]](#ref-11)</sup>. A Base case of 155 placements a year by 2029 would materially enlarge this corridor.
 
 | Country | EF EPI 2026 (rank of 117) | Primary temporary skilled grants, 2024–25 | All grants incl. family |
 | --- | --- | --- | --- |
@@ -1431,7 +1431,7 @@ Indonesians received 1.07% of Australian permanent residence grants in 2024–25
 
 | Charge | Payer | A$ |
 | --- | --- | --- |
-| Standard Business Sponsorship (once per business, 5 years) | Employer | 420<sup>[[248]](#ref-248) [[254]](#ref-254)</sup> |
+| SBS (once per business, 5 years) | Employer | 420<sup>[[248]](#ref-248) [[254]](#ref-254)</sup> |
 | 482 nomination | Employer | 330<sup>[[248]](#ref-248) [[254]](#ref-254)</sup> |
 | Skilling Australians Fund levy, 482 | Employer | 1,200/yr (turnover under A$10m) or 1,800/yr<sup>[[248]](#ref-248) [[254]](#ref-254)</sup> |
 | 482 visa application charge (main applicant) | Employer (Talent Hub model) | 4,015<sup>[[21]](#ref-21) [[254]](#ref-254)</sup> |
@@ -1442,7 +1442,7 @@ Government charges for a 4-year 482 come to **A$5,130–7,530 per worker for the
 
 #### C.9 Evidence of paid work
 
-| Evidence | Home Affairs 482 (Core Skills) | TRA (trades, kitchen) | Community Work Australia | ANMAC |
+| Evidence | Home Affairs 482 (Core Skills) | TRA (trades, kitchen) | CWA | ANMAC |
 | --- | --- | --- | --- | --- |
 | Payslips | Accepted to verify 1+ year full-time paid work in the last 5 years | 3, naming applicant and employer | Not specified | 2 and/or tax statements |
 | Bank statements | Accepted as corroborating salary deposits | Salary deposits visible | Not specified | Not established |
@@ -1468,7 +1468,7 @@ Six groups were assessed and not recommended for the 2027 pilot (Section 2.2.8).
 | Agriculture and horticulture | Horticulture Industry Labour Agreement (31 roles, 10% salary concession) or seasonal 462 work<sup>[[13]](#ref-13) <a id="cite-27"></a>[[27]](#ref-27)</sup> |
 | Other manufacturing | Assembly and process workers through regional DAMAs only<sup><a id="cite-7"></a>[[7]](#ref-7)</sup> |
 
-> **Meat processing and the Meat Industry Labour Agreement (MILA)**
+> **Meat processing and the MILA**
 >
 > - **Coverage:** Skilled Meat Worker (070499: slaughterer and boner/slicer tasks) through the 482 (up to 4 years), 494 and 186.<sup>[[242]](#ref-242)</sup> Meat Process Worker (831311) is reachable only through the Orana and Murray DAMAs, which apply the same MILA assessment and experience rules.<sup><a id="cite-164"></a>[[164]](#ref-164) <a id="cite-163"></a>[[163]](#ref-163)</sup>
 > - **Entry:** IELTS 5.0 overall with no band minimum, but 2 years at an acceptable meat processing establishment (or 9 months at an Australian plant) for the 482, 3 years in Australia for the 186, and a video-recorded practical assessment against Cert III Meat Processing by a MINTRAC-registered assessor.<sup>[[242]](#ref-242) <a id="cite-259"></a>[[259]](#ref-259) <a id="cite-34"></a>[[34]](#ref-34) <a id="cite-33"></a>[[33]](#ref-33) <a id="cite-32"></a>[[32]](#ref-32)</sup>
@@ -1482,7 +1482,7 @@ Six groups were assessed and not recommended for the 2027 pilot (Section 2.2.8).
 
 - **RTO Standards:** the 2025 Standards apply in full offshore. Trainers need Australian trainer credentials and industry experience; the Indonesian partner works under a written third-party agreement and cannot issue certificates; the Australian RTO stays fully responsible for quality<sup><a id="cite-110"></a>[[110]](#ref-110) [[101]](#ref-101) <a id="cite-58"></a>[[58]](#ref-58)</sup>.
 - **ASQA:** no separate approval is needed, but the qualification must already be on scope and the RTO must notify ASQA of the overseas location<sup>[[118]](#ref-118) [[116]](#ref-116)</sup>, and of any third-party agreement within 30 calendar days of entering or ending it<sup>[[118]](#ref-118) [[101]](#ref-101)</sup>. RTOs registered with the Victorian or WA regulators remain regulated by them for offshore delivery<sup>[[158]](#ref-158)</sup>.
-- **Transnational model:** Australian VET qualifications may be delivered partly in Indonesia and partly in Australia. The offshore part must be face-to-face and no more than 60% of the course may be completed in Australia. Meeting DEWR's 2027 managed-growth criteria exempts onshore students from the 2027 caps and gives priority student-visa processing. Components requiring Australian workplaces or licensing must be done in Australia<sup><a id="cite-113"></a>[[113]](#ref-113)</sup>.
+- **Transnational model:** Australian vocational education and training (VET) qualifications may be delivered partly in Indonesia and partly in Australia. The offshore part must be face-to-face and no more than 60% of the course may be completed in Australia. Meeting the 2027 managed-growth criteria of the Department of Employment and Workplace Relations (DEWR) exempts onshore students from the 2027 caps and gives priority student-visa processing. Components requiring Australian workplaces or licensing must be done in Australia<sup><a id="cite-113"></a>[[113]](#ref-113)</sup>.
 
 **Qualifications outside the ten feasible occupations**
 
@@ -1504,12 +1504,12 @@ Six groups were assessed and not recommended for the 2027 pilot (Section 2.2.8).
 | Location | No geographic limits within Indonesia<sup>[[135]](#ref-135)</sup> |
 | Qualifications | Indonesian levels 1–5; all ASQA-registered Australian qualifications; short courses<sup>[[135]](#ref-135) [[136]](#ref-136)</sup> |
 | Trainers | Australian trainer requirements accepted<sup>[[135]](#ref-135)</sup> |
-| Licensing | Business licence through OSS, plus a Ministry of Manpower (Kemnaker) training licence; technical training code KBLI 85571. Foreign-owned providers may need a cooperation agreement with an accredited Indonesian training centre (LPK)<sup>[[205]](#ref-205) [[283]](#ref-283)</sup> |
+| Licensing | Business licence through OSS, plus a Ministry of Manpower (Kemnaker) training licence; Indonesian standard business classification (KBLI) code 85571 (technical training). Foreign-owned providers may need a cooperation agreement with an accredited Indonesian training centre (LPK)<sup>[[205]](#ref-205) [[283]](#ref-283)</sup> |
 | Future changes | IA-CEPA General Review under way, with calls to raise the 67% cap<sup>[[134]](#ref-134)</sup> |
 
 *Source: DFAT IA-CEPA documents and TVET side letter; Indonesian licensing rules (row-level citations in table).*
 
-Inside the D-HUB special economic zone, the BSD City developer advises that a vocational school can be 100% foreign-owned (Government Regulation 38/2024)<sup>[[328]](#ref-328)</sup>; Indonesian counsel must confirm this (Risk O4).
+Inside the D-HUB SEZ, the BSD City developer advises that a vocational school can be 100% foreign-owned (Government Regulation 38/2024)<sup>[[328]](#ref-328)</sup>; Indonesian counsel must confirm this (Risk O4).
 
 #### D.3 Indonesian placement law (Law 18/2017 on the Protection of Indonesian Migrant Workers)
 
@@ -1534,7 +1534,7 @@ Only PT Japan Care Support Indonesia has a licence number verified in fieldwork;
 | **PT Sukses Mandiri Utama** | Bekasi | Manufacturing, technical and caregiver placements (Taiwan, Malaysia, Brunei, Poland)<sup><a id="cite-298"></a>[[298]](#ref-298) [[210]](#ref-210)</sup> | Trades, Care |
 | **PT Bahana Mega Prestasi** | Bekasi | Industrial and caregiver placements since 2007 (Taiwan, Japan)<sup><a id="cite-294"></a>[[294]](#ref-294) [[210]](#ref-210)</sup> | Trades, Care |
 
-*Source: Project team P3MI screening against KP2MI `SISKOP2MI` disclosures and operator portals (row-level citations in table). PT Maharani Tri Utama Mandiri (South Tangerang) is a reserve. HR outsourcing firms without an overseas placement licence are excluded.*
+*Source: Project team P3MI screening against KP2MI `SISKOP2MI` disclosures and operator portals (row-level citations in table). PT Maharani Tri Utama Mandiri (South Tangerang) is a reserve. Human resources outsourcing firms without an overseas placement licence are excluded.*
 
 **Six-point P3MI due-diligence checklist** (all six must pass before a master cooperation agreement or any pilot cohort; §2.3.6)
 
@@ -1550,7 +1550,7 @@ Only PT Japan Care Support Indonesia has a licence number verified in fieldwork;
 #### D.4 Australian sponsor obligations
 
 - **No cost recovery:** sponsors cannot ask visa holders to pay recruitment, sponsorship or nomination costs, migration agent fees or the SAF levy, even if the worker agrees<sup>[[21]](#ref-21)</sup>.
-- **Salary thresholds:** Core Skills nominations must pay at least A$79,423 or market rate (also the 494 TSMIT), which rules out most entry-level roles without an agreement concession<sup>[[18]](#ref-18)</sup>.
+- **Salary thresholds:** Core Skills nominations must pay at least A$79,423 or market rate, the same figure as the Temporary Skilled Migration Income Threshold (TSMIT) for the 494; this rules out most entry-level roles without an agreement concession<sup>[[18]](#ref-18)</sup>.
 - **Labour market testing:** advertise for at least 28 days on two national platforms within four months before lodging<sup>[[21]](#ref-21) [[19]](#ref-19)</sup>.
 - **Ongoing duties:** equal terms with Australian workers, work only in the nominated occupation, no on-hire to unrelated businesses, record keeping and cooperation with inspectors<sup>[[21]](#ref-21)</sup>.
 
@@ -1570,27 +1570,27 @@ Providers are ranked by tier, then by weighted coverage of all 10 priority occup
 
 | Rank | RTO | Tier | Care | Cook | Chef | Motor mech. | Fitter | Welder | Carpenter | Painter | Bakers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | CQUniversity (Thiess, Balikpapan, since 1992)<sup>[[176]](#ref-176) [[174]](#ref-174)</sup> | 1 | ✔ | ✔ | ✔ | ◆ | ✔ | ◆ | ✔ | – | TBC |
-| 2 | Melbourne Polytechnic (Bali campus)<sup>[[155]](#ref-155)</sup> | 1 | ✔ | ◆ | ✔ | – | ✔ | ✔ | ✔ | ✔ | TBC |
-| 3 | Holmesglen (Muhammadiyah Foundation; UMT English centre, 2014–2020, concluded, >10,000 graduates; ongoing PT ODG / TSDC electrical trades facility, East Jakarta, via Katalis)<sup>[[178]](#ref-178)</sup> | 1 | ✔ | ✔ | ✔ | – | – | ✔ | ✔ | ✔ | TBC |
-| 4 | UNE Partnerships (online delivery to Binawan University nurses, Jakarta)<sup>[[308]](#ref-308) [[311]](#ref-311)</sup> | 1 | ◇ | – | – | – | – | – | – | – | TBC |
-| 5 | TAFE Queensland (past Indonesia projects; APTC Pacific)<sup>[[167]](#ref-167) [[189]](#ref-189)</sup> | 2 | ◆ | ◆ | ✔ | ◆ EV | ◆ | ◆ | ◆ | ✔ | TBC |
-| 6 | CDU TAFE (Cert III Individual Support in Timor-Leste; past Katalis short-course co-design)<sup>[[170]](#ref-170) [[169]](#ref-169)</sup> | 2 | ◆ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
-| 7 | The Gordon (Jakarta pilot, July–August 2026: skill sets only)<sup><a id="cite-154"></a>[[154]](#ref-154)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
-| 8 | TAFE SA (2017 West Java agreement, no delivery; Sri Lanka cookery by RPL)<sup><a id="cite-190"></a>[[190]](#ref-190) <a id="cite-152"></a>[[152]](#ref-152)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
-| 9 | RMIT University, vocational (2025 cyber-security training with Indonesia)<sup><a id="cite-182"></a>[[182]](#ref-182)</sup> | 2 | ✔ | – | – | – | – | – | ✔ | – | TBC |
-| 10 | TAFE NSW (Fiji since 1998; Nepal cookery RPL; Philippines aged care)<sup><a id="cite-186"></a>[[186]](#ref-186)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | TBC |
-| 11 | Chisholm Institute (China; Sri Lanka)<sup><a id="cite-172"></a>[[172]](#ref-172)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
-| 12 | South West TAFE (China, since 2006)<sup><a id="cite-324"></a>[[324]](#ref-324)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
-| 13 | Box Hill Institute (Singapore)<sup><a id="cite-168"></a>[[168]](#ref-168)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | – | – | ✔ | – | TBC |
-| 14 | William Angliss Institute (Sri Lanka cookery)<sup><a id="cite-194"></a>[[194]](#ref-194) <a id="cite-173"></a>[[173]](#ref-173)</sup> | 3 | – | ◆ | ◆ | – | – | – | – | – | TBC |
-| 15 | South Metropolitan TAFE (offshore workers trained in Perth)<sup>[[183]](#ref-183) [[184]](#ref-184)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
-| 16 | North Metropolitan TAFE (Mauritius)<sup><a id="cite-181"></a>[[181]](#ref-181)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
-| 17 | Kangan Institute (advisory only, India and Cambodia)<sup><a id="cite-179"></a>[[179]](#ref-179) <a id="cite-180"></a>[[180]](#ref-180)</sup> | 5 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | TBC |
-| 18 | SuniTAFE (advisory, China)<sup><a id="cite-156"></a>[[156]](#ref-156)</sup> | 5 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
-| 19 | Federation University TAFE (2026 Vietnam agreements)<sup><a id="cite-177"></a>[[177]](#ref-177)</sup> | 5 | ✔ | ✔ | – | ✔ | ✔ | ✔ | ✔ | – | TBC |
+| 1 | CQUniversity (Thiess, Balikpapan, since 1992)<sup>[[176]](#ref-176) [[174]](#ref-174)</sup> | 1 | ✔ | ✔ | ✔ | ◆ | ✔ | ◆ | ✔ | – | Not checked |
+| 2 | Melbourne Polytechnic (Bali campus)<sup>[[155]](#ref-155)</sup> | 1 | ✔ | ◆ | ✔ | – | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 3 | Holmesglen (Muhammadiyah Foundation; Universitas Muhammadiyah Tangerang English centre, 2014–2020, concluded, >10,000 graduates; ongoing PT ODG Technical Skill Development Centre electrical trades facility, East Jakarta, via Katalis)<sup>[[178]](#ref-178)</sup> | 1 | ✔ | ✔ | ✔ | – | – | ✔ | ✔ | ✔ | Not checked |
+| 4 | UNE Partnerships (online delivery to Binawan University nurses, Jakarta)<sup>[[308]](#ref-308) [[311]](#ref-311)</sup> | 1 | ◇ | – | – | – | – | – | – | – | Not checked |
+| 5 | TAFE Queensland (past Indonesia projects; APTC Pacific)<sup>[[167]](#ref-167) [[189]](#ref-189)</sup> | 2 | ◆ | ◆ | ✔ | ◆ EV | ◆ | ◆ | ◆ | ✔ | Not checked |
+| 6 | CDU TAFE (Cert III Individual Support in Timor-Leste; past Katalis short-course co-design)<sup>[[170]](#ref-170) [[169]](#ref-169)</sup> | 2 | ◆ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | Not checked |
+| 7 | The Gordon (Jakarta pilot, July–August 2026: skill sets only)<sup><a id="cite-154"></a>[[154]](#ref-154)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 8 | TAFE SA (2017 West Java agreement, no delivery; Sri Lanka cookery by RPL)<sup><a id="cite-190"></a>[[190]](#ref-190) <a id="cite-152"></a>[[152]](#ref-152)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 9 | RMIT University, vocational (2025 cyber-security training with Indonesia)<sup><a id="cite-182"></a>[[182]](#ref-182)</sup> | 2 | ✔ | – | – | – | – | – | ✔ | – | Not checked |
+| 10 | TAFE NSW (Fiji since 1998; Nepal cookery RPL; Philippines aged care)<sup><a id="cite-186"></a>[[186]](#ref-186)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 11 | Chisholm Institute (China; Sri Lanka)<sup><a id="cite-172"></a>[[172]](#ref-172)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | Not checked |
+| 12 | South West TAFE (China, since 2006)<sup><a id="cite-324"></a>[[324]](#ref-324)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | Not checked |
+| 13 | Box Hill Institute (Singapore)<sup><a id="cite-168"></a>[[168]](#ref-168)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | – | – | ✔ | – | Not checked |
+| 14 | William Angliss Institute (Sri Lanka cookery)<sup><a id="cite-194"></a>[[194]](#ref-194) <a id="cite-173"></a>[[173]](#ref-173)</sup> | 3 | – | ◆ | ◆ | – | – | – | – | – | Not checked |
+| 15 | South Metropolitan TAFE (offshore workers trained in Perth)<sup>[[183]](#ref-183) [[184]](#ref-184)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 16 | North Metropolitan TAFE (Mauritius)<sup><a id="cite-181"></a>[[181]](#ref-181)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 17 | Kangan Institute (advisory only, India and Cambodia)<sup><a id="cite-179"></a>[[179]](#ref-179) <a id="cite-180"></a>[[180]](#ref-180)</sup> | 5 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | Not checked |
+| 18 | SuniTAFE (advisory, China)<sup><a id="cite-156"></a>[[156]](#ref-156)</sup> | 5 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | Not checked |
+| 19 | Federation University TAFE (2026 Vietnam agreements)<sup><a id="cite-177"></a>[[177]](#ref-177)</sup> | 5 | ✔ | ✔ | – | ✔ | ✔ | ✔ | ✔ | – | Not checked |
 
-*Note: ◆ = delivered offshore in person (verified) and on Australian scope; ◇ = delivered offshore online only; ✔ = on current Australian scope (training.gov.au, 14 December 2026) but not verified offshore; – = not on scope; TBC = Bakers scope (FBP30521 or SIT31021) not yet checked on training.gov.au, to confirm; EV = also holds the Cert III in Automotive Electric Vehicle Technology (no score effect). Carpentry is counted on CPC30326, welding on MEM31925 and motor mechanics on AUR30620 (CQU's ◆ is for heavy diesel AUR31216) and Bakers on FBP30521 or SIT31021 (weight 0, no score effect). Australian scope does not establish that a provider will deliver in BSD City.*
+*Note: ◆ = delivered offshore in person (verified) and on Australian scope; ◇ = delivered offshore online only; ✔ = on current Australian scope (training.gov.au, 14 December 2026) but not verified offshore; – = not on scope; Not checked = Bakers scope (FBP30521 or SIT31021) not yet checked on training.gov.au, to be confirmed with each RTO; EV = also holds the Cert III in Automotive Electric Vehicle Technology (no score effect). Carpentry is counted on CPC30326, welding on MEM31925 and motor mechanics on AUR30620 (CQU's ◆ is for heavy diesel AUR31216) and Bakers on FBP30521 or SIT31021 (weight 0, no score effect). Australian scope does not establish that a provider will deliver in BSD City.*
 
 *Source: training.gov.au scope records (14 December 2026) and provider offshore-delivery evidence (row-level citations in table).*
 
@@ -1703,7 +1703,7 @@ Programmed (PERSOL Group, ~20,500 staff)<sup><a id="cite-278"></a>[[278]](#ref-2
 | --- | --- | --- | --- |
 | UNE Partnerships (Talent Connect / Binawan, Jakarta) | Cohorts of 20–25 nurses; 1,100 applicants for 25 places (cohort 2) | 16 confirmed (cohort 1, ARRCS); about 22 expected from cohort 2<sup>[[310]](#ref-310)</sup> | Aged care labour agreement<sup>[[308]](#ref-308)</sup> |
 | CQUniversity (Thiess, Balikpapan) | More than 1,600 apprentices since 1992 (completion above 95%); 2025 intake 54; about 2,000 applications a year<sup>[[176]](#ref-176)</sup> | Not reported; graduates mainly work for Thiess in Indonesia | Not reported |
-| Holmesglen (UMT English centre, 2014–2020, concluded; ongoing PT ODG / TSDC electrical trades facility, East Jakarta) | Over 10,000 English-centre graduates; teacher and electrotechnology training<sup>[[178]](#ref-178)</sup> | Not a work pipeline | – |
+| Holmesglen (Universitas Muhammadiyah Tangerang English centre, 2014–2020, concluded; ongoing PT ODG Technical Skill Development Centre electrical trades facility, East Jakarta) | Over 10,000 English-centre graduates; teacher and electrotechnology training<sup>[[178]](#ref-178)</sup> | Not a work pipeline | – |
 | Melbourne Polytechnic (Bali) | Not published | Not reported | – |
 
 *Note: Table F.3 covers the four Tier 1 providers with ongoing Indonesian campuses or centres. CDU TAFE (Tier 2) has no permanent Indonesian campus<sup>[[170]](#ref-170) [[169]](#ref-169)</sup>. Offshore delivery works; migration volume is not yet proven.*
@@ -1721,7 +1721,7 @@ Japan is the closest benchmark for the Talent Hub: it draws on the same Indonesi
 | **Japan benchmark** | | | |
 | Projected labour shortage, end FY2028 | ~259,000 | ~256,000 | ~360,000 |
 | Acceptance cap to end FY2028: SSW (i) only | 126,900 | 50,000 | 76,000 |
-| Acceptance cap to end FY2028: SSW (i) + ESD | 160,700 | 55,300 | 199,500 |
+| Acceptance cap to end FY2028: SSW (i) + Employment for Skill Development (ESD) | 160,700 | 55,300 | 199,500 |
 | Indonesian SSW (i) workers, June 2026 | 26,433 | 4,335 | 8,962 |
 | **Australian market** | | | |
 | Primary temporary skilled visa grants (2023–24)* | 8,000 | 4,780 | 4,210 |
@@ -1740,7 +1740,7 @@ Japan is the closest benchmark for the Talent Hub: it draws on the same Indonesi
 - **Program:** a published 6-month intensive curriculum (Japanese to JLPT level, work culture, caregiving practice, interview preparation; 480 practical hours for non-nursing intakes), about 9–12 months end-to-end.<sup>[[332]](#ref-332) [[329]](#ref-329)</sup>
 - **Scale:** more than 600 trainees sent to Japan by October 2025, 264 awaiting departure.<sup>[[330]](#ref-330)</sup>
 - **Cost to student:** about Rp 45 million (tuition, board, meals, flight), operator-reported.
-- **Routes:** Technical Intern Training and Specified Skilled Worker, up to 10 years in Japanese aged care.<sup>[[330]](#ref-330)</sup>
+- **Routes:** Technical Intern Training and SSW, up to 10 years in Japanese aged care.<sup>[[330]](#ref-330)</sup>
 - **Ownership and placement rates are unverified** (Appendix G.3).<sup>[[328]](#ref-328)</sup>
 
 Fuji Academy is the nearest working proof of the model this report proposes, and is marked on Figure 2.10.
@@ -1760,7 +1760,7 @@ Sources were captured between 25 November and 10 December 2026 with an analysis 
 | Home Affairs FOI releases (refusals 2023–25; overstayers June 2023)<sup>[[5]](#ref-5) [[6]](#ref-6) <a id="cite-10"></a>[[10]](#ref-10)</sup> | Refusal risk; Risk E2 | Not routinely published |
 | ACILA offshore split, to early 2025<sup>[[313]](#ref-313)</sup> | Employer offshore hiring | Latest public tally |
 | ABS Census 2021<sup>[[94]](#ref-94)</sup> | Indonesian factor | 2026 Census tables due in 2027 |
-| AIHW aged care workforce survey 2023<sup>[[123]](#ref-123)</sup> | Overseas-born share, vacancies | Latest edition |
+| Australian Institute of Health and Welfare (AIHW) aged care workforce survey 2023<sup>[[123]](#ref-123)</sup> | Overseas-born share, vacancies | Latest edition |
 | BP2MI placements 2024; BPS Sakernas Aug 2025; ILOSTAT 2024<sup>[[208]](#ref-208) [[198]](#ref-198) <a id="cite-224"></a>[[224]](#ref-224)</sup> | Indonesian supply | Published with one- to two-year lags |
 | Employer case studies and DAMA evidence, 2019–2025 | Appendix E | Re-verify during Wave 1 outreach |
 
@@ -1852,8 +1852,8 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Partn
 | **M4** | Single care partner dependency | ARRCS's Indonesian intake is tied to Talent Connect<sup>[[310]](#ref-310)</sup> | Medium | High | High (6) | Secure a second aged care agreement holder during Wave 1 outreach (by April 2027) | the Hub operator Employer Partnerships Lead |
 | **M5** | Reliance on time-limited agreements | Some DAMAs expire in 2027; South West DAMA endorsements move to the WA State DAMA<sup>[[15]](#ref-15) [[166]](#ref-166)</sup> | Medium | Medium | Medium (4) | Diversify employers; recheck the register before each wave | the Hub operator Employer Partnerships Lead |
 | **M6** | Employers may struggle to pay upfront costs | Aged care margins under pressure; sponsorship, levy and placement outlays<sup>[[314]](#ref-314) [[248]](#ref-248) [[213]](#ref-213)</sup> | High | Medium | High (6) | Prioritise stronger providers; stage employer payments; explore IA-CEPA Katalis co-funding; confirm funding at pilot funding confirmation (Section 4.3) | the Hub operator Project Lead; the Hub operator finance contact |
-| **M7** | Retention, regional housing and sponsor switching | 27% rural aged care turnover; regional rental shortages; 482 holders may switch sponsors within 180 days<sup><a id="cite-253"></a>[[253]](#ref-253) <a id="cite-246"></a>[[246]](#ref-246) <a id="cite-241"></a>[[241]](#ref-241) <a id="cite-243"></a>[[243]](#ref-243) <a id="cite-309"></a>[[309]](#ref-309) <a id="cite-109"></a>[[109]](#ref-109)</sup> | High | Medium | High (6) | On-hire sponsorship; staged employer payments (e.g. 40/30/30 with a 6–12 month replacement guarantee); housing, pastoral care and a 2-year path to permanent residence | Program Director; partner employers |
-| **M8** | Japan competes for the same workers | 26,433 Indonesian SSW caregivers; Fuji Academy in BSD City<sup>[[330]](#ref-330) [[221]](#ref-221)</sup> | High | Medium | High (6) | Compete on Australian Award pay (~A$71,800) and the 2-year path to permanent residence | Program Director |
+| **M7** | Retention, regional housing and sponsor switching | 27% rural aged care turnover; regional rental shortages; 482 holders may switch sponsors within 180 days<sup><a id="cite-253"></a>[[253]](#ref-253) <a id="cite-246"></a>[[246]](#ref-246) <a id="cite-241"></a>[[241]](#ref-241) <a id="cite-243"></a>[[243]](#ref-243) <a id="cite-309"></a>[[309]](#ref-309) <a id="cite-109"></a>[[109]](#ref-109)</sup> | High | Medium | High (6) | On-hire sponsorship; staged employer payments (e.g. 40/30/30 with a 6–12 month replacement guarantee); housing, pastoral care and a 2-year path to PR | Program Director; partner employers |
+| **M8** | Japan competes for the same workers | 26,433 Indonesian SSW caregivers; Fuji Academy in BSD City<sup>[[330]](#ref-330) [[221]](#ref-221)</sup> | High | Medium | High (6) | Compete on Australian Award pay (~A$71,800) and the 2-year path to PR | Program Director |
 | **M9** | Demand eases as the labour market cools | Unemployment 4.9% (October 2026); vacancies 31.2% below the May 2022 peak | Medium | Medium | Medium (4) | Focus on occupations in persistent shortage; review quarterly | the Hub operator Project Lead |
 | **M10** | Carer growth slows to 2030 | Growth slows from >10% to ~2% a year as NDIS cost growth is moderated | High | Medium | High (6) | Treat 61,100 new jobs as a conservative baseline; keep personal care workers (+13.8%) | the Hub operator Project Lead |
 | **M11** | Hospitality vacancies falling | Vacancies down 10.6% to 33,700<sup>[[95]](#ref-95)</sup>; industry growth below average | Medium | Medium | Medium (4) | Limit to kitchen roles with rising ads; target QLD, WA and VIC | the Hub operator Employer Partnerships Lead |
@@ -1881,7 +1881,7 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Partn
 | ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **E1** | Recruitment debt and worker exploitation | ABF ordered a NSW aged care provider to repay A$118,197 to 13 workers (Aug 2026); criminal liability for wage theft and modern slavery<sup>[[1]](#ref-1) <a id="cite-2"></a>[[2]](#ref-2) <a id="cite-119"></a>[[119]](#ref-119) <a id="cite-112"></a>[[112]](#ref-112) <a id="cite-28"></a>[[28]](#ref-28) <a id="cite-244"></a>[[244]](#ref-244)</sup> | Medium | Critical | Critical (8) | Employer Pays Principle; licensed P3MI only; audit the recruitment chain (Appendix D.3) | Program Director; P3MI partner; External Migration Counsel |
-| **E2** | Overstaying and cash work after arrival | About 1,800 Indonesian unlawful non-citizens (June 2023)<sup>[[10]](#ref-10) [[28]](#ref-28)</sup> | Low | Medium | Low (2) | Visa monitoring, pastoral care and a clear path to permanent residence | Partner employers; Program Director |
+| **E2** | Overstaying and cash work after arrival | About 1,800 Indonesian unlawful non-citizens (June 2023)<sup>[[10]](#ref-10) [[28]](#ref-28)</sup> | Low | Medium | Low (2) | Visa monitoring, pastoral care and a clear path to PR | Partner employers; Program Director |
 | **E3** | Fake recruiters using the project name | KP2MI removed 7,907 fake job ads in 2026<sup>[[322]](#ref-322) <a id="cite-321"></a>[[321]](#ref-321)</sup> | High | Medium | High (6) | One verified recruitment channel; published anti-scam warnings | Program Director |
 
 *Source: Project team risk assessment; evidence from government, regulatory, industry and media sources (row-level citations in tables).*
@@ -1890,10 +1890,10 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Partn
 
 Three pathways cover all ten feasible occupations. Benchmarks are in Appendix F.
 
-| Pathway | Occupations | Training and assessment | Work-experience requirement | Visa → permanent residence |
+| Pathway | Occupations | Training and assessment | Work-experience requirement | Visa → PR |
 | --- | --- | --- | --- | --- |
 | Care trainee (Figure I.1) | Aged and disabled carers; personal care workers | CHC33021 Cert III with 120 placement hours; CWA (A$595) or ANMAC (A$545); IELTS 5.0 overall | None after qualification | Aged care labour agreement 482 → 186 after 2 years |
-| Experienced worker (Figure I.2) | Kitchen: chefs, cooks, bakers and pastrycooks. Trades: welders, metal fitters, motor mechanics, carpenters, painters | Recognition of prior learning or trade test (AS/NZS ISO 9606 for welders); no 482 assessment for Indonesians; IELTS 5.0 each band | 12+ months' formal paid work in the last 5 years | Standard 482 or DAMA → 186 TRT after 2 years (or 494 → 191) |
+| Experienced worker (Figure I.2) | Kitchen: chefs, cooks, bakers and pastrycooks. Trades: welders, metal fitters, motor mechanics, carpenters, painters | RPL or trade test (AS/NZS ISO 9606 for welders); no 482 assessment for Indonesians; IELTS 5.0 each band | 12+ months' formal paid work in the last 5 years | Standard 482 or DAMA → 186 TRT after 2 years (or 494 → 191) |
 | Trainee to skilled (Figure I.3) | Cooks, welders and painters, where employers accept trainees | Cert III at BSD City; IELTS preparation | 12+ months' genuine, market-paid employment with verifiable payroll, e.g. at potential affiliated industrial and hospitality businesses operating divisions (subject to subsidiary agreement); independent legal check | Standard 482 or DAMA → 186 TRT |
 
 *Source: Authors' pathway synthesis (§2.2–2.3; Appendices C and F).*
@@ -1908,7 +1908,7 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | **Kitchen** | Cooks | SIT30821; A$0 TRA | 1+ yr; 3 yrs | 482 / DAMA → 186 / 494 |
 | | Chefs | SIT40521 Cert IV; A$0 TRA | 1+ yr supervisory; 3 yrs | 482 → 186 TRT |
 | | Bakers and Pastrycooks (from 2028) | FBP30521 or SIT31021<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>; A$0 for 482<sup>[[103]](#ref-103)</sup>; A$795 TRA MSA for 494 / 186 Direct Entry<sup>[[82]](#ref-82)</sup> | 1+ yr; 3 yrs | 482 / labour agreement or DAMA → 186 TRT or 494 |
-| **Trades** | Metal Fitters, Welders | MEM30219 (RPL) or MEM31925 + ISO 9606 test; A$0 TRA | 1+ yr; 3 yrs | 482 / on-hire LA → 186 TRT or 494 → 191 |
+| **Trades** | Metal Fitters, Welders | MEM30219 (RPL) or MEM31925 + ISO 9606 test; A$0 TRA | 1+ yr; 3 yrs | 482 / on-hire labour agreement → 186 TRT or 494 → 191 |
 | | Carpenters, Painters | CPC30326 (+ timber-framing bridging) or CPC30620; White Card; A$0 TRA | 1+ yr; 3 yrs | 482 / 494 (DAMA for painters) → 186 or 191 |
 | | Motor Mechanics | AUR30620 or diesel RPL; A$0 TRA | 1+ yr; 3 yrs | 482 → 186 TRT |
 
@@ -1979,22 +1979,21 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | AQF | Australian Qualifications Framework: Australia's national system of regulated qualifications (Certificate I–IV, Diploma, Degree) |
 | AS/NZS ISO 9606 | The standard used to test and qualify welders, which Australian employers usually require |
 | ASQA | Australian Skills Quality Authority: national VET regulator |
-| AUKUS | Australia–United Kingdom–United States security partnership, under which a submarine construction yard is being built at Osborne, South Australia |
 | Blue-collar (Section 1 definition) | Physical, technical and operational roles that do not require a degree: ANZSCO major groups 3, 4, 7 and 8 at skill levels 2 to 5, with nurses excluded. The same universe is used by the occupation funnel in Section 2 |
 | BNSP | Badan Nasional Sertifikasi Profesi: Indonesia's national professional certification agency |
-| BP2MI | Former name of KP2MI (see KP2MI) |
+| BP2MI | Badan Pelindungan Pekerja Migran Indonesia (Indonesian Migrant Workers Protection Agency): former name of KP2MI (see KP2MI) |
 | BPJS | Badan Penyelenggara Jaminan Sosial (*BPJS Ketenagakerjaan*): Indonesia's mandatory social-security agency covering work-accident (`JKK`), death (`JKm`) and old-age (`JHT`) protection for formal employees and placed migrant workers (Law 18/2017 Art. 5) |
 | BPS | Badan Pusat Statistik: Statistics Indonesia |
-| CALD | Culturally and linguistically diverse |
+| Care, Kitchen and Trades streams | The Talent Hub's three training streams. Care: see Care stream. Kitchen (chefs, cooks, bakers/pastrycooks) and Trades require Cert III/IV plus 1+ year of documented paid work, with entry via the experienced-worker pathway or trainee pathway |
 | Care minutes | The mandatory minimum amount of direct care per resident in residential aged care, in place since October 2023 |
 | Care stream | Talent Hub care stream (Aged and Disabled Carers, Personal Care Workers; Cert III suffices with no prior paid work) |
 | CEDA | Committee for Economic Development of Australia |
 | Certificate III | A vocational qualification at level 3 of the Australian Qualifications Framework; the entry qualification for most trades and care roles |
 | Clear / on balance | The two confidence levels JSA gives a shortage rating. "Clear" means the evidence is strong; "on balance" means it is close to the threshold |
-| Community Work Australia | Skills assessor for Aged or Disabled Carers (formerly ACWA) |
 | CRICOS | Commonwealth Register of Institutions and Courses for Overseas Students |
 | CSIT | Core Skills Income Threshold: minimum salary for most 482 nominations (A$79,423 from 1 July 2026) |
 | CSOL | Core Skills Occupation List: occupations eligible for the Core Skills stream of the subclass 482 visa |
+| CWA | Community Work Australia: skills assessor for Aged or Disabled Carers (formerly ACWA) |
 | DAMA | Designated Area Migration Agreement: a regional agreement that widens visa access for listed occupations |
 | DEWR | Department of Employment and Workplace Relations |
 | D-HUB | BSD City's special economic zone for digital and education activities (Government Regulation 38/2024) |
@@ -2003,43 +2002,33 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | EPS | Employment Permit System: South Korea's government-to-government formal industrial work visa program |
 | ESD | Employment for Skill Development (*Ikusei Shuro*): Japan's trainee work visa program launching April 2027 |
 | EV | Electric vehicle |
-| Experience gap | A shortage driver where applicants exist but lack the experience employers require; JSA calls it the *suitability gap* (see Shortage drivers) |
 | Experienced-worker pathway | Kitchen and Trades stream entry route for experienced workers (RPL + gap training + verified pay evidence) |
-| FDH | Foreign domestic helper (Hong Kong Immigration Department classification for live-in household workers) |
+| Experience gap | A shortage driver where applicants exist but lack the experience employers require; JSA calls it the *suitability gap* (see Shortage drivers) |
+| FNQ | Far North Queensland, the region covered by the Far North Queensland DAMA |
 | FOI | Freedom of Information: statutory mechanism under which Home Affairs releases unpublished visa refusal and grant statistics |
 | GDP | Gross domestic product |
-| HIA | Housing Industry Association |
-| Home Care Packages | The former in-home aged care program, replaced by Support at Home in November 2025 |
-| HRWL | High Risk Work Licence: Australian state-issued licence required for high-risk construction and industrial tasks (e.g. scaffolding, rigging, dogging, crane operation), assessed and issued onshore in Australia |
+| High Risk Work Licence | Australian state-issued licence required for high-risk construction and industrial tasks (e.g. scaffolding, rigging, dogging, crane operation), assessed and issued onshore in Australia |
 | IA-CEPA | Indonesia–Australia Comprehensive Economic Partnership Agreement |
 | IELTS | International English Language Testing System |
 | IGR | Intergenerational Report: the Australian Government's long-term projections of the economy and budget (latest 2023) |
+| IMMI 18/039 | Home Affairs legislative instrument listing the passport holders who must pass a mandatory skills assessment for a Subclass 482 visa; Indonesian passport holders are not listed |
 | Indonesian factor | Indonesia-born share of an occupation divided by the Indonesia-born share of all employed workers in Australia (0.44%); 1.0 is average (§1.4) |
-| IVI | Internet Vacancy Index: JSA's monthly count of online job ads from major online job boards, published as a three-month moving average |
+| IVI | Internet Vacancy Index: JSA's monthly count of online job ads from major online job boards, published as a three-month average |
 | JSA | Jobs and Skills Australia |
-| KBJI | Klasifikasi Baku Jabatan Indonesia: Indonesia's standard occupation classification |
 | KBLI | Klasifikasi Baku Lapangan Usaha Indonesia: Indonesia's standard business classification, used for licensing |
-| KEK | Kawasan Ekonomi Khusus: Indonesian special economic zone |
-| Kitchen and Trades streams | Talent Hub streams for chefs, cooks, bakers/pastrycooks and trades (requires Cert III/IV plus 1+ year of documented paid work; entry via experienced-worker pathway or trainee pathway) |
 | KP2MI | Kementerian Pelindungan Pekerja Migran Indonesia: Ministry for the Protection of Indonesian Migrant Workers (formerly BP2MI) |
+| KUR PMI | Kredit Usaha Rakyat for Pekerja Migran Indonesia: Indonesia's government-subsidised people's business credit for migrant workers (up to Rp 100 million at 6% a year) |
 | Labour Account | ABS dataset of filled jobs and vacancies by industry and state. It counts jobs rather than people, so a person with two jobs is counted twice |
 | Labour agreement | An agreement between an employer or industry and the Australian Government that allows sponsorship outside the standard occupation lists |
-| LMT | Labour market testing: advertising a job in Australia before nominating an overseas worker |
-| LPJK | Lembaga Pengembangan Jasa Konstruksi: Indonesia's construction services board, which registers certified construction workers |
+| Labour market testing | Advertising a job in Australia before nominating an overseas worker |
 | LPK | Lembaga Pelatihan Kerja: Indonesian job training institute; can register as a sending organisation for Japan |
 | MD 121/122 | Ministerial Directions 121 and 122, which set the order of visa processing from 19 September 2026 |
-| MDW | Migrant domestic worker (Singapore Ministry of Manpower classification for live-in household workers) |
 | MILA | Meat Industry Labour Agreement |
-| MISA | Manufacturing Industry Skills Alliance |
 | MoU | Memorandum of Understanding: formal agreement between parties (e.g. the tripartite employer–union MoU required before ACILA lodgement) |
 | MSA | TRA Migration Skills Assessment (documents only, A$795) |
 | MTA | Motor Trades Association (state automotive industry bodies) |
-| NCVER | National Centre for Vocational Education Research |
 | NDIS | National Disability Insurance Scheme |
 | NEET | Not in employment, education or training |
-| NOM | Net Overseas Migration: the net gain or loss of population through immigration to and emigration from Australia |
-| NOSC | New Overseas Student Commencements: annual provider-level cap on new international student commencements in Australia, from which eligible transnational VET programs are exempt (Appendix D.1) |
-| NPWP | Nomor Pokok Wajib Pajak: Indonesian tax number |
 | Offshore Technical Skills Record | The outcome of a TRA offshore assessment for licensed trades such as electricians and plumbers. It allows a provisional licence, with supervised work and gap training needed before a full licence |
 | OSAP | TRA Offshore Skills Assessment Program: a practical offshore assessment. Licence-free trades (e.g. carpenters, painters) receive an Australian Certificate III; licensed trades (electricians, plumbers) receive an Offshore Technical Skills Record |
 | OSCA | Occupation Standard Classification for Australia (2024), the ABS classification replacing ANZSCO. In this report, OSCA roles are shown only as detail under ANZSCO unit groups |
@@ -2047,7 +2036,6 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | OSS | Online Single Submission: Indonesia's business licensing system |
 | P3MI | Licensed Indonesian migrant worker placement company |
 | PALM | Pacific Australia Labour Mobility scheme |
-| PCA | Personal Care Assistant (ANZSCO 423313): direct care worker in aged care and health settings |
 | PR | Permanent residence (e.g. Subclass 186 Employer Nomination Scheme permanent visa) |
 | Retention gap | A shortage driver where qualified workers leave their occupation (see Shortage drivers) |
 | RPL | Recognition of prior learning |
@@ -2055,22 +2043,20 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | SAF | Skilling Australians Fund levy, paid by sponsoring employers |
 | Sakernas | Survei Angkatan Kerja Nasional: Indonesia's national labour force survey |
 | SBS | Standard Business Sponsorship: Home Affairs approval required for an Australian employer to sponsor Subclass 482 workers (valid 5 years) |
-| SDE | Skills Development Exchange: IA-CEPA workplace-based exchange pilot allowing up to 12-month placements in seven eligible sectors |
 | SEZ | Special Economic Zone (Indonesian: KEK, *Kawasan Ekonomi Khusus*), such as BSD City's D-HUB SEZ |
 | Shortage drivers | JSA's three causes of shortage: the training gap (too few people qualify), the retention gap (qualified workers leave) and the experience gap (applicants lack the experience employers want) |
 | SIP2MI | *Surat Izin Perekrutan Pekerja Migran Indonesia*: per-cohort recruitment permit issued by KP2MI to a licensed P3MI under PP 59/2021 |
 | SIP3MI | *Surat Izin Perusahaan Penempatan Pekerja Migran Indonesia*: Indonesian migrant-worker placement company licence under Law 18/2017 |
 | Skill level | ANZSCO's five-level scale of the qualification or experience an occupation needs, from 1 (bachelor degree or higher) to 5 (Certificate I or secondary school) |
+| Skills Development Exchange | IA-CEPA workplace-based exchange pilot allowing up to 12-month placements in seven eligible sectors |
 | SMA / SMK | General / vocational senior high school |
-| SO | Sending organisation: an Indonesian body approved to send workers to Japan |
 | SSW | Specified Skilled Worker: Japan's work visa program for skilled foreign workers |
 | Subclass 482 | Skills in Demand visa: Australia's main temporary employer-sponsored work visa |
 | Support at Home | The Australian Government's in-home aged care program, which replaced Home Care Packages in November 2025 |
 | TAC | Training Accreditation Council (WA VET regulator) |
 | TAFE | Technical and Further Education: Australia's public vocational training providers |
-| Three-month moving average | The average of the latest three months, used to smooth out one-off swings in monthly job ad counts |
-| TNV | Total New Vacancies: Jobs and Skills Australia's estimate of monthly total new job vacancies at the 2-digit ANZSCO level (§1.4; Appendix A.7) |
-| TPT | Tingkat Pengangguran Terbuka: open unemployment rate |
+| Three-month average | The average of the latest three months, used to smooth out one-off swings in monthly job ad counts |
+| Total New Vacancies | Jobs and Skills Australia's estimate of monthly total new job vacancies at the 2-digit ANZSCO level (Appendix A.7) |
 | TRA | Trades Recognition Australia: assesses overseas trade qualifications |
 | Trainee pathway | Kitchen and Trades stream entry route for trainees (full Cert III + at least 1 year of documented paid work) |
 | Training gap | A shortage driver where too few people start and complete the relevant qualification (see Shortage drivers) |
@@ -2078,7 +2064,6 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 | TSMIT | Temporary Skilled Migration Income Threshold: minimum salary threshold for Subclass 494 regional nominations (A$79,423 from 1 July 2026, aligned with the CSIT for Subclass 482) |
 | Unit group | The 4-digit level of ANZSCO (e.g. Aged and Disabled Carers, 4231), used as the standard occupation level in this report |
 | VET | Vocational education and training |
-| VOC | Verification of competency: on-site operator check |
 | VRQA | Victorian Registration and Qualifications Authority |
 | White Card | Mandatory Australian construction safety induction<sup><a id="cite-161"></a>[[161]](#ref-161)</sup> |
 

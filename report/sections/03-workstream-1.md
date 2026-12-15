@@ -1,6 +1,6 @@
 ## 1. Australian labour market and workforce demand
 
-This section identifies where Australian blue-collar shortages are large, lasting and reachable: the labour market (1.1), four priority industries (1.2), states (1.3), ranked occupations (1.4) and qualifications (1.5). Section 2 tests whether Indonesian workers can reach these jobs. Scope and data sources are in Appendix A.0.
+This section identifies where Australian blue-collar shortages are large, lasting and reachable: the labour market (1.1), four priority industries (1.2), states (1.3), ranked occupations (1.4) and qualifications (1.5). Section 2 tests whether Indonesian workers can reach these jobs. Scope and data sources are in Appendix A.0; occupations follow the Australian and New Zealand Standard Classification of Occupations (ANZSCO).
 
 ### 1.1 Australian labour market overview
 
@@ -9,15 +9,15 @@ This section identifies where Australian blue-collar shortages are large, lastin
 | Indicator | Value |
 |---|---|
 | Unemployment rate, October 2026 (seasonally adjusted) | 4.9%, highest since October 2021 (employment −43,500; participation 66.6%) |
-| ABS job vacancies, August 2026 | 325,000, 31.2% below the May 2022 peak |
+| Australian Bureau of Statistics (ABS) job vacancies, August 2026 | 325,000, 31.2% below the May 2022 peak |
 | Online job ads, October 2026 | 220,012 (−0.6% on October 2025) |
-| Occupations in national shortage, 2026 OSL | 279 (about 27% of 1,021 assessed), down from 36% in 2023 |
+| Occupations in national shortage, 2026 Occupation Shortage List (OSL) | 279 (about 27% of 1,021 assessed), down from 36% in 2023 |
 | Vacancy fill rate, shortage vs other occupations, 2026 | 57% vs 78% |
-| Old-age dependency ratio (2023 IGR) | 26.6, rising to about 38 by 2062–63 |
+| Old-age dependency ratio, 2023 Intergenerational Report (IGR) | 26.6, rising to about 38 by 2062–63 |
 | Primary 482 visa grants to Indonesian citizens | 685 (2023–24) to 1,311 (2025–26) |
 | Indonesia-born population, 30 June | 92,720 (2021) to 128,140 (2025) |
 
-*Source: ABS, Labour Force, Australia, October 2026; ABS, Job Vacancies, Australia, August 2026; JSA, Internet Vacancy Index, October 2026; JSA, 2026 Occupation Shortage List and Shortage Drivers Report; Commonwealth of Australia, 2023 Intergenerational Report; Department of Home Affairs, BP0014; ABS, Australia's Population by Country of Birth<sup><a id="cite-98"></a>[[98]](#ref-98) <a id="cite-95"></a>[[95]](#ref-95) <a id="cite-73"></a>[[73]](#ref-73) <a id="cite-77"></a>[[77]](#ref-77) <a id="cite-68"></a>[[68]](#ref-68) <a id="cite-128"></a>[[128]](#ref-128) <a id="cite-3"></a>[[3]](#ref-3) <a id="cite-93"></a>[[93]](#ref-93)</sup>.*
+*Source: ABS, Labour Force, Australia, October 2026; ABS, Job Vacancies, Australia, August 2026; Jobs and Skills Australia (JSA), Internet Vacancy Index (IVI), October 2026; JSA, 2026 OSL and Shortage Drivers Report; Commonwealth of Australia, 2023 IGR; Department of Home Affairs, BP0014; ABS, Australia's Population by Country of Birth<sup><a id="cite-98"></a>[[98]](#ref-98) <a id="cite-95"></a>[[95]](#ref-95) <a id="cite-73"></a>[[73]](#ref-73) <a id="cite-77"></a>[[77]](#ref-77) <a id="cite-68"></a>[[68]](#ref-68) <a id="cite-128"></a>[[128]](#ref-128) <a id="cite-3"></a>[[3]](#ref-3) <a id="cite-93"></a>[[93]](#ref-93)</sup>.*
 
 **Shortages are structural.** 127 occupations have been in shortage on every list from 2021 to 2026, and 54% of them are technicians and trades workers. JSA identifies three causes<sup>[[68]](#ref-68)</sup>:
 - **Training gap:** too few people complete the qualification, the main driver for carpenters (74%) and plumbers (79%).
@@ -30,7 +30,7 @@ Shortage-occupation employers report more recruitment difficulty (54% against 36
 
 **Employers already rely on overseas-born workers.** About 51% of residential aged care employees were born overseas<sup><a id="cite-123"></a>[[123]](#ref-123)</sup>, and 99% of 2025–26 carer 482 visas went through labour agreements<sup>[[3]](#ref-3)</sup>. In manufacturing, 39.8% of workers were born overseas (34.2% in 2016), and employers held 14,233 sponsored 482 workers in September 2026, 3.5 times the 2022 level<sup><a id="cite-97"></a>[[97]](#ref-97) <a id="cite-235"></a>[[235]](#ref-235) [[3]](#ref-3)</sup>.
 
-**Demand will intensify.** CEDA estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>, and the population aged 70 and over will rise by about 2.3 million (67.8%) between 2024 and 2044<sup><a id="cite-234"></a>[[234]](#ref-234)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
+**Demand will intensify.** The Committee for Economic Development of Australia (CEDA) estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>, and the population aged 70 and over will rise by about 2.3 million (67.8%) between 2024 and 2044<sup><a id="cite-234"></a>[[234]](#ref-234)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
 
 **Domestic supply cannot close the gap quickly.** Only 59.4% of 2019 construction apprentices finished within six years, and numbers in training fell 6.7% in 2025<sup><a id="cite-143"></a>[[143]](#ref-143) <a id="cite-144"></a>[[144]](#ref-144)</sup>. Training gaps can be filled directly by experienced overseas workers who meet Australian standards; experience gaps require candidates with several years of experience (§2.2.3).
 
@@ -46,29 +46,29 @@ Six candidate industries were screened on four criteria:
 
 | Industry | Workforce scale | Outlook | Sponsored pathway for Indonesians | Talent Hub fit | Result |
 |---|---|---|---|---|---|
-| Healthcare and aged care | Strong: ~639,000 blue-collar | Strong: +9.9% to 2030 | Strong: Aged Care Industry Labour Agreement | Strong: Cert III in 6–12 months | **Lead industry** |
-| Construction | Strong: 1.37 million | Strong: +6.9% to 2030; +11.9% to 2035 | Strong: standard 482; TRA OSAP/MSA for PR | Partial: licensing limits electricians and plumbers | **Strong, phased** |
-| Manufacturing | Strong: ~463,000 blue-collar | Partial: +4.9% to 2030; +11.7% to 2035 | Strong: standard 482; TRA MSA for PR | Strong: RPL and pre-departure weld testing | **Go, focused scope** |
-| Hospitality | Strong: 967,200 | Partial: +3.5% to 2030; +10% to 2035 | Strong: standard 482 for chefs and cooks; DAMA concessions | Strong: 1-year Cert III or experienced-worker pathway for chefs | **Moderate** |
-| Meat processing | Weak: ~35,000 | Weak: flat or shrinking | Partial: Meat Industry Labour Agreement (2 years' experience); PALM supplies ~1/3 | Partial: mainly process roles | Excluded |
-| Agriculture and horticulture | Partial: 245,900 (4.8% below 3-year average) | Weak: hours falling | Weak: 462 visa dominates; narrow Horticulture LA | Weak: seasonal work | Excluded |
+| Healthcare and aged care | Strong: ~639,000 blue-collar | Strong: +9.9% to 2030 | Strong: Aged Care Industry Labour Agreement (ACILA) | Strong: Cert III in 6–12 months | **Lead industry** |
+| Construction | Strong: 1.37 million | Strong: +6.9% to 2030; +11.9% to 2035 | Strong: standard 482; Trades Recognition Australia (TRA) Offshore Skills Assessment Program (OSAP) or Migration Skills Assessment (MSA) for permanent residence (PR) | Partial: licensing limits electricians and plumbers | **Strong, phased** |
+| Manufacturing | Strong: ~463,000 blue-collar | Partial: +4.9% to 2030; +11.7% to 2035 | Strong: standard 482; TRA MSA for PR | Strong: recognition of prior learning (RPL) and pre-departure weld testing | **Go, focused scope** |
+| Hospitality | Strong: 967,200 | Partial: +3.5% to 2030; +10% to 2035 | Strong: standard 482 for chefs and cooks; Designated Area Migration Agreement (DAMA) concessions | Strong: 1-year Cert III or experienced-worker pathway for chefs | **Moderate** |
+| Meat processing | Weak: ~35,000 | Weak: flat or shrinking | Partial: Meat Industry Labour Agreement (MILA), 2 years' experience; Pacific Australia Labour Mobility (PALM) scheme supplies ~1/3 | Partial: mainly process roles | Excluded |
+| Agriculture and horticulture | Partial: 245,900 (4.8% below 3-year average) | Weak: hours falling | Weak: 462 visa dominates; narrow Horticulture labour agreement | Weak: seasonal work | Excluded |
 
-*Source: JSA, Labour Force Trending (February 2026); JSA, Employment Projections (May 2025–May 2035); DAFF/ABARES, Australian Agricultural Labour Factsheet (July 2026); IBISWorld, Meat Processing in Australia (C1111, 2025); Oxford Economics Australia for AMPC (2026); Home Affairs; team screening<sup>[[74]](#ref-74) <a id="cite-72"></a>[[72]](#ref-72) <a id="cite-129"></a>[[129]](#ref-129) <a id="cite-277"></a>[[277]](#ref-277) <a id="cite-255"></a>[[255]](#ref-255)</sup>. Healthcare covers ANZSIC 84, 85, 86 and 879, excluding child care. Standard 482 carries no mandatory skills assessment for Indonesians.*
+*Source: JSA, Labour Force Trending (February 2026); JSA, Employment Projections (May 2025–May 2035); DAFF/ABARES, Australian Agricultural Labour Factsheet (July 2026); IBISWorld, Meat Processing in Australia (C1111, 2025); Oxford Economics Australia for AMPC (2026); Home Affairs; team screening<sup>[[74]](#ref-74) <a id="cite-72"></a>[[72]](#ref-72) <a id="cite-129"></a>[[129]](#ref-129) <a id="cite-277"></a>[[277]](#ref-277) <a id="cite-255"></a>[[255]](#ref-255)</sup>. Healthcare covers Australian and New Zealand Standard Industrial Classification (ANZSIC) 84, 85, 86 and 879, excluding child care. Standard 482 carries no mandatory skills assessment for Indonesians.*
 
 **Why not meat processing or agriculture?** Meat processing employment is projected to fall 5–6% to 2030<sup>[[72]](#ref-72)</sup> and slaughterers are not in shortage, though industry modelling points to replacement demand<sup>[[277]](#ref-277) [[255]](#ref-255)</sup>. In agriculture, hours have eased as farms automate<sup>[[129]](#ref-129)</sup> and entry-level work is mostly seasonal (§2.2.8).
 
 #### 1.2.1 Healthcare
 
-> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Carers are in shortage, and the lead recommendation is aged and disabled carers through the Aged Care Industry Labour Agreement.
+> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Carers are in shortage, and the lead recommendation is aged and disabled carers through the ACILA.
 
 ![Figure 1.2: Aged and disabled carer employment and annual growth, 2016 to 2030](../figures/ws1/fig_ws1_carer_trend.png)
 
 *Note: Figure 1.2 plots all-industry carer employment (376,300); the 326,700 healthcare-sector count applies the 86.8% working in healthcare.*
 
-- **Size:** A$265.2 billion in gross value added in 2025–26 (9.0% of GDP)<sup><a id="cite-92"></a>[[92]](#ref-92)</sup>. Of about 639,000 blue-collar workers (573,700 direct care, 65,400 indirect support; a cross-check gives 597,000), carers are over half<sup>[[94]](#ref-94) [[74]](#ref-74)</sup>.
+- **Size:** A$265.2 billion in gross value added in 2025–26, 9.0% of gross domestic product (GDP)<sup><a id="cite-92"></a>[[92]](#ref-92)</sup>. Of about 639,000 blue-collar workers (573,700 direct care, 65,400 indirect support; a cross-check gives 597,000), carers are over half<sup>[[94]](#ref-94) [[74]](#ref-74)</sup>.
 - **Demand:** 54,300 ABS vacancies in August 2026 (−1.8% year on year) and about 10,000 direct-care ads<sup>[[95]](#ref-95) [[73]](#ref-73)</sup>, which understate demand: aged care providers alone reported about 43,000 vacancies in March 2023<sup>[[123]](#ref-123)</sup>.
 - **Shortages:** three of the four carer roles are in national shortage ("on balance"); nursing support and personal care workers are not, so their case rests on growth and care-minutes rules<sup>[[77]](#ref-77)</sup>.
-- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the NDIS rollout ends and NDIS cost growth is capped at 8% a year<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
+- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the National Disability Insurance Scheme (NDIS) rollout ends and NDIS cost growth is capped at 8% a year<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
 - **Regions:** NSW (187,900), Victoria (152,400) and Queensland (146,200) hold three-quarters of the workforce and new jobs; growth to 2035 is fastest in WA, Victoria and Queensland (Figure 1.9).
 
 | Occupation (ANZSCO) | Online ads, Oct 2026 | Shortage rating (2026 OSL) | JSA growth to May 2030 | New healthcare jobs to May 2030 |
@@ -80,7 +80,7 @@ Six candidate industries were screened on four criteria:
 | Indirect support roles (10 unit groups) | 10,681 | Mostly not rated | +2.1% | 1,300 |
 | **Total, 21 unit groups** | **20,697** | | **+9.9%** | **61,100** |
 
-*Source: JSA, Internet Vacancy Index, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion Excel Data Pack (the companion data pack, Tab 2, AU Demand Table 15).*
+*Source: JSA, IVI, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion Excel Data Pack (the companion data pack, Tab 2, AU Demand Table 15).*
 
 - **Qualifications and costs:** the entry qualification is the Certificate III in Individual Support (CHC33021), typically 6 to 12 months including a 120-hour placement<sup><a id="cite-37"></a>[[37]](#ref-37)</sup>. International fees run A$5,200 to A$13,455 (mean A$9,156, about Rp 112 million)<sup><a id="cite-188"></a>[[188]](#ref-188)</sup>; Indonesian delivery fees will differ.
 
@@ -90,14 +90,14 @@ Six candidate industries were screened on four criteria:
 | --- | --- | --- |
 | Work visa application<sup><a id="cite-21"></a>[[21]](#ref-21)</sup> | 4,015 | 4,015 |
 | Employer nomination<sup><a id="cite-248"></a>[[248]](#ref-248)</sup> | 330 | 330 |
-| Skilling Australians Fund levy (A$1,200 or A$1,800 a year by turnover)<sup>[[248]](#ref-248)</sup> | 2,400–3,600 | 4,800–7,200 |
-| Skills assessment: A$595 CWA (carers) or A$545 ANMAC (nursing support)<sup><a id="cite-228"></a>[[228]](#ref-228) <a id="cite-226"></a>[[226]](#ref-226)</sup> | 545–595 | 545–595 |
+| Skilling Australians Fund (SAF) levy (A$1,200 or A$1,800 a year by turnover)<sup>[[248]](#ref-248)</sup> | 2,400–3,600 | 4,800–7,200 |
+| Skills assessment: A$595 Community Work Australia (CWA) for carers or A$545 Australian Nursing and Midwifery Accreditation Council (ANMAC) for nursing support<sup><a id="cite-228"></a>[[228]](#ref-228) <a id="cite-226"></a>[[226]](#ref-226)</sup> | 545–595 | 545–595 |
 | **Total** | **7,290–8,540** | **9,690–12,140** |
 
 *Source: Home Affairs charges; skills-assessor fee schedules. Excludes tuition<sup>[[188]](#ref-188)</sup>, English testing (~A$350), medical and police checks, health cover and travel; labour agreements cost nothing to request<sup>[[248]](#ref-248)</sup>.*
 
 - **Indonesian workforce:** Indonesia-born workers are about 0.44% of the healthcare blue-collar workforce (2,794 of 639,042 in the February 2026 estimate; 0.45% at the 2021 Census); WA stands out at about 0.95%<sup>[[94]](#ref-94)</sup>. Indonesians receive under 0.5% of healthcare-sponsored 482 visas, against 11.1% for the Philippines (§2.1.3).
-- **Verdict: lead industry.** Lead with aged and disabled carers through the Aged Care Industry Labour Agreement (§2.2.4), benchmark against the Philippines on English and placement support, and plan for demand beyond 2030.
+- **Verdict: lead industry.** Lead with aged and disabled carers through the ACILA (§2.2.4), benchmark against the Philippines on English and placement support, and plan for demand beyond 2030.
 
 #### 1.2.2 Construction
 
@@ -143,9 +143,9 @@ Six candidate industries were screened on four criteria:
 | Online ads, Oct 2026 (change on Oct 2025) | 3,007 (+1.6%) | 1,669 (+13.4%) | 449 (+7.7%) | 297 (−10.6%) |
 | Fit for Indonesian workers | Strong | Strong | Good | Moderate |
 
-*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, Internet Vacancy Index, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries.*
+*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, IVI, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries.*
 
-- **Qualifications and costs:** the Australian Certificate III costs about A$15,400 to A$26,800 (§1.5), but Talent Hub graduates with an Australian RTO-issued Certificate III (and Indonesian passport holders under IMMI 18/039) pay A$0 for a Subclass 482 skills assessment and the 482 → 186 TRT pathway; the A$795 TRA Migration Skills Assessment applies only to Direct Entry 186 or Subclass 494 (Appendix C).
+- **Qualifications and costs:** the Australian Certificate III costs about A$15,400 to A$26,800 (§1.5), but Talent Hub graduates with a Certificate III from an Australian registered training organisation (RTO), and Indonesian passport holders generally (not listed in the Home Affairs instrument IMMI 18/039), pay A$0 for a Subclass 482 skills assessment and the 482 → 186 Temporary Residence Transition (TRT) pathway; the A$795 TRA MSA applies only to Direct Entry 186 or Subclass 494 (Appendix C).
 - **Indonesian workforce:** the largest foothold is baking, with 383 Indonesia-born bakers and pastrycooks at the 2021 Census, an Indonesian factor of 3.31×<sup>[[94]](#ref-94)</sup>. In sponsored migration the Philippines dominates (63.9% of welder visas, 29.6% of manufacturing visas) against 1.4% for Indonesia (§2.1.3).
 - **Verdict: go, with a focused scope.** Fitters and welders in Queensland and WA, bakers in NSW and Victoria, trained and certified before departure; avoid general factory work, which is not in shortage and has weak visa pathways.
 
@@ -170,9 +170,9 @@ Six candidate industries were screened on four criteria:
 | Cooks (3514) | 30,700 | 1,302 (+12.3%) | 4.2 | Clear (3) |
 | Bakers and Pastrycooks (3511) | 34,238 | 449 (+7.7%) | 1.3 | Clear (3) |
 
-*Source: JSA occupation profiles, February 2026; JSA, Internet Vacancy Index, October 2026; JSA, 2026 OSL<sup>[[75]](#ref-75) [[73]](#ref-73) [[77]](#ref-77)</sup>. Ads per 100 employed uses the October 2026 three-month average. About 46.5% of pastrycooks work in manufacturing (§1.2.3).*
+*Source: JSA occupation profiles, February 2026; JSA, IVI, October 2026; JSA, 2026 OSL<sup>[[75]](#ref-75) [[73]](#ref-73) [[77]](#ref-77)</sup>. Ads per 100 employed uses the October 2026 three-month average. About 46.5% of pastrycooks work in manufacturing (§1.2.3).*
 
-- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.5 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. TAFE International WA charges A$16,890 plus materials for commercial cookery<sup><a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
+- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.5 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. Western Australia's public Technical and Further Education (TAFE) provider, TAFE International WA, charges A$16,890 plus materials for commercial cookery<sup><a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
 - **Indonesian workforce:** 16% of employed Indonesia-born people work in accommodation and food services, against the industry's 6.5% share of all employment, though they are only about 1% of its workforce<sup>[[94]](#ref-94)</sup>. Kitchens are Indonesia's largest sponsored corridor: 268 chef and 52 cook visas in 2024–25 (§2.1.1)<sup>[[11]](#ref-11)</sup>.
 - **Verdict: moderate.** Prioritise cooks, chefs (skill level 2 and the largest kitchen occupation; §2.2.5) and pastrycooks in Queensland, WA and Victoria, using the Indonesian presence to ease settlement and offshore delivery to control training costs.
 
@@ -191,10 +191,10 @@ Six candidate industries were screened on four criteria:
 | Manufacturing | QLD, WA (metal); NSW, VIC (food and furniture) | QLD and WA hold 55% of focus-trade ads but 29% of jobs; WA has 13% of all ads but 31% of welder and 28% of metal fitter ads |
 | Hospitality | QLD, WA, VIC | 66.1% of national hospitality vacancies with 56.8% of jobs |
 
-*Source: §1.2; JSA, Internet Vacancy Index, October 2026<sup>[[73]](#ref-73)</sup>; state tables in Appendix B and the Data Pack. For cooks and chefs WA's share of ads (12–13%) matches its share of all ads; for aged and personal carers it is lower (6–8%, against 12.8% across all 21 blue-collar healthcare groups).*
+*Source: §1.2; JSA, IVI, October 2026<sup>[[73]](#ref-73)</sup>; state tables in Appendix B and the Data Pack. For cooks and chefs WA's share of ads (12–13%) matches its share of all ads; for aged and personal carers it is lower (6–8%, against 12.8% across all 21 blue-collar healthcare groups).*
 
 - **Shortage ratings are national only.** The 2026 list has no state ratings<sup>[[77]](#ref-77)</sup>, so state demand is read from employment, ads, vacancies and growth.
-- **Regional and DAMA areas.** Aged or Disabled Carer appears on 12 of 13 Designated Area Migration Agreements, and regional DAMAs lower the salary and English requirements for cooks<sup><a id="cite-333"></a>[[333]](#ref-333)</sup> (§2.2.4–2.2.5). Regional areas also need over half the extra housing workers<sup>[[127]](#ref-127)</sup>.
+- **Regional and DAMA areas.** Aged or Disabled Carer appears on 12 of 13 DAMAs, and regional DAMAs lower the salary and English requirements for cooks<sup><a id="cite-333"></a>[[333]](#ref-333)</sup> (§2.2.4–2.2.5). Regional areas also need over half the extra housing workers<sup>[[127]](#ref-127)</sup>.
 
 ### 1.4 In-demand blue-collar occupations
 
@@ -219,7 +219,7 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 
 *Note: S = in national shortage (2026 OSL), clear or on balance. Combined score = 0.5 × (Present ÷ 66.333 × 100) + 0.5 × (Projected ÷ 64.178 × 100), computed from unrounded Present and Projected scores. Visa pathway indicates presence on a skilled occupation list, DAMA or industry labour agreement before Section 2's eligibility, licensing and Indonesian-access screening. Full Top-25 present, five-year and combined tables are in Appendix B and the companion Excel Data Pack (the companion data pack, Tab 2).*
 
-*Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, Internet Vacancy Index; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
+*Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, IVI; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
 - **Present demand favours engineering and kitchens;** construction trades sit lower (plumbers 19th, carpenters 33rd, painters 47th) and carers lower still (15th) because ad-to-workforce ratios are modest.
 - **Five-year demand favours structural growth.** Chefs move to first and carers from 15th to second, while cooks fall from sixth to 16th and sheetmetal workers from first to sixth.
@@ -252,5 +252,5 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 
 *Source: training.gov.au; provider fee schedules, 2026; team analysis<sup>[[37]](#ref-37) <a id="cite-35"></a>[[35]](#ref-35) <a id="cite-36"></a>[[36]](#ref-36) <a id="cite-60"></a>[[60]](#ref-60) <a id="cite-61"></a>[[61]](#ref-61) <a id="cite-59"></a>[[59]](#ref-59) [[62]](#ref-62) [[64]](#ref-64) [[191]](#ref-191) [[187]](#ref-187) [[188]](#ref-188) [[192]](#ref-192)</sup>. None of these occupations needs a licence. Charles Darwin University offers the engineering trades to international students by apprenticeship only. At Rp 12,200 per A$1 (1–3 December 2026), costs range from about Rp 112 million (care) to Rp 400 million (chefs).*
 
-Licensed later-wave trades cost more: Certificate III in Electrotechnology (A$19,000 to A$34,000, 3.5 to 4 years) or Plumbing (A$19,000 to A$36,000, 4 years) at The Gordon / TAFE Gippsland. Qualifying in Australia thus costs about A$5,200 to A$36,000 (Diploma-level chef packages reach A$51,200), whereas workers trained in Indonesia need only skills recognition, at a few thousand dollars at most (§2.2.2; Appendix C). Under IA-CEPA, Australian providers can own up to 67% of a vocational training business in Indonesia<sup><a id="cite-136"></a>[[136]](#ref-136)</sup>, which makes training to Australian standards before departure practical (§2.3).
+Licensed later-wave trades cost more: Certificate III in Electrotechnology (A$19,000 to A$34,000, 3.5 to 4 years) or Plumbing (A$19,000 to A$36,000, 4 years) at The Gordon / TAFE Gippsland. Qualifying in Australia thus costs about A$5,200 to A$36,000 (Diploma-level chef packages reach A$51,200), whereas workers trained in Indonesia need only skills recognition, at a few thousand dollars at most (§2.2.2; Appendix C). Under the Indonesia–Australia Comprehensive Economic Partnership Agreement (IA-CEPA), Australian providers can own up to 67% of a vocational training business in Indonesia<sup><a id="cite-136"></a>[[136]](#ref-136)</sup>, which makes training to Australian standards before departure practical (§2.3).
 

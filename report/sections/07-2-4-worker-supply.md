@@ -3,7 +3,7 @@
 > **Key finding:** Labour pools are large, but payroll, skill and English filters require a **28×–42× applicant funnel** (about 1,350–2,050 applicants for 50 pilot placements). Indonesia has 5.03 million unemployed aged 15–29 (August 2025) and 43.2 million production, transport and labouring workers (February 2026); ARRCS / Talent Connect converted only 2.3% of applicants to seats (25 of 1,100)<sup>[[308]](#ref-308) [[247]](#ref-247)</sup>.
 
 Two candidate pools feed the three streams:
-- **Pool A:** unemployed or NEET high-school graduates under 30, for Care and the trainee pathway.
+- **Pool A:** high-school graduates under 30 who are unemployed or not in employment, education or training (NEET), for Care and the trainee pathway.
 - **Pool B:** employed under-30s with trade or kitchen experience, for the experienced-worker pathway.
 
 The under-30 cut is a sizing assumption: the 482 has no age limit, and the 494 and 186 require applicants under 45 (with exemptions).
@@ -12,7 +12,7 @@ Youth unemployment was 12.4% in August 2025, and 63% of unemployed under-30s hav
 
 #### 2.4.1 Where Pool A is concentrated
 
-> **Key finding:** SMK graduate unemployment is highest around BSD City: **10.13%** in Banten and **12.81%** in Jawa Barat (Aug 2025), against 8.6% nationally<sup>[[198]](#ref-198)</sup>.
+> **Key finding:** Unemployment among vocational senior high school (SMK) graduates is highest around BSD City: **10.13%** in Banten and **12.81%** in Jawa Barat (Aug 2025), against 8.6% nationally<sup>[[198]](#ref-198)</sup>.
 
 Jawa Barat's SMK rate was still 12.19% in August 2026; DKI Jakarta recorded 8.47% (2024) (Figure 2.12).
 
@@ -26,15 +26,15 @@ Among SMK health and social work graduates (2021), 24% work, 38% study and only 
 
 > **Key finding:** Size is not the issue; proof of paid work is. Assessors and Home Affairs accept different evidence, and cash-paid work is a high refusal risk<sup>[[88]](#ref-88) [[83]](#ref-83) [[228]](#ref-228) [[227]](#ref-227) [[21]](#ref-21)</sup>.
 
-- **Size:** 43.2 million in production, transport and labouring jobs (18.3 million SMA/SMK graduates) and 8.7 million in services (3.4 million SMA/SMK), Feb 2026<sup>[[198]](#ref-198)</sup>.
-- **Documented experience:** 49.6% of SMA/SMK graduates are employees, the group most likely to hold pay records<sup>[[198]](#ref-198)</sup>. BNSP certified about 1.05 million workers in the first three quarters of 2026 (provisional); only 539,000 construction workers (about 6%) are registered with the Ministry of Public Works<sup><a id="cite-208"></a>[[208]](#ref-208) <a id="cite-207"></a>[[207]](#ref-207)</sup>.
+- **Size:** 43.2 million in production, transport and labouring jobs, 18.3 million of them graduates of general senior high school (SMA) or SMK, and 8.7 million in services (3.4 million SMA/SMK), Feb 2026<sup>[[198]](#ref-198)</sup>.
+- **Documented experience:** 49.6% of SMA/SMK graduates are employees, the group most likely to hold pay records<sup>[[198]](#ref-198)</sup>. Indonesia's national professional certification agency (BNSP) certified about 1.05 million workers in the first three quarters of 2026 (provisional); only 539,000 construction workers (about 6%) are registered with the Ministry of Public Works<sup><a id="cite-208"></a>[[208]](#ref-208) <a id="cite-207"></a>[[207]](#ref-207)</sup>.
 - **Pay:** employees averaged Rp 3.29 million net a month in Feb 2026; casual non-farm workers Rp 1.92 million<sup><a id="cite-201"></a>[[201]](#ref-201)</sup>.
 
-> **Evidence of paid work.** Payslips, bank statements, tax or BPJS records and a signed employer reference are accepted in combination; a statutory declaration alone is not. Most cash-paid tradespeople could not prove experience, hence the documented placements in §2.3.2. Full comparison across Home Affairs, TRA, Community Work Australia and ANMAC: Appendix C.9.
+> **Evidence of paid work.** Payslips, bank statements, tax or BPJS records and a signed employer reference are accepted in combination; a statutory declaration alone is not. Most cash-paid tradespeople could not prove experience, hence the documented placements in §2.3.2. Full comparison across Home Affairs, TRA, CWA and ANMAC: Appendix C.9.
 
 #### 2.4.3 Evidence that experienced Indonesians exist
 
-> **Key finding:** Indonesian data cannot count experienced workers by trade, but Japan's SSW (i) scheme employed **107,242 Indonesians in June 2026**, 25.18% of all holders (second to Vietnam), plus 1,125 SSW (ii)<sup>[[221]](#ref-221)</sup>. Care (26,433 caregivers) and metal trades (12,592 manufacturing, 2,661 shipbuilding) are verified; other trades are partial.
+> **Key finding:** Indonesian data cannot count experienced workers by trade, but Japan's Specified Skilled Worker (SSW) scheme employed **107,242 Indonesians in June 2026** in SSW (i), 25.18% of all holders (second to Vietnam), plus 1,125 in SSW (ii)<sup>[[221]](#ref-221)</sup>. Care (26,433 caregivers) and metal trades (12,592 manufacturing, 2,661 shipbuilding) are verified; other trades are partial.
 
 ![Figure 2.13: Indonesian SSW workers in Japan by field, June 2026](../figures/ws2/report/fig_ws2_ssw_supply.png)
 
@@ -57,7 +57,7 @@ Among SMK health and social work graduates (2021), 24% work, 38% study and only 
 
 - **Care:** unemployed or NEET high-school and health graduates (18+), plus Indonesians with care experience abroad; a Cert III with no work experience is enough.
 - **Kitchen:** working cooks, hotel pastry staff and commercial bakers with payroll records, SSW returnees from Japan, and SMK culinary (Tata Boga) graduates through the trainee pathway.
-- **Trades:** experienced tradespeople via employers and brand service centres, and EPS returnees from South Korea (99.8% formal, with verifiable payroll).<sup>[[208]](#ref-208)</sup>
+- **Trades:** experienced tradespeople via employers and brand service centres, and returnees from South Korea's Employment Permit System (EPS), 99.8% formal with verifiable payroll.<sup>[[208]](#ref-208)</sup>
 
 The funnel is sized for 50 placements. The 2027 pilot enrols about 50 trainees (§4.2), so it would place about 40 unless employers select candidates before training ends. Stream-by-stream pools and the screening arithmetic: Appendix B.3.
 

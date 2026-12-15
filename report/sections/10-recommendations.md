@@ -35,7 +35,7 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[256]](#ref-256)</sup> | A$79,423<sup>[[18]](#ref-18)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[18]](#ref-18) [[7]](#ref-7)</sup> |
 | Processing priority (MD 121/122) | First priority (healthcare)<sup>[[30]](#ref-30)</sup> | First priority only when sponsored in construction or resources (Section 2.2.3)<sup>[[30]](#ref-30)</sup> | Not first priority<sup>[[30]](#ref-30)</sup> |
 | Local partner link | Limited; needs a partner aged care facility | Possible: ongoing fitter/welder roles at partner local mills | Possible: the BSD City developer hotel kitchens |
-| Main risk | ABF sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
+| Main risk | Australian Border Force (ABF) sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
 
 *Source: Department of Home Affairs visa, grant and processing data; training package, employer and case-study sources.*
 
@@ -47,9 +47,9 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | --- | --- | --- | --- | --- |
 | Care | 20 | ARRCS 10; BaptistCare 10 (or Opal / Calvary) | Aged care labour agreement | Second employer commits during Wave 1 |
 | Kitchen (cooks and chefs) | 15 | Accor and Voyages (15 combined) | Standard 482 / NT DAMA (2026–31) | Letters of intent |
-| Kitchen (bakers and pastrycooks) | 0 in 2027 | Ferguson Plarre, Davies Bakery (2028 cohort; 2027 if early LOI) | Company Specific labour agreement | Experienced bakers with documented pay |
-| Trades (welding) | 15 | Programmed 10; Civmec 5 | On-hire labour agreement; standard 482 | LOI; experienced welders with payroll history |
-| Trades (motor mechanics) | 0 in 2027 | Hino dealers, Scania, Komatsu (2028 cohort) | Standard 482 | LOI; experienced mechanics with documented pay |
+| Kitchen (bakers and pastrycooks) | 0 in 2027 | Ferguson Plarre, Davies Bakery (2028 cohort; 2027 if an early letter of intent) | Company Specific labour agreement | Experienced bakers with documented pay |
+| Trades (welding) | 15 | Programmed 10; Civmec 5 | On-hire labour agreement; standard 482 | Letter of intent; experienced welders with payroll history |
+| Trades (motor mechanics) | 0 in 2027 | Hino dealers, Scania, Komatsu (2028 cohort) | Standard 482 | Letter of intent; experienced mechanics with documented pay |
 
 *Source: Project team analysis of employer shortlist (Section 2.5); Voyages DAMA status from ILSC sale announcement and Home Affairs list<sup><a id="cite-141"></a>[[141]](#ref-141) [[15]](#ref-15)</sup>.*
 
@@ -75,7 +75,7 @@ Pilot enrolment would proceed once three staged checks are satisfied in sequence
 | --- | --- | --- | --- | --- |
 | 1 | ARRCS (with Talent Connect), BaptistCare, Accor, Voyages, Programmed, Civmec | Letter of intent for 2027 pilot places; join a BSD City selection week | Direct to talent acquisition leads; Austrade Jakarta and IA-CEPA Katalis introductions | Feb–Apr 2027 |
 | 2 | **Care:** Opal, Calvary, Estia Health and others. **Kitchen:** Minor Hotels, Ferguson Plarre, Davies Bakery and regional DAMA bakeries. **Trades:** WesTrac, Monadelphous, Higgins Coatings and carpentry sponsors | 2028 cohort places; Minor and Accor to host Indonesian experience placements | Direct to talent acquisition and operations leads; industry bodies (Ageing Australia, AHA, Master Builders) | From mid-2027 |
-| 3 | Hino Australia (with dealers), Scania Australia, Komatsu Australia and remaining Tier 2 DAMA sponsors | Letters of intent for experienced mechanics, fitters, carpenters and painters for 2028–29 cohorts | Direct to aftersales, workshop and HR leads; AADA, MTA and regional DAMA representatives | H2 2027 onward |
+| 3 | Hino Australia (with dealers), Scania Australia, Komatsu Australia and remaining Tier 2 DAMA sponsors | Letters of intent for experienced mechanics, fitters, carpenters and painters for 2028–29 cohorts | Direct to aftersales, workshop and human resources leads; AADA, MTA and regional DAMA representatives | H2 2027 onward |
 
 *Full Wave 2–3 employer lists and DAMA renewal checks: Appendix E and Data Pack Tab 1. Source: Project team analysis of the employer shortlist (Section 2.5).*
 
@@ -118,7 +118,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 
 ### 4.6 Strategic fit with BSD City and D-HUB
 
-> **Key finding:** The Talent Hub fits BSD City's aim of attracting foreign tenants, investment and activity to the D-HUB Special Economic Zone. It can start with low up-front capital and grow only as employer demand is proven.
+> **Key finding:** The Talent Hub fits BSD City's aim of attracting foreign tenants, investment and activity to the D-HUB SEZ. It can start with low up-front capital and grow only as employer demand is proven.
 
 **Possible structures.** Three structures are available, from lightest to most involved. They can be combined.
 
@@ -135,7 +135,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 **What success could look like by 2029.** Suggested KPI targets (for the Hub operator to adjust, not forecasts):
 
 - **Placements:** a 2027 pilot cohort followed by about 155 placements a year (range 80–304).
-- **Retention:** at least 85% of workers still employed after 24 months, and at least 70% of eligible workers gaining permanent residence.
+- **Retention:** at least 85% of workers still employed after 24 months, and at least 70% of eligible workers gaining PR.
 - **Ethics:** no worker carrying recruitment or placement debt.
 - **BSD City activity:** at least one Australian training provider operating in D-HUB, plus regular employer selection weeks and testing or English-assessment services in BSD City.
 

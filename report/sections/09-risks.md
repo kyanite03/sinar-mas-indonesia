@@ -12,7 +12,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 | --- | --- | --- | --- | --- | --- |
 | 1 | **M1** | Employer demand unproven | High × High = Critical (9) | Secure letters of intent during Wave 1 outreach, before training starts; begin with proven offshore sponsors | the Hub operator Employer Partnerships Lead |
 | 2 | **O1** | English proficiency | High × High = Critical (9) | Embed IELTS preparation in all pathways; select at 5.0; lead with care | Program Director (to be appointed); RTO partner academic lead |
-| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 2.3.10) before application | Program Director (to be appointed); host-employer HR leads; External Migration Counsel |
+| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 2.3.10) before application | Program Director (to be appointed); host-employer human resources leads; External Migration Counsel |
 | 4 | **M6** | Funding gap: employers may not cover upfront costs | High × Medium = High (6) | Prioritise financially stronger providers; explore IA-CEPA Katalis co-funding for the pilot; confirm funding at pilot funding confirmation (Section 4.3) | the Hub operator Project Lead; the Hub operator finance contact |
 | 5 | **P3** | Migration policy change | Medium × High = High (6) | Build policy-change contingency across multiple visa streams and occupations | External Migration Counsel; the Hub operator Project Lead |
 | 6 | **M4** | Single care-partner dependence | Medium × High = High (6) | Secure a second aged care labour-agreement holder during Wave 1 employer outreach | the Hub operator Employer Partnerships Lead |
@@ -25,7 +25,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 
 - on-hire labour agreement sponsorship;
 - staged employer payments (for example 40/30/30) with a 6–12 month pro-rata replacement guarantee;
-- regional housing, pastoral care and a clear two-year path to permanent residence (Subclass 186 TRT).
+- regional housing, pastoral care and a clear two-year path to PR (Subclass 186 TRT).
 
 Detail: Appendix H.
 

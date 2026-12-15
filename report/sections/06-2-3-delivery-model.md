@@ -1,6 +1,6 @@
 ### 2.3 The delivery model: producing eligible, placeable workers
 
-> **Key finding:** A placeable graduate needs an AQF Cert III, IELTS 5.0 and, in Kitchen and Trades, one documented year of paid work. The Hub operator could run training, testing and English, but would need an Australian RTO, a licensed P3MI and employer sponsors, who pay visa and placement costs.
+> **Key finding:** A placeable graduate needs an AQF Cert III, IELTS 5.0 and, in Kitchen and Trades, one documented year of paid work. The Hub operator could run training, testing and English, but would need an Australian RTO, a licensed Indonesian migrant worker placement company (P3MI) and employer sponsors, who pay visa and placement costs.
 
 #### 2.3.1 What a placeable graduate must hold
 
@@ -36,7 +36,7 @@
 
 > **Key finding:** Only an Australian RTO can issue the qualifications. Care and cookery can be delivered fully in Indonesia; mechanics, carpentry and painting mostly so; welding and fitting rely on RPL.
 
-The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158]](#ref-158)</sup>, hold the qualification on scope<sup><a id="cite-116"></a>[[116]](#ref-116)</sup>, notify ASQA of the Indonesian site<sup><a id="cite-118"></a>[[118]](#ref-118)</sup> and any third-party agreement<sup><a id="cite-101"></a>[[101]](#ref-101)</sup>, and hold CRICOS registration for any onshore student-visa component<sup><a id="cite-100"></a>[[100]](#ref-100) <a id="cite-117"></a>[[117]](#ref-117)</sup>. Full rules: Appendix D.1.
+The RTO must be registered with the Australian Skills Quality Authority (ASQA), the Victorian Registration and Qualifications Authority (VRQA) or the Training Accreditation Council (TAC)<sup><a id="cite-158"></a>[[158]](#ref-158)</sup>, hold the qualification on scope<sup><a id="cite-116"></a>[[116]](#ref-116)</sup>, notify ASQA of the Indonesian site<sup><a id="cite-118"></a>[[118]](#ref-118)</sup> and any third-party agreement<sup><a id="cite-101"></a>[[101]](#ref-101)</sup>, and hold Commonwealth Register of Institutions and Courses for Overseas Students (CRICOS) registration for any onshore student-visa component<sup><a id="cite-100"></a>[[100]](#ref-100) <a id="cite-117"></a>[[117]](#ref-117)</sup>. Full rules: Appendix D.1.
 
 - **Fully in Indonesia:** CHC33021 with a real care facility for 120 placement hours<sup>[[37]](#ref-37) <a id="cite-38"></a>[[38]](#ref-38)</sup>; SIT30821 with an operating commercial kitchen (48 service periods)<sup>[[62]](#ref-62) <a id="cite-65"></a>[[65]](#ref-65)</sup>.
 - **To confirm with the RTO:** FBP30521 Baking (19 units) and SIT31021 Patisserie (21 units), both 1-year courses onshore<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>.
@@ -55,7 +55,7 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 | 2 | Melbourne Polytechnic (Bali)<sup><a id="cite-155"></a>[[155]](#ref-155)</sup> | 1 | In person in Indonesia: cookery | Care, Kitchen, Trades (no mechanics) |
 | 3 | Holmesglen (East Jakarta)<sup><a id="cite-178"></a>[[178]](#ref-178)</sup> | 1 | Indonesian presence; offshore delivery of these courses unverified | Care, Kitchen, Trades (no mechanics or fitters) |
 | 4 | UNE Partnerships (online, Binawan)<sup>[[308]](#ref-308) <a id="cite-311"></a>[[311]](#ref-311)</sup> | 1 | Online only: care (Talent Connect) | Care |
-| 5 | TAFE Queensland (past Indonesia; APTC Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
+| 5 | TAFE Queensland (past Indonesia; Australia Pacific Training Coalition (APTC) in the Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
 | 6 | CDU TAFE (Timor-Leste; past Katalis)<sup><a id="cite-170"></a>[[170]](#ref-170) <a id="cite-169"></a>[[169]](#ref-169)</sup> | 2 | In person offshore: care | Care, Kitchen, Trades (no painting) |
 
 *In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Coverage weights all 10 priority occupations by final rank (rank 1 = 9 … rank 10, Bakers and Pastrycooks = 0; all 10 on scope = 45), so Bakers' scope does not change any score or the top-6 shortlist. Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
@@ -68,10 +68,10 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 
 #### 2.3.5 Ownership in Indonesia and the D-HUB advantage
 
-> **Key finding:** IA-CEPA allows 67% Australian ownership of a training provider. The D-HUB special economic zone may allow 100%, letting an Australian RTO own its BSD campus as a D-HUB tenant, subject to Indonesian legal advice.
+> **Key finding:** IA-CEPA allows 67% Australian ownership of a training provider. The D-HUB SEZ may allow 100%, letting an Australian RTO own its BSD campus as a D-HUB tenant, subject to Indonesian legal advice.
 
-- **IA-CEPA:** up to 67%, usually a joint venture<sup><a id="cite-135"></a>[[135]](#ref-135) [[136]](#ref-136)</sup>; Indonesian law may allow 100% with Rp 2.5bn paid-up capital<sup><a id="cite-283"></a>[[283]](#ref-283)</sup>. OSS and Ministry of Manpower licences are needed<sup><a id="cite-205"></a>[[205]](#ref-205)</sup>; the cap is unchanged<sup><a id="cite-134"></a>[[134]](#ref-134)</sup>.
-- **D-HUB (BSD City SEZ, about 60 ha; GR 38/2024):** lists 100% foreign ownership among non-fiscal facilities under GR 40/2021<sup>[[328]](#ref-328)</sup>.
+- **IA-CEPA:** up to 67%, usually a joint venture<sup><a id="cite-135"></a>[[135]](#ref-135) [[136]](#ref-136)</sup>; Indonesian law may allow 100% with Rp 2.5bn paid-up capital<sup><a id="cite-283"></a>[[283]](#ref-283)</sup>. Online Single Submission (OSS) and Ministry of Manpower licences are needed<sup><a id="cite-205"></a>[[205]](#ref-205)</sup>; the cap is unchanged<sup><a id="cite-134"></a>[[134]](#ref-134)</sup>.
+- **D-HUB (BSD City SEZ, about 60 ha; Government Regulation 38/2024):** lists 100% foreign ownership among non-fiscal facilities under Government Regulation 40/2021<sup>[[328]](#ref-328)</sup>.
 
 If confirmed, this supports Option A, a D-HUB campus tenancy (§4.6): one or two anchor Australian RTOs would lease D-HUB space, as Fuji Academy does (§2.1.5), bringing tenant investment and activity to BSD City. Detail: Appendix D.2.
 
@@ -79,9 +79,9 @@ If confirmed, this supports Option A, a D-HUB campus tenancy (§4.6): one or two
 
 > **Key finding:** Without its own P3MI licence, the Hub would partner with one or two vetted P3MIs in the pilot, avoiding Rp 6.5bn of locked capital (Risk O3).
 
-- **Lawful channels:** KP2MI/BP2MI, a licensed P3MI, or a company placing its own workers; the employer pays placement costs<sup><a id="cite-217"></a>[[217]](#ref-217) <a id="cite-195"></a>[[195]](#ref-195) <a id="cite-211"></a>[[211]](#ref-211) <a id="cite-213"></a>[[213]](#ref-213)</sup>.
+- **Lawful channels:** the Ministry for the Protection of Indonesian Migrant Workers (KP2MI), formerly the Indonesian Migrant Workers Protection Agency (BP2MI); a licensed P3MI; or a company placing its own workers; the employer pays placement costs<sup><a id="cite-217"></a>[[217]](#ref-217) <a id="cite-195"></a>[[195]](#ref-195) <a id="cite-211"></a>[[211]](#ref-211) <a id="cite-213"></a>[[213]](#ref-213)</sup>.
 - **Own licence:** Rp 5bn paid-up capital plus Rp 1.5bn state-bank deposit, a three-year plan and a permit per recruitment round<sup>[[217]](#ref-217) <a id="cite-219"></a>[[219]](#ref-219) <a id="cite-216"></a>[[216]](#ref-216)</sup>; worth considering at about 150+ placements a year.
-- **Compliance:** each P3MI needs an active SIP3MI licence and per-cohort SIP2MI permit<sup><a id="cite-210"></a>[[210]](#ref-210)</sup>, a clean 36-month record, a binding employer-pays clause<sup><a id="cite-108"></a>[[108]](#ref-108)</sup>, audited open-book fees<sup><a id="cite-1"></a>[[1]](#ref-1)</sup>, BPJS for every worker<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> and intake through one official portal (Risk E1)<sup><a id="cite-322"></a>[[322]](#ref-322)</sup>. Checklist and shortlist: Appendix D.3.
+- **Compliance:** each P3MI needs an active placement company licence (SIP3MI) and a per-cohort recruitment permit (SIP2MI)<sup><a id="cite-210"></a>[[210]](#ref-210)</sup>, a clean 36-month record, a binding employer-pays clause<sup><a id="cite-108"></a>[[108]](#ref-108)</sup>, audited open-book fees<sup><a id="cite-1"></a>[[1]](#ref-1)</sup>, enrolment with Indonesia's mandatory social-security agency (BPJS) for every worker<sup><a id="cite-196"></a>[[196]](#ref-196)</sup> and intake through one official portal (Risk E1)<sup><a id="cite-322"></a>[[322]](#ref-322)</sup>. Checklist and shortlist: Appendix D.3.
 
 #### 2.3.7 Employer costs and obligations (Australia)
 
@@ -99,7 +99,7 @@ Indonesian rules make the work visa an employer cost by default<sup>[[213]](#ref
 
 1. **Employer milestone credit:** staged B2B working capital (e.g. 40% at selection, 30% at visa grant, 30% at 6-month retention) from Australian-licensed banks and potentially Indonesian partner banks, with no recourse to the worker<sup>[[108]](#ref-108)</sup>.
 2. **P3MI deposit and treasury:** a state bank (Mandiri, BRI, BNI or BTN) must hold the Art. 54 deposit<sup>[[217]](#ref-217) [[216]](#ref-216)</sup>; Indonesian partner banks could run the Hub's treasury.
-3. **Pre-recruitment tuition finance:** OJK-licensed lenders or KUR PMI (up to Rp 100m at 6% p.a.)<sup><a id="cite-204"></a>[[204]](#ref-204)</sup>, signed before employer selection and limited to portable vocational and English tuition<sup>[[213]](#ref-213) <a id="cite-209"></a>[[209]](#ref-209)</sup>, subject to counsel approval.
+3. **Pre-recruitment tuition finance:** lenders licensed by Indonesia's Financial Services Authority, or Kredit Usaha Rakyat for migrant workers (KUR PMI), Indonesia's subsidised people's business credit (up to Rp 100m at 6% p.a.)<sup><a id="cite-204"></a>[[204]](#ref-204)</sup>, signed before employer selection and limited to portable vocational and English tuition<sup>[[213]](#ref-213) <a id="cite-209"></a>[[209]](#ref-209)</sup>, subject to counsel approval.
 4. **Payroll and remittance rails:** Indonesian partner banks payroll and remittance services, if offered,<sup> [[196]](#ref-196)</sup> would give the two pay-evidence types TRA expects (Risk O2)<sup>[[83]](#ref-83) <a id="cite-88"></a>[[88]](#ref-88)</sup>.
 
 Workers can never be guarantors or face clawbacks for sponsorship, assessment or P3MI fees<sup>[[21]](#ref-21) [[248]](#ref-248)</sup>.

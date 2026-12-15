@@ -67,7 +67,7 @@
 | EPS | Employment Permit System (South Korea) | SSW | Specified Skilled Worker (Japan's skilled work visa) |
 | IELTS | International English Language Testing System | TRA | Trades Recognition Australia |
 
-*Selected recurring acronyms. The full [List of figures](#list-of-figures) and all 115 terms in the [Glossary](#glossary) are at the back of this report.*
+*Selected recurring acronyms. The full [List of figures](#list-of-figures) and all 100 terms in the [Glossary](#glossary) are at the back of this report.*
 
 ---
 
