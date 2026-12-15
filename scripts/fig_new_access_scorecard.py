@@ -145,7 +145,7 @@ def load_scorecard_data(root: Path) -> dict[str, Any]:
         "stream": "Kitchen",
         "occ": "10. Bakers &\n    Pastrycooks (76.5)",
         "pilot": False,
-        "stream_label": "Exp. /\nTrainee",
+        "stream_label": "Experienced\nonly",
         "visa_route": "CSOL 482\n/ DAMA",
         "english_bar": "5.0 each\n/ 6.0",
         "one_yr_work": "Yes\n(formal)",
