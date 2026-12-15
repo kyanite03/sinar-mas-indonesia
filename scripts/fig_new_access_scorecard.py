@@ -1,10 +1,8 @@
-"""Generate Figure 2.9: Executive access scorecard across priority occupations.
+"""Generate Figure 2.5: Executive access scorecard across priority occupations.
 
 Reads structured stream-grouped data from:
-    zz_ignore/1_llv_submission/report/scripts/fig2_9_scorecard_data.json
-And optionally auto-appends Row #10 (Bakers and Pastrycooks) from:
-    zz_ignore/agent working/claude/v2/bakers_spec.json
-if that file exists.
+    data/outputs/ranking/fig2_9_scorecard_data.json
+and appends Row #10 (Bakers and Pastrycooks) from the built-in DAMA specification.
 
 Outputs:
     figures/fig_new_access_scorecard.png (300 DPI, 170mm A4 print width)
@@ -123,50 +121,31 @@ def _normalize_row(raw: dict[str, Any]) -> dict[str, Any]:
 
 
 def load_scorecard_data(root: Path) -> dict[str, Any]:
-    """Load canonical scorecard JSON and optionally append Row #10 from bakers_spec.json."""
-    data_path = root / "zz_ignore" / "1_llv_submission" / "report" / "scripts" / "fig2_9_scorecard_data.json"
+    """Load canonical scorecard JSON and append Row #10 (Bakers and Pastrycooks)."""
+    data_path = root / "data" / "outputs" / "ranking" / "fig2_9_scorecard_data.json"
     with data_path.open("r", encoding="utf-8") as fh:
         data = json.load(fh)
 
-    bakers_path = root / "zz_ignore" / "agent working" / "claude" / "v2" / "bakers_spec.json"
-    if bakers_path.exists():
-        with bakers_path.open("r", encoding="utf-8") as fh:
-            bakers_raw = json.load(fh)
-
-        if isinstance(bakers_raw, dict) and "scorecard_fig_2_9" in bakers_raw:
-            sf = bakers_raw["scorecard_fig_2_9"]
-            m = sf.get("metrics", {})
-            score = m.get("visa_x_demand_score", 76.5)
-            bakers_items = [{
-                "stream": "Kitchen",
-                "occ": f"10. Bakers &\n    Pastrycooks ({score})",
-                "pilot": False,
-                "stream_label": "Exp. /\nTrainee",
-                "visa_route": "CSOL 482\n/ DAMA",
-                "english_bar": "5.0 each\n/ 6.0",
-                "one_yr_work": "Yes\n(formal)",
-                "tra_exempt": "Yes (A$0\n\u00b7 18/039)",
-                "priority_1": "No\n(Std.)",
-                "mapped_sponsors": "2 LA + 10\nDAMA",
-            }]
-        elif isinstance(bakers_raw, dict) and "scorecard_row" in bakers_raw:
-            bakers_items = [bakers_raw["scorecard_row"]]
-        elif isinstance(bakers_raw, list):
-            bakers_items = bakers_raw
-        else:
-            bakers_items = [bakers_raw]
-
-        for item in bakers_items:
-            target_stream = str(item.get("stream", "Kitchen"))
-            norm_row = _normalize_row(item)
-            placed = False
-            for strm in data["streams"]:
-                if strm["name"].lower() == target_stream.lower():
-                    strm["rows"].append(norm_row)
-                    placed = True
-                    break
-            if not placed and data["streams"]:
-                data["streams"][1]["rows"].append(norm_row)
+    bakers_row = _normalize_row({
+        "stream": "Kitchen",
+        "occ": "10. Bakers &\n    Pastrycooks (76.5)",
+        "pilot": False,
+        "stream_label": "Exp. /\nTrainee",
+        "visa_route": "CSOL 482\n/ DAMA",
+        "english_bar": "5.0 each\n/ 6.0",
+        "one_yr_work": "Yes\n(formal)",
+        "tra_exempt": "Yes (A$0\n\u00b7 18/039)",
+        "priority_1": "No\n(Std.)",
+        "mapped_sponsors": "2 LA + 10\nDAMA",
+    })
+    placed = False
+    for strm in data.get("streams", []):
+        if strm["name"].lower() == "kitchen":
+            strm["rows"].append(bakers_row)
+            placed = True
+            break
+    if not placed and data.get("streams"):
+        data["streams"][1]["rows"].append(bakers_row)
 
     return data
 

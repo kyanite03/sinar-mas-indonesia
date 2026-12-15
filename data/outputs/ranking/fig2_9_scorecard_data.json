@@ -1,0 +1,153 @@
+{
+  "title": "Care clears every fast-track gate; trades unlock TRA exemption\nbut require 1-year paid work",
+  "subtitle": "Executive access scorecard across priority occupations grouped by stream\n(ranked with 20% Indonesian-factor weighting)",
+  "headers": [
+    "Occupation (Rank)",
+    "Stream /\nTier",
+    "Visa\nRoute",
+    "English\n(482/PR)",
+    "1-Yr Paid\nWork?",
+    "482 TRA\nExempt?",
+    "Priority 1\nQueue?",
+    "Mapped\nSponsors"
+  ],
+  "streams": [
+    {
+      "name": "Care",
+      "label": "CARE STREAM — Cert III + ACILA / DAMA (Priority 1 Healthcare)",
+      "rows": [
+        {
+          "occ": "2. Personal Care\n    Workers (91.5)",
+          "pilot": true,
+          "cells": [
+            {"text": "Care", "tone": "care"},
+            {"text": "ACILA /\nDAMA", "tone": "blue"},
+            {"text": "5.0 ov*\n/ 5.5", "tone": "green"},
+            {"text": "No\n(Cert III)", "tone": "green"},
+            {"text": "No (A$545\nANMAC)", "tone": "amber"},
+            {"text": "Yes\n(Health)", "tone": "green"},
+            {"text": "6 Tier 1\n(11 T1\u20132)", "tone": null}
+          ]
+        },
+        {
+          "occ": "4. Aged & Disabled\n    Carers (84.3)",
+          "pilot": true,
+          "cells": [
+            {"text": "Care", "tone": "care"},
+            {"text": "ACILA /\nDAMA", "tone": "blue"},
+            {"text": "5.0 ov*\n/ 5.5", "tone": "green"},
+            {"text": "No\n(Cert III)", "tone": "green"},
+            {"text": "No (A$595\nCWA)", "tone": "amber"},
+            {"text": "Yes\n(Health)", "tone": "green"},
+            {"text": "11 T1\u20132\n(13 scored)", "tone": null}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kitchen",
+      "label": "KITCHEN STREAM — Hospitality & Commercial Cookery (CSOL 482 / DAMA)",
+      "rows": [
+        {
+          "occ": "1. Chefs (98.2)",
+          "pilot": true,
+          "cells": [
+            {"text": "Cert IV", "tone": null},
+            {"text": "CSOL 482\n\u2192 186", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "No\n(Std.)", "tone": "amber"},
+            {"text": "5 mapped", "tone": null}
+          ]
+        },
+        {
+          "occ": "3. Cooks (90.0)",
+          "pilot": true,
+          "cells": [
+            {"text": "Exp. /\nTrainee", "tone": null},
+            {"text": "CSOL 482\n/ DAMA", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "No\n(Std.)", "tone": "amber"},
+            {"text": "5 mapped", "tone": null}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trades",
+      "label": "TRADES STREAM — Automotive, Metal & Construction (CSOL 482 / DAMA)",
+      "rows": [
+        {
+          "occ": "5. Motor Mechanics\n    (79.8)",
+          "pilot": false,
+          "cells": [
+            {"text": "Exp. /\nTrainee", "tone": null},
+            {"text": "CSOL 482\n\u2192 186", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "No\n(Non-Res.)", "tone": "amber"},
+            {"text": "3+ OEMs\n(Wave 3)", "tone": null}
+          ]
+        },
+        {
+          "occ": "6. Metal Fitters &\n    Machinists (74.8)",
+          "pilot": false,
+          "cells": [
+            {"text": "Experienced\nonly", "tone": null},
+            {"text": "CSOL 482\n\u2192 186", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "Resources\nOnly", "tone": "amber"},
+            {"text": "8 mapped", "tone": null}
+          ]
+        },
+        {
+          "occ": "7. Welders &\n    Fabricators (73.8)",
+          "pilot": true,
+          "cells": [
+            {"text": "Exp. /\nTrainee", "tone": null},
+            {"text": "CSOL 482\n/ On-Hire", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "Yes\n(Constr.)", "tone": "green"},
+            {"text": "4 mapped", "tone": null}
+          ]
+        },
+        {
+          "occ": "8. Carpenters &\n    Joiners (72.8)",
+          "pilot": false,
+          "cells": [
+            {"text": "Exp. /\nTrainee", "tone": null},
+            {"text": "CSOL 482\n/ 494", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "Yes\n(Constr.)", "tone": "green"},
+            {"text": "7 mapped", "tone": null}
+          ]
+        },
+        {
+          "occ": "9. Painting Trades\n    Workers (69.9)",
+          "pilot": false,
+          "cells": [
+            {"text": "Exp. /\nTrainee", "tone": null},
+            {"text": "CSOL 482\n/ DAMA", "tone": "blue"},
+            {"text": "5.0 each\n/ 6.0", "tone": "amber"},
+            {"text": "Yes\n(formal)", "tone": "amber"},
+            {"text": "Yes (A$0\n\u00b7 18/039)", "tone": "green"},
+            {"text": "Yes\n(Constr.)", "tone": "green"},
+            {"text": "4 (+1\ncross-sell)", "tone": null}
+          ]
+        }
+      ]
+    }
+  ],
+  "footnote": "*Care IELTS 5.0 overall (4.5 R/W); Pilot = 2027 Pilot stream (Care, Kitchen, Welding).",
+  "source": "Source: Dept of Home Affairs (CSOL, ACILA, IMMI 18/039, MD 121/122); ANMAC & CWA fee schedules;\nLLV Employer Mapping (\u00a72.2, \u00a72.3, \u00a72.5). Re-rank scores use 20% Indonesian factor."
+}
