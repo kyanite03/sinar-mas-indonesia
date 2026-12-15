@@ -709,7 +709,7 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 | 5 | TAFE Queensland (past Indonesia; APTC Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
 | 6 | CDU TAFE (Timor-Leste; past Katalis)<sup><a id="cite-170"></a>[[170]](#ref-170) <a id="cite-169"></a>[[169]](#ref-169)</sup> | 2 | In person offshore: care | Care, Kitchen, Trades (no painting) |
 
-*In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
+*In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Coverage is scored across the nine funnel-ranked occupations (Bakers #10, joining from 2028, confirmed separately with RTOs; adding a weight-1 #10 occupation does not change the top-6 shortlist). Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
 
 ![Figure 2.9: Offshore footprint of Australian RTOs in Indonesia and the Pacific](../figures/3_delivery_model/08_rto_map.png)
 

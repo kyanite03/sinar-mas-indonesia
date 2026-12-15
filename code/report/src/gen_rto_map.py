@@ -36,8 +36,8 @@ def main():
     sites = sites[sites["tier"].astype(int) <= 4]   # Tier 5 = no accredited offshore delivery, so no offshore site to map
     on_map = sites[(sites["off_map"].fillna(0) != 1) & (sites["site_lon"] > 90)].copy()
 
-    fig = plt.figure(figsize=(st.TEXT_WIDTH_MM * st.MM, 5.3), dpi=st.DPI)
-    ax = fig.add_axes([0.02, 0.20, 0.96, 0.67])
+    fig = plt.figure(figsize=(8.0, 6.45), dpi=st.DPI)
+    ax = fig.add_axes([0.012, 0.145, 0.976, 0.755])
     ax.set_facecolor("#F2F6FA")
 
     # Basemap: land, Indonesia highlighted, Australia subtle
@@ -84,15 +84,15 @@ def main():
     for name, lon, lat, (dx, dy), ha in homes:
         ax.plot(lon, lat, marker="s", ms=4.8, mfc=st.INK, mec=st.WHITE, mew=0.8, zorder=6)
         ax.annotate(name, (lon, lat), xytext=(dx, dy), textcoords="offset points",
-                    fontsize=6.8, color=st.INK, fontweight="bold", ha=ha, va="center", zorder=7)
+                    fontsize=7.3, color=st.INK, fontweight="bold", ha=ha, va="center", zorder=7)
 
     # Proposed BSD City marker (bold ORANGE star + clean offset callout so it doesn't overlap Jakarta or Bali labels)
     bsd_lon, bsd_lat = 106.65, -6.30
-    ax.plot(bsd_lon, bsd_lat, marker="*", ms=11.5, mfc=st.ORANGE, mec=st.INK, mew=0.7, zorder=8)
+    ax.plot(bsd_lon, bsd_lat, marker="*", ms=12.0, mfc=st.ORANGE, mec=st.INK, mew=0.7, zorder=8)
     ax.annotate("BSD City (proposed site)\n+ UNE, Holmesglen, The Gordon",
-                xy=(bsd_lon, bsd_lat), xytext=(95.2, -18.5),
-                fontsize=6.5, fontweight="bold", color=st.INK, ha="left", va="top",
-                bbox=dict(boxstyle="round,pad=0.25", fc=st.WHITE, ec=st.ORANGE, lw=0.9),
+                xy=(bsd_lon, bsd_lat), xytext=(91.5, -18.5),
+                fontsize=7.2, fontweight="bold", color=st.INK, ha="left", va="top",
+                bbox=dict(boxstyle="round,pad=0.28", fc=st.WHITE, ec=st.ORANGE, lw=0.9),
                 arrowprops=dict(arrowstyle="->", color=st.ORANGE, lw=1.0, connectionstyle="arc3,rad=0.15"),
                 zorder=9)
 
@@ -100,32 +100,33 @@ def main():
     site_labels = [
         ("CQU\n(Balikpapan)", 116.83, -1.27, (117.2, 5.2), "left", st.TIER[1]),
         ("Melbourne Poly\n(Bali)", 115.22, -8.65, (116.8, -14.8), "left", st.TIER[1]),
-        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.8, -1.8), "right", st.TIER[2]),
+        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.2, -1.8), "right", st.TIER[2]),
         ("CDU TAFE\n(Timor-Leste)", 125.57, -8.56, (134.5, -7.2), "left", st.TIER[2]),
         ("TAFE QLD / APTC\n(Pacific: PNG, Fiji, Sol., Van.)", 159.95, -9.43, (157.0, -3.5), "center", st.TIER[2]),
-        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (95.2, 5.2), "left", st.TIER[3]),
-        ("William Angliss\n(Da Nang)", 108.22, 16.05, (110.2, 17.6), "left", st.TIER[3]),
+        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (91.5, 4.8), "left", st.TIER[3]),
+        ("William Angliss\n(Da Nang)", 108.22, 16.05, (110.5, 17.2), "left", st.TIER[3]),
         ("TAFE NSW\n(Manila)", 120.98, 14.60, (125.5, 11.8), "left", st.TIER[3]),
-        ("TAFE NSW\n(Malaysia)", 101.87, 2.81, (95.2, 10.0), "left", st.TIER[3]),
-        ("Chisholm\n(Kiribati)", 172.98, 1.45, (166.0, 6.5), "center", st.TIER[3]),
+        ("TAFE NSW\n(Malaysia)", 101.87, 2.81, (91.5, 10.2), "left", st.TIER[3]),
+        ("Chisholm\n(Kiribati)", 172.98, 1.45, (167.0, 6.5), "center", st.TIER[3]),
     ]
     text_col = {st.TIER[k]: st.TIER_TEXT[k] for k in st.TIER}  # AQUA is too pale for text
     for lbl, x, y, (tx, ty), ha, col in site_labels:
-        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=6.4, color=text_col[col],
+        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=7.0, color=text_col[col],
                     fontweight="bold", ha=ha, va="center",
-                    bbox=dict(boxstyle="round,pad=0.16", fc=st.WHITE, ec="none", alpha=1.0),
-                    arrowprops=dict(arrowstyle="-", color=col, lw=0.6, alpha=0.7),
+                    bbox=dict(boxstyle="round,pad=0.18", fc=st.WHITE, ec="none", alpha=1.0),
+                    arrowprops=dict(arrowstyle="-", color=col, lw=0.65, alpha=0.75),
                     zorder=10)
 
     # High-contrast country/region labels (dark charcoal, >= 4.5:1 on map background)
-    ax.text(133.5, -25.0, "AUSTRALIA", fontsize=8.0, color="#334155", fontweight="bold", ha="center", zorder=4)
-    ax.text(120.9, 1.3, "INDONESIA", fontsize=7.2, color="#7C4A1E", fontweight="bold", ha="center", zorder=4)
-    ax.text(171.0, -7.5, "PACIFIC", fontsize=7.5, color="#334155", fontweight="bold", ha="center", zorder=4)
+    ax.text(133.5, -25.0, "AUSTRALIA", fontsize=8.5, color="#334155", fontweight="bold", ha="center", zorder=4)
+    ax.text(120.9, 1.3, "INDONESIA", fontsize=7.8, color="#7C4A1E", fontweight="bold", ha="center", zorder=4)
+    ax.text(172.0, -7.5, "PACIFIC", fontsize=8.0, color="#334155", fontweight="bold", ha="center", zorder=4)
 
     # Off-map sites are listed in the source line
 
-    ax.set_xlim(94, 180)
-    ax.set_ylim(-41, 20)
+    ax.set_xlim(90, 182)
+    ax.set_ylim(-40.5, 19.5)
+    ax.set_aspect(1.0, adjustable="box")
     ax.set_xticks([])
     ax.set_yticks([])
     ax.set_xlabel("")
@@ -136,15 +137,15 @@ def main():
 
     # Compact legend strip beneath map
     handles = [
-        Line2D([0], [0], marker="o", color=st.TIER[1], ls="-", lw=1.1, ms=5.5, label="Tier 1: ongoing in Indonesia"),
-        Line2D([0], [0], marker="s", color=st.TIER[2], ls="--", lw=0.9, ms=5.0, label="Tier 2: past Indonesian projects"),
-        Line2D([0], [0], marker="D", color=st.TIER[3], ls=":", lw=0.8, ms=4.8, label="Tier 3: Asia-Pacific, not Indonesia"),
-        Line2D([0], [0], marker="^", color=st.TIER[4], ls=":", lw=0.7, ms=4.8, label="Tier 4: elsewhere"),
-        Line2D([0], [0], marker="o", color="none", mfc=st.WHITE, mec=st.GREY, mew=1.1, ms=5.5, label="Hollow: concluded"),
-        Line2D([0], [0], marker="*", color="none", mfc=st.ORANGE, mec=st.INK, ms=8.5, label="BSD City (proposed)"),
+        Line2D([0], [0], marker="o", color=st.TIER[1], ls="-", lw=1.1, ms=5.8, label="Tier 1: ongoing in Indonesia"),
+        Line2D([0], [0], marker="s", color=st.TIER[2], ls="--", lw=0.9, ms=5.2, label="Tier 2: past Indonesian projects"),
+        Line2D([0], [0], marker="D", color=st.TIER[3], ls=":", lw=0.8, ms=5.0, label="Tier 3: Asia-Pacific, not Indonesia"),
+        Line2D([0], [0], marker="^", color=st.TIER[4], ls=":", lw=0.7, ms=5.0, label="Tier 4: elsewhere"),
+        Line2D([0], [0], marker="o", color="none", mfc=st.WHITE, mec=st.GREY, mew=1.1, ms=5.8, label="Hollow: concluded"),
+        Line2D([0], [0], marker="*", color="none", mfc=st.ORANGE, mec=st.INK, ms=8.8, label="BSD City (proposed)"),
     ]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.01),
-              ncol=3, fontsize=6.8, handlelength=1.8, columnspacing=1.2, frameon=False)
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.015),
+              ncol=3, fontsize=7.4, handlelength=1.8, columnspacing=1.5, frameon=False)
 
     st.frame_figure(
         fig, "report",
