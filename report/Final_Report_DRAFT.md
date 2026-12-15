@@ -709,7 +709,7 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 | 5 | TAFE Queensland (past Indonesia; APTC Pacific)<sup><a id="cite-167"></a>[[167]](#ref-167) <a id="cite-189"></a>[[189]](#ref-189)</sup> | 2 | In person offshore: care, cookery and all trades except painting | Care, Kitchen, Trades |
 | 6 | CDU TAFE (Timor-Leste; past Katalis)<sup><a id="cite-170"></a>[[170]](#ref-170) <a id="cite-169"></a>[[169]](#ref-169)</sup> | 2 | In person offshore: care | Care, Kitchen, Trades (no painting) |
 
-*In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Coverage is scored across the nine funnel-ranked occupations (Bakers #10, joining from 2028, confirmed separately with RTOs; adding a weight-1 #10 occupation does not change the top-6 shortlist). Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
+*In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Coverage weights all 10 priority occupations by final rank (rank 1 = 9 … rank 10, Bakers and Pastrycooks = 0; all 10 on scope = 45), so Bakers' scope does not change any score or the top-6 shortlist. Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
 
 ![Figure 2.9: Offshore footprint of Australian RTOs in Indonesia and the Pacific](../figures/3_delivery_model/08_rto_map.png)
 
@@ -1156,7 +1156,7 @@ Indonesian factor = Indonesia-born share of the occupation ÷ Indonesia-born sha
 
 #### A.3 RTO partner ranking
 
-Nineteen providers with offshore experience are ranked by tier, then by coverage score. Tiers: 1 = ongoing presence in Indonesia; 2 = past Indonesian projects only; 3 = offshore experience in the Asia-Pacific outside Indonesia; 4 = offshore experience elsewhere; 5 = offshore advisory role only. Providers with no offshore activity are not listed. Coverage weights each of the nine ranked occupations by its final rank (all nine on scope = 45). A qualification on current Australian scope (✔; training.gov.au, checked 14 December 2026) counts the occupation's full weight; verified in-person offshore delivery (◆) counts 1.5 times (maximum 67.5); online-only offshore delivery (◇) earns no bonus<sup>[[335]](#ref-335)</sup>. Bakery qualifications are reported separately (Appendix D.5).
+Nineteen providers with offshore experience are ranked by tier, then by coverage score. Tiers: 1 = ongoing presence in Indonesia; 2 = past Indonesian projects only; 3 = offshore experience in the Asia-Pacific outside Indonesia; 4 = offshore experience elsewhere; 5 = offshore advisory role only. Providers with no offshore activity are not listed. Coverage weights all 10 priority occupations by final rank (rank 1 = 9 … rank 10, Bakers and Pastrycooks = 0; all 10 on scope = 45). A qualification on current Australian scope (✔; training.gov.au, checked 14 December 2026) counts the occupation's full weight; verified in-person offshore delivery (◆) counts 1.5 times (maximum 67.5); online-only offshore delivery (◇) earns no bonus<sup>[[335]](#ref-335)</sup>. Bakers carries weight 0, so its scope (Appendix D.5) does not change any score or the order.
 
 #### A.4 Experienced-worker and trainee pathway scoring
 
@@ -1662,31 +1662,31 @@ Only PT Japan Care Support Indonesia has a licence number verified in fieldwork;
 
 #### D.5 RTO partner matrix
 
-Providers are ranked by tier, then by coverage of the nine ranked occupations (method in A.3)<sup>[[335]](#ref-335)</sup>.
+Providers are ranked by tier, then by weighted coverage of all 10 priority occupations (rank 1 = 9 … rank 10 = 0; all on scope = 45; method in A.3)<sup>[[335]](#ref-335)</sup>.
 
-| Rank | RTO | Tier | Care | Cook | Chef | Motor mech. | Fitter | Welder | Carpenter | Painter |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | CQUniversity (Thiess, Balikpapan, since 1992)<sup>[[176]](#ref-176) [[174]](#ref-174)</sup> | 1 | ✔ | ✔ | ✔ | ◆ | ✔ | ◆ | ✔ | – |
-| 2 | Melbourne Polytechnic (Bali campus)<sup>[[155]](#ref-155)</sup> | 1 | ✔ | ◆ | ✔ | – | ✔ | ✔ | ✔ | ✔ |
-| 3 | Holmesglen (Muhammadiyah Foundation; UMT English centre, 2014–2020, concluded, >10,000 graduates; ongoing PT ODG / TSDC electrical trades facility, East Jakarta, via Katalis)<sup>[[178]](#ref-178)</sup> | 1 | ✔ | ✔ | ✔ | – | – | ✔ | ✔ | ✔ |
-| 4 | UNE Partnerships (online delivery to Binawan University nurses, Jakarta)<sup>[[308]](#ref-308) [[311]](#ref-311)</sup> | 1 | ◇ | – | – | – | – | – | – | – |
-| 5 | TAFE Queensland (past Indonesia projects; APTC Pacific)<sup>[[167]](#ref-167) [[189]](#ref-189)</sup> | 2 | ◆ | ◆ | ✔ | ◆ EV | ◆ | ◆ | ◆ | ✔ |
-| 6 | CDU TAFE (Cert III Individual Support in Timor-Leste; past Katalis short-course co-design)<sup>[[170]](#ref-170) [[169]](#ref-169)</sup> | 2 | ◆ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – |
-| 7 | The Gordon (Jakarta pilot, July–August 2026: skill sets only)<sup><a id="cite-154"></a>[[154]](#ref-154)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| 8 | TAFE SA (2017 West Java agreement, no delivery; Sri Lanka cookery by RPL)<sup><a id="cite-190"></a>[[190]](#ref-190) <a id="cite-152"></a>[[152]](#ref-152)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| 9 | RMIT University, vocational (2025 cyber-security training with Indonesia)<sup><a id="cite-182"></a>[[182]](#ref-182)</sup> | 2 | ✔ | – | – | – | – | – | ✔ | – |
-| 10 | TAFE NSW (Fiji since 1998; Nepal cookery RPL; Philippines aged care)<sup><a id="cite-186"></a>[[186]](#ref-186)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ |
-| 11 | Chisholm Institute (China; Sri Lanka)<sup><a id="cite-172"></a>[[172]](#ref-172)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – |
-| 12 | South West TAFE (China, since 2006)<sup><a id="cite-324"></a>[[324]](#ref-324)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – |
-| 13 | Box Hill Institute (Singapore)<sup><a id="cite-168"></a>[[168]](#ref-168)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | – | – | ✔ | – |
-| 14 | William Angliss Institute (Sri Lanka cookery)<sup><a id="cite-194"></a>[[194]](#ref-194) <a id="cite-173"></a>[[173]](#ref-173)</sup> | 3 | – | ◆ | ◆ | – | – | – | – | – |
-| 15 | South Metropolitan TAFE (offshore workers trained in Perth)<sup>[[183]](#ref-183) [[184]](#ref-184)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| 16 | North Metropolitan TAFE (Mauritius)<sup><a id="cite-181"></a>[[181]](#ref-181)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| 17 | Kangan Institute (advisory only, India and Cambodia)<sup><a id="cite-179"></a>[[179]](#ref-179) <a id="cite-180"></a>[[180]](#ref-180)</sup> | 5 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ |
-| 18 | SuniTAFE (advisory, China)<sup><a id="cite-156"></a>[[156]](#ref-156)</sup> | 5 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – |
-| 19 | Federation University TAFE (2026 Vietnam agreements)<sup><a id="cite-177"></a>[[177]](#ref-177)</sup> | 5 | ✔ | ✔ | – | ✔ | ✔ | ✔ | ✔ | – |
+| Rank | RTO | Tier | Care | Cook | Chef | Motor mech. | Fitter | Welder | Carpenter | Painter | Bakers |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | CQUniversity (Thiess, Balikpapan, since 1992)<sup>[[176]](#ref-176) [[174]](#ref-174)</sup> | 1 | ✔ | ✔ | ✔ | ◆ | ✔ | ◆ | ✔ | – | TBC |
+| 2 | Melbourne Polytechnic (Bali campus)<sup>[[155]](#ref-155)</sup> | 1 | ✔ | ◆ | ✔ | – | ✔ | ✔ | ✔ | ✔ | TBC |
+| 3 | Holmesglen (Muhammadiyah Foundation; UMT English centre, 2014–2020, concluded, >10,000 graduates; ongoing PT ODG / TSDC electrical trades facility, East Jakarta, via Katalis)<sup>[[178]](#ref-178)</sup> | 1 | ✔ | ✔ | ✔ | – | – | ✔ | ✔ | ✔ | TBC |
+| 4 | UNE Partnerships (online delivery to Binawan University nurses, Jakarta)<sup>[[308]](#ref-308) [[311]](#ref-311)</sup> | 1 | ◇ | – | – | – | – | – | – | – | TBC |
+| 5 | TAFE Queensland (past Indonesia projects; APTC Pacific)<sup>[[167]](#ref-167) [[189]](#ref-189)</sup> | 2 | ◆ | ◆ | ✔ | ◆ EV | ◆ | ◆ | ◆ | ✔ | TBC |
+| 6 | CDU TAFE (Cert III Individual Support in Timor-Leste; past Katalis short-course co-design)<sup>[[170]](#ref-170) [[169]](#ref-169)</sup> | 2 | ◆ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
+| 7 | The Gordon (Jakarta pilot, July–August 2026: skill sets only)<sup><a id="cite-154"></a>[[154]](#ref-154)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
+| 8 | TAFE SA (2017 West Java agreement, no delivery; Sri Lanka cookery by RPL)<sup><a id="cite-190"></a>[[190]](#ref-190) <a id="cite-152"></a>[[152]](#ref-152)</sup> | 2 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
+| 9 | RMIT University, vocational (2025 cyber-security training with Indonesia)<sup><a id="cite-182"></a>[[182]](#ref-182)</sup> | 2 | ✔ | – | – | – | – | – | ✔ | – | TBC |
+| 10 | TAFE NSW (Fiji since 1998; Nepal cookery RPL; Philippines aged care)<sup><a id="cite-186"></a>[[186]](#ref-186)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | TBC |
+| 11 | Chisholm Institute (China; Sri Lanka)<sup><a id="cite-172"></a>[[172]](#ref-172)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
+| 12 | South West TAFE (China, since 2006)<sup><a id="cite-324"></a>[[324]](#ref-324)</sup> | 3 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
+| 13 | Box Hill Institute (Singapore)<sup><a id="cite-168"></a>[[168]](#ref-168)</sup> | 3 | ✔ | ✔ | ✔ | ✔ EV | – | – | ✔ | – | TBC |
+| 14 | William Angliss Institute (Sri Lanka cookery)<sup><a id="cite-194"></a>[[194]](#ref-194) <a id="cite-173"></a>[[173]](#ref-173)</sup> | 3 | – | ◆ | ◆ | – | – | – | – | – | TBC |
+| 15 | South Metropolitan TAFE (offshore workers trained in Perth)<sup>[[183]](#ref-183) [[184]](#ref-184)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
+| 16 | North Metropolitan TAFE (Mauritius)<sup><a id="cite-181"></a>[[181]](#ref-181)</sup> | 4 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | TBC |
+| 17 | Kangan Institute (advisory only, India and Cambodia)<sup><a id="cite-179"></a>[[179]](#ref-179) <a id="cite-180"></a>[[180]](#ref-180)</sup> | 5 | ✔ | ✔ | ✔ | ✔ EV | ✔ | ✔ | ✔ | ✔ | TBC |
+| 18 | SuniTAFE (advisory, China)<sup><a id="cite-156"></a>[[156]](#ref-156)</sup> | 5 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | – | TBC |
+| 19 | Federation University TAFE (2026 Vietnam agreements)<sup><a id="cite-177"></a>[[177]](#ref-177)</sup> | 5 | ✔ | ✔ | – | ✔ | ✔ | ✔ | ✔ | – | TBC |
 
-*Note: ◆ = delivered offshore in person (verified) and on Australian scope; ◇ = delivered offshore online only; ✔ = on current Australian scope (training.gov.au, 14 December 2026) but not verified offshore; – = not on scope; EV = also holds the Cert III in Automotive Electric Vehicle Technology (no score effect). Carpentry is counted on CPC30326, welding on MEM31925 and motor mechanics on AUR30620 (CQU's ◆ is for heavy diesel AUR31216). Australian scope does not establish that a provider will deliver in BSD City.*
+*Note: ◆ = delivered offshore in person (verified) and on Australian scope; ◇ = delivered offshore online only; ✔ = on current Australian scope (training.gov.au, 14 December 2026) but not verified offshore; – = not on scope; TBC = Bakers scope (FBP30521 or SIT31021) not yet checked on training.gov.au, to confirm; EV = also holds the Cert III in Automotive Electric Vehicle Technology (no score effect). Carpentry is counted on CPC30326, welding on MEM31925 and motor mechanics on AUR30620 (CQU's ◆ is for heavy diesel AUR31216) and Bakers on FBP30521 or SIT31021 (weight 0, no score effect). Australian scope does not establish that a provider will deliver in BSD City.*
 
 *Source: training.gov.au scope records (14 December 2026) and provider offshore-delivery evidence (row-level citations in table).*
 

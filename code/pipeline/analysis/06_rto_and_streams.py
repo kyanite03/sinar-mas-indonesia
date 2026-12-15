@@ -1,8 +1,8 @@
-"""Step 6 - RTO partner ranking, Route B suitability and Route C time to visa-ready.
+"""Step 6 - RTO partner ranking, experienced-worker pathway suitability and trainee pathway time to visa-ready.
 
-The school has two streams: Care stream (no prior paid work required) and Trades & hospitality stream (chefs, cooks, trades). The Trades & hospitality stream has two
-entry routes to the same visa and employers: Route B (experienced workers, RPL) and Route C (trainees plus
-a year of documented paid work).
+The school has three streams (Care, Kitchen, Trades). Kitchen and Trades have two entry routes to the same
+visa and employers: the experienced-worker pathway (RPL) and the trainee pathway (training plus a year of
+documented paid work). Output file names keep their historical stream_b / stream_c labels.
 
 Used by: docs/METHODOLOGY.md (Part 2) and the delivery-model figures (code/report/figures.py).
 
@@ -10,7 +10,8 @@ Inputs  (data/market/):          rto_provider_evidence.csv, stream_c_course_dura
         (data/outputs/ranking/):  occupation_rerank_penetration.csv  (final occupation order and score, from 05_jobs_visa_funnel.py)
 Outputs (data/outputs/rto/):      rto_partner_ranking.csv, stream_b_suitability.csv, stream_c_time_to_visa.csv
 
-RTO coverage score: each final occupation is weighted by its rank (rank 1 = 9 ... rank 9 = 1).
+RTO coverage score: all 10 priority occupations are weighted by rank, weight = 10 - rank
+(rank 1 = 9 ... rank 10 Bakers and Pastrycooks = 0; all 10 on scope = 45).
 Personal Care Workers and Aged Carers share one "care" qualification, so care carries both weights.
 A provider gets the full weight where the qualification is on its Australian scope (Y), half where likely (L),
 and 1.5x where it has verified in-person offshore delivery of that qualification (<occ>_offshore = Y).
@@ -18,7 +19,7 @@ Online-only delivery to offshore students (<occ>_offshore = "online") earns no b
 Providers are ordered by tier first (1 = ongoing in Indonesia, 2 = past Indonesian projects, 3 = Asia-Pacific outside Indonesia,
 4 = elsewhere, 5 = offshore advisory only; providers with no offshore activity are not listed), then by coverage.
 
-Route B suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
+Experienced-worker pathway suitability = 0.50 x final occupation score + 0.25 x Indonesian supply score + 0.25 x RTO evidence score.
   The three criteria are z-standardised across the six scored occupations before weighting, so the
   coefficients describe their actual influence; the result is re-expressed on the occupation-score scale.
   Supply: Verified = 100, Partial = 50 (Carpenters scored 50: Australian timber framing differs from Indonesian practice).
@@ -38,10 +39,12 @@ sc = pd.read_csv(os.path.join(D, "market", "stream_c_course_duration.csv"))
 
 # ---- weights from the final occupation order ----
 KEY = {4233: "pcw", 3514: "cook", 4231: "aged", 3212: "mech", 3232: "fitter", 3223: "welder", 3312: "carpenter", 3322: "painter", 3513: "chef"}
-w = {KEY[u]: 10 - r for u, r in zip(final.unit_group, final.new_rank)}   # rank 1 -> 9 ... rank 9 -> 1
+w = {KEY[u]: 10 - r for u, r in zip(final.unit_group, final.new_rank)}   # rank 1 -> 9 ... (9 ranked rows in the file)
+w["baker"] = 10 - 10   # rank 10 Bakers and Pastrycooks (3511), outside the 9-row re-rank file -> weight 0
 weights = {"care": w["pcw"] + w["aged"], "cook": w["cook"], "mech": w["mech"], "fitter": w["fitter"],
-           "welder": w["welder"], "carpenter": w["carpenter"], "painter": w["painter"], "chef": w["chef"]}
-assert sum(weights.values()) == 45
+           "welder": w["welder"], "carpenter": w["carpenter"], "painter": w["painter"], "chef": w["chef"],
+           "baker": w["baker"]}
+assert len(w) == 10 and sum(weights.values()) == 45
 
 OFFSHORE_BONUS = 0.5   # verified offshore delivery of the qualification (◆) earns 1.5x the occupation weight
 

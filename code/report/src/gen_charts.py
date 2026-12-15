@@ -486,11 +486,11 @@ def chart_07_rto_ranking(out_dir: Path, variant: str):
     st.style_axes(ax, value_axis="x")
     ax.set_xlim(0, 92)
     ax.set_xticks([0, 10, 20, 30, 40, 50, 60, 70])
-    ax.set_xlabel("Weighted coverage of 9 ranked occupations (all 9 on scope = 45; offshore = 1.5x)")
+    ax.set_xlabel("Weighted coverage of 10 priority occupations (all on scope = 45; offshore = 1.5x)")
     bottom, top = st.frame_figure(
         fig, variant,
         "The four RTOs already teaching in Indonesia rank first as partners",
-        "Ranked by Indonesia presence (tier) first, then weighted coverage of the 9 ranked occupations (Bakers #10 confirmed separately)",
+        "Ranked by Indonesia presence (tier) first, then weighted coverage of all 10 priority occupations (rank 1 = 9 … rank 10 = 0; all on scope = 45)",
         "Source: ASQA / training.gov.au & RTO offshore disclosures; report §2.3.4.",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)
