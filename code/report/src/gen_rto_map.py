@@ -1,9 +1,13 @@
-"""Generate Figure 2.11 (08_rto_map.png) in LLV house style with direct RTO labels,
+"""Generate Figure 2.9 (08_rto_map.png) in LLV house style with direct RTO labels,
 B&W-distinct tier shapes/luminance, non-overlapping BSD City callout, and high-contrast text.
+Layout matches Fig 2.10 (gen_rto_jakarta.py): report text width, same margins, title/source sizes,
+framed legend inside the map at lower left, and a ~1.8:1 landscape map frame. Sites north of the
+frame (Da Nang, Manila) get edge pointers, as TSDC does in Fig 2.10.
 """
 from __future__ import annotations
 
 from pathlib import Path
+import math
 import numpy as np
 import pandas as pd
 import geopandas as gpd
@@ -12,6 +16,11 @@ from matplotlib.lines import Line2D
 import matplotlib.patches as mpatches
 
 import llv_style as st
+from gen_rto_jakarta import source_line
+
+# Map frame (lon/lat): Sumatra to Fiji, Southeast Asia to Victoria
+LON0, LON1 = 89.0, 182.0
+LAT0, LAT1 = -39.6, 11.0
 
 ROOT = st.repo_root()
 SHP = ROOT / ".venv" / "lib" / "python3.15" / "site-packages" / "pyogrio" / "tests" / "fixtures" / "naturalearth_lowres" / "naturalearth_lowres.shp"
@@ -36,8 +45,23 @@ def main():
     sites = sites[sites["tier"].astype(int) <= 4]   # Tier 5 = no accredited offshore delivery, so no offshore site to map
     on_map = sites[(sites["off_map"].fillna(0) != 1) & (sites["site_lon"] > 90)].copy()
 
-    fig = plt.figure(figsize=(8.0, 6.45), dpi=st.DPI)
-    ax = fig.add_axes([0.012, 0.145, 0.976, 0.755])
+    # Same frame arithmetic as Fig 2.10: text width, 0.08/0.05 in side margins, height follows the map
+    kx = math.cos(math.radians((LAT0 + LAT1) / 2))
+    W = st.TEXT_WIDTH_MM * st.MM
+    map_w = W - 0.08 - 0.05
+    map_h = map_w * (LAT1 - LAT0) / ((LON1 - LON0) * kx)
+    top_in, bottom_in = 0.50, 0.40
+    H = map_h + top_in + bottom_in
+    fig = plt.figure(figsize=(W, H), dpi=st.DPI)
+    st.frame_figure(
+        fig, "report",
+        "Four Australian RTOs already operate ongoing delivery in Indonesia",
+        "Home campuses linked to verified offshore sites by RTO tier; shape and line style separate tiers in B&W",
+    )
+    source_line(fig, "Off-map: South & North Metro TAFE → Mauritius; TAFE NSW → China, Nepal, India; Chisholm → China, "
+                     "Sri Lanka, Vietnam; South West TAFE → China; Angliss, TAFE SA → Sri Lanka. "
+                     "Source: ASQA / training.gov.au; RTO offshore disclosures; report §2.3.4.")
+    ax = fig.add_axes([0.08 / W, bottom_in / H, map_w / W, map_h / H])
     ax.set_facecolor("#F2F6FA")
 
     # Basemap: land, Indonesia highlighted, Australia subtle
@@ -54,11 +78,14 @@ def main():
     }
 
     # Draw arcs from home campus to offshore site
+    edge_x = {}
     for _, r in on_map.iterrows():
         t = int(r["tier"])
         cfg = tier_cfg[t]
         xs, ys = quadratic_arc(r["home_lon"], r["home_lat"], r["site_lon"], r["site_lat"], bend=0.10)
         ax.plot(xs, ys, color=cfg["color"], lw=cfg["lw"], ls=cfg["ls"], alpha=cfg["alpha"] * 0.65, zorder=3)
+        if r["site_lat"] > LAT1:
+            edge_x[r["site"]] = float(np.interp(LAT1, ys, xs))
 
     # Plot offshore sites
     for _, r in on_map.iterrows():
@@ -84,14 +111,14 @@ def main():
     for name, lon, lat, (dx, dy), ha in homes:
         ax.plot(lon, lat, marker="s", ms=4.8, mfc=st.INK, mec=st.WHITE, mew=0.8, zorder=6)
         ax.annotate(name, (lon, lat), xytext=(dx, dy), textcoords="offset points",
-                    fontsize=7.3, color=st.INK, fontweight="bold", ha=ha, va="center", zorder=7)
+                    fontsize=7.0, color=st.INK, fontweight="bold", ha=ha, va="center", zorder=7)
 
     # Proposed BSD City marker (bold ORANGE star + clean offset callout so it doesn't overlap Jakarta or Bali labels)
     bsd_lon, bsd_lat = 106.65, -6.30
     ax.plot(bsd_lon, bsd_lat, marker="*", ms=12.0, mfc=st.ORANGE, mec=st.INK, mew=0.7, zorder=8)
     ax.annotate("BSD City (proposed site)\n+ UNE, Holmesglen, The Gordon",
-                xy=(bsd_lon, bsd_lat), xytext=(91.5, -18.5),
-                fontsize=7.2, fontweight="bold", color=st.INK, ha="left", va="top",
+                xy=(bsd_lon, bsd_lat), xytext=(90.0, -16.0),
+                fontsize=7.0, fontweight="bold", color=st.INK, ha="left", va="top",
                 bbox=dict(boxstyle="round,pad=0.28", fc=st.WHITE, ec=st.ORANGE, lw=0.9),
                 arrowprops=dict(arrowstyle="->", color=st.ORANGE, lw=1.0, connectionstyle="arc3,rad=0.15"),
                 zorder=9)
@@ -100,33 +127,42 @@ def main():
     site_labels = [
         ("CQU\n(Balikpapan)", 116.83, -1.27, (117.2, 5.2), "left", st.TIER[1]),
         ("Melbourne Poly\n(Bali)", 115.22, -8.65, (116.8, -14.8), "left", st.TIER[1]),
-        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.2, -1.8), "right", st.TIER[2]),
+        ("TAFE QLD\n(Surabaya)", 112.63, -7.29, (110.0, -11.8), "center", st.TIER[2]),
         ("CDU TAFE\n(Timor-Leste)", 125.57, -8.56, (134.5, -7.2), "left", st.TIER[2]),
         ("TAFE QLD / APTC\n(Pacific: PNG, Fiji, Sol., Van.)", 159.95, -9.43, (157.0, -3.5), "center", st.TIER[2]),
-        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (91.5, 4.8), "left", st.TIER[3]),
-        ("William Angliss\n(Da Nang)", 108.22, 16.05, (110.5, 17.2), "left", st.TIER[3]),
-        ("TAFE NSW\n(Manila)", 120.98, 14.60, (125.5, 11.8), "left", st.TIER[3]),
-        ("TAFE NSW\n(Malaysia)", 101.87, 2.81, (91.5, 10.2), "left", st.TIER[3]),
+        ("Box Hill & Angliss\n(Singapore)", 103.85, 1.32, (90.0, -1.5), "left", st.TIER[3]),
+        ("TAFE NSW\n(Malaysia)", 101.87, 2.81, (90.0, 6.3), "left", st.TIER[3]),
         ("Chisholm\n(Kiribati)", 172.98, 1.45, (167.0, 6.5), "center", st.TIER[3]),
     ]
     text_col = {st.TIER[k]: st.TIER_TEXT[k] for k in st.TIER}  # AQUA is too pale for text
     for lbl, x, y, (tx, ty), ha, col in site_labels:
-        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=7.0, color=text_col[col],
+        ax.annotate(lbl, xy=(x, y), xytext=(tx, ty), fontsize=6.8, color=text_col[col],
                     fontweight="bold", ha=ha, va="center",
                     bbox=dict(boxstyle="round,pad=0.18", fc=st.WHITE, ec="none", alpha=1.0),
                     arrowprops=dict(arrowstyle="-", color=col, lw=0.65, alpha=0.75),
                     zorder=10)
 
+    # Edge pointers for sites north of the frame (arc leaves the top edge here)
+    edge_lbl = {"Da Nang": "William Angliss (Da Nang)", "Manila": "TAFE NSW (Manila)"}
+    for i, (site, x) in enumerate(sorted(edge_x.items(), key=lambda kv: kv[1])):
+        key = next((k for k in edge_lbl if k.lower() in site.lower()), None)
+        assert key, f"no edge label for off-frame site {site!r}"
+        ha = "right" if i == 0 else "left"   # westernmost points left of its arc, the other right
+        txt = f"{edge_lbl[key]} ↑" if ha == "right" else f"↑ {edge_lbl[key]}"
+        ax.annotate(txt, (x, LAT1 - 0.4), fontsize=6.8, color=st.TIER_TEXT[3],
+                    fontweight="bold", ha=ha, va="top", zorder=10,
+                    bbox=dict(boxstyle="round,pad=0.18", fc=st.WHITE, ec="none"))
+
     # High-contrast country/region labels (dark charcoal, >= 4.5:1 on map background)
-    ax.text(133.5, -25.0, "AUSTRALIA", fontsize=8.5, color="#334155", fontweight="bold", ha="center", zorder=4)
+    ax.text(133.5, -25.0, "AUSTRALIA", fontsize=9, color="#334155", fontweight="bold", ha="center", zorder=4)
     ax.text(120.9, 1.3, "INDONESIA", fontsize=7.8, color="#7C4A1E", fontweight="bold", ha="center", zorder=4)
-    ax.text(172.0, -7.5, "PACIFIC", fontsize=8.0, color="#334155", fontweight="bold", ha="center", zorder=4)
+    ax.text(172.0, -7.5, "PACIFIC", fontsize=9, color="#334155", fontweight="bold", ha="center", zorder=4)
 
     # Off-map sites are listed in the source line
 
-    ax.set_xlim(90, 182)
-    ax.set_ylim(-40.5, 19.5)
-    ax.set_aspect(1.0, adjustable="box")
+    ax.set_xlim(LON0, LON1)
+    ax.set_ylim(LAT0, LAT1)
+    ax.set_aspect(1 / kx, adjustable="box", anchor="C")
     ax.set_xticks([])
     ax.set_yticks([])
     ax.set_xlabel("")
@@ -135,7 +171,7 @@ def main():
         sp.set_color(st.BORDER)
         sp.set_linewidth(0.6)
 
-    # Compact legend strip beneath map
+    # Framed legend inside the map, lower left (as Fig 2.10)
     handles = [
         Line2D([0], [0], marker="o", color=st.TIER[1], ls="-", lw=1.1, ms=5.8, label="Tier 1: ongoing in Indonesia"),
         Line2D([0], [0], marker="s", color=st.TIER[2], ls="--", lw=0.9, ms=5.2, label="Tier 2: past Indonesian projects"),
@@ -144,15 +180,11 @@ def main():
         Line2D([0], [0], marker="o", color="none", mfc=st.WHITE, mec=st.GREY, mew=1.1, ms=5.8, label="Hollow: concluded"),
         Line2D([0], [0], marker="*", color="none", mfc=st.ORANGE, mec=st.INK, ms=8.8, label="BSD City (proposed)"),
     ]
-    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.015),
-              ncol=3, fontsize=7.4, handlelength=1.8, columnspacing=1.5, frameon=False)
-
-    st.frame_figure(
-        fig, "report",
-        "Four Australian RTOs already operate ongoing delivery in Indonesia",
-        "Australian home campuses linked to verified offshore sites by RTO tier (shape + line style distinguish tiers in B&W)",
-        "Off-map: South & North Metro TAFE → Mauritius; TAFE NSW → China, Nepal, India; Chisholm → China, Sri Lanka, Vietnam; South West TAFE → China; Angliss, TAFE SA → Sri Lanka.\nSource: ASQA / training.gov.au; RTO offshore disclosures; report §2.3.4.",
-    )
+    leg = ax.legend(handles=handles, loc="lower left", fontsize=6.2, ncol=1, frameon=True,
+                    handlelength=2.0, borderpad=0.6, labelspacing=0.45, framealpha=0.95)
+    leg.get_frame().set_edgecolor(st.BORDER)
+    leg.get_frame().set_linewidth(0.6)
+    leg.set_zorder(20)
     st.save(fig, OUT_BASE, svg=False)
     print(f"Saved {OUT_BASE}.png")
 

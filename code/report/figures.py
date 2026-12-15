@@ -265,15 +265,21 @@ def build_legacy_charts():
 
 
 def build_unemployment_map():
-    # 16 provincial unemployment map, February 2026 (needs geopandas)
+    # 16 provincial unemployment map, February 2026 (needs geopandas). Full-width A4 layout (170 mm):
+    # main panel = choropleth zoomed on Sumatra and Java with an all-Indonesia locator inset;
+    # side panel = top-10 provinces by rate (Banten, Jawa Barat, DKI Jakarta highlighted) + one callout.
+    # All text >= 9.6 pt at 170 mm, i.e. >= 9 pt when printed at 16 cm (asserted below).
     # Data:       data/indonesia/04_activity_by_province_2008-2026.csv  (BPS Sakernas, period 2026-02)
     # Boundaries: 34-province GeoJSON (BIG / Dukcapil)
     # Papua's six current provinces are summed into the two pre-2022 provinces to match the boundary file.
-    import geopandas as gpd, numpy as np
+    import geopandas as gpd
     from matplotlib.colors import BoundaryNorm, ListedColormap
-    from matplotlib.lines import Line2D
-    from matplotlib.patches import ConnectionPatch, Rectangle
-    plt.rcdefaults()   # the map keeps its own styling
+    from matplotlib.patches import Rectangle
+    from matplotlib.text import Text
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "code" / "report" / "src"))
+    import llv_style as st
+    st.setup()
     plt.rcParams["svg.hashsalt"] = "bsd"
     GEO = J("indonesia", "indonesia-prov.geojson")
     out = str(FIG / "4_worker_supply" / "16_unemployment_map")
@@ -288,82 +294,122 @@ def build_unemployment_map():
     g = g.merge(p, left_on="province", right_index=True, how="left")
     assert g.rate.notna().all(), g[g.rate.isna()].province.tolist()
     assert abs(g.unemployed.sum() - 7243605) < 5
-    gp = g.to_crs(3857)  # web mercator for display
+    g = g.to_crs(4326)
+
+    # Callout figure, computed and checked
+    HI = ["Banten", "Jawa Barat", "DKI Jakarta"]
+    hi_n, nat_n = p.loc[HI, "unemployed"].sum(), p.unemployed.sum()
+    assert round(hi_n / 1e6, 2) == 2.53 and round(hi_n / nat_n * 100) == 35, (hi_n, hi_n / nat_n)
+    callout = f"{hi_n/1e6:.2f}m unemployed in Banten,\nJawa Barat and DKI Jakarta\n({hi_n/nat_n:.0%} of the national total)"
+
     bins = [0, 3, 4, 5, 6, 8]; cols = ["#cce3fd", "#9dc8f7", "#519ced", "#2370cd", "#0f4a96"]
     cmap = ListedColormap(cols); norm = BoundaryNorm(bins, cmap.N)
+    assert g.rate.max() < bins[-1]
+    PT = 9.6                                       # minimum text size at 170 mm (= 9.0 pt at 160 mm)
 
-    fig = plt.figure(figsize=(11.5, 4.8), dpi=300); fig.patch.set_facecolor("white")
-    ax = fig.add_axes([0.015, 0.11, 0.625, 0.74])
-    gp.plot(column="rate", cmap=cmap, norm=norm, ax=ax, edgecolor="white", linewidth=0.4)
-    pts = gp.copy(); pts["geometry"] = gp.representative_point()
-    K = 600
-    s = pts.unemployed / 1786425 * K
-    ax.scatter(pts.geometry.x, pts.geometry.y, s=s, facecolor="none", edgecolor="#e8730c", linewidth=1.2, zorder=3)
-    ax.scatter(pts.geometry.x, pts.geometry.y, s=2.5, color="#e8730c", zorder=3)
+    # Geometry in inches; figure height follows the map frame
+    LON0, LON1, LAT0, LAT1 = 95.0, 115.5, -10.5, 6.0
+    W = st.TEXT_WIDTH_MM * st.MM
+    L, R = 0.08, 0.05
+    map_w = 3.95; gap = 0.30
+    bar_x = L + map_w + gap; bar_w = W - R - bar_x
+    map_h = map_w * (LAT1 - LAT0) / (LON1 - LON0)
+    src_h, head_h, panel_t = 0.80, 1.00, 0.30
+    H = src_h + map_h + panel_t + head_h
+    fig = plt.figure(figsize=(W, H), dpi=300)
+    fig.patch.set_facecolor("white")
+    fx, fy = (lambda x: x / W), (lambda y: y / H)
 
-    su = pts[pts.province == "Sumatera Utara"].iloc[0]
-    ax.annotate(f"{su.province}\n{su.unemployed/1e3:.0f}k · {su.rate:.1f}%",
-                (su.geometry.x, su.geometry.y), xytext=(-72, -16), textcoords="offset points",
-                fontsize=6.5, color="#1f1f1f", ha="center",
-                arrowprops=dict(arrowstyle="-", color="#6b6b6b", lw=0.5), zorder=5)
-
-    bsd = gpd.GeoSeries(gpd.points_from_xy([106.65], [-6.30]), crs=4326).to_crs(3857).iloc[0]
-    ax.scatter([bsd.x], [bsd.y], marker="*", s=65, color="#1f1f1f", edgecolor="white", linewidth=0.5, zorder=6)
-
-    # Bounding-box indicator around Java on the main map
-    bx0, by0, bx1, by1 = 11.65e6, -1.03e6, 12.96e6, -0.58e6
-    ax.add_patch(Rectangle((bx0, by0), bx1 - bx0, by1 - by0, fill=False, edgecolor="#334155", linewidth=0.9, linestyle="--", zorder=7))
-    ax.text((bx0 + bx1) / 2, by0 - 0.05e6, "Java (inset →)", fontsize=6.5, fontweight="bold", color="#334155", ha="center", va="top", zorder=7)
-
-    ax.set_axis_off()
-    x0, y0, x1, y1 = gp.total_bounds; ax.set_xlim(x0 - 5.5e5, x1 + 0.8e5); ax.set_ylim(y0 - 1.2e5, y1 + 1.2e5)
-
-    # Java / Jabodetabek zoom inset box on the right side
-    ax_in = fig.add_axes([0.655, 0.125, 0.33, 0.53])
-    ax_in.set_facecolor("#F8FAFC")
-    gp.plot(column="rate", cmap=cmap, norm=norm, ax=ax_in, edgecolor="white", linewidth=0.6)
-    K_in = 120
-    s_in = pts.unemployed / 1786425 * K_in
-    ax_in.scatter(pts.geometry.x, pts.geometry.y, s=s_in, facecolor="none", edgecolor="#e8730c", linewidth=1.3, zorder=3)
-    ax_in.scatter(pts.geometry.x, pts.geometry.y, s=3.0, color="#e8730c", zorder=3)
-    ax_in.scatter([bsd.x], [bsd.y], marker="*", s=70, color="#1f1f1f", edgecolor="white", linewidth=0.6, zorder=6)
-    ax_in.set_xlim(11.60e6, 13.02e6)
-    ax_in.set_ylim(-1.24e6, -0.34e6)
-    ax_in.set_xticks([]); ax_in.set_yticks([])
-    ax_in.set_xlabel(""); ax_in.set_ylabel("")
-    for sp in ax_in.spines.values():
-        sp.set_color("#475569"); sp.set_linewidth(0.85)
-    ax_in.text(0.03, 0.96, "Java & Jabodetabek (zoom)", transform=ax_in.transAxes,
-               fontsize=7.6, fontweight="bold", color="#1f1f1f", va="top", zorder=8)
-
-    inset_labels = {
-        "Banten": (11.71e6, -0.96e6, "center"),
-        "DKI Jakarta": (12.01e6, -0.51e6, "center"),
-        "Jawa Tengah": (12.34e6, -0.51e6, "center"),
-        "Jawa Timur": (12.71e6, -0.51e6, "center"),
-        "Jawa Barat": (12.18e6, -1.09e6, "center"),
-    }
-    for _, r in pts[pts.province.isin(inset_labels)].iterrows():
-        tx, ty, ha = inset_labels[r.province]
-        txt = f"{r.province}\n{r.unemployed/1e6:.2f}m · {r.rate:.1f}%" if r.unemployed >= 1e6 else f"{r.province}\n{r.unemployed/1e3:.0f}k · {r.rate:.1f}%"
-        ax_in.annotate(txt, (r.geometry.x, r.geometry.y), xytext=(tx, ty), textcoords="data",
-                       fontsize=6.5, color="#1f1f1f", ha=ha, va="center",
-                       arrowprops=dict(arrowstyle="-", color="#6b6b6b", lw=0.6), zorder=7)
-    ax_in.annotate("BSD City", (bsd.x, bsd.y), xytext=(11.90e6, -1.09e6), textcoords="data",
-                   fontsize=6.7, fontweight="bold", color="#1f1f1f", ha="center", va="center",
-                   arrowprops=dict(arrowstyle="-", color="#1f1f1f", lw=0.65), zorder=7)
-
-    con = ConnectionPatch(xyA=(bx1, by0), coordsA=ax.transData, xyB=(0.0, 0.0), coordsB=ax_in.transAxes,
-                          color="#64748b", lw=0.7, ls="--", zorder=2)
-    fig.add_artist(con)
-
-    fig.text(0.02, 0.955, "Indonesia's unemployed are concentrated in West Java, Central Java and East Java", fontsize=12, fontweight="bold", color="#1f1f1f")
-    fig.text(0.02, 0.910, "Open unemployment by province, February 2026. Shading = unemployment rate; bubble = number unemployed.", fontsize=8.5, color="#4a4a4a")
+    # Title, subtitle, rate legend
+    fig.text(fx(L), 1 - fy(0.06), "Unemployment is highest around BSD City and in Kepulauan Riau",
+             fontsize=12.5, fontweight="bold", color=st.NAVY, va="top")
+    fig.text(fx(L), 1 - fy(0.36), "Open unemployment rate by province, February 2026 (34 provinces)",
+             fontsize=PT, color=st.GREY, va="top")
     h = [plt.Rectangle((0, 0), 1, 1, fc=c, ec="none") for c in cols]
-    fig.legend(h, ["< 3%", "3–4%", "4–5%", "5–6%", "6%+"], title="Unemployment rate", loc="upper right", bbox_to_anchor=(0.985, 0.77), fontsize=6.8, title_fontsize=7.3, frameon=False, ncol=5, handlelength=1.3, columnspacing=0.9, handletextpad=0.4)
-    bh = [Line2D([], [], marker="o", ls="", markersize=np.sqrt(v / 1786425 * K), markerfacecolor="none", markeredgecolor="#e8730c", markeredgewidth=1.2) for v in (100000, 500000, 1000000)]
-    fig.legend(bh, ["100k", "500k", "1m"], title="Number unemployed", loc="upper right", bbox_to_anchor=(0.985, 0.89), fontsize=6.8, title_fontsize=7.3, frameon=False, ncol=3, borderpad=0.4, columnspacing=1.5, handletextpad=0.9, labelspacing=1.0)
-    fig.text(0.02, 0.025, "Source: BPS Sakernas, February 2026 (Angkatan Kerja menurut Provinsi). Papua's six provinces shown as the two pre-2022 provinces (counts summed);\nKalimantan Utara and Papua Selatan unemployment corrected to labour force minus employed. Boundaries: BIG / Dukcapil.", fontsize=5.8, color="#6b6b6b")
+    fig.legend(h, ["< 3%", "3–4%", "4–5%", "5–6%", "6%+"], title="Unemployment rate (map shading)",
+               loc="upper left", bbox_to_anchor=(fx(L - 0.06), 1 - fy(0.56)), fontsize=PT, title_fontsize=PT,
+               frameon=False, ncol=5, handlelength=1.3, columnspacing=1.0, handletextpad=0.4,
+               alignment="left", borderaxespad=0)
+
+    # Main panel: Sumatra and Java
+    ax = fig.add_axes([fx(L), fy(src_h), fx(map_w), fy(map_h)])
+    ax.set_facecolor("#F2F6FA")
+    g.plot(column="rate", cmap=cmap, norm=norm, ax=ax, edgecolor="white", linewidth=0.5)
+    g[g.province.isin(HI)].plot(ax=ax, facecolor="none", edgecolor=st.ORANGE, linewidth=1.6, zorder=4)
+    ax.set_xlim(LON0, LON1); ax.set_ylim(LAT0, LAT1); ax.set_aspect(1.0, adjustable="box")
+    ax.set_xticks([]); ax.set_yticks([]); ax.set_xlabel(""); ax.set_ylabel("")
+    for sp in ax.spines.values():
+        sp.set_visible(True); sp.set_color(st.BORDER); sp.set_linewidth(0.6)
+    fig.text(fx(L), fy(src_h + map_h + 0.08), "Sumatra and Java", fontsize=PT, fontweight="bold", color=st.INK, va="bottom")
+
+    pts = g.set_index("province").representative_point()
+    pts["Kepulauan Riau"] = gpd.points_from_xy([104.05], [1.05])[0]   # Batam: the province's polygon point falls in Natuna
+    lbl = {  # province: (label x, label y, ha)
+        "DKI Jakarta": (108.0, -3.9, "left"),
+        "Banten":      (104.6, -9.2, "center"),
+        "Jawa Barat":  (111.4, -9.2, "center"),
+        "Kepulauan Riau": (107.0, 3.6, "left"),
+    }
+    for prov, (tx, ty, ha) in lbl.items():
+        r = p.loc[prov]; pt = pts[prov]
+        n = f"{r.unemployed/1e6:.2f}m" if r.unemployed >= 1e6 else f"{r.unemployed/1e3:.0f}k"
+        hi = prov in HI
+        ax.annotate(f"{prov}\n{r.rate:.1f}% · {n}", (pt.x, pt.y), xytext=(tx, ty), textcoords="data",
+                    fontsize=PT, fontweight="bold" if hi else "normal", color=st.INK, ha=ha, va="center",
+                    linespacing=1.15, zorder=8,
+                    bbox=dict(boxstyle="round,pad=0.22", fc="white", ec=st.ORANGE if hi else st.BORDER, lw=0.8),
+                    arrowprops=dict(arrowstyle="-", color="#475569", lw=0.7))
+
+    # Locator inset: all of Indonesia, with the main-panel frame
+    ins = ax.inset_axes([0.008, 0.012, 0.31, 0.15])
+    g.plot(column="rate", cmap=cmap, norm=norm, ax=ins, edgecolor="white", linewidth=0.15)
+    ins.add_patch(Rectangle((LON0, LAT0), LON1 - LON0, LAT1 - LAT0, fill=False, ec=st.INK, lw=0.8))
+    ins.set_xlim(94.5, 141.5); ins.set_ylim(-11.5, 6.5); ins.set_aspect(1.0, adjustable="box")
+    ins.set_xticks([]); ins.set_yticks([]); ins.set_facecolor("white"); ins.set_xlabel(""); ins.set_ylabel("")
+    for sp in ins.spines.values():
+        sp.set_color(st.BORDER); sp.set_linewidth(0.6)
+    ax.text(0.012, 0.172, "All Indonesia", transform=ax.transAxes, fontsize=PT, color=st.GREY, va="bottom", zorder=8)
+
+    # Side panel: top 10 provinces by rate
+    top = p.sort_values("rate", ascending=False).head(10)
+    short = {"Kepulauan Riau": "Kep. Riau", "Kalimantan Timur": "Kalimantan Timur"}
+    bar_h = map_h * 0.64
+    bx = fig.add_axes([fx(bar_x + 1.20), fy(src_h + map_h - bar_h), fx(bar_w - 1.20 - 0.42), fy(bar_h)])
+    y = list(range(len(top)))[::-1]
+    bx.barh(y, top.rate, color=[st.ORANGE if i in HI else "#9dc8f7" for i in top.index], height=0.68, edgecolor="none")
+    bx.set_yticks(y); bx.set_yticklabels([short.get(i, i) for i in top.index], fontsize=PT)
+    for t, i in zip(bx.get_yticklabels(), top.index):
+        if i in HI: t.set_fontweight("bold")
+    bx.tick_params(axis="y", length=0, pad=3); bx.set_xticks([])
+    for sp in bx.spines.values(): sp.set_visible(False)
+    for yi, v in zip(y, top.rate):
+        bx.text(v + 0.25, yi, f"{v:.1f}%", va="center", ha="left", fontsize=PT, color=st.INK)
+    bx.set_xlim(0, top.rate.max()); bx.set_ylim(-0.6, len(top) - 0.4)
+    fig.text(fx(bar_x), fy(src_h + map_h + 0.08), "Highest rates (top 10 of 34)", fontsize=PT, fontweight="bold",
+             color=st.INK, va="bottom")
+
+    # Callout under the bars
+    fig.text(fx(bar_x), fy(src_h + 0.06), callout, fontsize=PT, fontweight="bold", color=st.INK, va="bottom",
+             ha="left", linespacing=1.3,
+             bbox=dict(boxstyle="round,pad=0.45", fc="#FFF7ED", ec=st.ORANGE, lw=1.0))
+
+    # Source line, wrapped by measured width
+    src = ("Source: BPS Sakernas, February 2026 (Angkatan Kerja menurut Provinsi). Papua's six provinces shown as the two "
+           "pre-2022 provinces (counts summed); Kalimantan Utara and Papua Selatan unemployment corrected to labour force "
+           "minus employed. Boundaries: BIG / Dukcapil.")
+    rdr = fig.canvas.get_renderer(); lines, cur = [], ""
+    for wd in src.split():
+        trial = f"{cur} {wd}".strip(); t = fig.text(0, 0, trial, fontsize=PT)
+        if t.get_window_extent(rdr).width / fig.dpi > W - L - R and cur: lines.append(cur); cur = wd
+        else: cur = trial
+        t.remove()
+    lines.append(cur)
+    assert len(lines) <= 3, len(lines)
+    fig.add_artist(plt.Line2D([fx(L), 1 - fx(R)], [fy(src_h - 0.08)] * 2, transform=fig.transFigure, color=st.RULE, lw=0.6))
+    fig.text(fx(L), fy(0.05), "\n".join(lines), fontsize=PT, color=st.GREY, va="bottom", linespacing=1.3)
+
+    small = [t for t in fig.findobj(Text) if t.get_text().strip() and t.get_fontsize() < PT - 1e-6]
+    assert not small, [(t.get_text()[:30], t.get_fontsize()) for t in small]
     fig.savefig(out + ".png", dpi=300); fig.savefig(out + ".svg", metadata={"Date": None})
     plt.close(fig)
 
