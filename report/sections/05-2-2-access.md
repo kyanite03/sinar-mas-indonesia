@@ -1,0 +1,105 @@
+### 2.2 Access: which occupations Indonesians can reach
+
+> **Key finding:** for most of the ten priority occupations, the visa route is not the main limit. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at IELTS 5.0. The ten fall into three streams. **Care** is easiest to qualify for but depends on the few employers holding aged care labour agreements; **Kitchen** (cooks, chefs, bakers and pastrycooks) and **Trades** (mechanics, metal trades, carpenters and painters) use the standard 482, where Indonesians need no mandatory skills assessment. Licensed trades, plant operators and meat processing are not recommended for 2027. Barriers are consolidated in the risk register (Section 3).
+
+**How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand screens, which leave the 278 occupations in 107 groups ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-384"></a>[[384]](#ref-384)</sup> Demand and access diverge: electricians (5th on demand) and plumbers (17th combined) are excluded for mandatory licensing and jewellers (24th) have no visa pathway, while carpenters (31st) and painters (53rd) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
+
+![Figure 2.4: From 407 occupations to the nine that meet every threshold (with Bakers and Pastrycooks added as #10)](../figures/ws2/report/fig_ws2_funnel.png)
+
+> **Key finding:** Chefs rank first at any Indonesian-factor weight from 0% to 60%; Cooks overtake Personal Care Workers from a 23% weight.<sup>[[384]](#ref-384)</sup> Places 4–8 span 11.5 points (84.3 to 72.8) and reorder under alternative weights and small-sample noise in Census data, so read them as a mid-tier band, not a strict order.
+
+| # | Occupation (ANZSCO unit group) | Stream | Final score | Basis |
+| ---: | --- | --- | ---: | --- |
+| 1 | Chefs (3513) | Kitchen | 98.2 | Meets every threshold |
+| 2 | Nursing Support and Personal Care Workers (4233) | Care | 91.5 | Meets every threshold |
+| 3 | Cooks (3514) | Kitchen | 90.0 | Meets every threshold |
+| 4 | Aged and Disabled Carers (4231) | Care | 84.3 | Meets every threshold |
+| 5 | Motor Mechanics (3212) | Trades | 79.8 | Meets every threshold |
+| 6 | Metal Fitters and Machinists (3232) | Trades | 74.8 | Meets every threshold |
+| 7 | Structural Steel and Welding Trades Workers (3223) | Trades | 73.8 | Meets every threshold |
+| 8 | Carpenters and Joiners (3312) | Trades | 72.8 | Meets every threshold |
+| 9 | Painting Trades Workers (3322) | Trades | 69.9 | Meets every threshold |
+| 10 | Bakers and Pastrycooks (3511) | Kitchen | Outside the ranking (visa × demand 76.5) | Added on employer evidence (§2.2.5) |
+
+*Final score = 0.8 × visa × demand score + 0.2 × Indonesian factor score. Source: authors' occupation funnel and re-rank<sup>[[384]](#ref-384)</sup>; ABS Census 2021<sup>[[106]](#ref-106)</sup>.*
+
+- **Biggest penalty:** Carpenters had no Indonesian 482 grants in 2025–26, out of 887 grants to all nationalities.
+- **Below the cut:** nine further groups pass rules U1–U8 but fall below the scale threshold. Bakers and Pastrycooks (323 grants) lead and are taken forward as #10; Bricklayers (137 grants) are next (Appendix A.1).
+- **Demand table:** per-occupation ranks, 482 grants, job ads and Indonesia-born workers are in Appendix C.5; the re-rank chart (Figure A.2) is in Appendix A.2.
+
+#### 2.2.1 Overview by occupation
+
+> **Key finding:** care graduates face the fewest entry requirements; kitchen and trade occupations benefit from Indonesia's skills-assessment exemption but need a year of documented paid work. The full route, qualification and trainability table is in Appendix C.5.
+
+![Figure 2.5: Access scorecard for the ten priority occupations (nine funnel-selected plus Bakers and Pastrycooks)](../figures/fig_new_access_scorecard.png)
+
+*Note: Rows follow the 20% Indonesian-factor rank order; star = 2027 pilot stream. Source: Department of Home Affairs (CSOL, ACILA, IMMI 18/039, MD 121/122)<sup><a id="cite-23"></a>[[23]](#ref-23) [[24]](#ref-24) <a id="cite-10"></a>[[10]](#ref-10) <a id="cite-300"></a>[[300]](#ref-300) [[115]](#ref-115)</sup>; TRA MSA Guidelines<sup><a id="cite-93"></a>[[93]](#ref-93)</sup>; CWA and ANMAC fee schedules<sup>[[268]](#ref-268) [[266]](#ref-266)</sup>.*
+
+Two rules shape everything that follows: one in Indonesia's favour (§2.2.2), one against (§2.2.3).
+
+#### 2.2.2 Indonesia's skills-assessment advantage
+
+> **Key finding:** Indonesian passport holders need no mandatory skills assessment for a 482 in any of the 23 TRA-assessed kitchen and trade occupations in IMMI 18/039.<sup>[[115]](#ref-115) <a id="cite-303"></a>[[303]](#ref-303)</sup>
+
+- **Limits:** Home Affairs can still request an assessment; everyone needs one for the 494 and permanent residence; the country list can be amended.<sup><a id="cite-94"></a>[[94]](#ref-94) <a id="cite-91"></a>[[91]](#ref-91) [[115]](#ref-115) <a id="cite-26"></a>[[26]](#ref-26) [[10]](#ref-10)</sup>
+- **Disadvantages:** evidence (2 verifiable pay sources per year worked)<sup>[[93]](#ref-93)</sup> and employer familiarity (580 Indonesian primary 482 grants in July–December 2025, a primary-only series narrower than the §2.1.1 count, against 6,220 for India and 4,710 for the Philippines).<sup>[[3]](#ref-3)</sup>
+- **Kitchen and trades (TRA):** Talent Hub graduates with an **Australian RTO-issued AQF Certificate III** pay **A$0** for a 482 assessment and **A$0** for the 482 to 186 Temporary Residence Transition (TRT) route. The documents-only Migration Skills Assessment (**A$795**) applies only to Direct Entry 186 or the 494. The **A$3,120–5,590** OSAP benchmark applies **only** to non-AQF overseas qualifications.<sup><a id="cite-95"></a>[[95]](#ref-95) [[225]](#ref-225)</sup>
+- **Care:** Community Work Australia (CWA, A$595) for carers; ANMAC (A$545) for nursing support workers (Risk P5).
+- **Construction:** OSAP awards carpenters and painters an Australian Cert III; electricians and plumbers receive only provisional licences and are excluded (Rule U1, §2.2.8).<sup><a id="cite-96"></a>[[96]](#ref-96)</sup> From 1 December 2026 six construction occupations move to OSAP; Indonesia is not on the country list.<sup><a id="cite-88"></a>[[88]](#ref-88)</sup>
+
+*Country lists and changes to monitor: Appendix C.4. OSAP: Appendix C.3. Fees and processing times: Appendices C.2 and C.8.*
+
+#### 2.2.3 Experience rules and processing priority
+
+> **Key finding:** every kitchen and trade occupation needs a year of documented paid work before a 482 can be lodged, and only care and construction occupations get first-priority processing.
+
+| Requirement | Kitchen and trades (482 Core Skills Stream) | Care (482 under the aged care labour agreement) |
+| --- | --- | --- |
+| Paid experience | At least 1 year full-time in the last 5 years, met when the visa is lodged<sup><a id="cite-123"></a>[[123]](#ref-123) [[24]](#ref-24)</sup> | None after the qualification<sup>[[300]](#ref-300)</sup> |
+| Skills assessment | Not mandatory for Indonesian passport holders<sup>[[115]](#ref-115)</sup> | Needed if the qualification was completed overseas: CWA (A$595)<sup>[[268]](#ref-268) <a id="cite-267"></a>[[267]](#ref-267)</sup> |
+| English requirement | IELTS 5.0 each band | IELTS 5.0 overall (5.0 speaking and listening, 4.5 reading and writing); 5.5 overall for the 186 |
+| Permanent residence | 186 TRT after 2 years on a 482, with no TRA assessment<sup>[[10]](#ref-10)</sup>; Direct Entry, 494 or points-tested PR: TRA MSA (A$795) with 3 years' paid work, including 12 months in the last 3<sup>[[93]](#ref-93) <a id="cite-11"></a>[[11]](#ref-11)</sup> | 186 after 2 years' full-time work in Australia<sup>[[300]](#ref-300)</sup> |
+| Salary floor | Core Skills Income Threshold (CSIT) A$79,423 for nominations from 1 July 2026, or market rate<sup><a id="cite-21"></a>[[21]](#ref-21)</sup> | A$51,222 or market rate (Aged Care Award MA000018 Level 3 base is about A$71,800 a year in 2026)<sup>[[300]](#ref-300)</sup> |
+| Processing priority | Set by occupation and sector under Ministerial Directions 121 and 122 (from 19 September 2026): construction and resources are first priority; cooks, chefs, bakers and pastrycooks, and non-resources mechanics and fitters are not, and offshore applicants rank below onshore<sup><a id="cite-34"></a>[[34]](#ref-34) <a id="cite-296"></a>[[296]](#ref-296)</sup> | Healthcare occupations are first priority<sup>[[34]](#ref-34)</sup> |
+
+*Source: Department of Home Affairs visa rules, labour agreement terms and Ministerial Directions; skills-assessor guidelines and fee schedules (row-level citations in table).*
+
+**Implications for the Talent Hub:**
+
+- A Cert III gained in Indonesia is treated as completed overseas, so care graduates need a CWA or ANMAC assessment (confirm with both assessors before enrolment).
+- A Cert III alone is not enough for kitchen and trade roles: graduates also need 1 year of documented paid work. The experienced-worker and trainee pathways in §2.3.2 are designed around this.
+- **Care demand:** three of four carer roles are in shortage on the 2026 Occupation Shortage List; Nursing Support Worker and Personal Care Assistant are not, so their case rests on projected growth, the care-minutes mandate and labour agreement access (§1.2.1).<sup>[[384]](#ref-384) <a id="cite-74"></a>[[74]](#ref-74) <a id="cite-84"></a>[[84]](#ref-84)</sup>
+
+The ten occupations are taken below in three streams: Care, Kitchen and Trades.
+
+#### 2.2.4 Care stream: carers, nursing support and personal care workers
+
+> **Main limit and action:** access depends on employer appetite, not agreement ceilings. Carers are not on the CSOL, so they can be sponsored only by employers holding an Aged Care Industry Labour Agreement (ACILA) or a regional DAMA; only 583 of 2,649 ACILA visas went offshore (to early 2025).<sup>[[361]](#ref-361)</sup> Rules: Cert III Individual Support (120 placement hours) or 12 months' paid care work; IELTS 5.0 overall (4.5 reading and writing), 5.5 for the 186; salary floor A$51,222 or market rate; 482 to 186 after 2 years; first-priority processing.<sup><a id="cite-154"></a>[[154]](#ref-154) [[34]](#ref-34)</sup> An offshore Cert III needs CWA (A$595) or ANMAC (A$545) assessment. **Action:** target the 11 Tier 1–2 care employers and have union MoUs (ANMF, HSU/HWU, UWU) in place before lodgement.<sup><a id="cite-278"></a>[[278]](#ref-278)</sup>
+
+#### 2.2.5 Kitchen stream: cooks, chefs, bakers and pastrycooks
+
+> **Main limit and action:** documented experience and queue position. Chef (351311) and Cook (351411) are on the CSOL (standard 482 to 186), and Chef is already the largest Indonesian 482 occupation. Qualifications are Cert IV Kitchen Management (SIT40521) or Cert III Commercial Cookery (SIT30821), with 1 year of paid experience for the 482 and about 3 for PR.<sup>[[67]](#ref-67) [[69]](#ref-69) [[93]](#ref-93) <a id="cite-165"></a>[[165]](#ref-165)</sup> Assessment costs A$0 for the 482 and the 482 to 186 TRT route; the A$795 MSA applies to Direct Entry only. Kitchen occupations are not first priority under MD 121/122, and offshore applicants queue behind onshore ones.<sup>[[34]](#ref-34)</sup> **Action:** recruit experienced cooks and chefs with payroll evidence through the experienced-worker pathway, and plan for longer waits.
+
+**Bakers and Pastrycooks (#10, added on employer evidence).** They miss the scale thresholds but fit the Kitchen stream and have named sponsors:
+
+- **Evidence:** Baker and Pastrycook are on the CSOL, with 323 primary 482 grants in July–December 2025, and Indonesians are already well represented (Indonesian factor 3.31×, third after chefs and cooks).<sup>[[3]](#ref-3) [[106]](#ref-106)</sup>
+- **Constraint:** 1,462 job openings and a visa × demand score of 76.5 sit below the cut-offs, and median full-time pay (A$73,684) is below the A$79,423 CSIT.<sup>[[23]](#ref-23) [[21]](#ref-21)</sup>
+- **Route:** company labour agreements (Ferguson Plarre Bakehouses, Davies Bakery) and about ten regional DAMA bakeries; Indonesians need no mandatory 482 skills assessment.<sup><a id="cite-18"></a>[[18]](#ref-18) [[115]](#ref-115)</sup>
+- **Timing:** 2027 Kitchen places go to cooks and chefs; Bakers and Pastrycooks join from the 2028 cohort, or in 2027 if Ferguson Plarre or Davies Bakery signs a Wave 1 letter of intent.
+
+*Pay concessions, CSOL caveats, training packages and assessor changes: Appendix C.6.*
+
+#### 2.2.6 Trades stream: mechanics, fitters, machinists, welders and fabricators
+
+> **Main limit and action:** training length. Motor Mechanic (321211) and Diesel Motor Mechanic (321212) are the largest trade by 482 use (3,578 grants in 2025–26).<sup>[[3]](#ref-3) [[78]](#ref-78)</sup> All are on the CSOL (standard 482 to 186; welders also 494 to 191) with no mandatory 482 assessment for Indonesians; the MSA (A$795) is needed only for the 494 and Direct Entry PR.<sup><a id="cite-119"></a>[[119]](#ref-119) <a id="cite-20"></a>[[20]](#ref-20) [[115]](#ref-115) [[91]](#ref-91)</sup> The Cert III equivalents (AUR30620 mechanics<sup>[[39]](#ref-39)</sup>, MEM30219 fitters, MEM31925 welders) are apprenticeship-length, so the Talent Hub cannot train these trades from scratch quickly. The workable model is recognition of prior learning, plus a weld test for welders, with 12 months of payroll evidence.<sup>[[65]](#ref-65) <a id="cite-270"></a>[[270]](#ref-270)</sup> Welders, fitters and mechanics are first priority only when sponsored in construction or resources (§2.2.3).<sup>[[34]](#ref-34)</sup> Programmed placed only 10 Filipino welders after about two years, and there is no Indonesian track record yet.<sup>[[340]](#ref-340)</sup> **Action:** source experienced workers (for example from brand service centres or affiliated industrial and hospitality businesses sites, if the businesses agree) and use on-hire agreements to reach many host employers.<sup>[[18]](#ref-18)</sup>
+
+#### 2.2.7 Trades stream: carpenters and painters
+
+> **Main limit and action:** local licensing and building methods. Both are on the CSOL with no mandatory 482 assessment for Indonesians, and both are first priority (construction) under MD 121/122.<sup>[[34]](#ref-34)</sup> There is no general construction labour agreement; overseas workers cannot enter as apprentices; the White Card is obtained in Australia; and TRA licensing covers only electricians, plumbers and refrigeration mechanics, so state building and painting licensing must be checked before recruitment.<sup><a id="cite-17"></a>[[17]](#ref-17) <a id="cite-16"></a>[[16]](#ref-16) <a id="cite-75"></a>[[75]](#ref-75) [[91]](#ref-91) [[115]](#ref-115) <a id="cite-164"></a>[[164]](#ref-164) <a id="cite-61"></a>[[61]](#ref-61) <a id="cite-90"></a>[[90]](#ref-90)</sup> Carpentry evidence is weaker than 482 numbers suggest, because Australian timber framing differs from Indonesian concrete and masonry. **Action:** start with the 4 verified Painters DAMA sponsors and 7 verified Carpenters sponsors (§2.5; demand outlook §1.2.2).
+
+#### 2.2.8 Occupations assessed and not recommended
+
+> **Key finding:** six groups were assessed and not recommended for 2027: licensed electrical and plumbing trades, licensed plant and vehicle operators, concreters, meat processing, agriculture and horticulture, and general manufacturing.
+
+Each fails on licensing that can only be completed in Australia, on the lack of a standard visa route, or on falling demand. Meat processing has its own labour agreement, but its two-year plant-experience rule and a shrinking workforce rule it out for a first cohort. Reasons and sources for each group: Appendix C.10.
+

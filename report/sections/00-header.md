@@ -2,37 +2,46 @@
 
 **Workforce demand, worker supply and employer partnerships for a BSD City Talent Hub**
 
-*Draft report · December 2026*
+*Feasibility Study · December 2026*
 
-> **DRAFT: unfinished, not for citation.** It covers Australian labour demand, Indonesian workforce opportunities, the training and placement model, worker supply and employers. The risk ratings and recommendations are provisional and under review, and numbers and figures may still change. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)). Last updated 10 December 2026.
+> **Public repository edition.** Covers Australian labour demand, Indonesian workforce opportunities, the training and placement model, worker supply, employer mapping, risks and go-to-market recommendations. Every figure is rebuilt from this repository's code and data (see [docs/DATA_MAP.md](../docs/DATA_MAP.md)).
 
 ## Contents
 
 - [Executive summary](#executive-summary)
-  - [Situation](#situation)
-  - [Complication](#complication)
-  - [Question](#question)
-  - [Answer](#answer)
 - [Glossary](#glossary)
-- [1. Indonesian workforce opportunities and employer mapping](#1-indonesian-workforce-opportunities-and-employer-mapping)
-  - [1.1 The opportunity: the Indonesian corridor and competition](#11-the-opportunity-the-indonesian-corridor-and-competition)
-  - [1.2 Access: which occupations Indonesians can reach](#12-access-which-occupations-indonesians-can-reach)
-  - [1.3 The delivery model: producing eligible, placeable workers](#13-the-delivery-model-producing-eligible-placeable-workers)
-  - [1.4 Indonesian worker supply](#14-indonesian-worker-supply)
-  - [1.5 Employer mapping, database and shortlist](#15-employer-mapping-database-and-shortlist)
-- [2. Risks](#2-risks)
-- [3. Go-to-market](#3-go-to-market)
+- [1. Australian labour market and workforce demand](#1-australian-labour-market-and-workforce-demand)
+  - [1.1 Australian labour market overview](#11-australian-labour-market-overview)
+  - [1.2 Priority industries](#12-priority-industries)
+  - [1.3 States and regions in shortage](#13-states-and-regions-in-shortage)
+  - [1.4 In-demand blue-collar occupations](#14-in-demand-blue-collar-occupations)
+  - [1.5 Qualifications, skills and certifications](#15-qualifications-skills-and-certifications)
+- [2. Indonesian workforce opportunities and employer mapping](#2-indonesian-workforce-opportunities-and-employer-mapping)
+  - [2.1 The opportunity: the Indonesian corridor and competition](#21-the-opportunity-the-indonesian-corridor-and-competition)
+  - [2.2 Access: which occupations Indonesians can reach](#22-access-which-occupations-indonesians-can-reach)
+  - [2.3 The delivery model: producing eligible, placeable workers](#23-the-delivery-model-producing-eligible-placeable-workers)
+  - [2.4 Indonesian worker supply](#24-indonesian-worker-supply)
+  - [2.5 Employer mapping, database and shortlist](#25-employer-mapping-database-and-shortlist)
+- [3. Risks](#3-risks)
+- [4. Go-to-market](#4-go-to-market)
+  - [4.1 Recommendations](#41-recommendations)
+  - [4.2 Lead stream and 2027 pilot cohort](#42-lead-stream-and-2027-pilot-cohort)
+  - [4.3 Roadmap and staged decision points](#43-roadmap-and-staged-decision-points)
+  - [4.4 Employer engagement](#44-employer-engagement)
+  - [4.5 Indicative volumes and employer economics](#45-indicative-volumes-and-employer-economics)
+  - [4.6 Strategic fit with BSD City and D-HUB](#46-strategic-fit-with-bsd-city-and-d-hub)
 - [Appendices](#appendices)
+  - [Guide to the Appendices and Companion Data Pack](#guide-to-the-appendices-and-companion-data-pack)
   - [Appendix A: Data and methodology](#appendix-a-data-and-methodology)
-  - [Appendix B: Visa and skills assessment reference](#appendix-b-visa-and-skills-assessment-reference)
-  - [Appendix C: Meat processing detail](#appendix-c-meat-processing-detail)
+  - [Appendix B: Supporting labour market summary](#appendix-b-supporting-labour-market-summary)
+  - [Appendix C: Visa and skills assessment reference](#appendix-c-visa-and-skills-assessment-reference)
   - [Appendix D: Delivering training in Indonesia and legal detail](#appendix-d-delivering-training-in-indonesia-and-legal-detail)
-  - [Appendix E: Employer database and evidence](#appendix-e-employer-database-and-evidence)
+  - [Appendix E: Shortlisted employer profiles](#appendix-e-shortlisted-employer-profiles)
   - [Appendix F: Benchmark case studies](#appendix-f-benchmark-case-studies)
-  - [Appendix G: Indonesian labour data tables](#appendix-g-indonesian-labour-data-tables)
-  - [Appendix H: Full Risk Register (WS1 and WS2)](#appendix-h-full-risk-register-workstream-1-and-workstream-2)
-  - [Appendix I: Australian labour market figures](#appendix-i-australian-labour-market-figures)
-  - [Appendix J: Other materials considered](#appendix-j-other-materials-considered)
-  - [References](#references)
+  - [Appendix G: Data and methodological limitations](#appendix-g-data-and-methodological-limitations)
+  - [Appendix H: Full risk register](#appendix-h-full-risk-register)
+  - [Appendix I: Master pathway flowcharts](#appendix-i-master-pathway-flowcharts)
+- [References](#references)
 
 ---
+

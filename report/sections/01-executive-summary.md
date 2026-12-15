@@ -1,31 +1,54 @@
-
 ## Executive summary
 
-### Situation
+<div class="verdict-banner">
+<div class="verdict-main"><p><strong>FEASIBLE, SUBJECT TO THREE CONDITIONS</strong></p><p>A Talent Hub in the D-HUB Special Economic Zone (SEZ) can attract Australian training providers, employers and trainees into BSD City through a staged model with low up-front capital. A small 2027 pilot cohort is viable once employers commit, delivery partners are signed, and a decision to proceed with the pilot is taken.</p></div>
+</div>
 
-Australia's skilled blue-collar shortages have persisted even as the labour market cools. Jobs and Skills Australia's 2026 Occupation Shortage List rates 279 occupations, about 27% of those assessed, as in national shortage. That is down from 36% in 2023, but the remaining shortages are concentrated among tradespeople, care workers and chefs, many of them in shortage in every assessment since 2022. Unemployment rose to 4.9% in October 2026, its highest since October 2021, and ABS job vacancies are 31.2% below their May 2022 peak, yet employers fill only 57% of vacancies in shortage occupations, against 78% elsewhere (Appendix I, Table I.2)<sup>[[79]](#ref-79)<a id="cite-350"></a>[[350]](#ref-350)<a id="cite-353"></a>[[353]](#ref-353)<a id="cite-354"></a>[[354]](#ref-354)</sup>.
+**BSD City and the D-HUB SEZ aim to attract outside investment, foreign training tenants and employer activity.** The Talent Hub serves that aim directly. Indonesian workers would train in BSD for Australian employers facing lasting shortages in care, kitchen and trades roles, with Australian training providers (RTOs) running their own campuses inside D-HUB as rent-paying tenants. Australian employers would fly in for selection weeks, and placement agencies, testing centres and service providers would follow them. Fuji Academy, a Japanese caregiver school that opened in D-HUB in November 2025, shows that a foreign-run training tenant can operate there; its operator had sent more than 600 trainees to Japan before the campus opened. Australia would become a second destination country. The Hub's main value would lie in the investment, tenants and activity it brings to BSD City, rather than in margin per placement.
 
-Demand is concentrated in four industries, and all four are projected to keep growing. Healthcare and aged care is the largest opportunity: about 639,000 blue-collar workers, 326,700 of them aged and disabled carers, with about 61,100 new blue-collar jobs projected to May 2030. Construction employs 1.37 million people, has all four main trades in national shortage and is projected to add about 161,000 jobs to May 2035. Manufacturing is flat, but metal fitters and machinists, welders and bakers are in clear shortage. In hospitality, online ads for chefs and cooks rose by more than 11% in the year to October 2026 while ads for all occupations fell 0.6% (Tables I.1, I.3–I.4, I.6)<sup><a id="cite-351"></a>[[351]](#ref-351)[[72]](#ref-72)[[73]](#ref-73)</sup>. Victoria, New South Wales and Queensland hold three-quarters of the blue-collar healthcare workforce and lead projected construction growth, while Queensland and Western Australia hold 55% of job ads for the manufacturing focus trades (Tables I.5 and I.11).
+<div class="kpi-grid">
+<div class="kpi"><div class="kpi-label">Priority Scope</div><div class="kpi-stat">10 occupations</div><div class="kpi-note">9 meeting every threshold across Care, Kitchen and Trades, plus Bakers &amp; Pastrycooks as #10 from 2028</div></div>
+<div class="kpi"><div class="kpi-label">Employer Pipeline</div><div class="kpi-stat">15 shortlisted employers</div><div class="kpi-note">5 per stream, from 54 mapped sponsors</div></div>
+<div class="kpi"><div class="kpi-label">Employer Payback (Base)</div><div class="kpi-stat">~13–15 months</div><div class="kpi-note">Base-case gross payback on all-in landed cost of A$19.8k–49.2k (~16–19 mo per retained worker)</div></div>
+<div class="kpi"><div class="kpi-label">Indicative 2029 Scale</div><div class="kpi-stat">80 / 155 / 304</div><div class="kpi-note">Indicative 2029 annual placements (Low / Base / Upside), built from employer intake evidence and team assumptions</div></div>
+</div>
 
-Employers already sponsor overseas workers for these jobs. For the nine priority occupation groups this report recommends, there were 19,785 job ads in October 2026, and they received 8,901 primary subclass 482 visas in July–December 2025 (§1.2)<sup>[[73]](#ref-73)[[43]](#ref-43)</sup>. Indonesia has a large, young labour force close to Australia: 5.03 million Indonesians aged 15–29 were unemployed in August 2025, and 2.53 million people of all ages were unemployed in the three provinces around BSD City in February 2026 (§1.4)<sup>[[227]](#ref-227)</sup>.
+<div class="two-col">
+<div class="col">
+<p class="col-head">What the Talent Hub Brings to BSD City</p>
+<ul>
+<li><strong>Foreign training tenants:</strong> one or two anchor Australian RTOs fit out and lease space in D-HUB as rent-paying campuses.</li>
+<li><strong>Employer and city activity:</strong> selection weeks bring Australian employers to BSD City, service providers set up nearby, and trainees live, study and spend locally.</li>
+<li><strong>Links to Group assets and government:</strong> partner local hotels, automotive centres and industrial sites could host documented paid work if the businesses agree, and IA-CEPA Katalis and Austrade links can add support and co-funding.</li>
+</ul>
+</div>
+<div class="col">
+<p class="col-head">Strategic Fit with BSD City and D-HUB</p>
+<ul>
+<li><strong>Low up-front capital:</strong> under Option A, anchor training providers fund their own campuses and equipment, rather than the landlord building and operating facilities.</li>
+<li><strong>Downside capped by staged checks:</strong> employer commitments and delivery-partner agreements are tested before any pilot funding is committed.</li>
+<li><strong>Working precedent, distinctive position:</strong> Fuji Academy shows a foreign-run training tenant can operate in D-HUB, and D-HUB's SEZ status may allow 100% foreign ownership, subject to legal confirmation for vocational training.</li>
+</ul>
+</div>
+</div>
 
-### Complication
+<div class="page-break"></div>
 
-Few Indonesians reach these jobs. Indonesians are 2.2% of Australia's temporary visa holders and almost absent from the trades (penetration index 0.1–0.3; §1.1.2). The binding filters sit before the visa application: few employers hire offshore (583 of 2,649 aged care labour agreement visas went to applicants outside Australia; §1.1.4), the trades need a year of documented paid work before a 482 can be lodged (§1.2.3), only half of high-school-educated workers are employees with pay records (§1.4.2), 60.2% of Indonesia's 297,434 annual overseas placements are in informal domestic or caregiving roles (§1.4.4), and Indonesia scores lowest on English among its competitors (§1.1.3). Once an employer nominates a worker, almost every 482 visa is granted.
+<p class="col-head">How the Model Could Work</p>
 
-Qualifying from scratch in Australia is slow and costly, so recognition of skills trained in Indonesia matters. A construction Certificate III usually takes a three- to four-year apprenticeship costing A$14,000–A$36,000 at full fee in Victoria, against A$3,120–A$5,320 for a Trades Recognition Australia skills assessment (Tables I.9 and I.13)<sup>[[107]](#ref-107)<a id="cite-382"></a>[[382]](#ref-382)</sup>. Overseas-trained electricians and plumbers arrive on a provisional licence and need supervised work and gap training, and employers want experience as well as qualifications: 64% of the electrician shortage is an experience gap (Tables I.8–I.9)<sup>[[350]](#ref-350)</sup>. Competitors are already established: the Philippines supplies 63.9% of sponsored welders (Table I.14) and 11.1% of healthcare-sponsored 482 visas, while Indonesia received 1.4% of manufacturing-sponsored and 0.47% of healthcare-sponsored 482 visas in 2025–26<sup>[[23]](#ref-23)</sup>. Growth in the largest occupation is also slowing: JSA expects carer employment to grow about 2% a year to 2030, after more than 10% a year over the past decade (Table I.4)<sup>[[72]](#ref-72)</sup>.
+**Option A — D-HUB campus tenancy (suggested starting point):** one or two anchor Australian RTOs lease D-HUB space, following the Fuji Academy precedent, and fund their own campuses; the return to BSD City is occupancy, tenant investment and activity. **Option B — Staged employer placement fee (can be added to Option A):** employers pay a placement fee in three stages (**40% at enrolment, 30% at visa grant, 30% after six months' retention**) to recover Hub operating costs, rather than as a profit target. **Option C — Joint venture (optional, later):** shared ownership of training facilities or dormitories, considered only after employer demand and worker retention are proven.
 
-### Question
+**The employer case.** On public data, the all-in landed cost per worker is A$19.8k–49.2k (with no hub fee). Base-case employer payback is ~13–15 months gross (before refusals) and ~16–19 months per retained worker. In the Conservative case, retained-worker payback runs 37–44 months, past the 24-month pre-PR window, so signed employer commitment before enrolment is the real test (§4.5). From a 2027 pilot of about 50 trainees, indicative 2029 placements reach 155 a year in the Base case (Low 80 / Upside 304).
 
-What would it take for a Talent Hub in BSD City to place Indonesian workers into Australian jobs at scale?
+**What could still stop it.** Australian employers hiring offshore remain few, trades and kitchen workers need documented formal paid work before a visa, Indonesian English scores trail rival source countries, and every worker must arrive free of recruitment debt. Each risk has a suggested role and a check before enrolment (§3 and Appendix H).
 
-### Answer
+<div class="condition-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;">
+<div class="condition-card" style="border:1px solid #d5dbe3;border-top:3px solid #1b365d;border-radius:4px;padding:10px 12px;background:#f8fafc;"><div style="font-weight:700;font-size:0.95em;color:#1b365d;margin-bottom:4px;">1. Employer commitment</div><p style="margin:0;font-size:0.88em;"><strong>Earliest realistic timing: April 2027.</strong> Wave 1 employer letters of intent covering ~40 pilot places, with outreach running February–April 2027 after the Australian summer shutdown.</p></div>
+<div class="condition-card" style="border:1px solid #d5dbe3;border-top:3px solid #1b365d;border-radius:4px;padding:10px 12px;background:#f8fafc;"><div style="font-weight:700;font-size:0.95em;color:#1b365d;margin-bottom:4px;">2. Delivery partners</div><p style="margin:0;font-size:0.88em;"><strong>Around July 2027.</strong> An Indonesia-experienced Australian RTO partner, a vetted licensed Indonesian placement agency (P3MI), and subsidiary sign-off for genuine partner local operating roles.</p></div>
+<div class="condition-card" style="border:1px solid #d5dbe3;border-top:3px solid #1b365d;border-radius:4px;padding:10px 12px;background:#f8fafc;"><div style="font-weight:700;font-size:0.95em;color:#1b365d;margin-bottom:4px;">3. Pilot funding confirmation</div><p style="margin:0;font-size:0.88em;"><strong>Around August 2027.</strong> Budget, scope and partners confirmed before enrolment opens.</p></div>
+</div>
 
-Draft recommendations, set out in full in Section 3 (Go-to-market):
+> **Suggested next step:** Wave 1 employer outreach, February–April 2027, before any campus or pilot commitment.
 
-1. **Lead a 2027 pilot of about 50 workers with care** (20 places), followed by hospitality and welding (15 each).
-2. **Deliver Australian qualifications through an Indonesia-experienced RTO partner**, with a WA partner considered for the metal trades.
-3. **Build a year of documented, paid work into the trades & hospitality stream** before visa lodgement.
-4. **Place workers only through a licensed placement company, at no cost to the worker.**
-5. **Grow the employer pipeline in waves**, starting with employers that already sponsor offshore, and fill the gaps for carpenters, painters and metal fitters.
+<div class="exec-footer">Study basis: official December 2026 Australian, Indonesian and Japanese datasets and published Fuji Academy BSD City benchmark data · Methodology: Appendix A · Risks: §3 and Appendix H</div>
 
