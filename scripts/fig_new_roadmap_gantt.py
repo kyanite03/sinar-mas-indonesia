@@ -1,4 +1,4 @@
-"""Generate figures/fig_new_roadmap_gantt.png: Conditional-Go 2026-2029 roadmap & gates."""
+"""Generate figures/fig_new_roadmap_gantt.png: 2026-2029 roadmap & staged checks."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -67,12 +67,12 @@ def main() -> None:
     # Header
     fig.text(
         0.022, 0.962,
-        "Conditional-Go roadmap: three pre-capital gates before 2027 pilot enrolment and 2029 scale-up",
+        "Roadmap: three staged checks before 2027 pilot enrolment and 2029 scale-up",
         fontsize=12.6, fontweight="bold", color=NAVY, ha="left", va="top", parse_math=False,
     )
     fig.text(
         0.022, 0.916,
-        "Phased 2026–2029 execution timeline from Wave 1 employer LOIs to 145–280/yr Pilot-3 scale (plus Wave 2/3 trade upside)",
+        "Phased 2027–2029 execution timeline from Wave 1 employer outreach to indicative 80–304/yr (Base 155) 2029 scale",
         fontsize=9.1, color=GREY, ha="left", va="top", parse_math=False,
     )
     fig.add_artist(plt.Line2D([0.022, 0.978], [0.884, 0.884], transform=fig.transFigure, color=RULE, lw=0.9))
@@ -84,7 +84,7 @@ def main() -> None:
     lanes = [
         ("Wave 1–3 Employer\nOutreach", 5.0, 6.0),
         ("RTO / P3MI /\nBank Signing", 4.0, 5.0),
-        ("3 Pre-Capital Gates\n(Go / No-Go)", 3.0, 4.0),
+        ("Three Staged\nChecks (2027)", 3.0, 4.0),
         ("2027 Cohort 1 Enrolment\n(50 trainees)", 2.0, 3.0),
         ("12-Mo Formal Payroll\nTrack (Trades)", 1.0, 2.0),
         ("First Arrivals →\n2029 Scale-Up", 0.0, 1.0),
@@ -118,9 +118,9 @@ def main() -> None:
         ax.plot([qx, qx], [0.0, 6.0], color=BORDER if is_year else RULE,
                 lw=0.9 if is_year else 0.65, ls="-" if is_year else ":", zorder=1)
 
-    # Vertical Pre-Capital Gate line at Jun '27 (x = 7.0) — behind bars (zorder=4) and labels (zorder=6)
-    ax.plot([7.0, 7.0], [0.0, 6.15], color=ORANGE, lw=1.4, ls="--", zorder=2)
-    ax.text(7.0, 6.16, "Pre-Capital Gate (Jun '27)", color=ORANGE, fontsize=7.6, fontweight="bold",
+    # Vertical Check 3 line at Aug '27 (x = 8.5) — behind bars (zorder=4) and labels (zorder=6)
+    ax.plot([8.5, 8.5], [0.0, 6.15], color=ORANGE, lw=1.4, ls="--", zorder=2)
+    ax.text(8.5, 6.16, "Check 3: Pilot funding confirmation (Aug '27)", color=ORANGE, fontsize=7.6, fontweight="bold",
             ha="center", va="center",
             bbox=dict(boxstyle="round,pad=0.18", facecolor="#FFF7ED", edgecolor=ORANGE, linewidth=0.8),
             zorder=7, parse_math=False)
@@ -146,84 +146,75 @@ def main() -> None:
                     zorder=6, parse_math=False)
 
     # Lane 1 (y: 5.0..6.0, bg=STRIPE): Wave 1-3 Employer Outreach (3 sub-rows)
-    draw_bar(0, 3, 5.76, 0.20, ORANGE, "Wave 1 (6 anchors, Dec '26–Feb '27)",
+    draw_bar(2, 5, 5.76, 0.20, ORANGE, "Wave 1 (6 anchors, Feb–Apr '27)",
              label_pos="right", text_color=INK, lane_bg=STRIPE, fontsize=7.7)
-    draw_bar(3, 7, 5.49, 0.20, BLUE, "Wave 2 (Care, Hosp., Dec '26 Trades, Mar–Jun '27)",
+    draw_bar(5, 9, 5.49, 0.20, BLUE, "Wave 2 (Care, Kitchen, Trades, May–Aug '27)",
              label_pos="right", text_color=INK, lane_bg=STRIPE, fontsize=7.7)
-    draw_bar(7, 19, 5.21, 0.20, LIGHT_BLUE, "Wave 3 (OEM Mechanics & DAMAs, Jul '27–Jun '28)",
+    draw_bar(9, 20, 5.21, 0.20, LIGHT_BLUE, "Wave 3 (OEM Mechanics & DAMAs, Sep '27–Jul '28)",
              label_pos="right", text_color=INK, lane_bg=STRIPE, fontsize=7.7)
 
     # Lane 2 (y: 4.0..5.0, bg=WHITE): RTO / P3MI / Bank Signing (2 sub-rows)
-    draw_bar(0, 4, 4.68, 0.26, NAVY, "RTO Commercial & D-HUB Legal (Dec '26–Mar '27)",
+    draw_bar(1, 7.5, 4.68, 0.26, NAVY, "RTO Commercial & D-HUB Legal (Jan–Jul '27)",
              label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
-    draw_bar(1, 7, 4.32, 0.26, SLATE, "P3MI 6-Pt DD & Bank Sinarmas Setup (Jan–Jun '27)",
+    draw_bar(2, 7.5, 4.32, 0.26, SLATE, "P3MI 6-Pt DD & Bank Setup (Feb–Jul '27)",
              label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
 
-    # Lane 3 (y: 3.0..4.0, bg=STRIPE): 3 Pre-Capital Gates (Go / No-Go)
+    # Lane 3 (y: 3.0..4.0, bg=STRIPE): three staged checks
     ax.plot([0.5, 36.5], [3.50, 3.50], color=BORDER, lw=1.0, ls="--", zorder=2)
-    ax.plot([0.5, 7.0], [3.50, 3.50], color=ORANGE, lw=1.3, ls="--", zorder=3)
+    ax.plot([0.5, 8.5], [3.50, 3.50], color=ORANGE, lw=1.3, ls="--", zorder=3)
 
     gates = [
-        (2.8, 3.50, 95),
-        (5.5, 3.50, 95),
-        (7.0, 3.50, 120),
+        (4.5, 3.50, 95),
+        (7.5, 3.50, 95),
+        (8.5, 3.50, 120),
     ]
     for gx, gy, gs in gates:
         ax.scatter([gx], [gy], marker="D", s=gs, facecolor=ORANGE, edgecolor=WHITE, linewidth=1.4, zorder=6)
 
-    # Staggered gate callouts with zero overlap
-    # G1 above-left
+    # Staggered check callouts with zero overlap
+    # Check 1 above-left
     ax.annotate(
-        "G1 (Feb '27): 6 Wave-1 LOIs & WTP",
-        xy=(2.8, 3.57), xytext=(0.35, 3.80),
-        ha="left", va="center", fontsize=7.7, fontweight="bold", color=NAVY,
+        "Check 1 (Apr '27): Employer commitment",
+        xy=(4.5, 3.57), xytext=(0.35, 3.80),
+        ha="left", va="center", fontsize=7.6, fontweight="bold", color=NAVY,
         bbox=dict(boxstyle="round,pad=0.20", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
         arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=-0.12"),
         zorder=7,
     )
-    # G2 below-left
+    # Check 2 below-left
     ax.annotate(
-        "G2 (May '27): Signed RTO, P3MI & SM Payroll",
-        xy=(5.5, 3.43), xytext=(0.35, 3.20),
-        ha="left", va="center", fontsize=7.7, fontweight="bold", color=NAVY,
+        "Check 2 (Jul '27): Delivery partners",
+        xy=(7.5, 3.43), xytext=(0.35, 3.20),
+        ha="left", va="center", fontsize=7.6, fontweight="bold", color=NAVY,
         bbox=dict(boxstyle="round,pad=0.20", facecolor=WHITE, edgecolor=ORANGE, linewidth=0.8),
         arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.9, connectionstyle="arc3,rad=0.12"),
         zorder=7,
     )
-    # G3 cleanly to the right of x=7.0
+    # Check 3 cleanly to the right of x=8.5
     ax.annotate(
-        "G3 (Jun '27): Phase 2 Financial Gate",
-        xy=(7.22, 3.50), xytext=(8.0, 3.50),
-        ha="left", va="center", fontsize=8.0, fontweight="bold", color=ORANGE,
+        "Check 3 (Aug '27): Pilot funding confirmation",
+        xy=(8.72, 3.50), xytext=(9.5, 3.50),
+        ha="left", va="center", fontsize=7.9, fontweight="bold", color=ORANGE,
         bbox=dict(boxstyle="round,pad=0.24", facecolor=WHITE, edgecolor=ORANGE, linewidth=1.0),
         arrowprops=dict(arrowstyle="->", color=ORANGE, lw=1.1),
         zorder=7,
     )
 
     # Lane 4 (y: 2.0..3.0, bg=WHITE): 2027 Cohort 1 Enrolment (50 trainees)
-    draw_bar(7, 13, 2.68, 0.26, TEAL, "Care (20): CHC33021 + 120h + IELTS (Jul–Dec '27)",
+    draw_bar(8.5, 14.5, 2.68, 0.26, TEAL, "Care (20): CHC33021 + 120h + IELTS (Sep '27–Feb '28)",
              label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
-    draw_bar(7, 16, 2.32, 0.26, BLUE, "Hosp. (15) & Welding (15): Cert III / RPL + IELTS (Jul '27–Mar '28)",
+    draw_bar(8.5, 17.5, 2.32, 0.26, BLUE, "Kitchen (15) & Welding (15): Cert III / RPL + IELTS (Sep '27–May '28)",
              label_pos="right", text_color=INK, lane_bg=WHITE, fontsize=7.9)
 
     # Lane 5 (y: 1.0..2.0, bg=STRIPE): 12-Mo Formal Payroll Track (Trades)
-    draw_bar(10, 22, 1.50, 0.38, AMBER, "Sinar Mas / Hotel Sites\n(12-mo payroll + BPJS, Oct '27–Oct '28)",
+    draw_bar(12, 24, 1.50, 0.38, AMBER, "Partner Local Employer Sites\n(12-mo payroll + BPJS, Dec '27–Dec '28)",
              label_pos="inside", text_color=WHITE, lane_bg=STRIPE, fontsize=7.8)
 
     # Lane 6 (y: 0.0..1.0, bg=WHITE): First Arrivals -> 2029 Scale-Up
-    draw_bar(11, 25, 0.70, 0.28, NAVY, "First Arrivals (Care late '27; Trades/Hosp '28)",
-             label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=7.8)
-    draw_bar(25, 37, 0.28, 0.30, ORANGE, "2029 Scale-Up: 145–280/yr (Pilot 3)",
+    draw_bar(13, 25, 0.70, 0.28, NAVY, "First Arrivals (Care early '28; Trades/Kitchen late '28)",
+             label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=7.7)
+    draw_bar(25, 37, 0.28, 0.30, ORANGE, "2029 Scale-Up: 80–304/yr (Base 155)",
              label_pos="inside", text_color=WHITE, lane_bg=WHITE, fontsize=8.0)
-    # Clean upside note pointing into the 2029 Scale-Up bar
-    ax.annotate(
-        "+45–95/yr Wave 2/3 upside → 190–375/yr",
-        xy=(24.85, 0.28), xytext=(24.1, 0.28),
-        ha="right", va="center", fontsize=7.7, fontweight="bold", color=ORANGE,
-        bbox=dict(boxstyle="round,pad=0.18", facecolor="#FFF7ED", edgecolor=ORANGE, linewidth=0.75),
-        arrowprops=dict(arrowstyle="->", color=ORANGE, lw=1.0),
-        zorder=7,
-    )
 
     # Y-axis lane labels
     y_centers = [(y0 + y1) / 2 for _, y0, y1 in lanes]
@@ -252,8 +243,8 @@ def main() -> None:
     fig.add_artist(plt.Line2D([0.022, 0.978], [0.052, 0.052], transform=fig.transFigure, color=RULE, lw=0.7))
     fig.text(
         0.022, 0.022,
-        "Source: LLV Feasibility Study Go-to-Market Roadmap (§4.1–§4.7; Executive Summary Conditional-Go Gates). "
-        "2029 scale-up ranges reflect indicative employer capacity.",
+        "Source: BSD City Talent Hub Feasibility Study Roadmap (§4.1–§4.6; Executive Summary). "
+        "2029 scale-up ranges are indicative.",
         fontsize=7.3, color=GREY, ha="left", va="bottom", parse_math=False,
     )
 

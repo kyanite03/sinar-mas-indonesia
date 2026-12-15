@@ -396,8 +396,8 @@ def chart_05_stream_b(out_dir: Path, variant: str):
     cols = [st.NAVY if i == 0 else st.BLUE for i in range(len(vals))]
     return hbar_chart(
         out_dir, "fig_ws2_streamB", variant, labels, vals, cols,
-        "Route B suitability score (0–100)",
-        "Trades & hospitality Route B (experienced): Cooks fit Route B best; metal trades and mechanics cluster close behind",
+        "Experienced-worker pathway suitability score (0–100)",
+        "Experienced-worker pathway: Cooks fit best; metal trades and mechanics cluster close behind",
         "Weighted score: 50% final occupation score + 25% Indonesian supply + 25% RTO evidence",
         "Source: report §2.3.2 & Appendix A.4; Chef evaluated separately as a Cert IV supervisory tier.",
         fmt="{:.1f}", height=3.1, xmax=100, xpad=0.08,
@@ -443,7 +443,7 @@ def chart_06_stream_c(out_dir: Path, variant: str):
     ax.set_xlabel("Weeks to 482 visa eligibility")
     bottom, top = st.frame_figure(
         fig, variant,
-        "Route C (trainees): Cooks and Motor Mechanics are fastest at 2.0 years",
+        "Trainee pathway: Cooks and Motor Mechanics are fastest at 2.0 years",
         "Dark bars highlight the two fastest trades (52-wk Cert III + 52-wk work); Metal Fitters & Chef excluded",
         "Source: CRICOS course listings & TAFE SA; report §2.3.2.",
     )

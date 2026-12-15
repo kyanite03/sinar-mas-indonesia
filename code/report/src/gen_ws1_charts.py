@@ -733,7 +733,7 @@ def fig_ws1_state_growth_map():
         fig, "report",
         "Healthcare leads growth in every state; trades and hospitality vary by region",
         "Projected 10-year employment growth by state and territory, May 2025 to May 2035 (all occupations in each division)",
-        "Source: Jobs and Skills Australia, 2025 Employment Projections, Table 2 (full data in Table G.16b). Shared colour scale across all four panels.",
+        "Source: Jobs and Skills Australia, 2025 Employment Projections, Table 2 (full state data in companion Excel Data Pack). Shared colour scale across all four panels.",
     )
 
     for ax, (title, aus_val, vals) in zip(axes.flat, panels):

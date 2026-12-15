@@ -1,4 +1,4 @@
-"""Generate figures/fig_new_cost_payback.png: Verified AU cost floor + Indonesian delivery layer."""
+"""Generate figures/fig_new_cost_payback.png: Published-fee AU cost + Indonesian delivery layer."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -84,9 +84,9 @@ def main() -> None:
         "A$21.2k (SM TAFE tuition + res.)",
     ]
     badges = [
-        ("AU Floor: A$16.3k–18.8k", "~A$4.1k–4.7k/yr over 4-yr 482 (Award ~A$71.8k)"),
-        ("AU Floor: A$24.3k–26.7k", "~A$6.1k–6.7k/yr over 4-yr 482 (CSIT A$79.4k)"),
-        ("AU Floor: A$30.7k–33.1k", "~A$7.7k–8.3k/yr over 4-yr 482 (CSIT A$79.4k)"),
+        ("Published-Fee Cost: A$16.3k–18.8k", "~A$4.1k–4.7k/yr over 4-yr 482 (Award ~A$71.8k)"),
+        ("Published-Fee Cost: A$24.3k–26.7k", "~A$6.1k–6.7k/yr over 4-yr 482 (CSIT A$79.4k)"),
+        ("Published-Fee Cost: A$30.7k–33.1k", "~A$7.7k–8.3k/yr over 4-yr 482 (CSIT A$79.4k)"),
     ]
 
     fig = plt.figure(figsize=(12.4, 5.5), dpi=300)
@@ -96,7 +96,7 @@ def main() -> None:
     # Header
     fig.text(
         0.025, 0.960,
-        "Published AU cost floors run A$16.3k–33.1k per hire—before Indonesian delivery costs",
+        "Published-fee cost runs A$16.3k–33.1k per hire—before Indonesian delivery costs",
         fontsize=12.8, fontweight="bold", color=NAVY, ha="left", va="top", parse_math=False,
     )
     fig.text(
@@ -204,7 +204,7 @@ def main() -> None:
                 zorder=5, parse_math=False)
 
     # Column header for right-hand callout badges
-    ax.text(42.8, 2.52, "VERIFIED AU COST FLOOR & 4-YR AMORTISATION",
+    ax.text(42.8, 2.52, "PUBLISHED-FEE COST & 4-YR AMORTISATION",
             color=NAVY, fontsize=7.6, fontweight="bold", ha="left", va="bottom", parse_math=False)
 
     # Axes styling
@@ -234,8 +234,8 @@ def main() -> None:
     fig.add_artist(note_rect)
     fig.text(
         0.035, 0.106,
-        "Indicative employer payback note: Verified AU floor amortises to ~A$4.1k–8.3k/yr across a 4-yr 482 (186 TRT PR eligible at Yr 2). "
-        "Full BSD opex, English, P3MI &\nemployer willingness-to-pay are validated at Phase 2 Gate (§4.7); zero cost recovery from workers.",
+        "Indicative employer payback note: Base-case payback ~13–15 mo gross / ~16–19 mo retained on all-in landed cost (A$19.8k–49.2k, before any hub fee;\n"
+        "within 48-mo 482 / 24-mo 186 TRT). Published-fee cost amortises to ~A$4.1k–8.3k/yr over 4 yrs; zero cost recovery from workers.",
         fontsize=7.7, color=INK, ha="left", va="center", linespacing=1.32, parse_math=False,
     )
 
