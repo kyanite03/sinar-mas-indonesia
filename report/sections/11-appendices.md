@@ -37,7 +37,7 @@ This appendix sets out reference dates (A.0), the occupation funnel and Indonesi
 
 #### A.1 Occupation funnel (407 occupations to ten feasible occupations)
 
-The screen starts from 407 six-digit occupations at ANZSCO 2022 skill levels 2–5, grouped into 132 four-digit unit groups so that visa and job-ad data line up<sup>[[335]](#ref-335)</sup>. Step 1 ranks all 132 groups by job openings (current job ads plus projected new jobs to May 2030). ANZSCO 2022 is retained, rather than the new OSCA classification, so that the data align with Home Affairs visa lists and JSA's Internet Vacancy Index<sup><a id="cite-99"></a>[[99]](#ref-99) [[20]](#ref-20) [[73]](#ref-73)</sup>. Skill level 2 is included so that Chef goes through the same tests as every other occupation. 67 unit groups have a visa pathway. Eight rules then remove unrealistic occupations; each occupation is counted against the first rule it fails:
+The screen starts from 407 six-digit occupations at ANZSCO 2022 skill levels 2–5, grouped into 132 four-digit unit groups so that visa and job-ad data line up<sup>[[335]](#ref-335)</sup>. It is separate from an earlier initial screen of 379 blue-collar occupations used for scoping.<sup><a id="cite-336"></a>[[336]](#ref-336)</sup> Step 1 ranks all 132 groups by job openings (current job ads plus projected new jobs to May 2030). ANZSCO 2022 is retained, rather than the new OSCA classification, so that the data align with Home Affairs visa lists and JSA's Internet Vacancy Index<sup><a id="cite-99"></a>[[99]](#ref-99) [[20]](#ref-20) [[73]](#ref-73)</sup>. Skill level 2 is included so that Chef goes through the same tests as every other occupation. 67 unit groups have a visa pathway. Eight rules then remove unrealistic occupations; each occupation is counted against the first rule it fails:
 
 | Rule | Removes | Occupations removed |
 | --- | --- | --- |
@@ -180,7 +180,7 @@ This section gives the cost build behind the Section 4.5 payback figures. All fi
 | **Subtotal B** | **6,595 / 9,520 / 13,350** | **7,400 / 10,720 / 15,100** | **7,860 / 11,440 / 16,100** | Excludes one-off A$420 SBS levy & A$795 TRA MSA |
 | **All-in landed cost** | **19,785 / 26,460 / 32,140** | **24,345 / 33,115 / 41,795** | **26,805 / 36,835 / 49,227** | **Overall range: A$19.8k–49.2k (no hub fee)** |
 
-*Note: Desk FX rate Rp 12,200/A$1 (RBA 2 Dec 2026: Rp 12,204/A$1; Section 1.5; Appendix G.0<sup><a id="cite-125"></a>[[125]](#ref-125)</sup>). Any placement fee charged by the hub would add to the employer's outlay. Recruitment, placement, MARA, SAF and 482 charges cannot be recovered from workers under Australian and Indonesian law (Appendix D.3–D.4).*
+*Note: Reference FX rate Rp 12,200/A$1 (RBA 2 Dec 2026: Rp 12,204/A$1; Section 1.5; Appendix G.0<sup><a id="cite-125"></a>[[125]](#ref-125)</sup>). Any placement fee charged by the hub would add to the employer's outlay. Recruitment, placement, MARA, SAF and 482 charges cannot be recovered from workers under Australian and Indonesian law (Appendix D.3–D.4).*
 
 **Payback assumptions.** Against Australian backfill costs—A$3 million per day nationally in aged care agency spend<sup>[[314]](#ref-314)</sup> (20–45% markup on the ~A$71,800/yr Award<sup>[[138]](#ref-138) [[257]](#ref-257)</sup>, or A$1,197–2,693/mo; Base 30% ≈ A$1,795/mo), and a modelled 25–55% labour-hire premium on the A$79,423 CSIT (A$1,655–3,640/mo; Base 40% ≈ A$2,647/mo) for Trades and Kitchen—all-in landed outlays yield Base-case gross payback of **~13–15 months** and **~16–19 months per retained worker** (after 5%/10%/15% visa/no-show loss at 60% sunk and 8%/15%/25% pre-PR attrition). Stream results are in the payback table in Section 4.5.
 
@@ -787,12 +787,12 @@ An Australian care stream (§2.2.4) could be benchmarked against Fuji Academy on
 
 #### G.0 Data cut-off and source vintages
 
-Sources were captured between 25 November and 10 December 2026 and models were locked on 25 November 2026. Australian series have different reference months (employment February 2026, vacancies August 2026, job ads October 2026, visa holders 30 September 2026). The main older sources, each the latest available at the cut-off:
+Sources were captured between 25 November and 10 December 2026 with an analysis cut-off of 25 November 2026. Australian series have different reference months (employment February 2026, vacancies August 2026, job ads October 2026, visa holders 30 September 2026). The main older sources, each the latest available at the cut-off:
 
 | Source (vintage) | Used for | Why pre-2026 / action |
 | --- | --- | --- |
 | JSA Employment Projections, May 2025–May 2035<sup>[[72]](#ref-72)</sup> | 2030 and 2035 growth | The 2026–2036 release came out on 8 December 2026, after model lock; refresh before the pilot |
-| Home Affairs BP0014, Jul–Dec 2025 (8,901 grants across the nine ranked occupations)<sup>[[3]](#ref-3)</sup> | Occupation funnel | Funnel locked on the half-year extract; refresh on full-year data |
+| Home Affairs BP0014, Jul–Dec 2025 (8,901 grants across the nine ranked occupations)<sup>[[3]](#ref-3)</sup> | Occupation funnel | Funnel uses the half-year extract; refresh on full-year data |
 | Home Affairs FOI releases (refusals 2023–25; overstayers June 2023)<sup>[[5]](#ref-5) [[6]](#ref-6) <a id="cite-10"></a>[[10]](#ref-10)</sup> | Refusal risk; Risk E2 | Not routinely published |
 | ACILA offshore split, to early 2025<sup>[[313]](#ref-313)</sup> | Employer offshore hiring | Latest public tally |
 | ABS Census 2021<sup>[[94]](#ref-94)</sup> | Indonesian factor | 2026 Census tables due in 2027 |
@@ -826,7 +826,7 @@ Sources were captured between 25 November and 10 December 2026 and models were l
 | Area | Limitation | Implication / mitigation |
 | --- | --- | --- |
 | Funnel judgement | Rules U5–U7 and the 20% Indonesian factor weight are judgement; places 4–8 reorder under other weights | Re-run sensitivity if policy changes |
-| Funnel Step 1 metric | Job openings sum a stock (ads) and a flow (projected change) | Correct in the funnel refresh; use the Section 1 model for pure demand |
+| Funnel Step 1 metric | Job openings sum a stock (ads) and a flow (projected change) | Update to a consistent flow metric in future refreshes; use the Section 1 model for pure demand |
 | Visa windows | The funnel uses half-year grants; §4 uses full-year grants | Do not compare the two directly |
 | RTO delivery | Scope verified on 14 December 2026, but no provider has confirmed delivery in BSD City; D-HUB 100% foreign ownership unconfirmed | Confirm commercially and through Indonesian counsel before contracting |
 | Employer register | Agreements checked 8 December 2026 change over time; 2029 volumes are indicative employer capacity, not a forecast | Recheck before each outreach wave |
@@ -862,11 +862,11 @@ Likelihood, impact and owners in Section 3 and Appendix H are qualitative judgem
 
 ### Appendix H: Full risk register
 
-All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Suggested owners are illustrative roles (the Hub operator would assign owners): the Hub operator Project Lead; the Hub operator Employer Partnerships Lead; Program Director (to be appointed); D-HUB leasing contact; the Hub operator finance contact; External Migration Counsel (Australia); Indonesian Legal Counsel; the RTO partner; the P3MI partner; and partner employers.
+All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Partner and lead roles are illustrative (the Hub operator would decide them): the Hub operator Project Lead; the Hub operator Employer Partnerships Lead; Program Director (to be appointed); D-HUB leasing contact; the Hub operator finance contact; External Migration Counsel (Australia); Indonesian Legal Counsel; the RTO partner; the P3MI partner; and partner employers.
 
 #### H.1 Policy and visa risks
 
-| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Suggested owner (illustrative) |
+| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **P1** | Salary floor (A$79,423) excludes entry roles | CSIT A$79,423 from 1 July 2026 (DAMA concession A$71,481); ACILA floor A$51,222<sup>[[18]](#ref-18) [[256]](#ref-256) [[138]](#ref-138)</sup> | High | Medium | High (6) | Use labour agreements and DAMAs; target roles near the floor; lead with Care | the Hub operator Employer Partnerships Lead; partner employers |
 | **P2** | Kitchen, general mechanics and non-resources fitters outside first-priority processing | Ministerial Directions 121/122 prioritise healthcare, construction and resources; offshore ranks below onshore<sup>[[30]](#ref-30) [[292]](#ref-292)</sup> | High | Medium | High (6) | Weight the pilot towards Care; plan 6–8 month visa timelines; lodge complete applications | Program Director (to be appointed) |
@@ -880,7 +880,7 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Sugge
 
 #### H.2 Market and employer risks
 
-| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Suggested owner (illustrative) |
+| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **M1** | Few employers hire offshore; Indonesian demand unproven | 583 of 2,649 ACILA visas went offshore; Indonesian 482 volume far below India and the Philippines<sup>[[313]](#ref-313) [[25]](#ref-25)</sup> | High | High | Critical (9) | Secure letters of intent before training starts (during Wave 1 employer outreach, before training begins); begin with proven offshore sponsors | the Hub operator Employer Partnerships Lead |
 | **M2** | Competition from the Philippines, India and Nepal | Rivals dominate sponsored migration and score higher on English (EF EPI 2026)<sup>[[25]](#ref-25) [[247]](#ref-247)</sup> | High | Medium | High (6) | Position Indonesia as a complementary source with verified Australian-standard training, weld testing and audited payroll records | the Hub operator Employer Partnerships Lead |
@@ -900,7 +900,7 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Sugge
 
 #### H.3 Operational risks
 
-| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Suggested owner (illustrative) |
+| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **O1** | English proficiency | EF EPI 2026: 469 (73rd of 117); IELTS 5.0–6.0 required<sup>[[247]](#ref-247)</sup> | High | High | Critical (9) | Embed IELTS preparation in all pathways; select at 5.0; lead with Care | Program Director; RTO partner |
 | **O2** | Lack of formal pay evidence | TRA and visa rules require verifiable payroll; cash work excluded<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> | High | High | Critical (9) | Require 12+ months of genuine, market-paid employment with BPJS, tax and bank records (at partner employers or potential Group operating divisions), audited before the trainee pathway launches | Program Director; External Migration Counsel |
@@ -914,7 +914,7 @@ All 36 risks, with the IDs used in Section 3. Ratings follow Appendix A.6. Sugge
 
 #### H.4 Reputational and ethical risks
 
-| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Suggested owner (illustrative) |
+| ID | Risk | Evidence | Likelihood | Impact | Rating | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **E1** | Recruitment debt and worker exploitation | ABF ordered a NSW aged care provider to repay A$118,197 to 13 workers (Aug 2026); criminal liability for wage theft and modern slavery<sup>[[1]](#ref-1) <a id="cite-2"></a>[[2]](#ref-2) <a id="cite-119"></a>[[119]](#ref-119) <a id="cite-112"></a>[[112]](#ref-112) <a id="cite-28"></a>[[28]](#ref-28) <a id="cite-244"></a>[[244]](#ref-244)</sup> | Medium | Critical | Critical (8) | Employer Pays Principle; licensed P3MI only; audit the recruitment chain (Appendix D.3) | Program Director; P3MI partner; External Migration Counsel |
 | **E2** | Overstaying and cash work after arrival | About 1,800 Indonesian unlawful non-citizens (June 2023)<sup>[[10]](#ref-10) [[28]](#ref-28)</sup> | Low | Medium | Low (2) | Visa monitoring, pastoral care and a clear path to permanent residence | Partner employers; Program Director |
@@ -930,7 +930,7 @@ Three pathways cover all ten feasible occupations. Benchmarks are in Appendix F.
 | --- | --- | --- | --- | --- |
 | Care trainee (Figure I.1) | Aged and disabled carers; personal care workers | CHC33021 Cert III with 120 placement hours; CWA (A$595) or ANMAC (A$545); IELTS 5.0 overall | None after qualification | Aged care labour agreement 482 → 186 after 2 years |
 | Experienced worker (Figure I.2) | Kitchen: chefs, cooks, bakers and pastrycooks. Trades: welders, metal fitters, motor mechanics, carpenters, painters | Recognition of prior learning or trade test (AS/NZS ISO 9606 for welders); no 482 assessment for Indonesians; IELTS 5.0 each band | 12+ months' formal paid work in the last 5 years | Standard 482 or DAMA → 186 TRT after 2 years (or 494 → 191) |
-| Trainee to skilled (Figure I.3) | Cooks, bakers, welders and painters, where employers accept trainees | Cert III at BSD City; IELTS preparation | 12+ months' genuine, market-paid employment with verifiable payroll, e.g. at potential affiliated industrial and hospitality businesses operating divisions (subject to subsidiary agreement); independent legal check | Standard 482 or DAMA → 186 TRT |
+| Trainee to skilled (Figure I.3) | Cooks, welders and painters, where employers accept trainees | Cert III at BSD City; IELTS preparation | 12+ months' genuine, market-paid employment with verifiable payroll, e.g. at potential affiliated industrial and hospitality businesses operating divisions (subject to subsidiary agreement); independent legal check | Standard 482 or DAMA → 186 TRT |
 
 *Source: Authors' pathway synthesis (§2.2–2.3; Appendices C and F).*
 

@@ -17,7 +17,7 @@
 - **Care:** Aged and Disabled Carers and Personal Care Workers (CHC33021).
 - **Kitchen:** Cooks, Chefs, and Bakers and Pastrycooks (from 2028 cohorts). Chef (SIT40521, Cert IV supervisory tier) uses the experienced-worker pathway only.
 - **Trades:** Motor Mechanics, Metal Fitters, Welders, Carpenters, Painters. Metal Fitters use the experienced-worker pathway only.
-- **Intake and placements:** BSD City, 18+ (§2.2.3). affiliated industrial and hospitality businesses placements (APP, local industrial mills and refineries, the BSD City developer hospitality, local heavy-vehicle workshops workshops), if offered, would count toward the work year only as arm's-length contracts with real payroll evidence (§2.3.10).
+- **Intake and placements:** BSD City, 18+ (Appendix D.3). Placements with partner local businesses (industrial mills and refineries, BSD City hotels, heavy-vehicle workshops), if offered, would count toward the work year only as arm's-length contracts with real payroll evidence (§2.3.10).
 
 <div class="fig-2up">
 <div>
@@ -60,18 +60,9 @@ The RTO must be registered with ASQA, VRQA or TAC<sup><a id="cite-158"></a>[[158
 
 *In person offshore = delivered outside Australia in person (verified); on scope = registered on training.gov.au (December 2026), not verified offshore. Occupation-by-occupation matrix for all 19 RTOs: Appendix D.5.*
 
-<div class="fig-2up">
-<div>
-
 ![Figure 2.9: Offshore footprint of Australian RTOs in Indonesia and the Pacific](../figures/3_delivery_model/08_rto_map.png)
 
-</div>
-<div>
-
 ![Figure 2.10: RTO sites near BSD City, with Fuji Academy (Japan caregiver benchmark) in BSD City](../figures/3_delivery_model/09_rto_jakarta.png)
-
-</div>
-</div>
 
 **A WA or Darwin partner for the trades.** Perth is 1 hour ahead of Jakarta and Darwin 2.5, against 3–4 for the east coast. WA holds 22–31% of welder, fitter, painter and mechanic ads, about twice its share of all ads (§1.3), took 20% of Indonesian primary skilled visa grants in 2024–25<sup>[[11]](#ref-11)</sup> and has regional DAMAs<sup><a id="cite-251"></a>[[251]](#ref-251)</sup>; its TAC-registered TAFEs issue national qualifications<sup><a id="cite-160"></a>[[160]](#ref-160)</sup>. A split model is practical: an Indonesia-experienced RTO for care and cookery, and South Metropolitan TAFE (WA; rank 15)<sup><a id="cite-183"></a>[[183]](#ref-183) <a id="cite-184"></a>[[184]](#ref-184)</sup> or CDU TAFE (Darwin) for the metal trades.
 
@@ -86,7 +77,7 @@ If confirmed, this supports Option A, a D-HUB campus tenancy (§4.6): one or two
 
 #### 2.3.6 Placement rules in Indonesia (Law 18/2017)
 
-> **Key finding:** Without its own P3MI licence, the Hub would partner with one or two vetted P3MIs in Phase 1, avoiding Rp 6.5bn of locked capital (Risk O3).
+> **Key finding:** Without its own P3MI licence, the Hub would partner with one or two vetted P3MIs in the pilot, avoiding Rp 6.5bn of locked capital (Risk O3).
 
 - **Lawful channels:** KP2MI/BP2MI, a licensed P3MI, or a company placing its own workers; the employer pays placement costs<sup><a id="cite-217"></a>[[217]](#ref-217) <a id="cite-195"></a>[[195]](#ref-195) <a id="cite-211"></a>[[211]](#ref-211) <a id="cite-213"></a>[[213]](#ref-213)</sup>.
 - **Own licence:** Rp 5bn paid-up capital plus Rp 1.5bn state-bank deposit, a three-year plan and a permit per recruitment round<sup>[[217]](#ref-217) <a id="cite-219"></a>[[219]](#ref-219) <a id="cite-216"></a>[[216]](#ref-216)</sup>; worth considering at about 150+ placements a year.
@@ -104,7 +95,7 @@ Indonesian rules make the work visa an employer cost by default<sup>[[213]](#ref
 
 #### 2.3.9 Financing and financial institution partnerships
 
-> **Key finding:** Australian-side outlays reach **A$16.3k–18.8k (care)**, **A$24.3k–26.7k (welding, RPL)** and **A$30.7k–33.1k (cookery)** per worker (Appendix A.8). Law forbids shifting these to workers (Risk E1), so financing must be ring-fenced. **Indonesian partner banks** could be one partner; no affiliated industrial and hospitality businesses financing is committed.
+> **Key finding:** Published Australian-side outlays reach **A$16.3k–18.8k (care)**, **A$24.3k–26.7k (welding, RPL)** and **A$30.7k–33.1k (cookery)** per worker (Appendix A.8). Law forbids shifting these to workers (Risk E1), so financing must be ring-fenced. **Indonesian partner banks** could be one partner; no affiliated industrial and hospitality businesses financing is committed.
 
 1. **Employer milestone credit:** staged B2B working capital (e.g. 40% at selection, 30% at visa grant, 30% at 6-month retention) from Australian-licensed banks and potentially Indonesian partner banks, with no recourse to the worker<sup>[[108]](#ref-108)</sup>.
 2. **P3MI deposit and treasury:** a state bank (Mandiri, BRI, BNI or BTN) must hold the Art. 54 deposit<sup>[[217]](#ref-217) [[216]](#ref-216)</sup>; Indonesian partner banks could run the Hub's treasury.
@@ -115,20 +106,20 @@ Workers can never be guarantors or face clawbacks for sponsorship, assessment or
 
 #### 2.3.10 affiliated industrial and hospitality businesses work placements: genuine operating roles
 
-The Kitchen and Trades work-year pathway (Recommendation 3) relies on affiliated industrial and hospitality businesses businesses offering 12 months of formal paid work to candidates before a 482 is lodged (Care needs none). The starting point is each business's genuine hiring needs: which skilled vacancies does it already fill every year? No Group business has been approached; every link in this report is possible, not agreed.
+The Kitchen and Trades work-year pathway (Recommendation 3) relies on affiliated industrial and hospitality businesses offering 12 months of formal paid work to candidates before a 482 is lodged (Care needs none). The starting point is each business's genuine hiring needs: which skilled vacancies does it already fill every year? No Group business has been approached; every link in this report is possible, not agreed.
 
 **Possible affiliated industrial and hospitality businesses host businesses and fit with Australian requirements**
 
 | Possible host business | Occupations | Fit | Constraint to manage |
 | --- | --- | --- | --- |
-| **local industrial mills and refineries** and **local industrial mills and refineries** (mills, boilers, refineries) | Metal fitters (3232); welders and fabricators (3223) | **Strong.** Continuous plant maintenance, pressure piping and fabrication shops create ongoing fitter and welder roles | Metal fitters: experienced-worker pathway only (MEM30219 is apprenticeship/RPL-based); welders need AS/NZS ISO 9606 weld tests alongside employment |
-| **the BSD City developer hotels** (local hotel and conference kitchens, local hotel and conference kitchens, local hotel and conference kitchens, resorts) | Cooks (3514); chefs (3513); bakers and pastrycooks (3511) | **Strong.** Banquet, hotel and conference kitchens, including pastry sections, suit both experienced-worker checks and 12-month roles for trainee-pathway graduates | Chefs (SIT40521) need supervisory duties (experienced-worker pathway only); duties must appear on full-time kitchen rosters |
-| **local heavy-vehicle workshops** / **SMART** heavy-fleet workshops | Motor mechanics (3212, diesel/mobile plant) | **Partial.** Genuine heavy-plant diagnostics for Komatsu and mining sponsors | Few Group workshops service the truck brands Australian employers use; most mechanics come from external dealer networks |
+| **Local industrial mills and refineries** (mills, boilers, refineries) | Metal fitters (3232); welders and fabricators (3223) | **Strong.** Continuous plant maintenance, pressure piping and fabrication shops create ongoing fitter and welder roles | Metal fitters: experienced-worker pathway only (MEM30219 is apprenticeship/RPL-based); welders need AS/NZS ISO 9606 weld tests alongside employment |
+| **Local hotel and conference kitchens** (BSD City and Greater Jakarta hotels and resorts) | Cooks (3514); chefs (3513); bakers and pastrycooks (3511) | **Strong.** Banquet, hotel and conference kitchens, including pastry sections, suit both experienced-worker checks and 12-month roles for trainee-pathway graduates | Chefs (SIT40521) need supervisory duties (experienced-worker pathway only); duties must appear on full-time kitchen rosters |
+| **Local heavy-vehicle workshops** (mining and heavy-fleet) | Motor mechanics (3212, diesel/mobile plant) | **Partial.** Genuine heavy-plant diagnostics for Komatsu and mining sponsors | Few Group workshops service the truck brands Australian employers use; most mechanics come from external dealer networks |
 | *Excluded:* Township property and construction | Carpenters (3312); painters (3322) | **Not used.** Site work is largely subcontracted on cash *borongan* (lump-sum) terms, which fails pay-evidence tests; carpenters also face a mismatch with Australian timber framing (Risk O5) | Source these trades from external employers through Wave 2/3 sponsors |
 
-*Source: Project team mapping against affiliated industrial and hospitality businesses business pillars, TRA guidelines<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> and §2.2–§2.3.*
+*Source: Project team mapping against affiliated industrial and hospitality business lines, TRA guidelines<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> and §2.2–§2.3.*
 
 **Payroll rule.** A placement counts toward the work year only if it is a full-time, skilled, market-paid role the business would fill anyway, on the operating business's own payroll with at least two independent pay-evidence types; Home Affairs and TRA verify related-party work histories (Appendix D.4).<sup>[[21]](#ref-21) [[83]](#ref-83)</sup>
 
-Before trainee-pathway places are offered to Wave 2 employers, each host business confirms real headcount, a market payroll budget and supervisory capacity through subsidiary sign-off.
+Before trainee-pathway places are offered to Wave 2 employers, each participating host business would confirm real headcount, a market payroll budget and supervisory capacity before places are offered.
 

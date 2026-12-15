@@ -16,18 +16,9 @@ Youth unemployment was 12.4% in August 2025, and 63% of unemployed under-30s hav
 
 Jawa Barat's SMK rate was still 12.19% in August 2026; DKI Jakarta recorded 8.47% (2024) (Figure 2.12).
 
-<div class="fig-2up">
-<div>
-
 ![Figure 2.11: Unemployment by province, February 2026](../figures/4_worker_supply/16_unemployment_map.png)
 
-</div>
-<div>
-
 ![Figure 2.12: Senior high-school graduate unemployment by province (Banten August 2025; Jawa Barat August 2025 and August 2026; national SMK rate shown for reference)](../figures/ws2/report/fig_ws2_secondary_unemployment.png)
-
-</div>
-</div>
 
 Among SMK health and social work graduates (2021), 24% work, 38% study and only 4.5% are unemployed, a pool without work experience that fits the care stream; tourism (including culinary) graduates are 39% working and 8.5% unemployed<sup><a id="cite-206"></a>[[206]](#ref-206)</sup>. About 15.8 million Indonesians aged 15–29 are NEET<sup>[[198]](#ref-198)</sup>; total unemployment was 7.38 million in August 2026<sup><a id="cite-199"></a>[[199]](#ref-199)</sup>.
 

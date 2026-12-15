@@ -1,14 +1,14 @@
 ## 3. Risks
 
-> **Key finding:** Four Critical risks — unproven employer demand (M1), English proficiency (O1), missing formal work evidence (O2) and recruitment debt and worker exploitation (E1) — each need a suggested owner and a working mitigation before the 2027 pilot enrols.
+> **Key finding:** Four Critical risks — unproven employer demand (M1), English proficiency (O1), missing formal work evidence (O2) and recruitment debt and worker exploitation (E1) — each need a working mitigation and an illustrative partner role before the 2027 pilot enrols.
 
 The project carries **36 identified risks** across Australian demand (Section 1) and Indonesian delivery, migration and employer access (Section 2): **4 Critical** (**M1, O1, O2, E1**), **18 High**, **10 Medium** and **4 Low** (Figure 3.1).
 
 The eight below are the main risks for a pilot decision; each maps to one of the staged decision points in the executive summary or a mitigation in Section 4. The full register (policy and visa, market and employer, operational, and reputational and ethical risks) is in **Appendix H** with the same IDs; data and methodological limitations are in **Appendix G**.
 
-**Eight main risks: four are rated Critical and all eight need an owner and mitigation before the 2027 pilot**
+**Eight main risks: four are rated Critical, and each needs a working mitigation and an illustrative partner role before the 2027 pilot**
 
-| # | ID | Headline risk | Likelihood × impact | Mitigation | Suggested owner (illustrative) |
+| # | ID | Headline risk | Likelihood × impact | Mitigation | Illustrative partner / lead role |
 | --- | --- | --- | --- | --- | --- |
 | 1 | **M1** | Employer demand unproven | High × High = Critical (9) | Secure letters of intent during Wave 1 outreach, before training starts; begin with proven offshore sponsors | the Hub operator Employer Partnerships Lead |
 | 2 | **O1** | English proficiency | High × High = Critical (9) | Embed IELTS preparation in all pathways; select at 5.0; lead with care | Program Director (to be appointed); RTO partner academic lead |
@@ -16,7 +16,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 | 4 | **M6** | Funding gap: employers may not cover upfront costs | High × Medium = High (6) | Prioritise financially stronger providers; explore IA-CEPA Katalis co-funding for the pilot; confirm funding at pilot funding confirmation (Section 4.3) | the Hub operator Project Lead; the Hub operator finance contact |
 | 5 | **P3** | Migration policy change | Medium × High = High (6) | Build policy-change contingency across multiple visa streams and occupations | External Migration Counsel; the Hub operator Project Lead |
 | 6 | **M4** | Single care-partner dependence | Medium × High = High (6) | Secure a second aged care labour-agreement holder during Wave 1 employer outreach | the Hub operator Employer Partnerships Lead |
-| 7 | **O9** | RTO partner not secured | Medium × High = High (6) | Shortlist two RTOs per stream; confirm offshore (BSD City) delivery commercially and sign at the delivery-partner check (July 2027) | Program Director (to be appointed); D-HUB leasing contact |
+| 7 | **O9** | RTO partner not secured | Medium × High = High (6) | Shortlist two RTOs per stream; confirm offshore (BSD City) delivery commercially and sign at the delivery-partner check | Program Director (to be appointed); D-HUB leasing contact |
 | 8 | **E1** | Recruitment debt and worker exploitation | Medium × Critical = Critical (8) | Enforce Employer Pays Principle; licensed P3MI only; audit recruitment chain | Program Director (to be appointed); P3MI partner; External Migration Counsel |
 
 *Roles are illustrative; the Hub operator would assign owners. Source: Project team analysis of the risk register (Appendix H).*

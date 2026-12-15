@@ -31,7 +31,7 @@
 
 > **Key finding:** care graduates face the fewest entry requirements; kitchen and trade occupations benefit from Indonesia's skills-assessment exemption but need a year of documented paid work. The full route, qualification and trainability table is in Appendix C.5.
 
-![Figure 2.5: Access scorecard for the ten priority occupations (nine funnel-selected plus Bakers and Pastrycooks)](../figures/fig_new_access_scorecard.png)
+![Figure 2.5: Access scorecard for the ten priority occupations (nine that meet every threshold plus Bakers and Pastrycooks)](../figures/fig_new_access_scorecard.png)
 
 *Note: Rows follow the 20% Indonesian-factor rank order; star = 2027 pilot stream. Source: Department of Home Affairs (CSOL, ACILA, IMMI 18/039, MD 121/122)<sup><a id="cite-20"></a>[[20]](#ref-20) [[21]](#ref-21) <a id="cite-8"></a>[[8]](#ref-8) <a id="cite-256"></a>[[256]](#ref-256) [[103]](#ref-103)</sup>; TRA MSA Guidelines<sup><a id="cite-83"></a>[[83]](#ref-83)</sup>; CWA and ANMAC fee schedules<sup>[[228]](#ref-228) [[226]](#ref-226)</sup>.*
 

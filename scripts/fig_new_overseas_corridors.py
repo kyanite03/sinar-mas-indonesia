@@ -96,7 +96,7 @@ BAND_META = {
         "y_min": -0.68,
         "y_max": 1.18,
         "title": "Formal Industrial Pipelines",
-        "pool": "\u2192 Trades Route B Returnee Pool",
+        "pool": "\u2192 Experienced Trades Returnee Pool",
         "note": "Japan: 107,242 SSW stock \u00b7 Korea: G-to-G EPS",
     },
 }

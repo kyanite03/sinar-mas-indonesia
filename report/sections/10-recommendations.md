@@ -10,9 +10,9 @@ Care leads, followed by Kitchen (cooks and chefs) and Trades (welding), ranked b
 
 > **Key finding:** Three core recommendations turn the Section 1–2 evidence into a staged pilot, with occupation mix reviewed before each intake.
 
-**1. Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.** Care is the only stream with proven Indonesian hires, no paid-experience requirement, the lowest English bar and first-priority visa processing (Sections 4.2–4.3). Partner with ARRCS (through Talent Connect) and a second aged care labour agreement holder, agreeing the Hub operator's role alongside Talent Connect and ARRCS before outreach. Because employer appetite is the main limit (Risk M1), volume grows by adding employers in waves rather than by enlarging cohorts (Section 4.4).
+**1. Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.** Care is the only stream with proven Indonesian hires, no paid-experience requirement, the lowest English bar and first-priority visa processing (Sections 4.2–4.3). Partner with ARRCS (through Talent Connect) and a second aged care labour agreement holder, with the Hub operator's role alongside Talent Connect and ARRCS agreed before outreach. Because employer appetite is the main limit (Risk M1), volume grows by adding employers in waves rather than by enlarging cohorts (Section 4.4).
 
-**2. Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.** Only an Australian RTO can issue the qualification. Shortlist ranks 1–6 hold the nine funnel-selected occupations' qualifications on scope, TAFE Queensland or William Angliss could add Baking and Patisserie<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>, and WA leads welder vacancies (Section 2.3.4). Offer anchor-tenant space in D-HUB (Option A, Section 4.6) and confirm that 100% foreign ownership applies to vocational training there (Section 2.3.5; Risks O4, O9).
+**2. Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.** Only an Australian RTO can issue the qualification. Shortlist ranks 1–6 hold the qualifications for the nine occupations that meet every threshold on scope, TAFE Queensland or William Angliss could add Baking and Patisserie<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>, and WA leads welder vacancies (Section 2.3.4). D-HUB could offer anchor-tenant space (Option A, Section 4.6), once it is confirmed that 100% foreign ownership applies to vocational training there (Section 2.3.5; Risks O4, O9).
 
 **3. Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.** Every cook and tradesperson needs 12 months of formal, full-time paid work in the nominated occupation, with at least two pay-evidence types per period; cash-paid work and training stipends do not count (Section 2.3.10; Risk O2).<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> Indonesian and Australian law both put placement and sponsorship costs on the employer, never the worker.<sup>[[217]](#ref-217) [[213]](#ref-213) [[108]](#ref-108)</sup> Partner with one or two P3MIs from the screened shortlist of seven (Appendix D.3; Risks E1, E3), and use the employer-side financing options in Section 2.3.9 to cover the A$19.8k–49.2k landed cost without worker debt (Section 4.5; Risk M6).
 
@@ -34,7 +34,7 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 | Indonesian track record | ARRCS: 16 confirmed (cohort 1), ~22 projected (cohort 2)<sup>[[310]](#ref-310)</sup> | None yet; Programmed placed 10 Filipinos in ~2 years<sup>[[292]](#ref-292)</sup> | Chef is the top Indonesian 482 occupation (268)<sup>[[11]](#ref-11)</sup> |
 | Salary floor | A$51,222 floor or market rate (Award ~A$71,800/yr); union MoU required<sup>[[256]](#ref-256)</sup> | A$79,423<sup>[[18]](#ref-18)</sup> | A$79,423 (DAMA concessions for cooks)<sup>[[18]](#ref-18) [[7]](#ref-7)</sup> |
 | Processing priority (MD 121/122) | First priority (healthcare)<sup>[[30]](#ref-30)</sup> | First priority only when sponsored in construction or resources (Section 2.2.3)<sup>[[30]](#ref-30)</sup> | Not first priority<sup>[[30]](#ref-30)</sup> |
-| Local partner link | Limited; needs a partner aged care facility | Possible: ongoing fitter/welder roles at APP and SMART mills | Possible: the BSD City developer hotel kitchens |
+| Local partner link | Limited; needs a partner aged care facility | Possible: ongoing fitter/welder roles at partner local mills | Possible: the BSD City developer hotel kitchens |
 | Main risk | ABF sanctions for cost recovery; few offshore hirers | Indonesian demand unproven; 6.0 PR English hurts retention | Processing delays |
 
 *Source: Department of Home Affairs visa, grant and processing data; training package, employer and case-study sources.*
@@ -57,11 +57,11 @@ The occupation mix is worth revisiting before each intake. Bakers and Pastrycook
 
 > **Key finding:** Three staged checks sequence Wave 1 outreach, partner contracting and pilot funding across 2027 before enrolment begins.
 
-Pilot enrolment proceeds only after three staged checks are satisfied in sequence:
+Pilot enrolment would proceed once three staged checks are satisfied in sequence:
 
-1. **Employer commitment (around April 2027):** letters of intent covering at least 40 pilot places from at least three of the six Wave 1 employers.
-2. **Delivery partners (around July 2027):** heads of terms with at least one Indonesia-experienced Australian RTO as anchor tenant, a vetted licensed P3MI, Indonesian and Australian legal sign-off on zero recruitment debt, and subsidiary payroll sign-off for any Group work placements.
-3. **Pilot funding confirmation (around August 2027):** budget, scope and partners confirmed before enrolment opens.
+1. **Employer commitment (earliest realistic timing: April 2027):** letters of intent covering at least 40 pilot places from at least three of the six Wave 1 employers.
+2. **Delivery partners (earliest realistic timing: July 2027):** heads of terms with at least one Indonesia-experienced Australian RTO as anchor tenant, a vetted licensed P3MI, Indonesian and Australian legal sign-off on zero recruitment debt, and subsidiary payroll sign-off for any Group work placements.
+3. **Pilot funding confirmation (earliest realistic timing: August 2027):** budget, scope and partners confirmed before enrolment opens.
 
 ![Figure 4.1: Roadmap, 2026–2029: Wave 1–3 employer outreach, three staged checks, 2027 pilot cohort and 2029 scale-up](../figures/fig_new_roadmap_gantt.png)
 
@@ -114,7 +114,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 
 *Source: Project team financial sensitivity using published Award/CSIT rates<sup>[[138]](#ref-138) [[257]](#ref-257) [[18]](#ref-18)</sup> and agency spend<sup>[[314]](#ref-314)</sup>. Optimistic–Conservative gross payback spans ~7–30 months.*
 
-**Conservative caveat.** In the Conservative case, retained-worker payback runs **37–44 months** (39.6 / 37.2 / 43.9 mo), past the 24-month pre-PR window, and Cook's 48-month net benefit is marginal at +A$2.9k (+A$2,882). Employers in that range would rely on lower negotiated RTO fees or lawful pre-recruitment tuition co-funding such as KUR PMI concessional credit (up to Rp 100 million at 6% p.a.<sup><a id="cite-212"></a>[[212]](#ref-212)</sup>; strictly pre-selection, tuition-only and subject to legal sign-off, §2.3.9) or IA-CEPA Katalis grants.
+**Conservative caveat.** In the Conservative case, retained-worker payback runs **37–44 months** (39.6 / 37.2 / 43.9 mo), past the 24-month pre-PR window, and Cook's 48-month net benefit is marginal at +A$2,882. Employers in that range would rely on lower negotiated RTO fees or lawful pre-recruitment tuition co-funding such as KUR PMI concessional credit (up to Rp 100 million at 6% p.a.<sup><a id="cite-212"></a>[[212]](#ref-212)</sup>; strictly pre-selection, tuition-only and subject to legal sign-off, §2.3.9) or IA-CEPA Katalis grants.
 
 ### 4.6 Strategic fit with BSD City and D-HUB
 
@@ -129,7 +129,7 @@ Care Upside (125) would represent roughly 43% of the national offshore ACILA run
 **How the Hub connects to existing assets.**
 
 - **D-HUB:** if Indonesian counsel confirms that 100% foreign ownership applies to vocational training (Section 2.3.5), Australian providers could fully own their BSD campus.<sup><a id="cite-338"></a>[[338]](#ref-338)</sup>
-- **affiliated industrial and hospitality businesses businesses:** partner local hotels, mills and workshops could offer the year of documented paid work that Kitchen and Trades workers need (Section 2.3.10), if the businesses agree.
+- **Partner local businesses:** local hotels, mills and workshops could offer the year of documented paid work that Kitchen and Trades workers need (Section 2.3.10), if the businesses agree.
 - **Government links:** IA-CEPA Katalis and Austrade could provide introductions and co-funding.
 
 **What success could look like by 2029.** Suggested KPI targets (for the Hub operator to adjust, not forecasts):
