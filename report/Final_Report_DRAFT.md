@@ -325,33 +325,35 @@ Six candidate industries were screened on four criteria:
 
 ### 1.4 In-demand blue-collar occupations
 
-> **Key finding:** Ranked purely on Australian demand, four of the priority occupations sit in the combined Top 10 (chefs 1st, cooks 6th, carers 8th, metal fitters and machinists 9th). Whether these jobs are reachable for Indonesian workers is tested in Section 2. Indonesians are over-represented in kitchens, at parity in care and under-represented in construction.
+> **Key finding:** Ranked purely on Australian demand, three of the priority occupations sit in the combined Top 10 (chefs 1st, cooks 6th, carers 8th); welders and metal fitters follow at 12th and 15th. Whether these jobs are reachable for Indonesian workers is tested in Section 2. Indonesians are over-represented in kitchens, at parity in care and under-represented in construction.
 
-Our model ranks every non-university blue-collar occupation (skill levels 2–5, nurses excluded) on Australian demand alone, scoring eight weighted metrics for present demand and the five-year outlook — each measure enters as its percentile rank within the occupation set — and blending the two horizons 50/50 (Appendix A.7). 278 occupations in 107 unit groups pass the demand screens<sup>[[77]](#ref-77)</sup>.
+Our model ranks every non-university blue-collar occupation (skill levels 2–5, nurses excluded) on Australian demand alone, scoring eight weighted metrics for present demand and the five-year outlook — each measure enters as its percentile rank within the occupation set — and blending the two horizons 50/50 (Appendix A.7). 278 occupations in 111 unit groups pass the demand screens, and the 105 groups with complete data and at least 100 vacancies are ranked<sup>[[77]](#ref-77)</sup>.
 
-**Top 10 in-demand blue-collar occupations: combined present and five-year pure-demand ranking (107 unit groups, skill levels 2–5)**
+**Top 10 in-demand blue-collar occupations: combined present and five-year pure-demand ranking (105 ranked unit groups, skill levels 2–5)**
 
 | Rank | Occupation (ANZSCO) | Shortage rating | Present score (rank) | Projected 5-yr score (rank) | Combined score |
 |---|---|---|---|---|---|
-| 1 | Chefs (3513) | S, on-balance | 78.3 (1) | 79.7 (1) | 79.0 |
-| 2 | Electricians (3411) | S, clear | 71.9 (2) | 73.9 (2) | 72.9 |
-| 3 | Other Building and Engineering Technicians (3129) | S, clear | 70.5 (5) | 71.5 (3) | 71.0 |
-| 4 | Mechanical Engineering Draftspersons and Technicians (3125) | S, clear | 70.9 (3) | 66.9 (7) | 68.9 |
-| 5 | Drillers, Miners and Shot Firers (7122) | S, clear | 67.8 (6) | 67.3 (6) | 67.6 |
-| 6 | Cooks (3514) | S, clear | 70.8 (4) | 63.6 (8) | 67.2 |
-| 7 | Ambulance Officers and Paramedics (4111) | S, on-balance | 63.0 (13) | 69.1 (4) | 66.1 |
-| 8 | Aged and Disabled Carers (4231) | S, on-balance | 62.5 (16) | 68.7 (5) | 65.6 |
-| 9 | Metal Fitters and Machinists (3232) | S, clear | 66.3 (8) | 63.1 (11) | 64.7 |
-| 10 | Indigenous Health Workers (4115) | S, clear | 66.1 (9) | 63.2 (10) | 64.7 |
+| 1 | Chefs (3513) | S, on-balance | 76.2 (1) | 78.1 (1) | 77.2 |
+| 2 | Electricians (3411) | S, clear | 70.6 (2) | 72.9 (2) | 71.7 |
+| 3 | Other Building and Engineering Technicians (3129) | S, clear | 67.8 (6) | 69.1 (3) | 68.4 |
+| 4 | Drillers, Miners and Shot Firers (7122) | S, clear | 68.2 (5) | 68.0 (5) | 68.1 |
+| 5 | Mechanical Engineering Draftspersons and Technicians (3125) | S, clear | 68.6 (4) | 65.0 (7) | 66.8 |
+| 6 | Cooks (3514) | S, clear | 69.7 (3) | 62.9 (13) | 66.3 |
+| 7 | Ambulance Officers and Paramedics (4111) | S, on-balance | 61.6 (17) | 68.3 (4) | 65.0 |
+| 8 | Aged and Disabled Carers (4231) | S, on-balance | 61.1 (19) | 67.9 (6) | 64.5 |
+| 9 | Indigenous Health Workers (4115) | S, clear | 65.3 (7) | 62.8 (14) | 64.1 |
+| 10 | Electrical Engineering Draftspersons and Technicians (3123) | S, clear | 64.6 (9) | 62.7 (15) | 63.7 |
 
 *Note: S = in national shortage (2026 OSL), clear or on balance. Present and Projected are weighted totals of the measures' percentile ranks on a 0–100 scale (Appendix A.7); Combined score = 0.5 × Present + 0.5 × Projected, computed from unrounded scores. Full Top-25 present, five-year and combined tables are in Appendix B and the companion Excel Data Pack (the companion data pack, Tab 2).*
 
+*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Electrical Engineering Draftspersons and Technicians (3123); with the mean member rating it is Automotive Electricians (3211). The same nine groups fill places 1–9 under either rule, though their order shifts, and metal fitters and machinists stay outside the top 10 under both.*
+
 *Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, IVI; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
-- **Present demand favours kitchens, electrical work and engineering trades;** construction trades sit lower (plumbers 20th, carpenters 41st, painters 58th) and carers lower still (16th) because ad-to-workforce ratios are modest.
-- **Five-year demand favours structural growth.** Chefs stay first and carers rise from 16th to fifth, while cooks fall from fourth to eighth and sheetmetal workers from tenth to 19th.
-- **Other priority occupations on the combined view:** bakers and pastrycooks 14th, motor mechanics 16th, nursing support workers 26th, carpenters 39th and painters 64th; meat boners and slicers are 87th.
-- **Demand is not access.** High demand alone does not make an occupation feasible: Section 2 screens the whole ranking for eligibility, licensing and Indonesian supply — draftspersons need diplomas or degrees, and licensed trades such as electricians (2nd) and plumbers (20th) are excluded in §2.2.
+- **Present demand favours kitchens, electrical work and engineering trades;** carers sit 19th and construction trades lower (plumbers 26th, carpenters 47th, painters 67th) because ad-to-workforce ratios are modest.
+- **Five-year demand favours structural growth.** Chefs stay first and carers rise from 19th to sixth, while cooks fall from third to 13th and sheetmetal workers from 12th to 24th.
+- **Other priority occupations on the combined view:** structural steel and welding trades workers 12th, metal fitters and machinists 15th, bakers and pastrycooks 22nd, motor mechanics 23rd, nursing support workers 28th, carpenters 44th and painters 72nd; meat boners and slicers are 91st.
+- **Demand is not access.** High demand alone does not make an occupation feasible: Section 2 screens the whole ranking for eligibility, licensing and Indonesian supply — draftspersons need diplomas or degrees, and licensed trades such as electricians (2nd) and plumbers (27th) are excluded in §2.2.
 
 **Indonesian factor.** This is the Indonesia-born share of a sector divided by their share of all employed workers (0.44%; 1.0 = average)<sup>[[94]](#ref-94)</sup>. Indonesians are over-represented in hospitality, at parity in care and under-represented in manufacturing and construction (0.1–0.3 across the trades), so construction and metal trades need employer-sponsored greenfield entry (Figure 1.10).
 
@@ -452,7 +454,7 @@ Fuji Academy, a caregiver job training institute (LPK) run by Japan Caresupport 
 
 > **Key finding:** for most of the ten priority occupations, the visa route is not the main limit. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at International English Language Testing System (IELTS) 5.0. The ten fall into three streams. **Care** is easiest to qualify for but depends on the few employers holding aged care labour agreements; **Kitchen** (cooks, chefs, bakers and pastrycooks) and **Trades** (mechanics, metal trades, carpenters and painters) use the standard 482, where Indonesians need no mandatory skills assessment. Licensed trades, plant operators and meat processing are not recommended for 2027. Barriers are consolidated in the risk register (Section 3).
 
-**How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand screens, which leave the 278 occupations in 107 groups ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-335"></a>[[335]](#ref-335)</sup> Demand and access diverge: electricians (2nd on demand) and plumbers (20th combined) are excluded for mandatory licensing and jewellers (19th) have no visa pathway, while carpenters (39th) and painters (64th) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
+**How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand screens, which leave 278 occupations in 111 groups, 105 of them ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-335"></a>[[335]](#ref-335)</sup> Demand and access diverge: electricians (2nd on demand) and plumbers (27th combined) are excluded for mandatory licensing and jewellers (25th) have no visa pathway, while carpenters (44th) and painters (72nd) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
 
 ![Figure 2.4: From 407 occupations to the nine that meet every threshold (with Bakers and Pastrycooks added as #10)](../figures/ws2/report/fig_ws2_funnel.png)
 
@@ -993,7 +995,7 @@ This appendix sets out reference dates (A.0), the occupation funnel and Indonesi
 
 **Reference dates.** Employment February 2026 (JSA trend) · online job ads October 2026 (three-month average) · ABS vacancies August 2026 · projections May 2025 to May 2030, with May 2035 as a secondary horizon.
 
-- **Demand (Section 1):** JSA shortage ratings, employment projections and online job ads; ABS labour force, vacancy, national accounts and 2021 Census data; a weighted demand model across 107 blue-collar occupation groups (A.7; summary in Appendix B).
+- **Demand (Section 1):** JSA shortage ratings, employment projections and online job ads; ABS labour force, vacancy, national accounts and 2021 Census data; a weighted demand model across 105 ranked blue-collar unit groups (A.7; summary in Appendix B).
 - **Access and pathways (Sections 2.1–2.2):** Home Affairs visa grant data (BP0014) and labour agreement registers, screened through an occupation funnel from 407 occupations to ten feasible occupations in three streams: Care, Kitchen and Trades (A.1–A.2; Appendix C).
 - **Delivery and supply (Sections 2.3–2.4):** RTO scope on training.gov.au, Indonesian law and regulation, Statistics Indonesia (BPS) Sakernas data and benchmark programs (Appendices B, D and F).
 - **Employers (Section 2.5):** a 20–100 scoring rubric applied to employers with evidence of overseas recruitment (Appendix E).
@@ -1094,18 +1096,18 @@ A risk is scored as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = 
 
 - **Universe:** blue-collar occupations in ANZSCO 2022 major groups 3, 4, 7 and 8 at **skill levels 2 to 5**, nurses excluded (including Enrolled Nurses, 4114). Industries follow ANZSIC 2006: construction (Division E), manufacturing (C), accommodation and food services (H), and healthcare and aged care (subdivisions 84, 85 and 86, plus group 879; child care, 871, excluded).
 - **Focus occupations:** the largest blue-collar occupations by employment and online job ads that are in national shortage on the 2026 OSL. In healthcare, 21 unit groups were mapped from OSCA 2024 roles and classed as direct care or indirect support.
-- **Demand ranking (§1.4):** a cross-occupation model ranks occupations on **Australian labour-market demand only**; access is screened in §2.2. Occupations rated "no shortage, clear" are removed<sup>[[77]](#ref-77)</sup>, as are out-of-scope roles (e.g. tyre fitters, truck drivers, hairdressers) and occupations without usable data, leaving **278 occupations in 107 unit groups**. Each group is scored on eight measures (table below): seven enter as percentile ranks across the 107 groups on a 0–100 scale (Excel PERCENTRANK.INC semantics), which caps the influence of extreme ratios; vacancy volume is log-scaled. The percentile scores are weighted once for present demand and once for five-year demand. Both totals sit on the same 0–100 scale, so the combined ranking is `0.5 × Present + 0.5 × Projected`, computed from unrounded scores. Top results are summarised in Appendix B.2; the full top-25 tables are in the Data Pack (Guide to the Appendices).
+- **Demand ranking (§1.4):** builds on the original Section 1 demand model, extended to skill levels 2–5 and scored at unit-group level without a visa screen. It ranks occupations on **Australian labour-market demand only**; access is screened in §2.2. Occupations rated "no shortage, clear" are removed<sup>[[77]](#ref-77)</sup>, as are out-of-scope roles (motor vehicle parts fitters, autoglaziers, tyre fitters, charter and tour bus drivers, truck drivers, tow truck drivers, locksmiths and hairdressers) and the original model's named data exclusions (mainly farm, forestry and fishing roles, plus cabinet makers, general and fire protection plumbers and sports turf workers), leaving **278 occupations in 111 unit groups**. A unit group takes its highest member shortage rating (equivalent to the original model's best-occupation roll-up). Vacancy volume V is the larger of online ads and estimated total new vacancies, where the estimate is total new vacancies per employed (2-digit group) × 4-digit unit-group employment, rounded down. As in the original model, groups with V below 100 or a missing measure are not ranked, which leaves **105 ranked groups** (Graphic Pre-press Trades Workers and Canvas Goods Fabricators fall below 100). Seven measures enter as within-set percentile ranks: Excel PERCENTRANK.INC across all 111 groups, truncated to four decimal places, which caps the influence of extreme ratios. Vacancy volume enters as (ln V − ln 100) ÷ (ln of the largest total new vacancies estimate − ln 100). The scores are weighted once for present demand and once for five-year demand, and the combined score is the plain mean `0.5 × Present + 0.5 × Projected`, computed from unrounded scores and not rescaled. All scores are relative to this set of unit groups: adding or removing groups changes the percentile ranks. Top results are summarised in Appendix B.2; the full top-25 tables are in the Data Pack (Guide to the Appendices).
 
 | Metric | What it measures | Present weight | 5-year weight |
 |---|---|---|---|
-| Shortage label | JSA 2026 rating and confidence (100 clear shortage; 75 on balance; 60 regional; 35 no shortage, on balance) | 20% | 15% |
+| Shortage label | JSA 2026 rating and confidence (100 shortage, clear; 75 shortage, on balance; 60 regional, clear; 50 regional, on balance; 35 no shortage, on balance); a unit group takes its highest member rating | 20% | 15% |
 | Projected growth | JSA projected employment growth, May 2025 to May 2030 | 20% | 25% |
 | Quarterly IVI ads per 100 employed | Q1 2026 quarterly IVI sum (3 × February 2026 three-month average) ÷ February 2026 employed | 15% | 10% |
 | Total new vacancies per employed | JSA total new vacancies ÷ employed, 2-digit group | 15% | 15% |
 | 12-month ad momentum | Change in online ads, October 2025 to October 2026 | 10% | 5% |
 | 10-year ad percentile | Current ads against the occupation's own 10-year history | 7.5% | 10% |
 | Trend growth | Fitted employment trend, February 2022 to February 2026, compounded to five years | 7.5% | 15% |
-| Vacancy volume | Log-scaled max of online ads and estimated total new vacancies (floor of 200) | 5% | 5% |
+| Vacancy volume | Log-scaled larger of online ads and estimated total new vacancies (base 100; groups below 100 are not ranked) | 5% | 5% |
 
 *Source: JSA, 2026 OSL<sup>[[77]](#ref-77)</sup>; JSA, IVI<sup>[[73]](#ref-73) [[74]](#ref-74)</sup>; JSA, Total New Vacancies<sup><a id="cite-78"></a>[[78]](#ref-78)</sup>; JSA, Employment Projections, May 2025 to May 2030<sup>[[72]](#ref-72)</sup>.*
 
@@ -1169,27 +1171,29 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 
 #### B.2 Where the ten feasible occupations sit on pure demand
 
-**Combined present and five-year demand ranking: top 15 of 107 unit groups**
+**Combined present and five-year demand ranking: top 15 of 105 ranked unit groups**
 
 | Combined rank | Occupation (ANZSCO) | Present rank | Five-year rank | Combined score | Talent Hub stream |
 |---|---|---|---|---|---|
-| 1 | **Chefs (3513)** | 1 | 1 | 79.0 | Kitchen |
-| 2 | Electricians (3411) | 2 | 2 | 72.9 | – (licensing, Rule U1) |
-| 3 | Other Building and Engineering Technicians (3129) | 5 | 3 | 71.0 | – |
-| 4 | Mechanical Engineering Draftspersons and Technicians (3125) | 3 | 7 | 68.9 | – (diploma, Rule U7) |
-| 5 | Drillers, Miners and Shot Firers (7122) | 6 | 6 | 67.6 | – |
-| 6 | **Cooks (3514)** | 4 | 8 | 67.2 | Kitchen |
-| 7 | Ambulance Officers and Paramedics (4111) | 13 | 4 | 66.1 | – |
-| 8 | **Aged and Disabled Carers (4231)** | 16 | 5 | 65.6 | Care |
-| 9 | **Metal Fitters and Machinists (3232)** | 8 | 11 | 64.7 | Trades |
-| 10 | Indigenous Health Workers (4115) | 9 | 10 | 64.7 | – |
-| 11 | **Structural Steel and Welding Trades Workers (3223)** | 7 | 12 | 64.4 | Trades |
-| 12 | Automotive Electricians (3211) | 12 | 9 | 63.4 | – |
-| 13 | Sheetmetal Workers (3222) | 10 | 19 | 62.2 | – |
-| 14 | **Bakers and Pastrycooks (3511)** | 14 | 13 | 62.0 | Kitchen |
-| 15 | Earthmoving Plant Operators (7212) | 11 | 17 | 61.8 | – |
+| 1 | **Chefs (3513)** | 1 | 1 | 77.2 | Kitchen |
+| 2 | Electricians (3411) | 2 | 2 | 71.7 | – (licensing, Rule U1) |
+| 3 | Other Building and Engineering Technicians (3129) | 6 | 3 | 68.4 | – |
+| 4 | Drillers, Miners and Shot Firers (7122) | 5 | 5 | 68.1 | – |
+| 5 | Mechanical Engineering Draftspersons and Technicians (3125) | 4 | 7 | 66.8 | – (diploma, Rule U7) |
+| 6 | **Cooks (3514)** | 3 | 13 | 66.3 | Kitchen |
+| 7 | Ambulance Officers and Paramedics (4111) | 17 | 4 | 65.0 | – |
+| 8 | **Aged and Disabled Carers (4231)** | 19 | 6 | 64.5 | Care |
+| 9 | Indigenous Health Workers (4115) | 7 | 14 | 64.1 | – |
+| 10 | Electrical Engineering Draftspersons and Technicians (3123) | 9 | 15 | 63.7 | – (diploma, Rule U7) |
+| 11 | Electronic Engineering Draftspersons and Technicians (3124) | 15 | 8 | 63.5 | – (diploma, Rule U7) |
+| 12 | **Structural Steel and Welding Trades Workers (3223)** | 8 | 18 | 63.0 | Trades |
+| 13 | Medical Technicians (3112) | 20 | 9 | 62.9 | – |
+| 14 | Other Miscellaneous Technicians and Trades Workers (3999) | 16 | 11 | 62.8 | – |
+| 15 | **Metal Fitters and Machinists (3232)** | 11 | 17 | 62.8 | Trades |
 
-*Note: The other feasible occupations rank lower: Motor Mechanics 16th (61.1), Nursing Support and Personal Care Workers 26th (55.0), Carpenters and Joiners 39th (50.2), Painting Trades Workers 64th (41.9). High demand does not by itself make an occupation feasible: the access screen in §2.2 removes groups that fail its eligibility, licensing and supply tests, and Indigenous health workers (4115; ~1,200 nationally) and paramedics (4111) sit outside the offshore blue-collar funnel due to First Nations community and clinical registration requirements.*
+*Note: The other feasible occupations rank lower: Bakers and Pastrycooks 22nd (60.5), Motor Mechanics 23rd (59.6), Nursing Support and Personal Care Workers 28th (56.2), Carpenters and Joiners 44th (48.8), Painting Trades Workers 72nd (41.3). High demand does not by itself make an occupation feasible: the access screen in §2.2 removes groups that fail its eligibility, licensing and supply tests, and Indigenous health workers (4115; ~1,200 nationally) and paramedics (4111) sit outside the offshore blue-collar funnel due to First Nations community and clinical registration requirements.*
+
+*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Electrical Engineering Draftspersons and Technicians (3123); with the mean member rating it is Automotive Electricians (3211). The same nine groups fill places 1–9 under either rule, though their order shifts, and metal fitters and machinists stay outside the top 10 under both.*
 
 *Source: Section 1 demand model (Appendix A.7); JSA and ABS series as in A.7<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
@@ -1338,18 +1342,18 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 #### C.5 Demand and access data for the ten feasible occupations
 
-| # | Occupation | Stream | Pure-demand rank (combined, of 107) | 482 visas granted (Jul–Dec 2025) | Job ads (Oct 2026) | Indonesia-born workers (2021) | Employed (Feb 2026) |
+| # | Occupation | Stream | Pure-demand rank (combined, of 105) | 482 visas granted (Jul–Dec 2025) | Job ads (Oct 2026) | Indonesia-born workers (2021) | Employed (Feb 2026) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Chefs | Kitchen | 1 | 3,277 | 3,659 | 1,798 | 133,400 |
-| 2 | Personal Care Workers | Care | 26 | 851 | 1,482 | 628 | 110,400 |
+| 2 | Personal Care Workers | Care | 28 | 851 | 1,482 | 628 | 110,400 |
 | 3 | Cooks | Kitchen | 6 | 712 | 1,302 | 716 | 30,700 |
 | 4 | Aged and Disabled Carers | Care | 8 | 310 | 3,649 | 911 | 376,300 |
-| 5 | Motor Mechanics | Trades | 16 | 1,953 | 3,427 | 124 | 112,600 |
-| 6 | Metal Fitters and Machinists | Trades | 9 | 377 | 3,007 | 82 | 119,900 |
-| 7 | Welders and Fabricators | Trades | 11 | 708 | 1,669 | 62 | 79,100 |
-| 8 | Carpenters and Joiners | Trades | 39 | 358 | 1,010 | 66 | 149,600 |
-| 9 | Painters | Trades | 64 | 355 | 581 | 60 | 50,000 |
-| 10 | Bakers and Pastrycooks | Kitchen | 14 | 323 | 449 | 383 | 34,200 |
+| 5 | Motor Mechanics | Trades | 23 | 1,953 | 3,427 | 124 | 112,600 |
+| 6 | Metal Fitters and Machinists | Trades | 15 | 377 | 3,007 | 82 | 119,900 |
+| 7 | Welders and Fabricators | Trades | 12 | 708 | 1,669 | 62 | 79,100 |
+| 8 | Carpenters and Joiners | Trades | 44 | 358 | 1,010 | 66 | 149,600 |
+| 9 | Painters | Trades | 72 | 355 | 581 | 60 | 50,000 |
+| 10 | Bakers and Pastrycooks | Kitchen | 22 | 323 | 449 | 383 | 34,200 |
 
 *Note: Primary 482 grants, all nationalities, from Home Affairs' complete BP0014 dataset. Totals for the ten: 9,224 grants, 20,235 job ads and 4,830 Indonesia-born workers. Carpenters had no Indonesian 482 grants in FY 2025–26 (of 887 to all nationalities). Electricians, plumbers, bricklayers, tilers, plant operators, meat workers and agricultural roles were assessed and are not recommended (§2.2.8): state licensing blocks electricians and plumbers<sup><a id="cite-159"></a>[[159]](#ref-159)</sup>; High Risk Work and heavy-vehicle licences can only be obtained in Australia<sup><a id="cite-147"></a>[[147]](#ref-147) <a id="cite-157"></a>[[157]](#ref-157)</sup>; plant operators are DAMA-only<sup><a id="cite-232"></a>[[232]](#ref-232)</sup>; and meat work needs two years' abattoir experience<sup>[[242]](#ref-242)</sup>.*
 
