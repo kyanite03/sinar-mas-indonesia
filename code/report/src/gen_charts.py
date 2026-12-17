@@ -307,7 +307,7 @@ def chart_03_funnel(out_dir: Path, variant: str):
 
     bottom, top = st.frame_figure(
         fig, variant,
-        f"{n_real} of {n122} unit groups pass every test; {n_fin} priority groups lead on scale",
+        f"{n_real} of {n122} unit groups clear the rules; {n_fin} meet every threshold",
         f"Seven-step occupation elimination funnel across 4-digit ANZSCO unit groups (skill levels 2–5)",
         "Source: Home Affairs BP0014 (Jul–Dec 2025), JSA IVI (Oct 2026), report §2.2 & Appendix A.1.",
     )
@@ -477,6 +477,8 @@ def chart_07_rto_ranking(out_dir: Path, variant: str):
             ax.axhline(y[k] + 0.5, color=st.PALE, lw=0.7, ls=(0, (3, 3)), zorder=2)
     for t in sorted(set(tiers)):
         ys = [yy for yy, tt in zip(y, tiers) if tt == t]
+        if t % 2 == 1:
+            ax.axhspan(min(ys) - 0.5, max(ys) + 0.5, facecolor=st.FILL, zorder=0)
         ax.text(91.5, (max(ys) + min(ys)) / 2, tier_name[t].replace(": ", "\n"), ha="right", va="center",
                 fontsize=8, color=st.TIER_TEXT[t], fontweight="bold", linespacing=1.2)
     for yi, v in zip(y, scores):
@@ -537,7 +539,7 @@ def chart_17_secondary_unemployment(out_dir: Path, variant: str):
     bottom, top = st.frame_figure(
         fig, variant,
         "Vocational (SMK) unemployment exceeds 10% in Banten and Jawa Barat",
-        "Senior-secondary graduate unemployment in BSD City corridor provinces vs 8.6% national SMK average",
+        "Latest comparable BPS snapshots (Banten & Jawa Barat Aug 2025; Jawa Barat Aug 2026; DKI Jakarta 2024) vs 8.6% national SMK",
         "Source: BPS Sakernas (BPS WebAPI); Banten Aug 2026 not yet published; DKI Jakarta 2025/2026 SMA/SMK split not published (2024: 8.47% SMK, 6.83% SMA).",
     )
     fig.tight_layout(rect=(0, bottom, 1, top), pad=0.35)

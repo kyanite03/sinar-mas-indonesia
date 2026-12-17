@@ -95,7 +95,7 @@ def build_legacy_charts():
     v = [n_occ, n_ug, n_path, n_real, n_fin]
     fig, ax = plt.subplots(figsize=(8, 3.8)); hbar(ax, st, v, [SEQ[2], SEQ[3], SEQ[4], SEQ[5], SEQ[6]])
     ax.set_xticks([])
-    save(fig, "2_occupation_access/03_funnel.png", f"{n_real} of {n_ug} unit groups pass every test; {n_fin} priority groups lead on scale",
+    save(fig, "2_occupation_access/03_funnel.png", f"{n_real} of {n_ug} unit groups clear the rules; {n_fin} meet every threshold",
          "BP0014 complete 482 grants (Jul–Dec 2025). Secondary groups (#10–18, led by Bakers and Bricklayers) sit below the ≥80 priority cut")
 
     # 2 rules
@@ -180,7 +180,19 @@ def build_legacy_charts():
     rk = rk[rk["rank"] != "–"]
     rto = [(f"{r}. {RS.get(p, p)}", float(c), int(t)) for r, p, c, t in zip(rk["rank"], rk.provider, rk.coverage_score, rk.tier)]
     TC = {1: SEQ[6], 2: SEQ[4], 3: SEQ[3], 4: SEQ[1], 5: "#d9d9d9"}   # darker = more presence in Indonesia
-    fig, ax = plt.subplots(figsize=(8, 5.2)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for _, _, t in rto], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
+    tiers = [t for _, _, t in rto]
+    fig, ax = plt.subplots(figsize=(8, 5.2)); hbar(ax, [a for a, _, _ in rto], [b for _, b, _ in rto], [TC[t] for t in tiers], fmt="{:.1f}", xlabel="Weighted occupation coverage score (of 45)")
+    y_rto = list(range(len(rto)))[::-1]
+    tier_labels = {1: "Tier 1: ongoing in ID", 2: "Tier 2: ID projects", 3: "Tier 3: Asia-Pacific", 4: "Tier 4: elsewhere", 5: "Tier 5: no offshore"}
+    for k in range(1, len(tiers)):
+        if tiers[k] != tiers[k - 1]:
+            ax.axhline(y_rto[k] + 0.5, color="#cbd5e1", lw=0.8, ls="--", zorder=1)
+    for t in sorted(set(tiers)):
+        ys = [yy for yy, tt in zip(y_rto, tiers) if tt == t]
+        if t % 2 == 1:
+            ax.axhspan(min(ys) - 0.5, max(ys) + 0.5, facecolor="#f1f5f9", zorder=0)
+        ax.text(91, (max(ys) + min(ys)) / 2, tier_labels[t], ha="right", va="center", fontsize=8, color=MUTE, fontweight="bold")
+    ax.set_xlim(0, 92)
     from matplotlib.patches import Patch
     ax.legend(handles=[Patch(color=TC[1], label="Tier 1: ongoing in Indonesia"), Patch(color=TC[2], label="Tier 2: Indonesian projects"),
         Patch(color=TC[3], label="Tier 3: Pacific / SE Asia only"), Patch(color=TC[4], label="Tier 4: elsewhere"), Patch(color=TC[5], label="Tier 5: no offshore delivery found")], frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=3, fontsize=8)

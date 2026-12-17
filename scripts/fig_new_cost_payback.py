@@ -85,7 +85,7 @@ def main() -> None:
     ]
     badges = [
         ("Published-Fee Cost: A$16.3k–18.8k", "~A$4.1k–4.7k/yr over 4-yr 482 (Award ~A$71.8k)"),
-        ("Published-Fee Cost: A$24.3k–26.7k", "~A$6.1k–6.7k/yr over 4-yr 482 (CSIT A$79.4k)"),
+        ("Published-Fee Cost: A$24.2k–26.7k", "~A$6.1k–6.7k/yr over 4-yr 482 (CSIT A$79.4k)"),
         ("Published-Fee Cost: A$30.7k–33.1k", "~A$7.7k–8.3k/yr over 4-yr 482 (CSIT A$79.4k)"),
     ]
 

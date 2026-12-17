@@ -2,43 +2,43 @@
 
 | Figure | Title | Section |
 | --- | --- | --- |
-| Figure 1.1 | Size, growth and new jobs in the four priority industries | 1.2 |
-| Figure 1.2 | Aged and disabled carer employment and growth, 2016–2030 | 1.2.1 |
-| Figure 1.3 | Australian construction employment, 2006–2035 | 1.2.2 |
-| Figure 1.4 | Top four shortage construction trades, 2025 vs 2035 | 1.2.2 |
-| Figure 1.5 | Job ads for the four focus manufacturing occupations, 2021–2026 | 1.2.3 |
-| Figure 1.6 | Projected manufacturing employment change by subdivision, 2025–2030 | 1.2.3 |
-| Figure 1.7 | Hospitality employment in Australia, 2006–2035 | 1.2.4 |
-| Figure 1.8 | Kitchen job ads rising while overall ads fall, 2025–2026 | 1.2.4 |
-| Figure 1.9 | Projected 10-year employment growth by state, priority industries | 1.3 |
-| Figure 1.10 | Indonesia-born workforce representation in the four priority sectors | 1.4 |
-| Figure 2.1 | Indonesian visa grants by category, 2021–22 to 2024–25 | 2.1.1 |
-| Figure 2.2 | English proficiency versus sponsored volume, Indonesia and rivals | 2.1.3 |
-| Figure 2.3 | Indonesia's share down the visa pipeline, and where candidates drop out | 2.1.4 |
-| Figure 2.4 | From 407 occupations to the nine that meet every threshold (+ Bakers) | 2.2 |
-| Figure 2.5 | Access scorecard for the ten priority occupations | 2.2.1 |
-| Figure 2.6 | Experienced-worker pathway suitability by occupation | 2.3.2 |
-| Figure 2.7 | Trainee pathway time to visa-ready | 2.3.2 |
-| Figure 2.8 | RTO partner ranking | 2.3.4 |
-| Figure 2.9 | Offshore footprint of Australian RTOs in Indonesia and the Pacific | 2.3.4 |
-| Figure 2.10 | RTO sites near BSD City, with the Fuji Academy benchmark | 2.3.4 |
-| Figure 2.11 | Unemployment by province, February 2026 | 2.4.1 |
-| Figure 2.12 | Senior high-school graduate unemployment by province | 2.4.1 |
-| Figure 2.13 | Indonesian SSW workers in Japan by field, June 2026 | 2.4.3 |
-| Figure 2.14 | Overseas Indonesian corridors: informal care vs formal industrial pools | 2.4.4 |
-| Figure 3.1 | Combined risk matrix: likelihood × impact of all 36 risks | 3 |
-| Figure 4.1 | Roadmap, 2026–2029: employer waves, staged checks, pilot and scale-up | 4.3 |
-| Figure 4.2 | Published-fee costs and indicative all-in landed payback | 4.5 |
+| Figure 1.1 | Healthcare, construction, manufacturing and hospitality combine scale with projected job growth to 2030 | 1.2 |
+| Figure 1.2 | Aged and disabled carer employment is projected to keep rising through 2030 after rapid post-2016 growth | 1.2.1 |
+| Figure 1.3 | All four shortage construction trades are projected to grow 8% to 12% by 2035 | 1.2.2 |
+| Figure 1.4 | Welding and baking job ads grew while overall manufacturing ads eased from 2022 peaks | 1.2.3 |
+| Figure 1.5 | Metal, machinery and chemical manufacturing drive projected job growth to 2030 | 1.2.3 |
+| Figure 1.6 | Kitchen job ads are rising while overall ads fall, October 2025 to October 2026 | 1.2.4 |
+| Figure 1.7 | Healthcare leads 10-year job growth in every state, while construction and hospitality vary by region | 1.3 |
+| Figure 1.8 | Indonesia-born workers are over-represented in hospitality, at parity in care and under-represented in trades | 1.4 |
+| Figure 2.1 | Indonesian primary temporary skilled grants cluster in hospitality and priority occupations (orange), 2024–25 | 2.1 |
+| Figure 2.2 | Indonesia trails rival source countries on both English proficiency and sponsored volume, 2024–25 | 2.1 |
+| Figure 2.3 | Pre-nomination selection and employer appetite, not visa refusals, narrow Indonesia's skilled pipeline | 2.1 |
+| Figure 2.4 | Screening 407 occupations leaves nine that pass every rule, plus Bakers and Pastrycooks (#10) | 2.2 |
+| Figure 2.5 | Care faces the fewest entry barriers, while Kitchen and Trades rely on Indonesia's skills-assessment exemption | 2.2.1 |
+| Figure 2.6 | CQUniversity, Melbourne Polytechnic and Holmesglen lead the 19-RTO ranking on Indonesian presence and scope | 2.3 |
+| Figure 2.7 | Jakarta-area RTO sites cluster near BSD City, alongside the Fuji Academy benchmark | 2.3 |
+| Figure 2.8 | Unemployment concentrates around BSD City in Jawa Barat and Banten, February 2026 | 2.4 |
+| Figure 2.9 | Japan's 107,242 Indonesian SSW (i) workers prove verified scale in care and metal trades, June 2026 | 2.4 |
+| Figure 2.10 | Overseas Indonesian corridors split into informal care retraining and formal industrial pools | 2.4 |
+| Figure 3.1 | Four Critical and 18 High risks cluster in employer demand, English, work evidence and worker ethics | 3 |
+| Figure 4.1 | Experienced-worker pathway suitability favours cooks, chefs, welders and fitters for the 2027 pilot | 4.2 |
+| Figure 4.2 | Care trainee, experienced-worker and Group work-experience pathways from enrolment to 482 visa grant | 4.2 |
+| Figure 4.3 | Wave 1–3 employer outreach, three staged checks and 2027 pilot enrolment lead to 2028 arrivals and 2029 scale-up | 4.4 |
+| Figure 4.4 | Base-case all-in landed costs pay back in about 13–15 months gross and about 16–19 months per retained worker | 4.6 |
 | Figure A.1 | Occupations removed by each rule | App. A.1 |
 | Figure A.2 | Effect of the Indonesian factor re-rank | App. A.2 |
 | Figure B.1 | Blue-collar healthcare workforce by occupation, February 2026 | App. B.1 |
-| Figure B.2 | Primary 482 grants to manufacturing sponsors by citizenship, 2025–26 | App. B.2 |
-| Figure B.3 | Indonesian migrant worker placements by occupation, 2024 | App. B.3 |
-| Figure B.4 | Indonesian migrant worker placements by destination, 2024 | App. B.3 |
-| Figure C.1 | Top Indonesian occupations, primary temporary skilled grants, 2024–25 | App. C.7 |
+| Figure B.2 | Australian construction employment, 2006 to 2035 | App. B.1 |
+| Figure B.3 | Hospitality employment in Australia, 2006 to 2035 | App. B.1 |
+| Figure B.4 | Primary 482 visas granted where the sponsor is a manufacturer, by citizenship, 2025–26 | App. B.2 |
+| Figure B.5 | Indonesian migrant worker placements by occupation, 2024 | App. B.3 |
+| Figure B.6 | Indonesian migrant worker placements by destination, 2024 | App. B.3 |
+| Figure B.7 | Senior high-school graduate unemployment by province (Banten August 2025; Jawa Barat August 2025 and August 2026; national SMK rate shown for reference) | App. B.3 |
+| Figure C.1 | Top Indonesian occupations, primary temporary skilled grants, 2024–25 (orange = priority occupation) | App. C.7 |
 | Figure C.2 | Share of Indonesian primary grants by state, 2024–25 | App. C.7 |
 | Figure C.3 | Indonesian temporary visa holders by visa, 30 September 2026 | App. C.7 |
-| Figures I.1–I.3 | Master pathway flowcharts (care trainee; experienced worker; trainee to skilled) | App. I |
+| Figure D.1 | Offshore footprint of Australian RTOs in Indonesia and the Pacific | App. D.5 |
+| Figures I.1–I.3 | Master pathway flowcharts (care trainee; experienced worker; optional later-cohort work-experience) | App. I |
 
 ## Glossary
 
@@ -57,6 +57,8 @@
 | AQF | Australian Qualifications Framework: Australia's national system of regulated qualifications (Certificate I–IV, Diploma, Degree) |
 | AS/NZS ISO 9606 | The standard used to test and qualify welders, which Australian employers usually require |
 | ASQA | Australian Skills Quality Authority: national VET regulator |
+| AUR31116 | Certificate III in Heavy Commercial Vehicle Mechanical Technology |
+| AUR31216 | Certificate III in Mobile Plant Technology |
 | Austrade | Australian Trade and Investment Commission: the Australian Government's trade and investment promotion agency |
 | Blue-collar (Section 1 definition) | Physical, technical and operational roles that do not require a degree: ANZSCO major groups 3, 4, 7 and 8 at skill levels 2 to 5, excluding grey-collar paraprofessional sub-major groups 31 (engineering, information and communications technology, and science technicians) and 41 (health and welfare support workers, including nurses and paramedics) |
 | BNSP | Badan Nasional Sertifikasi Profesi: Indonesia's national professional certification agency |
@@ -98,10 +100,10 @@
 | JSA | Jobs and Skills Australia |
 | KBLI | Klasifikasi Baku Lapangan Usaha Indonesia: Indonesia's standard business classification, used for licensing |
 | KP2MI | Kementerian Pelindungan Pekerja Migran Indonesia: Ministry for the Protection of Indonesian Migrant Workers (formerly BP2MI) |
-| KUR PMI | Kredit Usaha Rakyat for Pekerja Migran Indonesia: Indonesia's government-subsidised people's business credit for migrant workers (up to Rp 100 million at 6% a year) |
 | Labour Account | ABS dataset of filled jobs and vacancies by industry and state. It counts jobs rather than people, so a person with two jobs is counted twice |
 | Labour agreement | An agreement between an employer or industry and the Australian Government that allows sponsorship outside the standard occupation lists |
 | Labour market testing | Advertising a job in Australia before nominating an overseas worker |
+| LOI | Letter of intent |
 | LPK | Lembaga Pelatihan Kerja: Indonesian job training institute; can register as a sending organisation for Japan |
 | MD 121/122 | Ministerial Directions 121 and 122, which set the order of visa processing from 19 September 2026 |
 | MILA | Meat Industry Labour Agreement |
@@ -112,14 +114,18 @@
 | NEET | Not in employment, education or training |
 | Offshore Technical Skills Record | The outcome of a TRA offshore assessment for licensed trades such as electricians and plumbers. It allows a provisional licence, with supervised work and gap training needed before a full licence |
 | OEM | Original equipment manufacturer: a vehicle or equipment manufacturer whose authorised dealership and service networks train and employ qualified technicians |
+| OJK | *Otoritas Jasa Keuangan*: Indonesia's Financial Services Authority |
 | OSAP | TRA Offshore Skills Assessment Program: a practical offshore assessment. Licence-free trades (e.g. carpenters, painters) receive an Australian Certificate III; licensed trades (electricians, plumbers) receive an Offshore Technical Skills Record |
 | OSCA | Occupation Standard Classification for Australia (2024), the ABS classification replacing ANZSCO. In this report, OSCA roles are shown only as detail under ANZSCO unit groups |
 | OSL | Occupation Shortage List: JSA's annual national assessment of whether each occupation is in shortage |
 | OSS | Online Single Submission: Indonesia's business licensing system |
+| P&L | Profit and loss |
 | P3MI | Licensed Indonesian migrant worker placement company |
 | PALM | Pacific Australia Labour Mobility scheme |
 | PPh 21 | *Pajak Penghasilan Pasal 21*: Indonesia's employee income tax withholding system, used as formal payroll evidence |
 | PR | Permanent residence (e.g. Subclass 186 Employer Nomination Scheme permanent visa) |
+| Priority occupations (Section 2.2) | The ten occupations carried into delivery planning: the nine that pass every Section 2.2 threshold across Care, Kitchen and Trades, plus Bakers and Pastrycooks (3511) added as #10 on employer evidence |
+| Realistic occupations (Section 2.2) | The 18 ANZSCO unit groups that pass the Section 2.2 eligibility and access screening rules before final threshold and employer filtering |
 | RFP | Request for proposal: formal solicitation document used to invite and evaluate competing delivery or placement partners |
 | Retention gap | A shortage driver where qualified workers leave their occupation (see Shortage drivers) |
 | RPL | Recognition of prior learning |
@@ -150,7 +156,7 @@
 | Unit group | The 4-digit level of ANZSCO (e.g. Aged and Disabled Carers, 4231), used as the standard occupation level in this report |
 | VET | Vocational education and training |
 | VRQA | Victorian Registration and Qualifications Authority |
-| White Card | Mandatory Australian construction safety induction<sup><a id="cite-161"></a>[[161]](#ref-161)</sup> |
+| White Card | Mandatory Australian construction safety induction<sup>[[161]](#ref-161)</sup> |
 
 ---
 

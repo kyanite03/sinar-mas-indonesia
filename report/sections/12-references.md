@@ -2,7 +2,9 @@
 
 #### Numbered references
 
-*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150 and #339), **2. Australian Public Sector (Ex-Federal Government)** (#151–194 and #342), **3. International Governments and Intergovernmental Agencies** (#195–225 and #341), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327 and #340), and **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338).*
+*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150), **2. Australian Public Sector (Ex-Federal Government)** (#151–194), **3. International Governments and Intergovernmental Agencies** (#195–225), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327), **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338), and **6. Additional sources** (#339–342).*
+
+*(333 references are numbered up to #342; nine numbers removed during editing are unused: 80, 91, 105, 106, 153, 204, 212, 234 and 341.)*
 
 ##### 1. Australian Federal Government and Statutory Bodies
 
@@ -164,8 +166,6 @@
 
 \[79\] <a id="ref-79"></a>[^](#cite-79) Trades Recognition Australia. ["Changes to Migration Skills Assessment arrangements for selected construction occupations from 1 December 2026"](https://www.tradesrecognitionaustralia.gov.au/news/changes-migration-skills-assessment-arrangements-selected-construction-occupations-1-december). 25 November 2026.
 
-\[80\] <a id="ref-80"></a>[^](#cite-80) Trades Recognition Australia. ["Electrician (General and Special Class) pathway"](https://www.tradesrecognitionaustralia.gov.au/electrician-general-and-special-class). Accessed December 2026.
-
 \[81\] <a id="ref-81"></a>[^](#cite-81) Trades Recognition Australia. ["Licensing for overseas-trained tradespeople"](https://www.tradesrecognitionaustralia.gov.au/licensing). Accessed December 2026.
 
 \[82\] <a id="ref-82"></a>[^](#cite-82) Trades Recognition Australia. ["Migration Skills Assessment"](https://www.tradesrecognitionaustralia.gov.au/programs/migration-skills-assessment) (includes current MSA and MPA processing times; standalone processing-times page removed). Accessed December 2026.
@@ -185,8 +185,6 @@
 \[89\] <a id="ref-89"></a>[^](#cite-89) Trades Recognition Australia. ["Temporary pause for OSAP and TSS registrations"](https://www.tradesrecognitionaustralia.gov.au/news/temporary-pause-osap-and-tss-registrations). Accessed December 2026.
 
 \[90\] <a id="ref-90"></a>[^](#cite-90) Trades Recognition Australia. ["TSS Skills Assessment Program"](https://www.tradesrecognitionaustralia.gov.au/programs/temporary-skills-shortage-tss-skills-assessment). Accessed December 2026.
-
-\[91\] <a id="ref-91"></a>[^](#cite-91) Australian Bureau of Statistics. ["Australian National Accounts: State Accounts, 2025–26"](https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-state-accounts/latest-release). Accessed December 2026.
 
 \[92\] <a id="ref-92"></a>[^](#cite-92) Australian Bureau of Statistics. ["Australian System of National Accounts, 2025–26"](https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/latest-release). Cat. 5204.0, Tables 1 and 5. Accessed December 2026.
 
@@ -213,10 +211,6 @@
 \[103\] <a id="ref-103"></a>[^](#cite-103) Federal Register of Legislation. ["Migration (IMMI 18/039: Mandatory Skills Assessment—Subclass 482 Visa) Instrument 2018"](https://www.legislation.gov.au/F2018L00294/latest/text) (latest version in force; compilation of [7 December 2024](https://www.legislation.gov.au/F2018L00294/2024-12-07/2024-12-07/text/original/epub/OEBPS/document_1/document_1.html)). Accessed December 2026.
 
 \[104\] <a id="ref-104"></a>[^](#cite-104) Federal Register of Legislation. ["Migration (LIN 19/050: Specification of Occupations—Subclass 407 Visa) Instrument 2019"](https://legislation.gov.au/F2019L00277/2024-12-14/2024-12-14/text/original/pdf). Accessed December 2026.
-
-\[105\] <a id="ref-105"></a>[^](#cite-105) Federal Register of Legislation. ["Migration (LIN 19/219: Occupations for Subclass 494 Visas) Instrument 2019"](https://www.legislation.gov.au/F2019L01403/latest/text). Accessed December 2026.
-
-\[106\] <a id="ref-106"></a>[^](#cite-106) Federal Register of Legislation. ["Migration (Specification of Occupations and Relevant Assessing Authorities—Subclass 186 Visa) Instrument 2024 (LIN 24/093)"](https://www.legislation.gov.au/F2024L01618/latest/text). Compilation 4, 28 March 2026. Accessed December 2026.
 
 \[107\] <a id="ref-107"></a>[^](#cite-107) Federal Register of Legislation. ["Migration (Specification of Occupations—Subclass 482 Visa) Instrument 2024 (LIN 24/089): Core Skills Occupation List"](https://www.legislation.gov.au/F2024L01620/latest/text). Compilation 3, 7 November 2025. Accessed December 2026.
 
@@ -306,15 +300,11 @@
 
 \[150\] <a id="ref-150"></a>[^](#cite-150) Tourism Research Australia. ["Tourism Forecasts for Australia 2025 to 2030"](https://www.tra.gov.au/domestic-and-international-forecasts/tourism-forecasts-for-australia). December 2025.
 
-\[339\] <a id="ref-339"></a>[^](#cite-339) Department of Health, Disability and Ageing. ["Impact Analysis" (1 July 2026 update): National Cabinet agreed "to target annual cost increases for the NDIS of 5 to 6 per cent, or lower"](https://oia.pmc.gov.au/sites/default/files/posts/2026/07/Impact%20Analysis%20%2801.07.26%20Update%29_0.docx). Office of Impact Analysis. Accessed December 2026.
-
 ##### 2. Australian Public Sector (Ex-Federal Government)
 
 \[151\] <a id="ref-151"></a>[^](#cite-151) Building and Plumbing Commission (Vic). ["Which registration or licence do I need"](https://www.bpc.vic.gov.au/plumbers/registration-and-licensing/which-registration-or-licence-do-i-need). Accessed December 2026.
 
 \[152\] <a id="ref-152"></a>[^](#cite-152) Martin Hamilton-Smith (SA Minister for Investment and Trade). ["New agreements help strengthen education ties between South Australia and Indonesia"](https://www.martinhamilton-smith.com.au/media-releases/new-agreements-help-strengthen-education-ties-between-south-australia-and-indonesia/). 3 April 2017.
-
-\[153\] <a id="ref-153"></a>[^](#cite-153) State government infrastructure and budget sources: [Victorian Budget (DTF)](https://www.dtf.vic.gov.au) ([Our Big Build](https://bigbuild.vic.gov.au), [Suburban Rail Loop](https://bigbuild.vic.gov.au/projects/suburban-rail-loop)); [NSW State Infrastructure Plan 2025–26 (Infrastructure NSW)](https://www.infrastructure.nsw.gov.au); [Infrastructure Canberra](https://www.infrastructure.act.gov.au); [Queensland Department of State Development (Brisbane 2032 venues)](https://www.statedevelopment.qld.gov.au/); [Australian Submarine Agency](https://www.asa.gov.au/); [Tasmanian Government (Macquarie Point)](https://www.macpoint.com/); [WA Economic Profile](https://www.wa.gov.au/), July 2026; [NT Treasury](https://treasury.nt.gov.au/), June 2026. Accessed December 2026.
 
 \[154\] <a id="ref-154"></a>[^](#cite-154) Study Melbourne. [Delivery of The Gordon's first-ever TNE project in Indonesia](https://studymelbourne.vic.gov.au/news/delivery-of-the-gordons-first-ever-transnational-education-tne-project-in-indonesia). Accessed December 2026.
 
@@ -398,8 +388,6 @@
 
 \[194\] <a id="ref-194"></a>[^](#cite-194) William Angliss Institute. ["William Angliss Institute Singapore"](https://www.angliss.edu.sg/); ["International Course Guide 2026"](https://www.angliss.edu.au/siteassets/pdf-files/publications/international_course_guide_2026.pdf).
 
-\[342\] <a id="ref-342"></a>[^](#cite-342) Food Safety Supervisor course fees (Standard 3.2.2A): South Metropolitan TAFE, QHA Training and Canberra Institute of Technology provider fee pages. Read 10 December 2026.
-
 ##### 3. International Governments and Intergovernmental Agencies
 
 \[195\] <a id="ref-195"></a>[^](#cite-195) BP2MI. Regulation No. 9 of 2020 on Exemption of Placement Costs for Indonesian Migrant Workers (revoked by KP2MI Regulation 17/2025; see [213]). ["BP2MI Regulation 9/2020 PDF"](https://peraturan.go.id/files/bn769-2020.pdf) (official JDIH mirror portals: [JDIH BP2MI](https://jdih.bp2mi.go.id/) and [BPK Peraturan](https://peraturan.bpk.go.id/); peraturan.go.id times out from outside Indonesia).
@@ -420,8 +408,6 @@
 
 \[203\] <a id="ref-203"></a>[^](#cite-203) Coordinating Ministry for Economic Affairs (Kemenko Perekonomian). "Pemerintah dorong investasi pendidikan tinggi untuk pengembangan sumber daya manusia", 21 July 2022. ["Kemenko Ekuin Press Release"](https://www.ekon.go.id/publikasi/detail/4368/pemerintah-dorong-investasi-pendidikan-tinggi-untuk-pengembangan-sumber-daya-manusia) (underlying SEZ foreign-education legal instruments: PP 40/2021, Perpres 10/2021 as amended by Perpres 49/2021, and Permendikbud 53/2018).
 
-\[204\] <a id="ref-204"></a>[^](#cite-204) Coordinating Ministry for Economic Affairs (Kemenko Perekonomian). [*Peraturan Menteri Koordinator Bidang Perekonomian Nomor 1 Tahun 2023 tentang Perubahan Atas Permenko Perekonomian Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Kredit Usaha Rakyat (KUR)* (KUR Penempatan Pekerja Migran Indonesia: up to Rp 100 million ceiling, 6% p.a. subsidised interest)](https://www.ekon.go.id). Accessed December 2026.
-
 \[205\] <a id="ref-205"></a>[^](#cite-205) JDIH Kemnaker. ["Peraturan Menteri Ketenagakerjaan Nomor 14 Tahun 2025"](https://jdih.kemnaker.go.id/peraturan/detail/2790/peraturan-menteri-ketenagakerjaan-nomor-14-tahun-2025).
 
 \[206\] <a id="ref-206"></a>[^](#cite-206) Kemendikbudristek / Mitras DUDI & Litbang Kompas (2024, reporting 2021 SMK tracer data). Tinjauan Pekerjaan dan Keahlian Masa Depan (SMK graduate absorption, 2021). ["Kemendikdasmen Repositori 32490"](https://repositori.kemendikdasmen.go.id/32490/) (repository times out from outside Indonesia).
@@ -435,8 +421,6 @@
 \[210\] <a id="ref-210"></a>[^](#cite-210) Ministry for the Protection of Indonesian Migrant Workers (KP2MI/BP2MI). [*SISKOP2MI Official P3MI & SIP2MI Register and Placement Portal*](https://siskop2mi.bp2mi.go.id) and [KP2MI Portal](https://kp2mi.go.id). Accessed December 2026.
 
 \[211\] <a id="ref-211"></a>[^](#cite-211) Ministry of Manpower. Regulation No. 2 of 2026 revoking the ministry's migrant-worker placement and protection regulations, including Regulation No. 9 of 2019 on placement procedures (State Gazette 2019 No. 729). Set 15 January 2026, promulgated 19 January 2026. ["Kemnaker Regulation 2/2026 JDIH Portal"](https://jdih.kemnaker.go.id/peraturan/detail/2826/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-2026)
-
-\[212\] <a id="ref-212"></a>[^](#cite-212) Ministry of Protection of Indonesian Migrant Workers (KP2MI / BP2MI). ["Pembiayaan Penempatan Pekerja Migran Indonesia (KUR PMI via SISKOP2MI)"](https://bp2mi.go.id/pembiayaan). Accessed December 2026.
 
 \[213\] <a id="ref-213"></a>[^](#cite-213) Ministry of Protection of Indonesian Migrant Workers (KP2MI/BP2MI). Regulation No. 17 of 2025 on Placement Costs for Indonesian Migrant Workers, set 19 August 2025 (revokes BP2MI Regulation 9/2020 and 1/2021). ["Permen P2MI 17/2025 PDF"](https://peraturan.go.id/files/permen-p2mi-no-17-tahun-2025.pdf) (official JDIH mirror portals: [JDIH BP2MI](https://jdih.bp2mi.go.id/) and [BPK Peraturan](https://peraturan.bpk.go.id/); peraturan.go.id times out from outside Indonesia).
 
@@ -464,8 +448,6 @@
 
 \[225\] <a id="ref-225"></a>[^](#cite-225) Ministry of Labor, Taiwan (MOL). *Foreign Workers in Productive Industries and Social Welfare by Industry and Nationality* (Open Data Dataset 41882, ROC 114 / 2025). ["Taiwan MOL Open Data Dataset 41882"](https://apiservice.mol.gov.tw/OdService/download/A17000000J-030124-02e) (accessed 10 December 2026).
 
-\[341\] <a id="ref-341"></a>[^](#cite-341) World Bank. ["World Development Indicators: Manufacturing, value added (% of GDP) – Australia"](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AU). Accessed December 2026.
-
 ##### 4. Australian and International Private Sector, Industry Bodies, Research and Media
 
 \[226\] <a id="ref-226"></a>[^](#cite-226) ANMAC. ["Direct care skills assessment"](https://www.anmac.org.au/skilled-migrants/apply/direct-care-skills-assessment) and ["Direct care skills assessment — overseas-completed qualifications via Australian RTOs"](https://www.anmac.org.au/node/3471).
@@ -483,8 +465,6 @@
 \[232\] <a id="ref-232"></a>[^](#cite-232) VETASSESS. ["Pilbara DAMA skills assessment brochure"](https://www.vetassess.com.au/sites/default/files/2023-11/DAMA_Pilbara_Brochure.pdf).
 
 \[233\] <a id="ref-233"></a>[^](#cite-233) VETASSESS. ["Skills assessment for Designated Area Migration Agreements"](https://www.vetassess.com.au/skills-assessment-for-migration/designated-area-migration-agreements).
-
-\[234\] <a id="ref-234"></a>[^](#cite-234) Ageing Australia. ["Workforce Strategy"](https://ageingaustralia.asn.au/workforce-strategy). Accessed December 2026.
 
 \[235\] <a id="ref-235"></a>[^](#cite-235) Ai Group. [Analysis of recent migrants in manufacturing](https://www.aigroup.com.au/resourcecentre/research-economics/). 2025. Accessed December 2026.
 
@@ -670,8 +650,6 @@
 
 \[327\] <a id="ref-327"></a>[^](#cite-327) Trucksales. ["Scania looks overseas for techs"](https://www.trucksales.com.au/editorial/details/scania-looks-overseas-for-techs-134794/). 23 March 2022.
 
-\[340\] <a id="ref-340"></a>[^](#cite-340) Accommodation Australia. *Pre-Budget Submission 2026–27* (hospitality workforce projections to 2030 and 2035). 2026.
-
 ##### 5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses
 
 \[328\] <a id="ref-328"></a>[^](#cite-328) D-HUB SEZ, ["Facilities & Benefits in SEZ"](https://www.dhub-sez.com/facilities-and-benefits) (non-fiscal facilities: 100% foreign ownership; based on Government Regulation 40/2021; read 8 Dec 2026); Government Regulation 38/2024 (KEK ETKI Banten), ["Peraturan Pemerintah Nomor 38 Tahun 2024 (PDF)"](https://peraturan.go.id/files/pp-no-38-tahun-2024.pdf); The Jakarta Post, ["D-HUB SEZ BSD City drives Indonesia's 4 strategic sectors"](https://www.thejakartapost.com/adv/2025/09/10/d-hub-sez-bsd-city-drives-indonesias-4-strategic-sectors) (10 Sep 2025).
@@ -694,6 +672,14 @@
 \[337\] <a id="ref-337"></a>[^](#cite-337) Authors' dataset. Job-ad sample: SEEK search results (page 1) and Workforce Australia vacancy API (pages 1–3) for 26 keywords across six sectors, captured 25 November 2026.
 
 \[338\] <a id="ref-338"></a>[^](#cite-338) D-HUB SEZ / KEK ETKI Banten reporting (Suara.com / Banten Provincial Government, Q3 2026: realised investment Rp2 trillion across 29 tenants including Fuji Academy, 2,184 workers). [D-HUB SEZ Portal](https://www.dhub-sez.com/).
+
+##### 6. Additional sources
+
+\[339\] <a id="ref-339"></a>[^](#cite-339) Department of Health, Disability and Ageing. ["Impact Analysis" (1 July 2026 update): National Cabinet agreed "to target annual cost increases for the NDIS of 5 to 6 per cent, or lower"](https://oia.pmc.gov.au/sites/default/files/posts/2026/07/Impact%20Analysis%20%2801.07.26%20Update%29_0.docx). Office of Impact Analysis. Accessed December 2026.
+
+\[340\] <a id="ref-340"></a>[^](#cite-340) Accommodation Australia. *Pre-Budget Submission 2026–27* (hospitality workforce projections to 2030 and 2035). 2026.
+
+\[342\] <a id="ref-342"></a>[^](#cite-342) Food Safety Supervisor course fees (Standard 3.2.2A): South Metropolitan TAFE, QHA Training and Canberra Institute of Technology provider fee pages. Read 10 December 2026.
 
 
 *Supporting model inputs (49 additional dataset and regional-DAMA sources) and 21 background references not cited directly in report prose, together with the Section 1–2 model data-source index, are archived in the companion data pack (Tab `5_Sources_Register`).*

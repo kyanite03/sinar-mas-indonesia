@@ -104,7 +104,7 @@ def fig_ws1_industries():
     fig, ax = plt.subplots(figsize=(7.4, 4.4), dpi=st.DPI)
     bottom, top = st.frame_figure(
         fig, "report",
-        f"Healthcare leads growth (+{hc_gr + 1e-9:.1f}%) and new jobs ({hc_nj:,}; 61,100 blue-collar)",
+        f"Healthcare leads 5-year growth (+{hc_gr + 1e-9:.1f}%) and new jobs ({hc_nj:,}; 61,100 blue-collar)",
         "Four priority ANZSIC divisions: Feb 2026 employment (x), 5-year projected growth (y), and new jobs to 2030 (bubble area)",
         "Source: ABS/JSA Labour Force Trending (Feb 2026) & Employment Projections (May 2025–2030), whole-industry ANZSIC divisions (C, E, H, Q). Blue-collar care subset (ANZSIC 84–86 & 879) = 61,100 new jobs.",
     )
@@ -731,7 +731,7 @@ def fig_ws1_state_growth_map():
     fig, axes = plt.subplots(2, 2, figsize=(7.4, 6.4), dpi=st.DPI)
     bottom, top = st.frame_figure(
         fig, "report",
-        "Healthcare leads growth in every state; trades and hospitality vary by region",
+        "Healthcare leads 10-year growth in every state; trades and hospitality vary by region",
         "Projected 10-year employment growth by state and territory, May 2025 to May 2035 (all occupations in each division)",
         "Source: Jobs and Skills Australia, 2025 Employment Projections, Table 2 (full state data in companion Excel Data Pack). Shared colour scale across all four panels.",
     )

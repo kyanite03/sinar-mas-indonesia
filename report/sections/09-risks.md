@@ -1,4 +1,4 @@
-## 3. Risks
+## 3. Risks: four Critical blockers before pilot enrolment
 
 > **Key finding:** Four Critical risks — unproven employer demand (M1), English proficiency (O1), missing formal work evidence (O2) and recruitment debt and worker exploitation (E1) — each need a working mitigation and an illustrative partner role before the 2027 pilot enrols.
 
@@ -12,12 +12,12 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 | --- | --- | --- | --- | --- | --- |
 | 1 | **M1** | Employer demand unproven | High × High = Critical (9) | Secure letters of intent during Wave 1 outreach, before training starts; begin with proven offshore sponsors | the Hub operator Employer Partnerships Lead |
 | 2 | **O1** | English proficiency | High × High = Critical (9) | Embed IELTS preparation in all pathways; select at 5.0; lead with care | Program Director (to be appointed); RTO partner academic lead |
-| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 2.3.10) before application | Program Director (to be appointed); host-employer human resources leads; External Migration Counsel |
-| 4 | **M6** | Funding gap: employers may not cover upfront costs | High × Medium = High (6) | Prioritise financially stronger providers; explore IA-CEPA Katalis co-funding for the pilot; confirm funding at pilot funding confirmation (Section 4.3) | the Hub operator Project Lead; the Hub operator finance contact |
+| 3 | **O2** | Lack of formal work evidence | High × High = Critical (9) | Require 12+ months in genuine operating roles at affiliated industrial and hospitality businesses or partner employers, on independent payroll (BPJS, PPh 21, direct bank pay, payslips; checked as in Section 4.2) before application | Program Director (to be appointed); host-employer human resources leads; External Migration Counsel |
+| 4 | **M6** | Funding gap: employers may not cover upfront costs | High × Medium = High (6) | Prioritise financially stronger providers; explore IA-CEPA Katalis co-funding for the pilot; confirm funding at pilot funding confirmation (Section 4.4) | the Hub operator Project Lead; the Hub operator finance contact |
 | 5 | **P3** | Migration policy change | Medium × High = High (6) | Build policy-change contingency across multiple visa streams and occupations | External Migration Counsel; the Hub operator Project Lead |
 | 6 | **M4** | Single care-partner dependence | Medium × High = High (6) | Secure a second aged care labour-agreement holder during Wave 1 employer outreach | the Hub operator Employer Partnerships Lead |
 | 7 | **O9** | RTO partner not secured | Medium × High = High (6) | Shortlist two RTOs per stream; confirm offshore (BSD City) delivery commercially and sign at the delivery-partner check | Program Director (to be appointed); D-HUB leasing contact |
-| 8 | **E1** | Recruitment debt and worker exploitation | Medium × Critical = Critical (8) | Enforce Employer Pays Principle; licensed P3MI only; audit recruitment chain | Program Director (to be appointed); P3MI partner; External Migration Counsel |
+| 8 | **E1** | Recruitment debt and worker exploitation | Medium × Critical = Critical (8) | Enforce Employer Pays Principle on recruitment, assessment and visa costs; maintain a tuition / recruitment-cost firewall with Indonesian and Australian counsel sign-off; licensed P3MI only; audit recruitment chain | Program Director (to be appointed); P3MI partner; External Migration Counsel |
 
 *Roles are illustrative; the Hub operator would assign owners. Source: Project team analysis of the risk register (Appendix H).*
 
@@ -29,7 +29,7 @@ The eight below are the main risks for a pilot decision; each maps to one of the
 
 Detail: Appendix H.
 
-![Figure 3.1: Combined risk matrix: likelihood × impact of all 36 project risks](../figures/ws2/report/fig_ws2_risk_matrix.png)
+![Figure 3.1: Four Critical and 18 High risks cluster in employer demand, English, work evidence and worker ethics](../figures/ws2/report/fig_ws2_risk_matrix.png)
 
 *Ratings are the team's judgement against the definitions in Appendix A.6: Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = Low, 2 = Medium, 3 = High, 4 = Critical).*
 

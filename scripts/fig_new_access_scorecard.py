@@ -162,6 +162,13 @@ def load_scorecard_data(root: Path) -> dict[str, Any]:
     if not placed and data.get("streams"):
         data["streams"][1]["rows"].append(bakers_row)
 
+    src = str(data.get("source", ""))
+    if "computed from unrounded factors" not in src:
+        if src.endswith("."):
+            data["source"] = src[:-1] + " (computed from unrounded factors)."
+        else:
+            data["source"] = (src + " (computed from unrounded factors).").strip()
+
     return data
 
 
