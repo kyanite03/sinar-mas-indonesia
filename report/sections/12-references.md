@@ -468,7 +468,7 @@
 
 ##### 4. Australian and International Private Sector, Industry Bodies, Research and Media
 
-\[226\] <a id="ref-226"></a>[^](#cite-226) ANMAC. ["Direct care skills assessment"](https://www.anmac.org.au/skilled-migrants/apply/direct-care-skills-assessment).
+\[226\] <a id="ref-226"></a>[^](#cite-226) ANMAC. ["Direct care skills assessment"](https://www.anmac.org.au/skilled-migrants/apply/direct-care-skills-assessment) and ["Direct care skills assessment — overseas-completed qualifications via Australian RTOs"](https://www.anmac.org.au/node/3471).
 
 \[227\] <a id="ref-227"></a>[^](#cite-227) ANMAC. [Skills assessment document checklist](https://www.anmac.org.au/assets/documents/SMS-Document-Checklist-0925.pdf).
 

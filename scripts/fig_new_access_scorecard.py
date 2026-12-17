@@ -115,7 +115,7 @@ def _normalize_row(raw: dict[str, Any]) -> dict[str, Any]:
             _cell("one_yr_work", "Yes\n(formal)", "amber"),
             _cell("tra_exempt", "Yes (A$0\n\u00b7 18/039)", "green"),
             _cell("priority_1", "No\n(Std.)", "amber"),
-            _cell("mapped_sponsors", "2 LA + 10\nDAMA", None),
+            _cell("mapped_sponsors", "2 labour\nagreements\n+ 10 DAMA", None),
         ],
     }
 
@@ -151,7 +151,7 @@ def load_scorecard_data(root: Path) -> dict[str, Any]:
         "one_yr_work": "Yes\n(formal)",
         "tra_exempt": "Yes (A$0\n\u00b7 18/039)",
         "priority_1": "No\n(Std.)",
-        "mapped_sponsors": "2 LA + 10\nDAMA",
+        "mapped_sponsors": "2 labour\nagreements\n+ 10 DAMA",
     })
     placed = False
     for strm in data.get("streams", []):

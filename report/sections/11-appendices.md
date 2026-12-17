@@ -35,7 +35,7 @@ This appendix sets out reference dates (A.0), the occupation funnel and Indonesi
 - **Access and pathways (Sections 2.1–2.2):** Home Affairs visa grant data (BP0014) and labour agreement registers, screened through an occupation funnel from 407 occupations to ten feasible occupations in three streams: Care, Kitchen and Trades (A.1–A.2; Appendix C).
 - **Delivery and supply (Sections 2.3–2.4):** RTO scope on training.gov.au, Indonesian law and regulation, Statistics Indonesia (BPS) Sakernas data and benchmark programs (Appendices B, D and F).
 - **Employers (Section 2.5):** a 20–100 scoring rubric applied to employers with evidence of overseas recruitment (Appendix E).
-- **Benchmarking:** published press and operator disclosures for Fuji Academy, BSD City (opened November 2025).
+- **Fieldwork:** a site visit to Fuji Academy, BSD City, December 2026, with a briefing from the the Hub operator industry supervisor.
 
 #### A.1 Occupation funnel (407 occupations to ten feasible occupations)
 
@@ -165,7 +165,7 @@ A risk is scored as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = 
 
 This section gives the cost build behind the Section 4.5 payback figures. All figures are per placed worker, from public data, with no hub fee.
 
-**All-in landed cost per worker (public data, no hub fee).** Optimistic and Base use negotiated offshore RTO fees; Conservative applies full published fees. Indonesian delivery is anchored to Fuji Academy's operator-reported Rp 45 million (~A$3.7k at Rp 12,200/A$1) residential benchmark, adjusted for consumables, English prep from Indonesia's EF EPI 2026 baseline (469, Low<sup>[[247]](#ref-247)</sup>), and a 15–25% pre-selection attrition buffer:
+**All-in landed cost per worker (public data, no hub fee).** Optimistic and Base use negotiated offshore RTO fees; Conservative applies full published fees. Indonesian delivery is anchored to Fuji Academy's Rp 45 million tuition (training, board and meals; ~A$3.7k at Rp 12,200/A$1) residential benchmark, adjusted for consumables, English prep from Indonesia's EF EPI 2026 baseline (469, Low<sup>[[247]](#ref-247)</sup>), and a 15–25% pre-selection attrition buffer:
 
 | Cost layer (A$ per placed worker) | Care (Opt / Base / Cons) | Welding RPL (Opt / Base / Cons) | Cook (Opt / Base / Cons) | Basis & assumptions |
 | --- | ---: | ---: | ---: | --- |
@@ -335,7 +335,7 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 
 #### C.3 Fallback benchmark for non-AQF overseas trade qualifications (TRA OSAP Pathway 1)
 
-Talent Hub graduates holding an Australian RTO-issued AQF Certificate III pay **A$0** for a 482 skills assessment and **A$0** for the 482 → 186 TRT route; the A$795 TRA MSA applies only to Direct Entry 186 or the 494. The higher figures below apply **only** where a candidate holds non-AQF overseas qualifications and no Australian Cert III<sup>[[85]](#ref-85) <a id="cite-139"></a>[[139]](#ref-139) [[187]](#ref-187) [[125]](#ref-125)</sup>.
+Indonesian passport holders need no mandatory skills assessment for a 482 (IMMI 18/039), so the 482 and the 482 → 186 TRT route carry no assessment fee. An Australian RTO-issued AQF Certificate III still satisfies the qualification requirement and makes any later TRA MSA (A$795, for Direct Entry 186 or the 494) a documents-only check. The higher figures below apply **only** where a candidate holds non-AQF overseas qualifications and no Australian Cert III<sup>[[85]](#ref-85) <a id="cite-139"></a>[[139]](#ref-139) [[187]](#ref-187) [[125]](#ref-125)</sup>.
 
 | Occupation | TRA assessment (Pathway 1) | Occupation-specific certificate | Cost per worker (A$) | Cost per worker (Rp million) | Australian course fee (comparison) |
 |---|---|---|---|---|---|
@@ -553,7 +553,7 @@ Inside the D-HUB SEZ, the BSD City developer advises that a vocational school ca
 
 #### D.3 Indonesian placement law (Law 18/2017 on the Protection of Indonesian Migrant Workers)
 
-- **Worker eligibility:** aged 18+, healthy, registered for `BPJS Ketenagakerjaan` social security and on the government `SISKOP2MI` system; workers who leave outside it get limited state protection<sup>[[217]](#ref-217) [[196]](#ref-196) [[210]](#ref-210)</sup>.
+- **Worker eligibility:** aged 18+, healthy, registered for `BPJS Ketenagakerjaan` social security and on the government Sistem Komputerisasi Pelindungan Pekerja Migran Indonesia (SISKOP2MI) system; workers who leave outside it get limited state protection<sup>[[217]](#ref-217) [[196]](#ref-196) [[210]](#ref-210)</sup>.
 - **Who may place workers:** the government agency (KP2MI), a licensed placement company (P3MI), or a company placing workers for its own business (KP2MI Regulation 2/2026, in force 5 March 2026)<sup>[[217]](#ref-217) [[211]](#ref-211) [[209]](#ref-209)</sup>.
 - **P3MI licence (SIP3MI):** at least Rp 5 billion paid-up capital, a Rp 1.5 billion guarantee deposit in a **state-owned bank** (Mandiri, BRI, BNI or BTN; a private bank such as Indonesian partner banks cannot hold this deposit), a three-year placement plan and adequate facilities (Article 54)<sup>[[217]](#ref-217)</sup>. Each recruitment drive needs a permit (SIP2MI)<sup>[[216]](#ref-216)</sup>, and a placement agreement must be signed before the employment contract and departure.
 - **Placement costs:** KP2MI Regulation 17/2025 makes training, certification, agency services, work visa, flights, medical checks and social security the employer's cost by default, while allowing worker costs in some cases<sup>[[195]](#ref-195) [[213]](#ref-213)</sup>. Commentators argue this conflicts with Law 18/2017<sup><a id="cite-250"></a>[[250]](#ref-250)</sup>. The safer policy is **zero cost to workers in every stream**, confirmed by Indonesian counsel.
@@ -562,7 +562,7 @@ Inside the D-HUB SEZ, the BSD City developer advises that a vocational school ca
 
 **P3MI partner shortlist (7 formal-sector candidates)**
 
-Only PT Japan Care Support Indonesia has a licence number verified in fieldwork; every other candidate must be checked on KP2MI's `SISKOP2MI`/`SIP3MI` register (licence active, no sanctions, recruitment permit capacity) before an RFP.
+Only PT Japan Care Support Indonesia has a verified licence number (`SIP3MI 0295010150134`)<sup>[[332]](#ref-332)</sup>; every other candidate must be checked on KP2MI's `SISKOP2MI`/`SIP3MI` register (licence active, no sanctions, recruitment permit capacity) before a request for proposal (RFP).
 
 | Candidate P3MI | Base | Formal-sector track record | Stream fit |
 | --- | --- | --- | --- |
@@ -777,9 +777,10 @@ Japan is the closest benchmark for the Talent Hub: it draws on the same Indonesi
 
 **Fuji Academy program detail.** Fuji Academy opened in D-HUB in November 2025; the 600+ trainees below were sent to Japan by its operator before that opening (by October 2025), so they are not D-HUB placements.
 
-- **Program:** a published 6-month intensive curriculum (Japanese to JLPT level, work culture, caregiving practice, interview preparation; 480 practical hours for non-nursing intakes), about 9–12 months end-to-end.<sup>[[332]](#ref-332) [[329]](#ref-329)</sup>
+- **Program:** a published 6-month intensive curriculum (Japanese to Japanese-Language Proficiency Test (JLPT) level, work culture, caregiving practice, interview preparation; 480 practical hours for non-nursing intakes), about 9–12 months end-to-end.<sup>[[332]](#ref-332) [[329]](#ref-329)</sup>
 - **Scale:** more than 600 trainees sent to Japan by October 2025, 264 awaiting departure.<sup>[[330]](#ref-330)</sup>
-- **Cost to student:** about Rp 45 million (tuition, board, meals, flight), operator-reported.
+- **Cost to student:** about Rp 45 million tuition, covering training, board and meals; the flight is included once a candidate is placed.
+- **Placement:** the school arranges employer interviews during and after training.
 - **Routes:** Technical Intern Training and SSW, up to 10 years in Japanese aged care.<sup>[[330]](#ref-330)</sup>
 - **Ownership and placement rates are unverified** (Appendix G.3).<sup>[[328]](#ref-328)</sup>
 
@@ -860,7 +861,7 @@ The drop-out sits before the visa application, so the Talent Hub should track pr
 **Japan and Fuji Academy benchmark caveats.**
 
 - **Japan figures:** Japan's caps run to March 2029 and cover both SSW and the new trainee route (from April 2027); construction's 199,500 places are mostly trainee places<sup>[[222]](#ref-222)</sup>. Food-service SSW reached 98.2% of its cap by August 2026 and new applications were frozen<sup>[[325]](#ref-325) [[223]](#ref-223)</sup>. The Australian comparison columns are whole ANZSIC divisions, not care or hospitality occupations.
-- **Fuji Academy:** a Japanese-run caregiver training centre in the D-HUB Biomedical Campus since November 2025 (PT Japan Care Support Indonesia; six-month curriculum)<sup> [[330]](#ref-330) [[332]](#ref-332)</sup>. Its corporate shareholding, the operator-reported Rp 45 million student fee and placement completion rates are **not independently verified**. More than 600 trainees had been sent to Japan by October 2025<sup>[[330]](#ref-330)</sup>. Its bundled, student-paid cost model cannot transfer to Australia (Appendix D.3).
+- **Fuji Academy:** a Japanese-run caregiver training centre in the D-HUB Biomedical Campus since November 2025 (PT Japan Care Support Indonesia; six-month curriculum)<sup> [[330]](#ref-330) [[332]](#ref-332)</sup>. Its corporate shareholding, the Rp 45 million student fee (site visit briefing) and placement completion rates are **not independently verified**. More than 600 trainees had been sent to Japan by October 2025<sup>[[330]](#ref-330)</sup>. Its bundled, student-paid cost model cannot transfer to Australia (Appendix D.3).
 
 #### G.4 Risk assessment limitations
 
@@ -942,7 +943,7 @@ Three pathways cover all ten feasible occupations. Benchmarks are in Appendix F.
 
 **Pathways by occupation**
 
-Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemption makes the 482 skills assessment A$0 for Kitchen and Trades graduates with an Australian Cert III.
+Care is fastest to job-ready and chefs rank first overall. Indonesian passport holders need no mandatory skills assessment for a 482 (IMMI 18/039), so the 482 and 186 TRT route carry no assessment fee; an Australian Cert III still satisfies the qualification requirement and makes any later TRA MSA (A$795, for the 494 or Direct Entry 186) a documents-only check.
 
 | Stream | Occupation | Qualification and test | Paid work required (482; PR) | Visa to PR |
 | --- | --- | --- | --- | --- |

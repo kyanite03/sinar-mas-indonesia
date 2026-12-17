@@ -98,7 +98,7 @@ The offer to employers is pre-trained, English-ready cohorts with documented wor
 
 *Scenarios, not forecasts. Source: Project team analysis of employer intake evidence (Section 2.5); ARRCS cohort size<sup>[[310]](#ref-310)</sup>.*
 
-Care Upside (125) would represent roughly 43% of the national offshore ACILA run-rate (583 visas to early 2025)<sup>[[313]](#ref-313)</sup>; Appendix G.2 cross-checks national 482 grants.
+Care Upside (125) a year would equal about a fifth of all offshore ACILA visas granted to early 2025 (583)<sup>[[313]](#ref-313)</sup>; Appendix G.2 cross-checks national 482 grants.
 
 **All-in landed cost per worker.** On public data and with no hub fee, placing one worker costs **A$19.8k–49.2k** across streams and scenarios: Australian RTO, assessment and 482 charges, plus Indonesian delivery, English, P3MI and attrition costs (full build: Appendix A.8). Training in Indonesia saves on tuition (Section 1.5), not on total landed cost, which still carries Australian visa and placement charges. Any placement fee charged by the hub would add to the employer's outlay. As a simple sensitivity, each A$3,000 of employer cost-recovery fee (if Option B is used to recover Hub running costs, not as a profit target) would add about 1.1–1.7 months to Base-case gross payback.
 

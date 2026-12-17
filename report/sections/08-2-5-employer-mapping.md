@@ -32,7 +32,7 @@ Fifteen employers, five per stream, are shortlisted from the 54 mapped sponsors:
 - **Komatsu:** approved sponsor advertising to experienced plant mechanics abroad for WA<sup><a id="cite-284"></a>[[284]](#ref-284)</sup>.
 - **Australian Automotive Dealer Association (AADA)** represents almost 3,800 dealers and backs skilled migration; individual dealer sponsorship unverified<sup><a id="cite-236"></a>[[236]](#ref-236)</sup>.
 - **Intermediaries (Philippines):** Talyer Auto Academy (VACC member; 5+ years' experience, practical tests; an intermediary benchmark, not an employer)<sup><a id="cite-304"></a>[[304]](#ref-304)</sup> and Peloton WorkReady (12,000+ Filipino placements in 20 years)<sup><a id="cite-319"></a>[[319]](#ref-319)</sup>.
-- **Indonesian quality signal:** Japan SSW employs **1,243 Indonesian automotive repair workers** (23.7% of 5,235 foreign; §2.4.3)<sup>[[221]](#ref-221)</sup>; OEM dealership networks (Toyota/Astra, Mitsubishi, Hino, Scania) give verifiable payroll<sup>[[275]](#ref-275) [[327]](#ref-327)</sup>; and IMMI 18/039 exempts Indonesians from mandatory TRA assessment (A$0)<sup>[[103]](#ref-103)</sup>.
+- **Indonesian quality signal:** Japan SSW employs **1,243 Indonesian automotive repair workers** (23.7% of 5,235 foreign; §2.4.3)<sup>[[221]](#ref-221)</sup>; original equipment manufacturer (OEM) dealership networks (Toyota/Astra, Mitsubishi, Hino, Scania) give verifiable payroll<sup>[[275]](#ref-275) [[327]](#ref-327)</sup>; and IMMI 18/039 exempts Indonesians from mandatory TRA assessment (A$0)<sup>[[103]](#ref-103)</sup>.
 
 #### 2.5.2 RTO and industry partners as job pathways
 
