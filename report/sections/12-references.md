@@ -2,7 +2,7 @@
 
 #### Numbered references
 
-*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150), **2. Australian Public Sector (Ex-Federal Government)** (#151–194), **3. International Governments and Intergovernmental Agencies** (#195–225), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327), and **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338).*
+*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150 and #339), **2. Australian Public Sector (Ex-Federal Government)** (#151–194 and #342), **3. International Governments and Intergovernmental Agencies** (#195–225 and #341), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327 and #340), and **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338).*
 
 ##### 1. Australian Federal Government and Statutory Bodies
 
@@ -306,6 +306,8 @@
 
 \[150\] <a id="ref-150"></a>[^](#cite-150) Tourism Research Australia. ["Tourism Forecasts for Australia 2025 to 2030"](https://www.tra.gov.au/domestic-and-international-forecasts/tourism-forecasts-for-australia). December 2025.
 
+\[339\] <a id="ref-339"></a>[^](#cite-339) Department of Health, Disability and Ageing. ["Impact Analysis" (1 July 2026 update): National Cabinet agreed "to target annual cost increases for the NDIS of 5 to 6 per cent, or lower"](https://oia.pmc.gov.au/sites/default/files/posts/2026/07/Impact%20Analysis%20%2801.07.26%20Update%29_0.docx). Office of Impact Analysis. Accessed December 2026.
+
 ##### 2. Australian Public Sector (Ex-Federal Government)
 
 \[151\] <a id="ref-151"></a>[^](#cite-151) Building and Plumbing Commission (Vic). ["Which registration or licence do I need"](https://www.bpc.vic.gov.au/plumbers/registration-and-licensing/which-registration-or-licence-do-i-need). Accessed December 2026.
@@ -396,6 +398,8 @@
 
 \[194\] <a id="ref-194"></a>[^](#cite-194) William Angliss Institute. ["William Angliss Institute Singapore"](https://www.angliss.edu.sg/); ["International Course Guide 2026"](https://www.angliss.edu.au/siteassets/pdf-files/publications/international_course_guide_2026.pdf).
 
+\[342\] <a id="ref-342"></a>[^](#cite-342) Food Safety Supervisor course fees (Standard 3.2.2A): South Metropolitan TAFE, QHA Training and Canberra Institute of Technology provider fee pages. Read 10 December 2026.
+
 ##### 3. International Governments and Intergovernmental Agencies
 
 \[195\] <a id="ref-195"></a>[^](#cite-195) BP2MI. Regulation No. 9 of 2020 on Exemption of Placement Costs for Indonesian Migrant Workers (revoked by KP2MI Regulation 17/2025; see [213]). ["BP2MI Regulation 9/2020 PDF"](https://peraturan.go.id/files/bn769-2020.pdf) (official JDIH mirror portals: [JDIH BP2MI](https://jdih.bp2mi.go.id/) and [BPK Peraturan](https://peraturan.bpk.go.id/); peraturan.go.id times out from outside Indonesia).
@@ -459,6 +463,8 @@
 \[224\] <a id="ref-224"></a>[^](#cite-224) International Labour Organization (ILOSTAT). ["Indonesia employment by sex and occupation — ISCO-08 2-digit (derived from BPS Sakernas, 2024)"](https://ilostat.ilo.org/data/); downloaded 10 December 2026.
 
 \[225\] <a id="ref-225"></a>[^](#cite-225) Ministry of Labor, Taiwan (MOL). *Foreign Workers in Productive Industries and Social Welfare by Industry and Nationality* (Open Data Dataset 41882, ROC 114 / 2025). ["Taiwan MOL Open Data Dataset 41882"](https://apiservice.mol.gov.tw/OdService/download/A17000000J-030124-02e) (accessed 10 December 2026).
+
+\[341\] <a id="ref-341"></a>[^](#cite-341) World Bank. ["World Development Indicators: Manufacturing, value added (% of GDP) – Australia"](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AU). Accessed December 2026.
 
 ##### 4. Australian and International Private Sector, Industry Bodies, Research and Media
 
@@ -663,6 +669,8 @@
 \[326\] <a id="ref-326"></a>[^](#cite-326) Trucksales. ["Hino continues international tech search"](https://www.trucksales.com.au/editorial/details/hino-continues-international-tech-search-135523/). 11 May 2022.
 
 \[327\] <a id="ref-327"></a>[^](#cite-327) Trucksales. ["Scania looks overseas for techs"](https://www.trucksales.com.au/editorial/details/scania-looks-overseas-for-techs-134794/). 23 March 2022.
+
+\[340\] <a id="ref-340"></a>[^](#cite-340) Accommodation Australia. *Pre-Budget Submission 2026–27* (hospitality workforce projections to 2030 and 2035). 2026.
 
 ##### 5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses
 

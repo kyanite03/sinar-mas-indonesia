@@ -111,6 +111,8 @@
 
 **Option A — D-HUB campus tenancy (suggested starting point):** one or two anchor Australian RTOs lease D-HUB space, following the Fuji Academy precedent, and fund their own campuses; the return to BSD City is occupancy, tenant investment and activity. **Option B — Staged employer placement fee (can be added to Option A):** employers pay a placement fee in three stages (**40% at enrolment, 30% at visa grant, 30% after six months' retention**) to recover Hub operating costs, rather than as a profit target. **Option C — Joint venture (optional, later):** shared ownership of training facilities or dormitories, considered only after employer demand and worker retention are proven.
 
+**The Australian demand case.** Blue-collar shortages are structural, not cyclical. Unemployment reached 4.9% in October 2026, its highest since 2021, yet 279 occupations (about 27% of those assessed) remain in national shortage, and employers fill only 57% of shortage vacancies against 78% elsewhere. Four industries combine scale, shortage and a sponsored pathway: healthcare and aged care leads (about 639,000 blue-collar workers and about 61,100 new jobs to 2030), followed by construction (about 161,000 new jobs to 2035), manufacturing (fitters, welders and bakers) and hospitality (chef and cook job ads up more than 11% while all ads fell). Demand is concentrated in Victoria, NSW and Queensland for construction and care, Queensland and WA for the metal trades, and Queensland, WA and Victoria for hospitality (§1).
+
 **The employer case.** On public data, the all-in landed cost per worker is A$19.8k–49.2k (with no hub fee). Base-case employer payback is ~13–15 months gross (before refusals) and ~16–19 months per retained worker. In the Conservative case, retained-worker payback runs 37–44 months, past the 24-month window before permanent residence, so signed employer commitment before enrolment is the real test (§4.5). From a 2027 pilot enrolling ~50 trainees (~40 expected arrivals in 2028 across Care trainees plus experienced Kitchen and Welding workers), indicative 2029 placements reach 155 a year in the Base case (Low 80 / Upside 304).
 
 **What could still stop it.** Australian employers hiring offshore remain few, trades and kitchen workers need documented formal paid work before a visa, Indonesian English scores trail rival source countries, and every worker must arrive free of recruitment debt. Each risk has a suggested role and a check before enrolment (§3 and Appendix H).
@@ -148,7 +150,7 @@ This section identifies where Australian blue-collar shortages are large, lastin
 
 **Shortages are structural.** 127 occupations have been in shortage on every list from 2021 to 2026, and 54% of them are technicians and trades workers. JSA identifies three causes<sup>[[68]](#ref-68)</sup>:
 - **Training gap:** too few people complete the qualification, the main driver for carpenters (74%) and plumbers (79%).
-- **Retention gap:** qualified workers leave the occupation, the main driver for painters in JSA's 2025 assessment<sup><a id="cite-71"></a>[[71]](#ref-71)</sup>.
+- **Retention gap:** qualified workers leave the occupation, the main driver for finishing trades such as plasterers, tilers and bricklayers.
 - **Experience gap** (JSA: *suitability gap*)**:** applicants lack the experience employers require, as for electricians (64%) and metal fitters.
 
 Shortage-occupation employers report more recruitment difficulty (54% against 36%) and longer vacancies (10.6 against 7.8 weeks)<sup>[[68]](#ref-68)</sup>.
@@ -157,7 +159,7 @@ Shortage-occupation employers report more recruitment difficulty (54% against 36
 
 **Employers already rely on overseas-born workers.** About 51% of residential aged care employees were born overseas<sup><a id="cite-123"></a>[[123]](#ref-123)</sup>, and 99% of 2025–26 carer 482 visas went through labour agreements<sup>[[3]](#ref-3)</sup>. In manufacturing, 39.8% of workers were born overseas (34.2% in 2016), and employers held 14,233 sponsored 482 workers in September 2026, 3.5 times the 2022 level<sup><a id="cite-97"></a>[[97]](#ref-97) <a id="cite-235"></a>[[235]](#ref-235) [[3]](#ref-3)</sup>.
 
-**Demand will intensify.** The Committee for Economic Development of Australia (CEDA) estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>, and the population aged 70 and over will rise by about 2.3 million (67.8%) between 2024 and 2044<sup><a id="cite-234"></a>[[234]](#ref-234)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
+**Demand will intensify.** The Committee for Economic Development of Australia (CEDA) estimates a shortfall of more than 400,000 aged care workers by 2050<sup><a id="cite-245"></a>[[245]](#ref-245)</sup>. The national housing target needs 116,700 extra workers by mid-2029, over half of them in regional areas<sup><a id="cite-127"></a>[[127]](#ref-127)</sup>.
 
 **Domestic supply cannot close the gap quickly.** Only 59.4% of 2019 construction apprentices finished within six years, and numbers in training fell 6.7% in 2025<sup><a id="cite-143"></a>[[143]](#ref-143) <a id="cite-144"></a>[[144]](#ref-144)</sup>. Training gaps can be filled directly by experienced overseas workers who meet Australian standards; experience gaps require candidates with several years of experience (§2.2.3).
 
@@ -186,7 +188,7 @@ Six candidate industries were screened on four criteria:
 
 #### 1.2.1 Healthcare
 
-> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Carers are in shortage, and the lead recommendation is aged and disabled carers through the ACILA.
+> **Key finding:** Healthcare and aged care is the largest and most resilient source of blue-collar demand (about 639,000 workers; +61,100 jobs to 2030). Three of the four carer roles are in national shortage (on balance), and the lead recommendation is aged and disabled carers through the ACILA.
 
 ![Figure 1.2: Aged and disabled carer employment and annual growth, 2016 to 2030](../figures/ws1/fig_ws1_carer_trend.png)
 
@@ -195,7 +197,7 @@ Six candidate industries were screened on four criteria:
 - **Size:** A$265.2 billion in gross value added in 2025–26, 9.0% of gross domestic product (GDP)<sup><a id="cite-92"></a>[[92]](#ref-92)</sup>. Of about 639,000 blue-collar workers (573,700 direct care, 65,400 indirect support; a cross-check gives 597,000), carers are over half<sup>[[94]](#ref-94) [[74]](#ref-74)</sup>.
 - **Demand:** 54,300 ABS vacancies in August 2026 (−1.8% year on year) and about 10,000 direct-care ads<sup>[[95]](#ref-95) [[73]](#ref-73)</sup>, which understate demand: aged care providers alone reported about 43,000 vacancies in March 2023<sup>[[123]](#ref-123)</sup>.
 - **Shortages:** three of the four carer roles are in national shortage ("on balance"); nursing support and personal care workers are not, so their case rests on growth and care-minutes rules<sup>[[77]](#ref-77)</sup>.
-- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the National Disability Insurance Scheme (NDIS) rollout ends and NDIS cost growth is capped at 8% a year<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
+- **Outlook to 2030:** about 61,100 new jobs (+9.9%), 33,200 of them carers. Growth slows to about 2% a year as the National Disability Insurance Scheme (NDIS) rollout ends and governments slow NDIS cost growth (the 8% target agreed in 2023 has been tightened to 5–6% a year or lower)<sup>[[72]](#ref-72) <a id="cite-133"></a>[[133]](#ref-133) <a id="cite-339"></a>[[339]](#ref-339)</sup>, but care-minutes rules and Support at Home keep demand rising, so 61,100 is a baseline, not a ceiling<sup><a id="cite-124"></a>[[124]](#ref-124) <a id="cite-122"></a>[[122]](#ref-122)</sup>.
 - **Regions:** NSW (187,900), Victoria (152,400) and Queensland (146,200) hold three-quarters of the workforce and new jobs; growth to 2035 is fastest in WA, Victoria and Queensland (Figure 1.9).
 
 | Occupation (ANZSCO) | Online ads, Oct 2026 | Shortage rating (2026 OSL) | JSA growth to May 2030 | New healthcare jobs to May 2030 |
@@ -235,12 +237,25 @@ Six candidate industries were screened on four criteria:
 ![Figure 1.3: Australian construction employment, 2006 to 2035](../figures/ws1/fig_ws1_construction_employment.png)
 
 - **Demand:** 20,000 ABS vacancies in August 2026 (+2.6% year on year); licensed-trade ads held up while licence-free ads fell<sup>[[95]](#ref-95) [[73]](#ref-73)</sup>.
-- **Shortages:** all four main trades are in national shortage: training gaps for carpenters and plumbers, an experience gap for electricians, and retention for painters in 2025<sup>[[68]](#ref-68) [[71]](#ref-71)</sup> (a training gap in 2026<sup>[[77]](#ref-77)</sup>). The industry loses about 8% of its workforce a year<sup>[[127]](#ref-127)</sup>.
+- **Shortages:** all four main trades are in national shortage: training gaps for carpenters and plumbers, an experience gap for electricians, and a training gap for painters on the 2026 list<sup>[[68]](#ref-68) [[77]](#ref-77)</sup>. The industry loses about 8% of its workforce a year<sup>[[127]](#ref-127)</sup>.
 - **Outlook:** about 93,500 new jobs to 2030 and 161,000 to 2035, reaching about 1.51 million<sup>[[72]](#ref-72)</sup>. BuildSkills Australia projects severe structural shortfalls against the 1.2 million homes target<sup><a id="cite-126"></a>[[126]](#ref-126)</sup>.
 - **Regions:** growth to 2035 is strongest among the major states in Victoria (+15%; Suburban Rail Loop), NSW (+13%; Sydney Metro West) and Queensland (+11%; Olympic venues), with the ACT at +12%, and weakest in WA and the NT as resource construction eases (Figure 1.9). These three major states combine growth with scale and are the natural first markets<sup>[[72]](#ref-72) <a id="cite-153"></a>[[153]](#ref-153)</sup>.
 - **Key occupations:** the four main trades are each projected to grow 8% to 12% by 2035 (Figure 1.4). Carpenters and painters need no licence and can be recognised as fully qualified; electricians and plumbers only provisionally (§2.2.2).
 
 ![Figure 1.4: Top four shortage construction trades — employment, 2025 vs 2035 (projected)](../figures/ws1/fig_ws1_construction_top4_trades.png)
+
+| Measure | Carpenters and Joiners (3312) | Painting Trades Workers (3322) | Electricians (3411) | Plumbers (3341) |
+|---|---|---|---|---|
+| Shortage rating; main cause | Clear; training gap | Clear; training gap | Clear; experience gap | Clear; training gap |
+| Employed, Feb 2026 (1-year change) | 149,600 (+2.0%) | 50,000 (−4.4%) | 197,300 (+3.8%) | 107,600 (+4.4%) |
+| Projected change to May 2030 | +9,600 (+6.4%) | +2,000 (+3.6%) | +13,000 (+6.7%) | +5,400 (+5.2%) |
+| Projected change to May 2035 | +16,300 (+10.9%) | +4,200 (+7.9%) | +23,400 (+12.0%) | +10,600 (+10.2%) |
+| Online ads, Oct 2026 (change on Oct 2025) | 1,010 (−12.2%) | 581 (−9.8%) | 3,107 (+4.5%) | 1,392 (−1.1%) |
+| Ads per 100 employed | 0.7 | 1.2 | 1.6 | 1.3 |
+| Licence required | No | No | Yes | Yes |
+| Fit for Indonesian workers | Strong | Strong | Later option | Later option |
+
+*Source: JSA, 2026 OSL and Unit Group Shortage List; JSA, ANZSCO occupation data, February 2026; JSA, Construction profile, October 2026, Table 7; JSA, IVI, October 2026<sup>[[77]](#ref-77) [[75]](#ref-75) <a id="cite-71"></a>[[71]](#ref-71) [[73]](#ref-73)</sup>. Employment covers all industries. Ads per 100 employed uses the October 2026 three-month average. Ads across the four trades total 6,090 (−1.4% on October 2025).*
 
 - **Qualifications and costs:** each trade requires a Certificate III, usually through a three- to four-year apprenticeship; full-fee courses in Victoria cost A$14,000 to A$36,000<sup><a id="cite-191"></a>[[191]](#ref-191)</sup>.
 - **Indonesian workforce:** only 2.98% of employed Indonesia-born workers work in construction, against 9.2% of all workers and 6.4% of recent migrants; they are 0.15% of the construction workforce<sup>[[94]](#ref-94) <a id="cite-238"></a>[[238]](#ref-238)</sup>.
@@ -250,8 +265,8 @@ Six candidate industries were screened on four criteria:
 
 > **Key finding:** The industry as a whole is flat (+4.9% to 2030), but four skilled trades are in national shortage and can be filled by experienced workers trained to Australian standards. Focus on fitters and welders in Queensland and WA, with bakers and pastrycooks through the Kitchen stream.
 
-- **Size:** 868,056 workers (5.9% of employed, down 1.6% in five years)<sup>[[74]](#ref-74)</sup> and about A$149 billion in value added (5.1% of GDP, against 13.7% in 1989–90)<sup>[[92]](#ref-92)</sup>. About 53% of jobs are blue-collar and wages are about 60% of value added, so skilled labour directly limits output<sup>[[94]](#ref-94) [[92]](#ref-92)</sup>.
-- **Demand:** 22,200 ABS vacancies in August 2026 (+3.0% on a year earlier), well above pre-pandemic levels (7,300 to 12,700)<sup>[[95]](#ref-95)</sup>. Welding and baking ads grew while all ads fell (Figure 1.5)<sup>[[73]](#ref-73)</sup>.
+- **Size:** 868,056 workers (5.9% of employed, down 1.6% in five years)<sup>[[74]](#ref-74)</sup> and about A$149 billion in value added (5.1% of GDP<sup>[[92]](#ref-92)</sup>, against 13.7% in 1989–90<sup><a id="cite-341"></a>[[341]](#ref-341)</sup>). About 53% of jobs are blue-collar and wages are about 60% of value added, so skilled labour directly limits output<sup>[[94]](#ref-94) [[92]](#ref-92)</sup>.
+- **Demand:** 22,200 ABS vacancies in August 2026 (+3.3% from 21,500 a year earlier), well above pre-pandemic levels (7,300 to 12,700)<sup>[[95]](#ref-95)</sup>. Welding and baking ads grew while all ads fell (Figure 1.5)<sup>[[73]](#ref-73)</sup>.
 
 ![Figure 1.5: Online job ads for the four focus manufacturing occupations, October 2021 to October 2026](../figures/ws1/fig_ws1_mfg_job_ads.png)
 
@@ -268,9 +283,10 @@ Six candidate industries were screened on four criteria:
 | Employed, Feb 2026 (5-year change) | 119,911 (+6.1%) | 79,112 (+4.3%) | 34,238 (+8.4%) | 30,485 (+12.8%) |
 | Projected change to May 2030 | +3,643 (+3.0%) | +2,265 (+2.9%) | +1,013 (+3.0%) | +854 (+2.6%) |
 | Online ads, Oct 2026 (change on Oct 2025) | 3,007 (+1.6%) | 1,669 (+13.4%) | 449 (+7.7%) | 297 (−10.6%) |
+| Ads per 100 employed | 2.5 | 2.1 | 1.3 | 1.0 |
 | Fit for Indonesian workers | Strong | Strong | Good | Moderate |
 
-*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, IVI, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries.*
+*Source: JSA, 2026 OSL and Shortage Drivers; JSA, national occupation trend, February 2026; JSA, Employment Projections, Table 6; JSA, IVI, October 2026; Department of Home Affairs, Indonesia country profile<sup>[[77]](#ref-77) [[68]](#ref-68) [[74]](#ref-74) [[72]](#ref-72) [[73]](#ref-73) <a id="cite-11"></a>[[11]](#ref-11)</sup>. Employment covers all industries; ads per 100 employed uses the October 2026 three-month average. Indonesian 482 grants by trade are in Appendix C.7.*
 
 - **Qualifications and costs:** the Australian Certificate III costs about A$15,400 to A$26,800 (§1.5), but Talent Hub graduates with a Certificate III from an Australian registered training organisation (RTO), and Indonesian passport holders generally (not listed in the Home Affairs instrument IMMI 18/039), pay A$0 for a Subclass 482 skills assessment and the 482 → 186 Temporary Residence Transition (TRT) pathway; the A$795 TRA MSA applies only to Direct Entry 186 or Subclass 494 (Appendix C).
 - **Indonesian workforce:** the largest foothold is baking, with 383 Indonesia-born bakers and pastrycooks at the 2021 Census, an Indonesian factor of 3.31×<sup>[[94]](#ref-94)</sup>. In sponsored migration the Philippines dominates (63.9% of welder visas, 29.6% of manufacturing visas) against 1.4% for Indonesia (§2.1.3).
@@ -288,7 +304,7 @@ Six candidate industries were screened on four criteria:
 
 ![Figure 1.8: Kitchen job ads are rising while overall ads fall, October 2025 to October 2026](../figures/ws1/fig_ws1_hospitality_kitchen_ads.png)
 
-- **Shortages and outlook:** all three kitchen occupations are in national shortage (cooks and bakers clear; chefs on balance)<sup>[[77]](#ref-77)</sup>. About 33,400 new jobs are projected to 2030 (+3.5%) and 92,400 to 2035 (+10%), below the 13.3% for all industries<sup>[[72]](#ref-72)</sup>; tourism is the upside, with visitors forecast to rise from 8.8 to 10.9 million between 2025 and 2030<sup><a id="cite-150"></a>[[150]](#ref-150)</sup>.
+- **Shortages and outlook:** all three kitchen occupations are in national shortage (cooks and bakers clear; chefs on balance)<sup>[[77]](#ref-77)</sup>. JSA projects hospitality employment to grow 10% to 2035, below the 13.3% for all industries<sup>[[72]](#ref-72)</sup>; Accommodation Australia puts this at about 92,400 extra jobs, 33,400 (+3.5%) of them by 2030<sup><a id="cite-340"></a>[[340]](#ref-340)</sup>; tourism is the upside, with visitors forecast to rise from 8.8 to 10.9 million between 2025 and 2030<sup><a id="cite-150"></a>[[150]](#ref-150)</sup>.
 - **Regions:** Queensland, WA and Victoria lead on vacancies, and NSW, Victoria and Queensland hold about 77% of each kitchen occupation<sup><a id="cite-96"></a>[[96]](#ref-96) [[75]](#ref-75)</sup>.
 
 | Occupation (ANZSCO) | Employed, Feb 2026 | Online ads, Oct 2026 (change on Oct 2025) | Ads per 100 employed | Shortage rating (skill level) |
@@ -299,7 +315,7 @@ Six candidate industries were screened on four criteria:
 
 *Source: JSA occupation profiles, February 2026; JSA, IVI, October 2026; JSA, 2026 OSL<sup>[[75]](#ref-75) [[73]](#ref-73) [[77]](#ref-77)</sup>. Ads per 100 employed uses the October 2026 three-month average. About 46.5% of pastrycooks work in manufacturing (§1.2.3).*
 
-- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.5 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. Western Australia's public Technical and Further Education (TAFE) provider, TAFE International WA, charges A$16,890 plus materials for commercial cookery<sup><a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
+- **Qualifications and costs:** the Certificates III in Commercial Cookery (SIT30821) and Patisserie (SIT31021) each take one year and cost A$21,840 (about Rp 266.4 million) at William Angliss Institute; adding the Certificate IV in Kitchen Management (SIT40521) takes 1.5 years and A$32,760. Western Australia's public Technical and Further Education (TAFE) provider, TAFE International WA, charges A$17,482 tuition plus A$3,750 for resources and materials for commercial cookery (2027 intakes)<sup>[[185]](#ref-185) <a id="cite-62"></a>[[62]](#ref-62) <a id="cite-63"></a>[[63]](#ref-63) <a id="cite-64"></a>[[64]](#ref-64) <a id="cite-192"></a>[[192]](#ref-192) <a id="cite-187"></a>[[187]](#ref-187)</sup>.
 - **Indonesian workforce:** 16% of employed Indonesia-born people work in accommodation and food services, against the industry's 6.5% share of all employment, though they are only about 1% of its workforce<sup>[[94]](#ref-94)</sup>. Kitchens are Indonesia's largest sponsored corridor: 268 chef and 52 cook visas in 2024–25 (§2.1.1)<sup>[[11]](#ref-11)</sup>.
 - **Verdict: moderate.** Prioritise cooks, chefs (skill level 2 and the largest kitchen occupation; §2.2.5) and pastrycooks in Queensland, WA and Victoria, using the Indonesian presence to ease settlement and offshore delivery to control training costs.
 
@@ -314,7 +330,7 @@ Six candidate industries were screened on four criteria:
 | Industry | Lead states | Evidence |
 |---|---|---|
 | Healthcare and aged care | NSW, VIC, QLD; WA for Indonesian presence | Three-quarters of the workforce and of new jobs; WA's Indonesia-born share (0.95%) is double the national rate |
-| Construction | VIC, NSW, ACT, then QLD | Highest growth to 2035 (+15%, +13%, +12%; QLD +11%), backed by funded rail and housing |
+| Construction | VIC, NSW, QLD (ACT grows 12% but is small) | Highest growth among the major states to 2035 (VIC +15%, NSW +13%, QLD +11%), backed by funded rail, housing and Olympic venues |
 | Manufacturing | QLD, WA (metal); NSW, VIC (food and furniture) | QLD and WA hold 55% of focus-trade ads but 29% of jobs; WA has 13% of all ads but 31% of welder and 28% of metal fitter ads |
 | Hospitality | QLD, WA, VIC | 66.1% of national hospitality vacancies with 56.8% of jobs |
 
@@ -325,35 +341,35 @@ Six candidate industries were screened on four criteria:
 
 ### 1.4 In-demand blue-collar occupations
 
-> **Key finding:** Ranked purely on Australian demand, three of the priority occupations sit in the combined Top 10 (chefs 1st, cooks 6th, carers 8th); welders and metal fitters follow at 13th and 16th. Whether these jobs are reachable for Indonesian workers is tested in Section 2. Indonesians are over-represented in kitchens, at parity in care and under-represented in construction.
+> **Key finding:** Ranked purely on Australian demand, five of the priority occupations sit in the combined Top 10 (chefs 1st, cooks 4th, carers 5th, welders 7th, metal fitters 8th), with bakers (13th) and motor mechanics (14th) close behind. Whether these jobs are reachable for Indonesian workers is tested in Section 2. Indonesians are over-represented in kitchens, at parity in care and under-represented in construction.
 
-Our model ranks every non-university blue-collar occupation (skill levels 2–5, nurses excluded) on Australian demand alone, scoring eight weighted metrics for present demand and the five-year outlook — each measure enters as its percentile rank within the occupation set — and blending the two horizons 50/50 (Appendix A.7). 323 occupations in 118 unit groups pass the demand screens, and the 106 groups with complete data and at least 100 vacancies are ranked<sup>[[77]](#ref-77)</sup>.
+Our model ranks every non-university blue-collar occupation (ANZSCO major groups 3, 4, 7 and 8 at skill levels 2–5, excluding grey-collar paraprofessional sub-major groups 31 — Engineering, Information and Communications Technology and Science Technicians — and 41 — Health and Welfare Support Workers, which includes nurses and paramedics) on Australian demand alone, scoring eight weighted metrics for present demand and the five-year outlook — each measure enters as its percentile rank within the occupation set — and blending the two horizons 50/50 (Appendix A.7). 283 occupations in 102 unit groups pass the demand screens, and the 90 groups with complete data and at least 100 vacancies are ranked<sup>[[77]](#ref-77)</sup>.
 
-**Top 10 in-demand blue-collar occupations: combined present and five-year pure-demand ranking (106 ranked unit groups, skill levels 2–5)**
+**Top 10 in-demand blue-collar occupations: combined present and five-year pure-demand ranking (90 ranked unit groups, blue-collar skill levels 2–5)**
 
 | Rank | Occupation (ANZSCO) | Shortage rating | Present score (rank) | Projected 5-yr score (rank) | Combined score |
 |---|---|---|---|---|---|
-| 1 | Chefs (3513) | S, on-balance | 76.2 (1) | 78.2 (1) | 77.2 |
-| 2 | Electricians (3411) | S, clear | 70.8 (2) | 73.2 (2) | 72.0 |
-| 3 | Other Building and Engineering Technicians (3129) | S, clear | 67.9 (6) | 69.2 (3) | 68.5 |
-| 4 | Drillers, Miners and Shot Firers (7122) | S, clear | 68.3 (5) | 68.1 (6) | 68.2 |
-| 5 | Mechanical Engineering Draftspersons and Technicians (3125) | S, clear | 68.7 (4) | 65.1 (9) | 66.9 |
-| 6 | Cooks (3514) | S, clear | 69.4 (3) | 62.7 (15) | 66.1 |
-| 7 | Ambulance Officers and Paramedics (4111) | S, on-balance | 61.9 (17) | 68.6 (4) | 65.3 |
-| 8 | Aged and Disabled Carers (4231) | S, on-balance | 61.3 (19) | 68.2 (5) | 64.7 |
-| 9 | Indigenous Health Workers (4115) | S, clear | 65.4 (7) | 63.0 (13) | 64.2 |
-| 10 | Electrical Engineering Draftspersons and Technicians (3123) | S, clear | 64.8 (9) | 62.9 (14) | 63.8 |
+| 1 | Chefs (3513) | S, on-balance | 78.0 (1) | 80.3 (1) | 79.1 |
+| 2 | Electricians (3411) | S, clear | 73.5 (2) | 76.2 (2) | 74.9 |
+| 3 | Drillers, Miners and Shot Firers (7122) | S, clear | 69.7 (4) | 69.9 (3) | 69.8 |
+| 4 | Cooks (3514) | S, clear | 71.1 (3) | 64.7 (8) | 67.9 |
+| 5 | Aged and Disabled Carers (4231) | S, on-balance | 63.0 (11) | 69.7 (4) | 66.3 |
+| 6 | Other Miscellaneous Technicians and Trades Workers (3999) | S, on-balance | 64.4 (9) | 66.3 (5) | 65.4 |
+| 7 | Structural Steel and Welding Trades Workers (3223) | S, clear | 66.2 (5) | 63.0 (10) | 64.6 |
+| 8 | Metal Fitters and Machinists (3232) | S, clear | 65.7 (6) | 63.2 (9) | 64.4 |
+| 9 | Automotive Electricians (3211) | S, clear | 63.7 (10) | 64.8 (7) | 64.2 |
+| 10 | Sports Coaches, Instructors and Officials (4523) | S, clear | 61.7 (14) | 66.3 (6) | 64.0 |
 
 *Note: S = in national shortage (2026 OSL), clear or on balance. Present and Projected are weighted totals of the measures' percentile ranks on a 0–100 scale (Appendix A.7); Combined score = 0.5 × Present + 0.5 × Projected, computed from unrounded scores. Full Top-25 present, five-year and combined tables are in Appendix B and the companion Excel Data Pack (the companion data pack, Tab 2).*
 
-*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Electrical Engineering Draftspersons and Technicians (3123); with the mean member rating it is Automotive Electricians (3211). The same nine groups fill places 1–9 under either rule, though their order shifts, and metal fitters and machinists stay outside the top 10 under both.*
+*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Sports Coaches, Instructors and Officials (4523); with the mean member rating Sheetmetal Trades Workers (3222) enter at 9th and Other Miscellaneous Technicians and Trades Workers (3999) sit 10th. The same nine groups fill places 1–9 under either rule, though their order shifts, and all five priority trades/kitchen/care groups in the top 10 stay inside the top 8 under both.*
 
 *Source: Section 1 demand model (Appendix A.7); JSA, 2026 OSL; JSA, IVI; JSA, Employment Projections<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
-- **Present demand favours kitchens, electrical work and engineering trades;** carers sit 19th and construction trades lower (plumbers 26th, carpenters 49th, painters 69th) because ad-to-workforce ratios are modest.
-- **Five-year demand favours structural growth.** Chefs stay first and carers rise from 19th to fifth, while cooks fall from third to 15th and sheetmetal workers from 12th to 24th.
-- **Other priority occupations on the combined view:** structural steel and welding trades workers 13th, metal fitters and machinists 16th, bakers and pastrycooks 22nd, motor mechanics 23rd, nursing support workers 28th, carpenters 46th and painters 73rd; meat boners and slicers are 92nd.
-- **Demand is not access.** High demand alone does not make an occupation feasible: Section 2 screens the whole ranking for eligibility, licensing and Indonesian supply — draftspersons need diplomas or degrees, and licensed trades such as electricians (2nd) and plumbers (27th) are excluded in §2.2.
+- **Present demand favours kitchens, electrical work and engineering trades;** carers sit 11th and construction trades lower (plumbers 17th, carpenters 37th, painters 53rd) because ad-to-workforce ratios are modest.
+- **Five-year demand favours structural growth.** Chefs stay first and carers rise from 11th to fourth, while cooks fall from third to eighth and sheetmetal workers from eighth to 14th.
+- **Other priority occupations on the combined view:** bakers and pastrycooks 13th, motor mechanics 14th, nursing support and personal care workers 17th, carpenters 34th and painters 57th; meat boners and slicers are 77th.
+- **Demand is not access.** High demand alone does not make an occupation feasible: Section 2 screens the whole ranking for eligibility, licensing and Indonesian supply — licensed trades such as electricians (2nd) and plumbers (16th) are excluded in §2.2, and sports coaches (10th) lack an employer-sponsored pathway.
 
 **Indonesian factor.** This is the Indonesia-born share of a sector divided by their share of all employed workers (0.44%; 1.0 = average)<sup>[[94]](#ref-94)</sup>. Indonesians are over-represented in hospitality, at parity in care and under-represented in manufacturing and construction (0.1–0.3 across the trades), so construction and metal trades need employer-sponsored greenfield entry (Figure 1.10).
 
@@ -363,7 +379,7 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 
 ### 1.5 Qualifications, skills and certifications
 
-> **Key finding:** Every candidate occupation needs a Certificate III or recognised equivalent; licensed trades also need a state licence. Qualifying in Australia takes one to four years and costs up to tens of thousands of dollars, which is why training to Australian standards in Indonesia is where the Talent Hub's cost advantage lies (§2.3).
+> **Key finding:** Every candidate occupation needs a Certificate III or recognised equivalent; licensed trades also need a state licence. Qualifying in Australia takes six months to four years and costs up to tens of thousands of dollars, which is why training to Australian standards in Indonesia is where the Talent Hub's cost advantage lies (§2.3).
 
 **Australian qualification costs for the priority occupations**
 
@@ -379,9 +395,19 @@ Our model ranks every non-university blue-collar occupation (skill levels 2–5,
 | Carpenters and joiners | Cert III in Carpentry | The Gordon / TAFE Gippsland (VIC, full fee) | 14,000 to 23,000 | 3 to 4 years |
 | Painting trades workers | Cert III in Painting and Decorating | The Gordon / TAFE Gippsland (VIC, full fee) | 20,000 to 23,000 | 3 years |
 
-*Source: training.gov.au; provider fee schedules, 2026; team analysis<sup>[[37]](#ref-37) <a id="cite-35"></a>[[35]](#ref-35) <a id="cite-36"></a>[[36]](#ref-36) <a id="cite-60"></a>[[60]](#ref-60) <a id="cite-61"></a>[[61]](#ref-61) <a id="cite-59"></a>[[59]](#ref-59) [[62]](#ref-62) [[64]](#ref-64) [[191]](#ref-191) [[187]](#ref-187) [[188]](#ref-188) [[192]](#ref-192)</sup>. None of these occupations needs a licence. Charles Darwin University offers the engineering trades to international students by apprenticeship only. At Rp 12,200 per A$1 (1–3 December 2026), costs range from about Rp 112 million (care) to Rp 400 million (chefs).*
+*Source: training.gov.au; provider fee schedules, 2026; team analysis<sup>[[37]](#ref-37) <a id="cite-35"></a>[[35]](#ref-35) <a id="cite-36"></a>[[36]](#ref-36) <a id="cite-60"></a>[[60]](#ref-60) <a id="cite-61"></a>[[61]](#ref-61) <a id="cite-59"></a>[[59]](#ref-59) [[62]](#ref-62) [[64]](#ref-64) [[191]](#ref-191) [[187]](#ref-187) [[188]](#ref-188) [[192]](#ref-192)</sup>. None needs a TRA-administered licence, but state building and painting licences must be checked (§2.2.7). Charles Darwin University offers the engineering trades to international students by apprenticeship only. At Rp 12,200 per A$1 (1–3 December 2026), costs range from about Rp 112 million (care) to Rp 400 million (chefs).*
 
 Licensed later-wave trades cost more: Certificate III in Electrotechnology (A$19,000 to A$34,000, 3.5 to 4 years) or Plumbing (A$19,000 to A$36,000, 4 years) at The Gordon / TAFE Gippsland. Qualifying in Australia thus costs about A$5,200 to A$36,000 (Diploma-level chef packages reach A$51,200), whereas workers trained in Indonesia need only skills recognition, at a few thousand dollars at most (§2.2.2; Appendix C). Under the Indonesia–Australia Comprehensive Economic Partnership Agreement (IA-CEPA), Australian providers can own up to 67% of a vocational training business in Indonesia<sup><a id="cite-136"></a>[[136]](#ref-136)</sup>, which makes training to Australian standards before departure practical (§2.3).
+
+**Other certifications.** Several occupations also need checks or tickets on top of the qualification:
+
+| Occupation | Certification | Cost and notes |
+|---|---|---|
+| Aged and disabled carers; nursing support workers | National police check and NDIS Worker Screening Check (aged care screening rules) | State fees; checks add lead time, so start them during training (Risk O8)<sup>[[132]](#ref-132)</sup> |
+| Construction trades | White Card (general construction induction) | Short course, recognised nationally<sup>[[148]](#ref-148) [[161]](#ref-161)</sup> |
+| Scaffolders, riggers, crane and forklift operators | High Risk Work Licence | State regulator; only where the job requires it<sup>[[147]](#ref-147) [[162]](#ref-162)</sup> |
+| Structural steel and welding trades workers | Weld test to AS/NZS ISO 9606 | On quote; can be done before departure<sup>[[230]](#ref-230)</sup> |
+| Chefs, cooks, bakers and pastrycooks | Food Safety Supervisor certificate | A$130 to A$200 (provider fees, December 2026)<sup>[[139]](#ref-139) <a id="cite-342"></a>[[342]](#ref-342)</sup> |
 
 ## 2. Indonesian workforce opportunities and employer mapping
 
@@ -454,7 +480,7 @@ Fuji Academy, a caregiver job training institute (LPK) run by Japan Caresupport 
 
 > **Key finding:** for most of the ten priority occupations, the visa route is not the main limit. What matters is whether a Talent Hub can produce graduates with a matching qualification, a year of documented paid work where required, and English at International English Language Testing System (IELTS) 5.0. The ten fall into three streams. **Care** is easiest to qualify for but depends on the few employers holding aged care labour agreements; **Kitchen** (cooks, chefs, bakers and pastrycooks) and **Trades** (mechanics, metal trades, carpenters and painters) use the standard 482, where Indonesians need no mandatory skills assessment. Licensed trades, plant operators and meat processing are not recommended for 2027. Barriers are consolidated in the risk register (Section 3).
 
-**How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand screens, which leave 323 occupations in 118 groups, 106 of them ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-335"></a>[[335]](#ref-335)</sup> Demand and access diverge: electricians (2nd on demand) and plumbers (27th combined) are excluded for mandatory licensing and jewellers (26th) have no visa pathway, while carpenters (46th) and painters (73rd) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
+**How the ten were chosen.** Section 1 supplies the demand ranking and the **Indonesian factor** (§1.4). A seven-step funnel then screens 407 occupations (132 unit groups at skill levels 2–5; this is the full list before Section 1's demand and grey-collar screens, which leave 283 blue-collar occupations in 102 groups, 90 of them ranked in §1.4): demand with no visa filter, visa pathway and actual 482 grants, a combined visa × demand score, time to qualify, eight exclusion rules (U1–U8), an Indonesian supply check, and a final re-rank giving the Indonesian factor a 20% weight.<sup><a id="cite-335"></a>[[335]](#ref-335)</sup> Demand and access diverge: electricians (2nd on demand) and plumbers (16th combined) are excluded for mandatory licensing and jewellers (15th) have no visa pathway, while carpenters (34th) and painters (57th) enter because they are licence-free and sponsorable. Nine occupations meet every threshold; Bakers and Pastrycooks are added as the tenth on employer evidence and Kitchen-stream fit. Full method: Appendix A.
 
 ![Figure 2.4: From 407 occupations to the nine that meet every threshold (with Bakers and Pastrycooks added as #10)](../figures/ws2/report/fig_ws2_funnel.png)
 
@@ -833,13 +859,15 @@ Care leads, followed by Kitchen (cooks and chefs) and Trades (welding), ranked b
 
 ### 4.1 Recommendations
 
-> **Key finding:** Three core recommendations turn the Section 1–2 evidence into a staged pilot, with occupation mix reviewed before each intake.
+> **Key finding:** Four core recommendations turn the Section 1–2 evidence into a staged pilot, with occupation mix reviewed before each intake.
 
 **1. Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.** Care is the only stream with proven Indonesian hires, no paid-experience requirement, the lowest English bar and first-priority visa processing (Sections 4.2–4.3). Partner with ARRCS (through Talent Connect) and a second aged care labour agreement holder, with the Hub operator's role alongside Talent Connect and ARRCS agreed before outreach. Because employer appetite is the main limit (Risk M1), volume grows by adding employers in waves rather than by enlarging cohorts (Section 4.4).
 
 **2. Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.** Only an Australian RTO can issue the qualification. Shortlist ranks 1–6 hold the qualifications for the nine occupations that meet every threshold on scope, TAFE Queensland or William Angliss could add Baking and Patisserie<sup>[[59]](#ref-59) [[63]](#ref-63)</sup>, and WA leads welder vacancies (Section 2.3.4). D-HUB could offer anchor-tenant space (Option A, Section 4.6), once it is confirmed that 100% foreign ownership applies to vocational training there (Section 2.3.5; Risks O4, O9).
 
 **3. Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.** Every cook and tradesperson needs 12 months of formal, full-time paid work in the nominated occupation, with at least two pay-evidence types per period; cash-paid work and training stipends do not count (Section 2.3.10; Risk O2).<sup>[[83]](#ref-83) [[88]](#ref-88)</sup> Indonesian and Australian law both put placement and sponsorship costs on the employer, never the worker.<sup>[[217]](#ref-217) [[213]](#ref-213) [[108]](#ref-108)</sup> Partner with one or two P3MIs from the screened shortlist of seven (Appendix D.3; Risks E1, E3), and use the employer-side financing options in Section 2.3.9 to cover the A$19.8k–49.2k landed cost without worker debt (Section 4.5; Risk M6).
+
+**4. Keep the occupation mix tied to Australian demand: track it quarterly and target each stream's lead states.** About 27% of assessed occupations (279) remain in national shortage despite 4.9% unemployment, but the ranking shifts with the horizon: chefs stay first, carers rise from 11th on present demand to 4th on the five-year view, and cooks fall from 3rd to 8th (Sections 1.1 and 1.4). Lead states differ by industry: Victoria, NSW and Queensland for construction and care; Queensland and WA for the metal trades; Queensland, WA and Victoria for hospitality (Section 1.3). Before Wave 1 outreach starts in February 2027, set up a quarterly demand tracker for the priority occupations (2026 shortage rating, JSA online job ads and ads per 100 employed, by state), refresh it with each Internet Vacancy Index release and the next shortage list, and use the lead-state map to order Wave 2–3 employer outreach (Section 4.4).
 
 The occupation mix is worth revisiting before each intake. Bakers and Pastrycooks join the Kitchen stream from 2028, or earlier if employers commit (Section 2.2.5).<sup>[[77]](#ref-77) [[103]](#ref-103) [[15]](#ref-15)</sup>
 
@@ -982,7 +1010,7 @@ Methods and limitations are in Appendices A and G, visa and assessment rules in 
 | --- | --- | --- |
 | `0_Cover_Guide` | Scope, data cut-off, tab directory, source-vintage register and key data caveats | Checking how current each source is (summary in Appendix G.0) |
 | `1_Employer_Database` | Filterable database of 54 mapped Australian sponsors (Care 13, Kitchen 17 incl. 2 corporate and 10 regional DAMA bakeries, Trades 24) with score, tier, active labour agreement or DAMA, expiry flag and outreach wave | Employer outreach planning (profiles of the shortlist in Appendix E) |
-| `2_AU_Demand_Tables` | Full Australian demand tables: job ads for focus occupations; healthcare workforce by state; construction projections, shortage drivers and qualification pathways; manufacturing employment and occupation scorecard; hospitality jobs, vacancies, kitchen ads by state and kitchen qualification costs; industry growth by state to 2035; present, five-year and combined top-25 demand rankings | State-level and occupation-level demand detail (summary in B.1–B.2) |
+| `2_AU_Demand_Tables` | Full Australian demand tables: job ads for focus occupations; healthcare workforce by state; construction projections, shortage drivers, qualification pathways and trade demand indicators; manufacturing employment by state; hospitality jobs, vacancies and vacancy intensity, kitchen ads by state and kitchen qualification costs; industry growth by state to 2035; present, five-year and combined top-25 demand rankings | State-level and occupation-level demand detail (summary in B.1–B.2) |
 | `3_ID_Supply_Comparators` | Indonesian dataset inventory; labour-market indicators; Japan SSW evidence; BP2MI 2024 placements by occupation cluster; destination corridors and host-country profiles (Hong Kong, Taiwan, Malaysia, Japan, Singapore, South Korea, Australia); candidate pools by stream; full candidate funnel | Indonesian supply and comparator-market detail (summary in B.3) |
 | `4_Employer_Economics_Volumes` | Public-data employer unit economics (all-in landed cost, no hub fee) and indicative 2029 volume scenarios, with live Excel formulas | Employer cost build, payback sensitivity and indicative 2029 volumes (§4.5; Appendix A.8) |
 | `5_Sources_Register` | Supporting model-input sources and background references not cited directly in report prose, plus the Section 1–2 model data-source index | Full source audit trail behind the models and Data Pack |
@@ -993,9 +1021,11 @@ This appendix sets out reference dates (A.0), the occupation funnel and Indonesi
 
 #### A.0 Reference dates and methodology overview
 
+**Section 1 research questions.** (1) Which Australian industries have significant blue-collar shortages, and how will demand change to 2030 and 2035? (2) Which blue-collar occupations are in highest demand? (3) Which states and regional areas have the strongest demand? (4) What qualifications, skills and certifications do these occupations need, at what cost and over what time? Sections 1.2, 1.4, 1.3 and 1.5 answer them in turn.
+
 **Reference dates.** Employment February 2026 (JSA trend) · online job ads October 2026 (three-month average) · ABS vacancies August 2026 · projections May 2025 to May 2030, with May 2035 as a secondary horizon.
 
-- **Demand (Section 1):** JSA shortage ratings, employment projections and online job ads; ABS labour force, vacancy, national accounts and 2021 Census data; a weighted demand model across 106 ranked blue-collar unit groups (A.7; summary in Appendix B).
+- **Demand (Section 1):** JSA shortage ratings, employment projections and online job ads; ABS labour force, vacancy, national accounts and 2021 Census data; a weighted demand model across 90 ranked blue-collar unit groups (A.7; summary in Appendix B).
 - **Access and pathways (Sections 2.1–2.2):** Home Affairs visa grant data (BP0014) and labour agreement registers, screened through an occupation funnel from 407 occupations to ten feasible occupations in three streams: Care, Kitchen and Trades (A.1–A.2; Appendix C).
 - **Delivery and supply (Sections 2.3–2.4):** RTO scope on training.gov.au, Indonesian law and regulation, Statistics Indonesia (BPS) Sakernas data and benchmark programs (Appendices B, D and F).
 - **Employers (Section 2.5):** a 20–100 scoring rubric applied to employers with evidence of overseas recruitment (Appendix E).
@@ -1096,7 +1126,7 @@ A risk is scored as **Likelihood (1 = Low, 2 = Medium, 3 = High) × Impact (1 = 
 
 - **Universe:** blue-collar occupations in ANZSCO 2022 major groups 3, 4, 7 and 8 at **skill levels 2 to 5**, nurses excluded (including Enrolled Nurses, 4114). Industries follow ANZSIC 2006: construction (Division E), manufacturing (C), accommodation and food services (H), and healthcare and aged care (subdivisions 84, 85 and 86, plus group 879; child care, 871, excluded).
 - **Focus occupations:** the largest blue-collar occupations by employment and online job ads that are in national shortage on the 2026 OSL. In healthcare, 21 unit groups were mapped from OSCA 2024 roles and classed as direct care or indirect support.
-- **Demand ranking (§1.4):** builds on the original Section 1 demand model, extended to skill levels 2–5 and scored at unit-group level without a visa screen. It ranks occupations on **Australian labour-market demand only**; access is screened in §2.2. Occupations rated "no shortage, clear" are removed<sup>[[77]](#ref-77)</sup>, but no occupation is removed by hand: roles outside the training scope (for example tyre fitters, truck drivers and hairdressers) are scored here and removed by the visa and suitability funnel in §2.2. This leaves **323 occupations in 118 unit groups**. A unit group takes its highest member shortage rating (equivalent to the original model's best-occupation roll-up). Vacancy volume V is the larger of online ads and estimated total new vacancies, where the estimate is total new vacancies per employed (2-digit group) × 4-digit unit-group employment, rounded down. As in the original model, groups with V below 100 or a missing measure are not ranked, which leaves **106 ranked groups** (Graphic Pre-press Trades Workers and Canvas Goods Fabricators fall below 100; ten mainly farm, forestry and fishing groups lack a published measure). Seven measures enter as within-set percentile ranks: Excel PERCENTRANK.INC across all 118 groups, truncated to four decimal places, which caps the influence of extreme ratios. Vacancy volume enters as (ln V − ln 100) ÷ (ln of the largest total new vacancies estimate − ln 100). The scores are weighted once for present demand and once for five-year demand, and the combined score is the plain mean `0.5 × Present + 0.5 × Projected`, computed from unrounded scores and not rescaled. All scores are relative to this set of unit groups: adding or removing groups changes the percentile ranks. Top results are summarised in Appendix B.2; the full top-25 tables are in the Data Pack (Guide to the Appendices).
+- **Demand ranking (§1.4):** builds on the original Section 1 demand model, extended to blue-collar occupations at skill levels 2–5 and scored at unit-group level without a visa screen. It ranks occupations on **Australian labour-market demand only**; access is screened in §2.2. Occupations rated "no shortage, clear" are removed<sup>[[77]](#ref-77)</sup>, and ANZSCO grey-collar/paraprofessional sub-major groups 31 (Engineering, Information and Communications Technology and Science Technicians) and 41 (Health and Welfare Support Workers — which includes nurses 4114 and ambulance officers/paramedics 4111) are excluded as a structural rule so that Section 1 focuses on trade, care, hospitality, operator and labouring roles rather than diploma/degree paraprofessionals. No individual occupation is removed by hand: roles outside the training scope (for example tyre fitters, truck drivers and hairdressers) are scored here and removed by the visa and suitability funnel in §2.2. This leaves **283 occupations in 102 unit groups**. A unit group takes its highest member shortage rating (equivalent to the original model's best-occupation roll-up). Vacancy volume V is the larger of online ads and estimated total new vacancies, where the estimate is total new vacancies per employed (2-digit group) × 4-digit unit-group employment, rounded down. As in the original model, groups with V below 100 or a missing measure are not ranked, which leaves **90 ranked groups** (Graphic Pre-press Trades Workers and Canvas Goods Fabricators fall below 100; ten mainly farm, forestry and fishing groups lack a published measure). Seven measures enter as within-set percentile ranks: Excel PERCENTRANK.INC across all 102 groups, truncated to four decimal places, which caps the influence of extreme ratios. Vacancy volume enters as (ln V − ln 100) ÷ (ln of the largest total new vacancies estimate − ln 100). The scores are weighted once for present demand and once for five-year demand, and the combined score is the plain mean `0.5 × Present + 0.5 × Projected`, computed from unrounded scores and not rescaled. All scores are relative to this set of unit groups: adding or removing groups changes the percentile ranks. Top results are summarised in Appendix B.2; the full top-25 tables are in the Data Pack (Guide to the Appendices).
 
 | Metric | What it measures | Present weight | 5-year weight |
 |---|---|---|---|
@@ -1171,29 +1201,29 @@ This appendix gives a one-page summary of the Australian demand and Indonesian s
 
 #### B.2 Where the ten feasible occupations sit on pure demand
 
-**Combined present and five-year demand ranking: top 15 of 106 ranked unit groups**
+**Combined present and five-year demand ranking: top 15 of 90 ranked unit groups**
 
 | Combined rank | Occupation (ANZSCO) | Present rank | Five-year rank | Combined score | Talent Hub stream |
 |---|---|---|---|---|---|
-| 1 | **Chefs (3513)** | 1 | 1 | 77.2 | Kitchen |
-| 2 | Electricians (3411) | 2 | 2 | 72.0 | – (licensing, Rule U1) |
-| 3 | Other Building and Engineering Technicians (3129) | 6 | 3 | 68.5 | – |
-| 4 | Drillers, Miners and Shot Firers (7122) | 5 | 6 | 68.2 | – |
-| 5 | Mechanical Engineering Draftspersons and Technicians (3125) | 4 | 9 | 66.9 | – (diploma, Rule U7) |
-| 6 | **Cooks (3514)** | 3 | 15 | 66.1 | Kitchen |
-| 7 | Ambulance Officers and Paramedics (4111) | 17 | 4 | 65.3 | – |
-| 8 | **Aged and Disabled Carers (4231)** | 19 | 5 | 64.7 | Care |
-| 9 | Indigenous Health Workers (4115) | 7 | 13 | 64.2 | – |
-| 10 | Electrical Engineering Draftspersons and Technicians (3123) | 9 | 14 | 63.8 | – (diploma, Rule U7) |
-| 11 | Electronic Engineering Draftspersons and Technicians (3124) | 15 | 7 | 63.7 | – (diploma, Rule U7) |
-| 12 | Medical Technicians (3112) | 18 | 8 | 63.3 | – |
-| 13 | **Structural Steel and Welding Trades Workers (3223)** | 8 | 19 | 63.2 | Trades |
-| 14 | Other Miscellaneous Technicians and Trades Workers (3999) | 16 | 11 | 62.9 | – |
-| 15 | Architectural, Building and Surveying Technicians (3121) | 13 | 16 | 62.9 | – |
+| 1 | **Chefs (3513)** | 1 | 1 | 79.1 | Kitchen |
+| 2 | Electricians (3411) | 2 | 2 | 74.9 | – (licensing, Rule U1) |
+| 3 | Drillers, Miners and Shot Firers (7122) | 4 | 3 | 69.8 | – |
+| 4 | **Cooks (3514)** | 3 | 8 | 67.9 | Kitchen |
+| 5 | **Aged and Disabled Carers (4231)** | 11 | 4 | 66.3 | Care |
+| 6 | Other Miscellaneous Technicians and Trades Workers (3999) | 9 | 5 | 65.4 | – |
+| 7 | **Structural Steel and Welding Trades Workers (3223)** | 5 | 10 | 64.6 | Trades |
+| 8 | **Metal Fitters and Machinists (3232)** | 6 | 9 | 64.4 | Trades |
+| 9 | Automotive Electricians (3211) | 10 | 7 | 64.2 | – |
+| 10 | Sports Coaches, Instructors and Officials (4523) | 14 | 6 | 64.0 | – |
+| 11 | Earthmoving Plant Operators (7212) | 7 | 12 | 63.6 | – |
+| 12 | Sheetmetal Trades Workers (3222) | 8 | 14 | 63.3 | – |
+| 13 | **Bakers and Pastrycooks (3511)** | 12 | 11 | 62.4 | Kitchen |
+| 14 | **Motor Mechanics (3212)** | 13 | 17 | 61.0 | Trades |
+| 15 | Jewellers (3994) | 15 | 16 | 60.7 | – |
 
-*Note: The other feasible occupations rank lower: Metal Fitters and Machinists 16th (62.9), Bakers and Pastrycooks 22nd (60.5), Motor Mechanics 23rd (59.7), Nursing Support and Personal Care Workers 28th (56.5), Carpenters and Joiners 46th (48.6), Painting Trades Workers 73rd (41.1). High demand does not by itself make an occupation feasible: the access screen in §2.2 removes groups that fail its eligibility, licensing and supply tests, and Indigenous health workers (4115; ~1,200 nationally) and paramedics (4111) sit outside the offshore blue-collar funnel due to First Nations community and clinical registration requirements.*
+*Note: The other feasible occupations rank lower: Nursing Support and Personal Care Workers 17th (57.8), Carpenters and Joiners 34th (50.3), Painting Trades Workers 57th (43.6). High demand does not by itself make an occupation feasible: the access screen in §2.2 removes groups that fail its eligibility, licensing and supply tests (for example electricians at 2nd and plumbers at 16th for mandatory licensing, and sports coaches at 10th and jewellers at 15th for lacking an employer-sponsored pathway). Grey-collar paraprofessional sub-major groups 31 (engineering/science technicians) and 41 (health and welfare support workers, including nurses and paramedics) are excluded from the blue-collar demand universe (Appendix A.7).*
 
-*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Electrical Engineering Draftspersons and Technicians (3123); with the mean member rating it is Automotive Electricians (3211). The same nine groups fill places 1–9 under either rule, though their order shifts, and metal fitters and machinists stay outside the top 10 under both.*
+*Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Sports Coaches, Instructors and Officials (4523); with the mean member rating Sheetmetal Trades Workers (3222) enter at 9th and Other Miscellaneous Technicians and Trades Workers (3999) sit 10th. The same nine groups fill places 1–9 under either rule, though their order shifts, and all five priority groups in the top 10 stay inside the top 8 under both.*
 
 *Source: Section 1 demand model (Appendix A.7); JSA and ABS series as in A.7<sup>[[77]](#ref-77) [[73]](#ref-73) [[72]](#ref-72)</sup>.*
 
@@ -1305,12 +1335,12 @@ Talent Hub graduates holding an Australian RTO-issued AQF Certificate III pay **
 |---|---|---|---|---|---|
 | Metal Fitters and Machinists | A$3,120; A$5,320 with practical | None | 3,120 to 5,320 | 38.0 to 64.9 | A$15,379 to A$16,020 (3 yrs, domestic) |
 | Structural Steel and Welding | A$3,120; A$5,320 with practical | Weld test to AS/NZS ISO 9606 (on quote) | 3,120 to 5,320 plus weld test | 38.0 to 64.9 plus weld test | A$15,860 to A$16,822 (3 yrs, domestic) |
-| Bakers and Pastrycooks | A$3,120; A$5,320 with practical | Food safety certificate (A$100 to A$270) | 3,220 to 5,590 | 39.3 to 68.2 | A$20,200 (1 yr) |
+| Bakers and Pastrycooks | A$3,120; A$5,320 with practical | Food Safety Supervisor certificate (A$130 to A$200) | 3,250 to 5,520 | 39.7 to 67.3 | A$20,200 (1 yr) |
 | Cabinetmakers | A$3,120; A$5,320 with practical | None | 3,120 to 5,320 | 38.0 to 64.9 | A$26,800 (2 yrs) |
 
 *Note: Engineering trades are apprenticeship-only for international students, so the domestic full fee is shown. Visa, travel and English test costs are excluded.*
 
-*Source: TRA fee schedule; TAFE Queensland and Charles Darwin University course pages, checked 3 December 2026; Bank Indonesia rate, 1 December 2026 (Rp 12,192 per A$1)<sup>[[85]](#ref-85) [[187]](#ref-187) <a id="cite-171"></a>[[171]](#ref-171) [[125]](#ref-125)</sup>.*
+*Source: TRA fee schedule; TAFE Queensland and Charles Darwin University course pages, checked 3 December 2026; Food Safety Supervisor provider fees, read 10 December 2026; Bank Indonesia rate, 1 December 2026 (Rp 12,200 per A$1, the report's reference rate)<sup>[[85]](#ref-85) [[187]](#ref-187) <a id="cite-171"></a>[[171]](#ref-171) [[342]](#ref-342) [[125]](#ref-125)</sup>.*
 
 #### C.4 Country lists, recognition routes and changes to monitor
 
@@ -1338,22 +1368,22 @@ Indonesia is not listed for Painter either. Caveats: Home Affairs can still requ
 
 *Source: TRA, OSAP Guidelines, July 2026<sup>[[86]](#ref-86)</sup>. Electricians and plumbers are excluded from the 2027–28 pilot (Rule U1).*
 
-**Changes to monitor.** From 1 December 2026, listed-passport applicants in six construction occupations (including carpenter and, for six passports, Welder First Class) must use OSAP; **Indonesia is not listed**<sup>[[79]](#ref-79)</sup>. VETASSESS stopped accepting new Fitter-Welder (323213) and Pastrycook (351112) applications from 30 March 2026<sup>[[231]](#ref-231)</sup>; both remain on TRA's OSAP list, so TRA-approved RTOs (e.g. William Angliss Institute) are the route. Indonesian applicants are unaffected on the 482 and use the TRA MSA for the 494 or Direct Entry; they could still choose OSAP voluntarily<sup>[[87]](#ref-87) [[85]](#ref-85)</sup> (Risk P6). The 2026–27 Federal Budget committed A$85.2 million to faster trade assessments<sup><a id="cite-121"></a>[[121]](#ref-121)</sup>.
+**Changes to monitor.** From 1 December 2026, listed-passport applicants in six construction occupations (including carpenter and, for six passports, Welder First Class) must use OSAP; **Indonesia is not listed**<sup>[[79]](#ref-79)</sup>. VETASSESS stopped accepting new Fitter-Welder (323213) and Pastrycook (351112) applications from 30 March 2026<sup>[[231]](#ref-231)</sup>; both remain on TRA's OSAP list, so TRA-approved RTOs (e.g. William Angliss Institute) are the route. Indonesian applicants are unaffected on the 482 and use the TRA MSA for the 494 or Direct Entry; they could still choose OSAP voluntarily<sup>[[87]](#ref-87) [[85]](#ref-85)</sup> (Risk P6). The 2026–27 Federal Budget committed A$75.1 million over four years to faster trade skills assessments, within an A$85.2 million migrant skills recognition package<sup><a id="cite-121"></a>[[121]](#ref-121)</sup>.
 
 #### C.5 Demand and access data for the ten feasible occupations
 
-| # | Occupation | Stream | Pure-demand rank (combined, of 106) | 482 visas granted (Jul–Dec 2025) | Job ads (Oct 2026) | Indonesia-born workers (2021) | Employed (Feb 2026) |
+| # | Occupation | Stream | Pure-demand rank (combined, of 90) | 482 visas granted (Jul–Dec 2025) | Job ads (Oct 2026) | Indonesia-born workers (2021) | Employed (Feb 2026) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Chefs | Kitchen | 1 | 3,277 | 3,659 | 1,798 | 133,400 |
-| 2 | Personal Care Workers | Care | 28 | 851 | 1,482 | 628 | 110,400 |
-| 3 | Cooks | Kitchen | 6 | 712 | 1,302 | 716 | 30,700 |
-| 4 | Aged and Disabled Carers | Care | 8 | 310 | 3,649 | 911 | 376,300 |
-| 5 | Motor Mechanics | Trades | 23 | 1,953 | 3,427 | 124 | 112,600 |
-| 6 | Metal Fitters and Machinists | Trades | 16 | 377 | 3,007 | 82 | 119,900 |
-| 7 | Welders and Fabricators | Trades | 13 | 708 | 1,669 | 62 | 79,100 |
-| 8 | Carpenters and Joiners | Trades | 46 | 358 | 1,010 | 66 | 149,600 |
-| 9 | Painters | Trades | 73 | 355 | 581 | 60 | 50,000 |
-| 10 | Bakers and Pastrycooks | Kitchen | 22 | 323 | 449 | 383 | 34,200 |
+| 2 | Personal Care Workers | Care | 17 | 851 | 1,482 | 628 | 110,400 |
+| 3 | Cooks | Kitchen | 4 | 712 | 1,302 | 716 | 30,700 |
+| 4 | Aged and Disabled Carers | Care | 5 | 310 | 3,649 | 911 | 376,300 |
+| 5 | Motor Mechanics | Trades | 14 | 1,953 | 3,427 | 124 | 112,600 |
+| 6 | Metal Fitters and Machinists | Trades | 8 | 377 | 3,007 | 82 | 119,900 |
+| 7 | Welders and Fabricators | Trades | 7 | 708 | 1,669 | 62 | 79,100 |
+| 8 | Carpenters and Joiners | Trades | 34 | 358 | 1,010 | 66 | 149,600 |
+| 9 | Painters | Trades | 57 | 355 | 581 | 60 | 50,000 |
+| 10 | Bakers and Pastrycooks | Kitchen | 13 | 323 | 449 | 383 | 34,200 |
 
 *Note: Primary 482 grants, all nationalities, from Home Affairs' complete BP0014 dataset. Totals for the ten: 9,224 grants, 20,235 job ads and 4,830 Indonesia-born workers. Carpenters had no Indonesian 482 grants in FY 2025–26 (of 887 to all nationalities). Electricians, plumbers, bricklayers, tilers, plant operators, meat workers and agricultural roles were assessed and are not recommended (§2.2.8): state licensing blocks electricians and plumbers<sup><a id="cite-159"></a>[[159]](#ref-159)</sup>; High Risk Work and heavy-vehicle licences can only be obtained in Australia<sup><a id="cite-147"></a>[[147]](#ref-147) <a id="cite-157"></a>[[157]](#ref-157)</sup>; plant operators are DAMA-only<sup><a id="cite-232"></a>[[232]](#ref-232)</sup>; and meat work needs two years' abattoir experience<sup>[[242]](#ref-242)</sup>.*
 
@@ -1788,6 +1818,8 @@ Sources were captured between 25 November and 10 December 2026 with an analysis 
 - **Ads per 100 employed:** sector tables use the October 2026 three-month average; the demand model uses the Q1 2026 quarterly sum, about 2.3–2.7× higher. Compare within one table only. About 46.5% of pastrycooks work in manufacturing and 32.5% in hospitality.
 - **Construction:** 20,000 vacancies (August 2026, +2.6%)<sup>[[95]](#ref-95)</sup>; ads for licensed trades held up while licence-free trades fell (carpenters −12.2%, painters −9.8%)<sup>[[73]](#ref-73)</sup>; 87.9% of residential leavers exit the industry<sup>[[127]](#ref-127)</sup>.
 - **Training costs:** provider fee schedules, 2026 (some list 2027 intakes), at Rp 12,200 per A$1; the healthcare figure averages several providers.
+- **Indonesia-born bakers and pastrycooks:** 383 (2021 Census occupation × birthplace extract behind the Indonesian factor, A.2)<sup>[[94]](#ref-94)</sup>; an earlier extract used in the manufacturing analysis gave 381. Both are 2021 Census counts; the report uses 383 throughout, and 381 would give a factor of about 3.29× rather than 3.31×.
+- **Indonesia-born blue-collar share (§1.1):** the 29.6% (against 45.8% Thai-, 38.8% Vietnamese- and 35.4% Filipino-born) is a Census TableBuilder extract that could not be re-run for this report; read it as indicative.
 
 #### G.2 Migration, qualification and employer mapping (Section 2)
 
@@ -2077,7 +2109,7 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 
 #### Numbered references
 
-*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150), **2. Australian Public Sector (Ex-Federal Government)** (#151–194), **3. International Governments and Intergovernmental Agencies** (#195–225), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327), and **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338).*
+*References are ordered by source tier: **1. Australian Federal Government and Statutory Bodies** (#1–150 and #339), **2. Australian Public Sector (Ex-Federal Government)** (#151–194 and #342), **3. International Governments and Intergovernmental Agencies** (#195–225 and #341), **4. Australian and International Private Sector, Industry Bodies, Research and Media** (#226–327 and #340), and **5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses** (#328–338).*
 
 ##### 1. Australian Federal Government and Statutory Bodies
 
@@ -2381,6 +2413,8 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 
 \[150\] <a id="ref-150"></a>[^](#cite-150) Tourism Research Australia. ["Tourism Forecasts for Australia 2025 to 2030"](https://www.tra.gov.au/domestic-and-international-forecasts/tourism-forecasts-for-australia). December 2025.
 
+\[339\] <a id="ref-339"></a>[^](#cite-339) Department of Health, Disability and Ageing. ["Impact Analysis" (1 July 2026 update): National Cabinet agreed "to target annual cost increases for the NDIS of 5 to 6 per cent, or lower"](https://oia.pmc.gov.au/sites/default/files/posts/2026/07/Impact%20Analysis%20%2801.07.26%20Update%29_0.docx). Office of Impact Analysis. Accessed December 2026.
+
 ##### 2. Australian Public Sector (Ex-Federal Government)
 
 \[151\] <a id="ref-151"></a>[^](#cite-151) Building and Plumbing Commission (Vic). ["Which registration or licence do I need"](https://www.bpc.vic.gov.au/plumbers/registration-and-licensing/which-registration-or-licence-do-i-need). Accessed December 2026.
@@ -2471,6 +2505,8 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 
 \[194\] <a id="ref-194"></a>[^](#cite-194) William Angliss Institute. ["William Angliss Institute Singapore"](https://www.angliss.edu.sg/); ["International Course Guide 2026"](https://www.angliss.edu.au/siteassets/pdf-files/publications/international_course_guide_2026.pdf).
 
+\[342\] <a id="ref-342"></a>[^](#cite-342) Food Safety Supervisor course fees (Standard 3.2.2A): South Metropolitan TAFE, QHA Training and Canberra Institute of Technology provider fee pages. Read 10 December 2026.
+
 ##### 3. International Governments and Intergovernmental Agencies
 
 \[195\] <a id="ref-195"></a>[^](#cite-195) BP2MI. Regulation No. 9 of 2020 on Exemption of Placement Costs for Indonesian Migrant Workers (revoked by KP2MI Regulation 17/2025; see [213]). ["BP2MI Regulation 9/2020 PDF"](https://peraturan.go.id/files/bn769-2020.pdf) (official JDIH mirror portals: [JDIH BP2MI](https://jdih.bp2mi.go.id/) and [BPK Peraturan](https://peraturan.bpk.go.id/); peraturan.go.id times out from outside Indonesia).
@@ -2534,6 +2570,8 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 \[224\] <a id="ref-224"></a>[^](#cite-224) International Labour Organization (ILOSTAT). ["Indonesia employment by sex and occupation — ISCO-08 2-digit (derived from BPS Sakernas, 2024)"](https://ilostat.ilo.org/data/); downloaded 10 December 2026.
 
 \[225\] <a id="ref-225"></a>[^](#cite-225) Ministry of Labor, Taiwan (MOL). *Foreign Workers in Productive Industries and Social Welfare by Industry and Nationality* (Open Data Dataset 41882, ROC 114 / 2025). ["Taiwan MOL Open Data Dataset 41882"](https://apiservice.mol.gov.tw/OdService/download/A17000000J-030124-02e) (accessed 10 December 2026).
+
+\[341\] <a id="ref-341"></a>[^](#cite-341) World Bank. ["World Development Indicators: Manufacturing, value added (% of GDP) – Australia"](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AU). Accessed December 2026.
 
 ##### 4. Australian and International Private Sector, Industry Bodies, Research and Media
 
@@ -2738,6 +2776,8 @@ Care is fastest to job-ready and chefs rank first overall. The IMMI 18/039 exemp
 \[326\] <a id="ref-326"></a>[^](#cite-326) Trucksales. ["Hino continues international tech search"](https://www.trucksales.com.au/editorial/details/hino-continues-international-tech-search-135523/). 11 May 2022.
 
 \[327\] <a id="ref-327"></a>[^](#cite-327) Trucksales. ["Scania looks overseas for techs"](https://www.trucksales.com.au/editorial/details/scania-looks-overseas-for-techs-134794/). 23 March 2022.
+
+\[340\] <a id="ref-340"></a>[^](#cite-340) Accommodation Australia. *Pre-Budget Submission 2026–27* (hospitality workforce projections to 2030 and 2035). 2026.
 
 ##### 5. Project Site Benchmark, Primary Fieldwork and Authors' Analyses
 
