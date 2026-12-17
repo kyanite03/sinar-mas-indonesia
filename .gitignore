@@ -14,11 +14,6 @@ __pycache__/
 # OS junk
 .DS_Store
 *:Zone.Identifier
-_backup_figures_pre_v3/
 
-# Local-only build helper
-make_handoff.sh
-
-# Local-only archives and draft PDF exports
+# Local-only archives
 handoff-*.zip
-WS2_section draft report.pdf

@@ -1,6 +1,6 @@
 # Methodology
 
-*The final analyses behind the draft final report. The earlier first-round explorations (the v1 occupation screen, DAMA opportunity scan and apprentice-trust ratings) are superseded by Part 1 and are not reproduced here.*
+*Technical scoring models and rules behind `code/data_pipeline/analysis/`. Narrative findings live in [Feasibility_Study.md](../Feasibility_Study.md), Appendices A–I and Data Pack tables live in [Supporting_Analysis.md](../Supporting_Analysis.md), data/figure traceability lives in [DATA_MAP.md](DATA_MAP.md), and raw download links live in [SOURCES.md](SOURCES.md). Earlier first-round explorations (the v1 occupation screen, DAMA opportunity scan, and apprentice-trust ratings) are superseded by Part 1 and are not reproduced here.*
 
 - **Part 1 · Occupation ranking (v2 funnel)** — demand, visa access, Visa × Demand, certifiability, the realism rules, and the penetration re-rank that produced the final nine occupations.
 - **Part 2 · RTO feasibility and partner model** — the delivery model, the regulatory rules, and the 15-provider partner ranking.
@@ -12,7 +12,7 @@
 
 # Part 1 · Occupation ranking (v2 funnel)
 
-*3 Dec 2026, updated 10 Dec 2026 (re-based on complete Home Affairs BP0014 grant data; streams renamed Care / Trades & hospitality) · reproducible from `code/pipeline/analysis/05_jobs_visa_funnel.py` · replaces the v1 geometric-mean score*
+*3 Dec 2026, updated 10 Dec 2026 (re-based on complete Home Affairs BP0014 grant data; streams renamed Care / Trades & hospitality) · reproducible from `code/data_pipeline/analysis/05_jobs_visa_funnel.py` · replaces the v1 geometric-mean score*
 
 ## Summary
 
@@ -50,7 +50,7 @@ The order includes a 20% weight for how many Indonesians already work in each oc
 
 ## 2. The seven steps
 
-![Figure 03. From 407 occupations to the final nine](../figures/2_occupation_access/03_funnel.png){fig-alt="Figure 03. From 407 occupations to the final nine" width="100%"}
+![Figure 03. From 407 occupations to the final nine](../figures/corridor/fig_funnel.png){fig-alt="Figure 03. From 407 occupations to the final nine" width="100%"}
 
 ### Step 1: Demand, measured in jobs
 
@@ -193,7 +193,7 @@ An occupation group is moved to **Unrealistic** if it fails any of these rules, 
 
 Each removed group is counted under the first rule it fails: U1 2, U2 3, U3 11, U4 18, U5 1, U6 2, U7 10, U8 2 (49 in total). Eighteen realistic groups survive (2 Care + 16 Trades & hospitality); the top 9 priority groups (Visa × Demand ≥ 80) advance to Step 7 penetration re-ranking, with Bakers and Pastrycooks (#10, 323 grants) and Bricklayers (#11, 137 grants) as the leading secondary candidates.
 
-![Figure A1. Occupation groups removed by each unrealistic rule](../figures/2_occupation_access/A1_unrealistic_rules.png){fig-alt="Figure A1. Occupation groups removed by each unrealistic rule" width="100%"}
+![Figure A1. Occupation groups removed by each unrealistic rule](../figures/corridor/fig_unrealistic_rules.png){fig-alt="Figure A1. Occupation groups removed by each unrealistic rule" width="100%"}
 
 ### Step 6: Indonesian supply check (do experienced workers exist in Indonesia?)
 
@@ -219,13 +219,13 @@ Every realistic occupation needs 1–3 years of experience (Step 4), so we have 
 
 *Data: `data/international/japan_ssw_indonesians_jun2025.csv`.*
 
-![Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025](../figures/4_worker_supply/18_ssw_supply.png){fig-alt="Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025" width="100%"}
+![Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025](../figures/corridor/fig_ssw_supply.png){fig-alt="Figure 18. Indonesian Specified Skilled Workers in Japan by field, June 2025" width="100%"}
 
-![Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)](../figures/4_worker_supply/19_pmi_occupations.png){fig-alt="Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)" width="100%"}
+![Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)](../figures/corridor/fig_pmi_occupations.png){fig-alt="Figure 19. Indonesian migrant worker placements by occupation, 2024 (BP2MI)" width="100%"}
 
-![Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)](../figures/4_worker_supply/20_pmi_destinations.png){fig-alt="Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)" width="100%"}
+![Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)](../figures/corridor/fig_pmi_destinations.png){fig-alt="Figure 20. Indonesian migrant worker placements by destination, 2024 (BP2MI via Kemnaker Satudata)" width="100%"}
 
-![Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)](../figures/4_worker_supply/16_unemployment_map.png){fig-alt="Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)" width="100%"}
+![Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)](../figures/maps/indonesia_unemployment_map.png){fig-alt="Figure 16. Unemployment rate by province, February 2026 (BPS Sakernas)" width="100%"}
 
 **How to read it.** "Verified" means there is occupation-specific evidence of tested, working Indonesians. It is not a count of the under-30 pool in Indonesia, which only the microdata can give.
 
@@ -327,9 +327,9 @@ Both are priority sectors in the brief, so the report needs to say plainly why t
 
 **Indonesia ranks 14th for 482 visa holders.** The Philippines has 42,785 (25,428 primary), almost 10 times Indonesia's number. Indonesians are over-represented on the visas without an employer sponsor (Work and Holiday, students) and under-represented on the employer-sponsored one. That is the gap the Talent Hub would fill.
 
-*Data: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` (snapshot 30 September 2026); chart: `code/report/figures.py` (figure 01).*
+*Data: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv` (snapshot 30 September 2026); chart: `code/figures/figures.py` (figure 01).*
 
-![Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026](../figures/1_opportunity/01_temp_visas.png){fig-alt="Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026" width="100%"}
+![Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026](../figures/corridor/fig_temp_visas.png){fig-alt="Figure 01. Indonesian temporary visa holders in Australia by visa, 30 September 2026" width="100%"}
 
 **Indonesian penetration index (Census 2021) [R18].** Penetration index = (Indonesia-born share of the occupation) ÷ (Indonesia-born share of all employed people). Indonesia-born people are 0.44% of all employed (52,459 of 11.8 million), so an index of 1.0 means average; above 1 means over-represented.
 
@@ -355,7 +355,7 @@ Measure: Indonesia-born (includes people who are now citizens or permanent resid
 ---
 
 
-![Figure 02. Indonesian penetration index by occupation, compared with the Philippines (Census 2021)](../figures/1_opportunity/02_penetration_index.png){fig-alt="Figure 02. Indonesian penetration index by occupation, compared with the Philippines (Census 2021)" width="100%"}
+![Figure 02. Indonesian factor by occupation (ABS Census 2021)](../figures/demand/fig_indonesian_factor.png){fig-alt="Figure 02. Indonesian factor by occupation (ABS Census 2021)" width="100%"}
 
 ### 3.6 Final order: factoring in demonstrated Indonesian sponsorship (Step 7)
 
@@ -392,12 +392,12 @@ Visa × Demand (old rank) is the order among the nine survivors before this step
 - **Demand measure.** Job openings add current job ads (a snapshot) to projected new jobs over five years (a flow); Step 1 shows the two parts separately. Re-running with new jobs only, or ads plus half the five-year new jobs, leaves the order unchanged, and Chefs first under every variant including ads only. With **ads only** the top five changes — Motor Mechanics 2nd, Personal Care Workers 3rd, Cooks 5th, Aged and Disabled Carers 7th — because the five-year projection is what puts the care occupations near the top. This is the least settled choice in the model: the two components are a point-in-time stock and a five-year net flow, and no single time base is obviously correct, so the two are added as published rather than converted to a common period. A consequence worth stating plainly is that seven unit groups end up with **negative** job openings, where projected net employment decline outweighs live vacancies; they are removed by rule U4 but still sit in the percentile denominator that every other group is scored against.
 - **Separation.** The gaps between adjacent scores are 0.7, 4.2, 2.0, 0.4, 0.7, 0.3, 1.4 and 6.4 points. Places 4 to 8 sit within **2.8 points** of each other and the smallest gap is 0.3; those five are not meaningfully ordered. Only the top three and the gap down to Painters are clear.
 
-**How to read the order:** Chefs, then Personal Care Workers, then Motor Mechanics; then five occupations of effectively equal standing (Metal Fitters, Aged and Disabled Carers, Cooks, Carpenters, Welders); then Painters. The ranking measures demand, visa access and demonstrated Indonesian sponsorship. The choice of which stream to pilot first also weighs things outside it, such as visa processing priority and the labour agreement route for care. Script: `code/pipeline/analysis/05_jobs_visa_funnel.py` (step 7); data: `occupation_rerank_penetration.csv`.
+**How to read the order:** Chefs, then Personal Care Workers, then Motor Mechanics; then five occupations of effectively equal standing (Metal Fitters, Aged and Disabled Carers, Cooks, Carpenters, Welders); then Painters. The ranking measures demand, visa access and demonstrated Indonesian sponsorship. The choice of which stream to pilot first also weighs things outside it, such as visa processing priority and the labour agreement route for care. Script: `code/data_pipeline/analysis/05_jobs_visa_funnel.py` (step 7); data: `occupation_rerank_penetration.csv`.
 
 ---
 
 
-![Figure 04. Effect of the Indonesian penetration re-rank on the final order](../figures/2_occupation_access/04_rerank.png){fig-alt="Figure 04. Effect of the Indonesian penetration re-rank on the final order" width="100%"}
+![Figure 04. Effect of the Indonesian penetration re-rank on the final order](../figures/corridor/fig_rerank.png){fig-alt="Figure 04. Effect of the Indonesian penetration re-rank on the final order" width="100%"}
 
 ## 4. How v2 differs from v1
 
@@ -472,7 +472,7 @@ Visa × Demand (old rank) is the order among the nine survivors before this step
 - R18. ABS, Census of Population and Housing 2021, TableBuilder (counting persons 15 years and over; OCCP 4-digit × BPLP), extracted 3 Dec 2026.
 - R19. Department of Home Affairs, BP0014 Temporary Resident (Skilled) visas granted, pivot table to 30 September 2026 (data.gov.au, dataset "Temporary Work (skilled) visa program"; primary 482 grants, 2025–26 Q1–Q2, read 9 Dec 2026). https://data.gov.au/data/dataset/visa-temporary-work-skilled
 
-**Files:** `code/pipeline/analysis/05_jobs_visa_funnel.py`; `data/outputs/ranking/step1_demand_all_unit_groups.csv`, `step2_visa_pathway_unit_groups.csv`, `step3_5_visa_x_demand_categorised.csv`. Step 6: `data/international/japan_ssw_indonesians_jun2025.csv`; `data/indonesia/` files 01, 08, 12. Step 7: `code/pipeline/analysis/05_jobs_visa_funnel.py (step 7)` → `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/outputs/ranking/indonesian_penetration_index_9occ.csv`. §3.4: `data/international/palm_workers_by_sector_mar2026.csv`. §3.5: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv`. Charts: `code/report/figures.py`.
+**Files:** `code/data_pipeline/analysis/05_jobs_visa_funnel.py`; `data/outputs/ranking/step1_demand_all_unit_groups.csv`, `step2_visa_pathway_unit_groups.csv`, `step3_5_visa_x_demand_categorised.csv`. Step 6: `data/international/japan_ssw_indonesians_jun2025.csv`; `data/indonesia/` files 01, 08, 12. Step 7: `code/data_pipeline/analysis/05_jobs_visa_funnel.py (step 7)` → `data/outputs/ranking/occupation_rerank_penetration.csv`, from `data/outputs/ranking/indonesian_penetration_index_9occ.csv`. §3.4: `data/international/palm_workers_by_sector_mar2026.csv`. §3.5: `data/australia/home-affairs/bp0019_indonesia_and_peers.csv`. Charts: `code/figures/figures.py`.
 
 ---
 
@@ -545,17 +545,11 @@ Visa × Demand (old rank) is the order among the nine survivors before this step
 
 **Pathways by occupation.** The diagrams below set out the qualification, experience, assessment, English and visa steps for each stream, with employers that hold the matching sponsorship route, followed by two employer case studies.
 
-![Figure 10. Care pathway](../figures/3_delivery_model/10_pathway_care.png){fig-alt="Figure 10. Care pathway" width="100%"}
+![Care trainee pathway](../figures/pathways/fig_pathway_care.png){fig-alt="Care trainee pathway" width="100%"}
 
-![Figure 11. Metal trades pathway](../figures/3_delivery_model/11_pathway_metal_trades.png){fig-alt="Figure 11. Metal trades pathway" width="100%"}
+![Kitchen and trades experienced-worker pathway](../figures/pathways/fig_pathway_experienced.png){fig-alt="Kitchen and trades experienced-worker pathway" width="100%"}
 
-![Figure 12. Construction trades pathway](../figures/3_delivery_model/12_pathway_construction.png){fig-alt="Figure 12. Construction trades pathway" width="100%"}
-
-![Figure 13. Hospitality pathway](../figures/3_delivery_model/13_pathway_chef.png){fig-alt="Figure 13. Hospitality pathway" width="100%"}
-
-![Figure 14. Case study: ARRCS (Indonesian care workers)](../figures/3_delivery_model/14_pathway_case_arrcs.png){fig-alt="Figure 14. Case study: ARRCS (Indonesian care workers)" width="100%"}
-
-![Figure 15. Case study: Programmed (Filipino welders)](../figures/3_delivery_model/15_pathway_case_programmed.png){fig-alt="Figure 15. Case study: Programmed (Filipino welders)" width="100%"}
+![Trainee-to-skilled work-experience pathway](../figures/pathways/fig_pathway_trainee_group.png){fig-alt="Trainee-to-skilled work-experience pathway" width="100%"}
 
 ## 3. How hard is it?
 
@@ -599,14 +593,14 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 | 14 | Central Regional TAFE | 5 | None found | None found | 0.0 |
 | 15 | North Regional TAFE | 5 | None found | None found | 0.0 |
 
-*Data: `data/market/rto_provider_evidence.csv` (tier and ✔/○ status per occupation); scores computed by `code/pipeline/analysis/06_rto_and_streams.py` → `data/outputs/rto/rto_partner_ranking.csv`. Offshore sites (map): `data/market/rto_offshore_sites.csv`.*
+*Data: `data/market/rto_provider_evidence.csv` (tier and ✔/○ status per occupation); scores computed by `code/data_pipeline/analysis/06_rto_and_streams.py` → `data/outputs/rto/rto_partner_ranking.csv`. Offshore sites (map): `data/market/rto_offshore_sites.csv`.*
 
 
-![Figure 07. RTO partner ranking: tier, then coverage of the final occupations](../figures/3_delivery_model/07_rto_ranking.png){fig-alt="Figure 07. RTO partner ranking: tier, then coverage of the final occupations" width="100%"}
+![Figure 07. RTO partner ranking: tier, then coverage of the final occupations](../figures/corridor/fig_rto_ranking.png){fig-alt="Figure 07. RTO partner ranking: tier, then coverage of the final occupations" width="100%"}
 
-![Figure 08. Offshore footprint of the ranked RTOs (interactive version: web-apps/RTO_offshore_footprint.html)](../figures/3_delivery_model/08_rto_map.png){fig-alt="Figure 08. Offshore footprint of the ranked RTOs (interactive version: web-apps/RTO_offshore_footprint.html)" width="100%"}
+![Figure 08. Offshore footprint of the ranked RTOs (interactive version: docs/RTO_offshore_footprint.html)](../figures/maps/rto_offshore_map.png){fig-alt="Figure 08. Offshore footprint of the ranked RTOs (interactive version: docs/RTO_offshore_footprint.html)" width="100%"}
 
-![Figure 09. RTO sites near BSD City](../figures/3_delivery_model/09_rto_jakarta.png){fig-alt="Figure 09. RTO sites near BSD City" width="100%"}
+![Figure 09. RTO sites near BSD City](../figures/maps/rto_jakarta_map.png){fig-alt="Figure 09. RTO sites near BSD City" width="100%"}
 
 **Recommended shortlist: ranks 1–6.** Together they cover all 9 occupations:
 - **Care:** UNE ✔, CDU TAFE ✔.
@@ -645,11 +639,9 @@ We ranked 15 Australian providers (Appendix A). Eleven have delivered training o
 | Chefs | William Angliss | TAFE Queensland, Melbourne Polytechnic | Covered |
 
 
-**Delivery streams.** The school has two streams: **Care stream** (no prior paid work required) and **Trades & hospitality stream** (chefs, cooks and trades). The Trades & hospitality stream has two entry routes to the same visa and employers. Route B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence, with the three criteria z-standardised across the six scored occupations before weighting so that the coefficients describe their actual influence, and the result re-expressed on the occupation-score scale. Route C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/pipeline/analysis/06_rto_and_streams.py`.
+**Delivery streams.** The school has two streams: **Care stream** (no prior paid work required) and **Trades & hospitality stream** (chefs, cooks and trades). The Trades & hospitality stream has two entry routes to the same visa and employers. Route B takes experienced workers and recognises their skills through RPL; its suitability score is 0.50 × final occupation score + 0.25 × Indonesian supply score + 0.25 × shortlisted-RTO evidence, with the three criteria z-standardised across the six scored occupations before weighting so that the coefficients describe their actual influence, and the result re-expressed on the occupation-score scale. Route C trains new entrants, who then need the paid work experience the visa requires; figure 06 shows course length plus that experience. Care is shown as a benchmark: its Certificate III can lead straight to a visa (§2.1). Both are computed by `code/data_pipeline/analysis/06_rto_and_streams.py`.
 
-![Figure 05. Route B (experienced workers): suitability by occupation](../figures/3_delivery_model/05_streamB.png){fig-alt="Figure 05. Route B (experienced workers): suitability by occupation" width="100%"}
-
-![Figure 06. Route C (trainees): years to visa-ready by occupation](../figures/3_delivery_model/06_streamC.png){fig-alt="Figure 06. Route C (trainees): years to visa-ready by occupation" width="100%"}
+![Figure 05. Route B (experienced workers): suitability by occupation](../figures/corridor/fig_streamB.png){fig-alt="Figure 05. Route B (experienced workers): suitability by occupation" width="100%"}
 
 **Feasibility enabler: Monash University Indonesia** is in the same BSD building as the project office and hosted the 2026 IA-CEPA workforce skills forum [R18]. It can't issue vocational qualifications, but it could convene partners, give the project access to Victorian TAFE networks (four of the candidates are Victorian), and evaluate a pilot. That makes partnering easier for the project than for a typical new entrant.
 
@@ -757,7 +749,7 @@ Key to the last column, "Our 9 occupations": **✔** = evidence found that the p
 
 ## Indonesian Nationals Working Overseas: Employment & Occupation Breakdown (Top Destinations)
 
-*Prepared: 10 December 2026 | Supporting analysis for BSD City Talent Hub (WS2 §2.4.4)*  
+*Prepared: 10 December 2026 | Supporting analysis for BSD City Talent Hub (corridor §2.4.4)*  
 *Scope: Global occupation breakdown of Indonesian Migrant Workers (PMI) plus country-by-country employment profiles for the top 5 overseas destinations outside Australia and Japan (**Taiwan, Hong Kong, Malaysia, Singapore, South Korea**), with **Saudi Arabia** included as #6/Middle East context.*
 
 ---
