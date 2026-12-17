@@ -4,7 +4,7 @@ zz_ignore/
 .env.*
 
 # Raw third-party downloads - not published (links in docs/SOURCES.md)
-raw-data/
+raw-data
 
 # Python
 __pycache__/
