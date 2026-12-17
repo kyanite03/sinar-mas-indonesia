@@ -696,5 +696,5 @@
 \[338\] <a id="ref-338"></a>[^](#cite-338) D-HUB SEZ / KEK ETKI Banten reporting (Suara.com / Banten Provincial Government, Q3 2026: realised investment Rp2 trillion across 29 tenants including Fuji Academy, 2,184 workers). [D-HUB SEZ Portal](https://www.dhub-sez.com/).
 
 
-*Supporting model inputs (49 additional dataset and regional-DAMA sources) and 21 background references not cited directly in report prose, together with the Section 1–2 model data-source index, are archived in the companion Excel Data Pack (the companion data pack, Tab `5_Sources_Register`).*
+*Supporting model inputs (49 additional dataset and regional-DAMA sources) and 21 background references not cited directly in report prose, together with the Section 1–2 model data-source index, are archived in the companion data pack (Tab `5_Sources_Register`).*
 

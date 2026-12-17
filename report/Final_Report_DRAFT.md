@@ -121,7 +121,7 @@
 <p style="margin:0 0 6px 0;font-weight:700;color:#1b365d;">Core Recommendations (§4.1)</p>
 <ol style="margin:0;padding-left:18px;font-size:0.9em;">
 <li><strong>Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.</strong></li>
-<li><strong>Partner with an Australia-registered RTO that already delivers in Indonesia, and use the D-HUB SEZ as a tenancy platform before considering any joint venture.</strong></li>
+<li><strong>Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.</strong></li>
 <li><strong>Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.</strong></li>
 <li><strong>Keep the occupation mix tied to Australian demand: track it quarterly and target each stream's lead states.</strong></li>
 </ol>
@@ -222,7 +222,7 @@ Six candidate industries were screened on four criteria:
 | Indirect support roles (10 unit groups) | 10,681 | Mostly not rated | +2.1% | 1,300 |
 | **Total, 21 unit groups** | **20,697** | | **+9.9%** | **61,100** |
 
-*Source: JSA, IVI, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion Excel Data Pack (the companion data pack, Tab 2, AU Demand Table 15).*
+*Source: JSA, IVI, October 2026; JSA, 2026 OSL; JSA, Employment Projections; ABS, Census 2021; team analysis<sup>[[73]](#ref-73) [[77]](#ref-77) [[72]](#ref-72) [[74]](#ref-74) [[94]](#ref-94)</sup>. Ads cover all industries; rows may not add because of rounding. Unit-group detail is in the companion data pack (Tab 2, AU Demand Table 15).*
 
 - **Qualifications and costs:** the entry qualification is the Certificate III in Individual Support (CHC33021), typically 6 to 12 months including a 120-hour placement<sup><a id="cite-37"></a>[[37]](#ref-37)</sup>. International fees run A$5,200 to A$13,455 (mean A$9,156, about Rp 112 million)<sup><a id="cite-188"></a>[[188]](#ref-188)</sup>; Indonesian delivery fees will differ.
 
@@ -338,7 +338,7 @@ Six candidate industries were screened on four criteria:
 
 ![Figure 1.9: Projected 10-year employment growth by state and territory in the four priority industries, May 2025 to May 2035](../figures/ws1/fig_ws1_state_growth_map.png)
 
-*Note: Shared colour scale. Healthcare leads growth in every state (Australia +23%; WA +27%, Victoria +26%, Queensland +25%); construction and manufacturing (+12%) and accommodation and food services (+10%) vary more by region. Source: JSA, 2025 Employment Projections, Table 2<sup>[[72]](#ref-72)</sup>; full state data in the companion Excel Data Pack (the companion data pack).*
+*Note: Shared colour scale. Healthcare leads growth in every state (Australia +23%; WA +27%, Victoria +26%, Queensland +25%); construction and manufacturing (+12%) and accommodation and food services (+10%) vary more by region. Source: JSA, 2025 Employment Projections, Table 2<sup>[[72]](#ref-72)</sup>; full state data in the companion data pack.*
 
 | Industry | Lead states | Evidence |
 |---|---|---|
@@ -373,7 +373,7 @@ Our model ranks every non-university blue-collar occupation (ANZSCO major groups
 | 9 | Automotive Electricians (3211) | S, clear | 63.7 (10) | 64.8 (7) | 64.2 |
 | 10 | Sports Coaches, Instructors and Officials (4523) | S, clear | 61.7 (14) | 66.3 (6) | 64.0 |
 
-*Note: S = in national shortage (2026 OSL), clear or on balance. Present and Projected are weighted totals of the measures' percentile ranks on a 0–100 scale (Appendix A.7); Combined score = 0.5 × Present + 0.5 × Projected, computed from unrounded scores. Full Top-25 present, five-year and combined tables are in Appendix B and the companion Excel Data Pack (the companion data pack, Tab 2).*
+*Note: S = in national shortage (2026 OSL), clear or on balance. Present and Projected are weighted totals of the measures' percentile ranks on a 0–100 scale (Appendix A.7); Combined score = 0.5 × Present + 0.5 × Projected, computed from unrounded scores. Full Top-25 present, five-year and combined tables are in Appendix B and the companion data pack (Tab 2).*
 
 *Sensitivity: 10th place depends on how shortage ratings are combined within a unit group. With the highest member rating (used here) it is Sports Coaches, Instructors and Officials (4523); with the mean member rating Sheetmetal Trades Workers (3222) enter at 9th and Other Miscellaneous Technicians and Trades Workers (3999) sit 10th. The same nine groups fill places 1–9 under either rule, though their order shifts, and all five priority trades/kitchen/care groups in the top 10 stay inside the top 8 under both.*
 
@@ -788,7 +788,7 @@ The funnel is sized for 50 placements. The 2027 pilot enrols about 50 trainees (
 
 **Research status.** Live employer interviews were outside this study's scope, so this section relies on official Home Affairs registers, employer recruitment disclosures and published Fuji Academy benchmark disclosures. This is why unproven employer demand is ranked the #1 risk (Section 3; full register in Appendix H).
 
-**How the database was built.** The research covers 54 mapped sponsors (44 profiled employers plus 10 regional DAMA bakeries): 42 employers across Care (13), Kitchen (5) and Trades (24), plus two corporate bakeries holding Company Specific labour agreements, with a further ten regional DAMA bakeries identified on the Home Affairs register<sup>[[15]](#ref-15)</sup>. Employers were screened for labour agreements, DAMAs, sponsored job ads and overseas recruitment, then scored 20–100 on their ability to absorb repeat cohorts<sup><a id="cite-334"></a>[[334]](#ref-334)</sup>. The full database is in the companion the companion data pack (Tab 1) and summarised by profile in Appendix E; register-check dates are in Appendix E.1.
+**How the database was built.** The research covers 54 mapped sponsors (44 profiled employers plus 10 regional DAMA bakeries): 42 employers across Care (13), Kitchen (5) and Trades (24), plus two corporate bakeries holding Company Specific labour agreements, with a further ten regional DAMA bakeries identified on the Home Affairs register<sup>[[15]](#ref-15)</sup>. Employers were screened for labour agreements, DAMAs, sponsored job ads and overseas recruitment, then scored 20–100 on their ability to absorb repeat cohorts<sup><a id="cite-334"></a>[[334]](#ref-334)</sup>. The full database is in the companion data pack (Tab 1) and summarised by profile in Appendix E; register-check dates are in Appendix E.1.
 
 **Partner local businesses.** Local businesses that could host documented work experience or support financing (Indonesian partner banks, BSD City hotels, industrial mills and refineries, and heavy-vehicle workshops) are not counted among the Australian sponsors (§2.3.10).
 
@@ -2824,5 +2824,5 @@ Care is fastest to job-ready and chefs rank first overall. Indonesian passport h
 \[338\] <a id="ref-338"></a>[^](#cite-338) D-HUB SEZ / KEK ETKI Banten reporting (Suara.com / Banten Provincial Government, Q3 2026: realised investment Rp2 trillion across 29 tenants including Fuji Academy, 2,184 workers). [D-HUB SEZ Portal](https://www.dhub-sez.com/).
 
 
-*Supporting model inputs (49 additional dataset and regional-DAMA sources) and 21 background references not cited directly in report prose, together with the Section 1–2 model data-source index, are archived in the companion Excel Data Pack (the companion data pack, Tab `5_Sources_Register`).*
+*Supporting model inputs (49 additional dataset and regional-DAMA sources) and 21 background references not cited directly in report prose, together with the Section 1–2 model data-source index, are archived in the companion data pack (Tab `5_Sources_Register`).*
 

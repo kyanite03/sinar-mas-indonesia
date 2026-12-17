@@ -48,7 +48,7 @@
 <p style="margin:0 0 6px 0;font-weight:700;color:#1b365d;">Core Recommendations (§4.1)</p>
 <ol style="margin:0;padding-left:18px;font-size:0.9em;">
 <li><strong>Run a Care-led 2027 pilot cohort once employers commit, and scale by adding employers in waves.</strong></li>
-<li><strong>Partner with an Australia-registered RTO that already delivers in Indonesia, and use the D-HUB SEZ as a tenancy platform before considering any joint venture.</strong></li>
+<li><strong>Deliver Australian qualifications through an Indonesia-experienced Australian RTO partner based in D-HUB, with a WA or Darwin partner considered for Trades.</strong></li>
 <li><strong>Build 12 months of genuine paid work into Kitchen and Trades, and place workers only through vetted, licensed P3MIs with zero worker recruitment debt.</strong></li>
 <li><strong>Keep the occupation mix tied to Australian demand: track it quarterly and target each stream's lead states.</strong></li>
 </ol>
