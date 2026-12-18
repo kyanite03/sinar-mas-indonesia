@@ -305,7 +305,7 @@ def fig_construction_employment():
 # Figure 1.4: Top 4 construction trades 2025 vs 2035 (§1.4.2)
 # ---------------------------------------------------------------------------
 def fig_construction_top4_trades():
-    # Sorted by 2035 employment; ORANGE highlights the two licence-free pilot trades
+    # Sorted by 2035 employment; ORANGE highlights the two licence-free priority trades
     trades = [
         ("Electricians (licensed)", 195, 218, False, 12),
         ("Carpenters & Joiners (licence-free)", 149, 166, True, 11),
@@ -315,22 +315,22 @@ def fig_construction_top4_trades():
     labels = [t[0] for t in trades]
     v25 = [t[1] for t in trades]
     v35 = [t[2] for t in trades]
-    pilot = [t[3] for t in trades]
+    priority = [t[3] for t in trades]
 
     fig, ax = plt.subplots(figsize=(7.4, 3.6), dpi=st.DPI)
     bottom, top = st.frame_figure(
         fig, "report",
         "All four core construction trades grow 8–12% to 2035; two are licence-free",
-        "Employment in 2025 (pale) vs 2035 projected (dark), thousands; growth labels use JSA unrounded projections; orange = licence-free pilot trades",
-        "Source: JSA 2025 Employment Projections (Victoria University), Table 6. Electricians and plumbers require state licensing (excluded from 2027–28 pilot under Rule U1).",
+        "Employment in 2025 (pale) vs 2035 projected (dark), thousands; growth labels use JSA unrounded projections; orange = licence-free priority trades",
+        "Source: JSA 2025 Employment Projections (Victoria University), Table 6. Electricians and plumbers excluded: state licence and onshore practical assessment required (Rule U1).",
     )
 
     y = np.arange(len(trades))
     h = 0.34
-    ax.barh(y - h / 2, v25, height=h, color=[st.PALE_BLUE if not p else "#FCD4BC" for p in pilot], label="2025 baseline")
-    ax.barh(y + h / 2, v35, height=h, color=[st.NAVY if not p else st.ORANGE for p in pilot], label="2035 projected")
+    ax.barh(y - h / 2, v25, height=h, color=[st.PALE_BLUE if not p else "#FCD4BC" for p in priority], label="2025 baseline")
+    ax.barh(y + h / 2, v35, height=h, color=[st.NAVY if not p else st.ORANGE for p in priority], label="2035 projected")
 
-    for i, (a, b, p, pct) in enumerate(zip(v25, v35, pilot, [t[4] for t in trades])):
+    for i, (a, b, p, pct) in enumerate(zip(v25, v35, priority, [t[4] for t in trades])):
         tc = st.ORANGE if p else st.NAVY
         ax.text(a + 3, i - h / 2, f"{a}k", va="center", ha="left", fontsize=7.8, color=st.GREY)
         ax.text(b + 3, i + h / 2, f"{b}k (+{pct:.0f}%)", va="center", ha="left", fontsize=8.0, fontweight="bold", color=tc)
@@ -606,8 +606,8 @@ def fig_hospitality_state_vacancies():
 def fig_hospitality_training_costs():
     idr_per_aud = 12_204
     courses = [
-        ("Cert III in Commercial Cookery\n(Cooks — pilot pathway)", 21_840, "1 year", st.ORANGE),
-        ("Cert III in Patisserie\n(Pastrycooks — pilot pathway)", 21_840, "1 year", st.ORANGE),
+        ("Cert III in Commercial Cookery\n(Cooks — priority pathway)", 21_840, "1 year", st.ORANGE),
+        ("Cert III in Patisserie\n(Pastrycooks — priority pathway)", 21_840, "1 year", st.ORANGE),
         ("Cert III + Cert IV Kitchen Management\n(Chefs)", 32_760, "1.5 years", st.BLUE),
         ("Diploma of Hospitality Management\n(Chefs, package)", 41_980, "2 years", st.NAVY),
         ("Adv. Diploma of Hospitality Mgmt\n(Chefs, package)", 51_200, "2.5 years", st.NAVY),
@@ -621,7 +621,7 @@ def fig_hospitality_training_costs():
     bottom, top = st.frame_figure(
         fig, "report",
         "Onshore hospitality tuition runs A$21.8k (1 yr) to A$51.2k (2.5 yrs)",
-        "Full-fee international student tuition (2026 benchmark) and duration; orange = 1-year Cert III pilot pathways",
+        "Full-fee international student tuition (2026 benchmark) and duration; orange = 1-year Cert III priority pathways",
         "Source: William Angliss Institute (Melbourne) International Course Fees 2026 (tuition only). IDR converted at Rp 12,204 per A$1 (RBA, 2 Dec 2026).",
     )
 
